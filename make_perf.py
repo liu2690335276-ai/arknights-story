@@ -39,6 +39,7 @@ def parse_perf(wt):
     stage = {}      # slot -> spid
     slotname = {}   # slot -> 显示名（最后在该槽说话的人）
     bound = {}      # 显示名 -> slot
+    bspid = {}      # 显示名 -> spid（绑定时的立绘 ID）
     focus = None
     out = []
 
@@ -47,6 +48,7 @@ def parse_perf(wt):
         slotname.clear()
         bound.clear()
         globals()['focus'] = None
+        globals()['cleared'] = True
 
     for raw in body_of(wt).split('\n'):
         s = raw.strip()
@@ -68,6 +70,9 @@ def parse_perf(wt):
             if slot is not None:
                 bound[name] = slot
                 slotname[slot] = name
+                sp = stage.get(slot)
+                if sp:
+                    bspid[name] = sp
             st = {}
             for sl in stage:
                 nm = slotname.get(sl)
@@ -124,11 +129,12 @@ def parse_perf(wt):
                 clear()
             continue
         # [stop] / [Blocker] / [Dialog] / [Delay] 等：忽略
-    return out
+    return out, dict(bspid)
 
 
 def main():
     perf = {}
+    spid_map = {}
     total_d, total_staged, aligned = 0, 0, 0
     mem = json.load(open('memory.json', encoding='utf-8'))
     memgroups = json.load(open('memory_final.json', encoding='utf-8'))
@@ -140,7 +146,7 @@ def main():
                 continue
             n_dialog = sum(1 for b in it['b'] if b[0] == 's')
             try:
-                entries = parse_perf(wt)
+                entries, bspid_map = parse_perf(wt)
             except Exception as e:
                 print('ERR', it['t'], e)
                 continue
@@ -148,6 +154,9 @@ def main():
                 print('跳过(不对齐):', it['t'], 'final', n_dialog, 'perf', len(entries))
                 continue
             aligned += 1
+            for nm, sp in bspid_map.items():
+                if nm not in spid_map:
+                    spid_map[nm] = sp
             # 压缩：无站位且无焦点的对白存 null
             comp = []
             for st, f in entries:
@@ -161,6 +170,8 @@ def main():
                 perf[it['t']] = comp
     json.dump(perf, open('perf.json', 'w', encoding='utf-8'), ensure_ascii=False,
               separators=(',', ':'))
+    json.dump(spid_map, open('perf_spids.json', 'w', encoding='utf-8'),
+              ensure_ascii=False, separators=(',', ':'))
     print('章节对齐', aligned, '/ 总对白', total_d, '带站位', total_staged,
           'perf.json', round(os.path.getsize('perf.json') / 1048576, 1), 'MB')
 

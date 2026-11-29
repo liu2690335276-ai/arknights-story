@@ -29,7 +29,7 @@ Write-Host '[2/6] aapt2 link (manifest + assets)'
     --auto-add-overlay `
     --java "$build\gen" `
     --min-sdk-version 24 --target-sdk-version 34 `
-    --version-code 14 --version-name '2.9'
+    --version-code 15 --version-name '3.0'
 if ($LASTEXITCODE -ne 0) { throw 'aapt2 link failed' }
 
 Write-Host '[3/6] javac'
