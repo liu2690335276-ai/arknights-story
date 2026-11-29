@@ -1,0 +1,22 @@
+# 大体积产物不入库：APK / zip / 整站 / 数据缓存
+明日方舟剧情全集/
+android-app/assets/
+android-app/build/
+android-app/*.jks
+*.apk
+*.zip
+*.mp4
+_demo/
+__pycache__/
+.workbuddy/
+HANDOFF.md
+*.json
+全剧情文本.txt
+_scratch*/
+_probe_*.py
+_dl_sdk.py
+_patch_*.py
+_scratch3/
+_unzip_sdk.py
+*.log
+android-app/testclasses/

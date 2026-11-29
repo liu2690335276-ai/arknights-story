@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>更新日志 · 明日方舟剧情全集</title>
+<style>
+:root{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--acc:#b0472f;--card:#fffdf9;--sel:#fff4e6}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;
+--acc:#e2705a;--card:#232220;--sel:#2e2721}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 "Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.2rem 1rem 4rem}
+h1{font-size:1.7rem;margin:0 0 .3rem;letter-spacing:.01em}
+.sub{color:var(--mute);font-size:.9rem;margin:0 0 2rem}
+.tl{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none}
+.tl:before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:1px;background:var(--line)}
+.ver{position:relative;padding:0 0 1.9rem}
+.ver:before{content:"";position:absolute;left:-1.33rem;top:.5rem;width:9px;height:9px;border-radius:50%;
+background:var(--bg);border:2px solid var(--acc)}
+.ver.old:before{border-color:var(--mute)}
+.vh{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
+.vh b{font-size:1.12rem;letter-spacing:.02em}
+.vh time{color:var(--mute);font-size:.78rem}
+.vh .tag{font-size:.68rem;color:var(--mute);border:1px solid var(--line);border-radius:3px;padding:0 .32rem}
+.vb{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.75rem .9rem;margin:.55rem 0 0}
+.vb ul{margin:0;padding-left:1.1rem}
+.vb li{margin:.18rem 0;font-size:.9rem;line-height:1.7}
+.vb li em{font-style:normal;color:var(--acc)}
+.meta{color:var(--mute);font-size:.74rem;margin-top:.4rem}
+.now{background:var(--sel);border-left:2px solid var(--acc);padding:.55rem .8rem;border-radius:0 4px 4px 0;
+font-size:.88rem;margin:0 0 1.6rem}
+footer{color:var(--mute);font-size:.76rem;margin-top:2rem;border-top:1px solid var(--line);padding-top:.8rem}
+@media (prefers-color-scheme:dark){.now{color:var(--fg)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>更新日志</h1>
+  <p class="sub">明日方舟 · 剧情全集（离线版）· 从第一版到 v2.8</p>
+
+  <p class="now">当前版本 <b>v2.8</b>（versionCode 10）：全文搜索台词、修复部分干员搜不到、主题扩到 9 套。</p>
+
+  <ol class="tl">
+
+    <li class="ver">
+      <div class="vh"><b>v2.8</b><time>2026-11-28</time><span class="tag">全文搜索 · 主题</span></div>
+      <div class="vb"><ul>
+        <li>新增<em>全文搜索</em>页：可搜台词原文、角色名、章节名；结果为「章节」与「台词」两段，点一条直接跳到原文那一段。</li>
+        <li>修复「某些干员搜不到」：首页索引原来每章只记前 20 位说话人（138 篇、858 人次被截断），现改为全量，并把 399 篇密录也纳入。</li>
+        <li>主题从 5 套扩到 <em>9 套</em>：新增 自动（跟随系统）、墨（纸感米色）、方舟（黑金）、终端（黑绿荧光）。</li>
+        <li>视觉收紧：卡片圆角 12→5px、去掉多余阴影、强调线变细，色卡改为 5 列网格并按底色自动选深浅字色。</li>
+      </ul><div class="meta">APK 250.7 MB · versionCode 10 · 站点 899 页</div></div>
+    </li>
+
+    <li class="ver">
+      <div class="vh"><b>v2.7</b><time>2026-11-16</time><span class="tag">云同步</span></div>
+      <div class="vb"><ul>
+        <li>新增 <em>WebDAV 云同步</em>：阅读进度与书签可同步到自己的网盘（坚果云 / Nextcloud / 群晖）。</li>
+        <li>合并规则：进度取时间较新的；书签按 id 取并集，删除记「墓碑」，不会出现一台删了另一台又加回来。</li>
+        <li>新增导出 / 导入 <code>akni-sync-日期.json</code>，不想用网盘也能手动搬。</li>
+        <li>APK 内为原生请求（不受网页跨域限制），网页版受浏览器限制，同步请用 App。</li>
+      </ul><div class="meta">APK 238.8 MB · versionCode 9</div></div>
+    </li>
+
+    <li class="ver">
+      <div class="vh"><b>v2.6</b><time>2026-11-05</time><span class="tag">进度 · 书签</span></div>
+      <div class="vb"><ul>
+        <li>新增<em>阅读进度记忆</em>：自动记录读到哪一章、哪一段；再次打开出现「继续上次」，首页有「继续阅读」卡片。</li>
+        <li>新增<em>书签</em>：顶栏 ☆ 收藏当前位置，列表一点即跳、可逐条删除。</li>
+        <li>顶栏改版：导航横向滑动并带渐隐提示，☆ 与 Aa 固定在右侧。</li>
+      </ul><div class="meta">APK 236.5 MB · versionCode 8</div></div>
+    </li>
+
+    <li class="ver">
+      <div class="vh"><b>v2.5</b><time>2026-11-02 深夜</time><span class="tag">小结 · 适配</span></div>
+      <div class="vb"><ul>
+        <li>每章标题后新增<em>剧情小结</em>，目录页每一条也带一行短小结。</li>
+        <li>平板 / 全屏适配：正文在大屏放宽到 860–1024px，App 改为 edge-to-edge，按刘海与手势条避让。</li>
+        <li>页脚加上整理署名与用途声明。</li>
+      </ul><div class="meta">APK 233.8 MB · versionCode 7</div></div>
+    </li>
+
+    <li class="ver old">
+      <div class="vh"><b>v2.4</b><time>2026-11-02 夜</time><span class="tag">过渡版</span></div>
+      <div class="vb"><ul>
+        <li>手机端缩放下限改为 0.52，避免双指误缩放后页面被锁在放大状态。</li>
+        <li>本轮改动并入 v2.5 一起发布，单独安装包未长期保留。</li>
+      </ul></div>
+    </li>
+
+    <li class="ver">
+      <div class="vh"><b>v2.3</b><time>2026-11-02 22:10</time><span class="tag">手机改版</span></div>
+      <div class="vb"><ul>
+        <li>时间线与关系网改为<em>双视图</em>：手机默认「列表」，需要全景时再切「导图 / 关系图」。</li>
+        <li>修掉 4 个真 bug：纪元展开无内容、切换视图整页空白、搜索错位一层、单年份要点两下。</li>
+      </ul><div class="meta">APK 232.9 MB · versionCode 5</div></div>
+    </li>
+
+    <li class="ver">
+      <div class="vh"><b>v2.2</b><time>2026-11-02 20:00</time><span class="tag">时间线 · 关系网</span></div>
+      <div class="vb"><ul>
+        <li>新增<em>剧情时间线</em>：按泰拉年表把 1756 篇剧情排成可缩放、可拖动、带搜索的思维导图。</li>
+        <li>新增<em>干员关系网</em>：按同一章共演次数画出 223 位干员的关联网，可按职业筛选。</li>
+        <li>阅读设置面板重做：底部卡片、实时预览、8 个强调色。</li>
+      </ul><div class="meta">APK 232.9 MB · versionCode 4</div></div>
+    </li>
+
+    <li class="ver">
+      <div class="vh"><b>v2.1</b><time>2026-11-02 晚</time><span class="tag">CG 入库</span></div>
+      <div class="vb"><ul>
+        <li>修复 CG 指令解析（<code>[Image(...)]</code> 一直被丢弃），<em>1502 张剧情 CG</em>按原文顺序插入正文。</li>
+        <li>逐篇「速览」：登场角色、关键地点 / 事件、一句点睛台词。</li>
+        <li>高清图复核：1756 篇全部有立绘墙 + 场景图。</li>
+      </ul><div class="meta">APK 231.8 MB · versionCode 3</div></div>
+    </li>
+
+    <li class="ver">
+      <div class="vh"><b>v2.0</b><time>2026-11-02</time><span class="tag">离线 App</span></div>
+      <div class="vb"><ul>
+        <li>打包 Android 离线版：全站资源装进 APK，断网可读，虚拟域名 + 资源拦截。</li>
+        <li>保留网页版 zip，双击 index.html 即可阅读。</li>
+      </ul><div class="meta">APK 169.7 MB · versionCode 2</div></div>
+    </li>
+
+    <li class="ver old">
+      <div class="vh"><b>v1.0</b><time>2026-11-02</time><span class="tag">首次交付</span></div>
+      <div class="vb"><ul>
+        <li>主线 18 组 430 篇、支线 58 组 1114 篇、故事集与特殊剧情 212 篇全部入库，共 641 万字。</li>
+        <li>340 位干员密录 399 篇、416 位干员档案、1841 个敌人、3198 个关卡、304 个活动。</li>
+        <li>章节页配高清立绘墙与场景图，角色名可点进干员页。</li>
+      </ul><div class="meta">APK 74.7 MB · versionCode 1</div></div>
+    </li>
+
+  </ol>
+
+  <footer>
+    文本与图片来自 PRTS 明日方舟中文 Wiki，版权归上海鹰角网络 / Hypergryph；仅供学习交流，不用于商业用途。<br>
+    整理：旭旭只爱迷迭香
+  </footer>
+</div>
+</body>
+</html>

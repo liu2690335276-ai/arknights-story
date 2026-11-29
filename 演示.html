@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使用演示 · 明日方舟剧情全集</title>
+<style>
+:root{
+  --bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--acc:#b0472f;--card:#fffdf9;--nar:#57514a;--sel:#fff4e6;
+  --c0:#b03030;--c1:#a85400;--c4:#2f7a3e;--c6:#16609c;--c9:#a33078;
+}
+.stage[data-theme="ark"]{
+  --bg:#0d0e10;--fg:#e7e4dd;--mute:#8b8880;--line:#2a2d31;--acc:#e8a33d;--card:#15171a;--nar:#b8b3a9;--sel:#1d1a13;
+  --c0:#ff8b84;--c1:#f0a35e;--c4:#86d68a;--c6:#7cc0ff;--c9:#ff9ed0;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#eceae5;font:14px/1.6 "Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+color:#2b2823;display:flex;align-items:center;justify-content:center;min-height:100vh}
+.wrap{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18px 10px}
+.phone{width:360px;height:720px;border-radius:28px;background:var(--bg);color:var(--fg);
+position:relative;overflow:hidden;border:8px solid #232323;box-shadow:0 18px 44px rgba(0,0,0,.22);
+transition:background .35s,color .35s}
+.notch{position:absolute;left:50%;top:6px;transform:translateX(-50%);width:92px;height:18px;
+background:#232323;border-radius:0 0 12px 12px;z-index:9}
+.status{height:26px;display:flex;align-items:center;justify-content:space-between;
+padding:0 14px;font-size:10px;color:var(--mute);letter-spacing:.04em}
+.nav{display:flex;gap:7px;align-items:center;padding:6px 10px 7px;border-bottom:1px solid var(--line);
+font-size:10.5px;color:var(--mute);white-space:nowrap;overflow:hidden}
+.nav b{color:var(--fg)}
+.nav .on{color:var(--acc);font-weight:600}
+.nav .sp{flex:1}
+.nav .ico{border:1px solid var(--line);border-radius:4px;padding:0 4px;font-size:10px;color:var(--fg)}
+.body{position:relative;height:calc(100% - 26px - 36px);overflow:hidden}
+.sc{position:absolute;inset:0;padding:12px 13px;opacity:0;transition:opacity .32s ease}
+.sc.on{opacity:1}
+h4{margin:0 0 2px;font-size:17px;letter-spacing:.01em}
+.meta{color:var(--mute);font-size:10.5px;margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:9px 10px;margin-top:8px}
+.card .t{font-size:12.5px;font-weight:600}
+.card .d{color:var(--mute);font-size:10.5px;margin-top:1px}
+.chips{display:flex;gap:4px;flex-wrap:wrap;margin-top:9px}
+.chips i{font-style:normal;font-size:10px;border:1px solid var(--line);border-radius:999px;padding:0 6px;color:var(--mute)}
+.sum{margin-top:9px;border-left:2px solid var(--acc);background:var(--sel);padding:7px 9px;font-size:11.5px;
+line-height:1.65;color:var(--nar);border-radius:0 4px 4px 0}
+.bl{display:inline-block;font-size:9px;color:var(--acc);border:1px solid var(--acc);border-radius:3px;
+padding:0 3px;margin-right:5px;vertical-align:1px}
+.arts{display:flex;gap:6px;margin-top:10px}
+.art{width:56px;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--card)}
+.art .ph{height:74px;background:linear-gradient(160deg,var(--sel),var(--line));position:relative}
+.art .ph:after{content:"";position:absolute;left:50%;top:22px;transform:translateX(-50%);width:18px;height:18px;
+border-radius:50%;background:rgba(0,0,0,.18)}
+.art .ph:before{content:"";position:absolute;left:50%;top:44px;transform:translateX(-50%);width:34px;height:26px;
+border-radius:14px 14px 0 0;background:rgba(0,0,0,.14)}
+.art span{display:block;font-size:9px;text-align:center;padding:2px 0 3px;color:var(--fg)}
+.dlg{font-size:11.5px;line-height:1.75;margin:7px 0;color:var(--nar)}
+.dlg b{font-weight:600;margin-right:5px}
+.dlg.lit{background:var(--sel);border-radius:4px;padding:3px 5px;margin-left:-5px;margin-right:-5px}
+.scene{height:78px;border-radius:4px;margin-top:9px;border:1px solid var(--line);
+background:linear-gradient(180deg,#8fa3b8,#5d6f80)}
+.scene.dark{background:linear-gradient(180deg,#3a4750,#1d2429)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--bg);border-radius:14px 14px 0 0;
+border-top:1px solid var(--line);box-shadow:0 -8px 30px rgba(0,0,0,.2);padding:10px 12px 14px;
+transform:translateY(105%);transition:transform .34s cubic-bezier(.2,.8,.2,1)}
+.sheet.on{transform:none}
+.mask{position:absolute;inset:0;background:rgba(0,0,0,.42);opacity:0;transition:opacity .3s}
+.mask.on{opacity:1}
+.grab{width:34px;height:4px;border-radius:99px;background:var(--line);margin:2px auto 8px}
+.sheet h5{margin:0 0 6px;font-size:12.5px}
+.row{display:flex;align-items:center;gap:8px;margin:7px 0;font-size:10.5px;color:var(--mute)}
+.row .lab{width:34px;flex:none}
+.track{flex:1;height:4px;border-radius:99px;background:var(--line);position:relative}
+.knob{position:absolute;top:-4px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.seg{display:flex;gap:4px;flex:1}
+.seg i{flex:1;font-style:normal;text-align:center;font-size:9.5px;border:1px solid var(--line);
+border-radius:4px;padding:2px 0;color:var(--fg)}
+.seg i.on{background:var(--acc);color:#fff;border-color:transparent}
+.ths{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;flex:1}
+.ths i{height:22px;border-radius:4px;border:1px solid var(--line);font-style:normal;font-size:8px;
+display:flex;align-items:center;justify-content:center}
+.bm{display:flex;gap:6px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:11px}
+.bm .dot{width:5px;height:5px;border-radius:50%;background:var(--acc);flex:none}
+.bm small{display:block;color:var(--mute);font-size:9.5px}
+.bm.lit{background:var(--sel)}
+.searchbar{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:5px;
+padding:5px 8px;font-size:11px;color:var(--mute);margin-top:8px;background:var(--card)}
+.searchbar .cur{width:1px;height:12px;background:var(--acc);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hit{padding:6px 0;border-bottom:1px dashed var(--line)}
+.hit .h{font-size:10px;color:var(--mute)}
+.hit .q{font-size:11px;margin-top:1px}
+.hit .q b{color:var(--acc);font-weight:600}
+mark{background:rgba(176,71,47,.16);border-bottom:1px solid var(--acc);padding:0 .05em}
+.stage[data-theme="ark"] mark{background:rgba(232,163,61,.24)}
+.cap{margin-top:2px;font-size:13px;color:#3d3a35;text-align:center;min-height:20px}
+.dots{display:flex;gap:6px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#c9c4ba}
+.dots i.on{background:#b0472f;width:16px;border-radius:99px;transition:width .2s}
+.tap{position:absolute;width:26px;height:26px;border-radius:50%;border:2px solid var(--acc);
+transform:translate(-50%,-50%);opacity:0;pointer-events:none}
+.tap.on{animation:tp .7s ease-out}
+@keyframes tp{0%{opacity:.85;transform:translate(-50%,-50%) scale(.5)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.6)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="phone stage" id="stage">
+    <div class="notch"></div>
+    <div class="status"><span>9:41</span><span>100%</span></div>
+    <div class="nav"><b>首页</b><span>时间线</span><span class="on">主线</span><span>支线</span><span>故事集</span>
+      <span>干员</span><span class="sp"></span><span class="ico">☆</span><span class="ico">Aa</span></div>
+
+    <div class="body">
+      <!-- 1 首页 -->
+      <section class="sc on" id="sc-home">
+        <h4>明日方舟 · 剧情全集</h4>
+        <p class="meta">主线 · 支线 · 故事集 · 密录 · 干员 · 敌人</p>
+        <div class="card" id="c-main"><div class="t">剧情</div><div class="d">115 组 · 1756 篇 · 641 万字</div>
+          <div class="chips"><i>主线</i><i>支线</i><i>故事集</i></div></div>
+        <div class="card"><div class="t">干员档案</div><div class="d">416 位 · 立绘 / 出场章节 / 密录</div></div>
+        <div class="card"><div class="t">剧情时间线</div><div class="d">按泰拉年表排序 · 点击直达章节</div></div>
+        <div class="card"><div class="t">干员密录</div><div class="d">340 位 · 399 篇</div></div>
+        <div class="card"><div class="t">全文搜索</div><div class="d">搜台词原文 / 角色名 / 章节名</div></div>
+      </section>
+
+      <!-- 2 组页 -->
+      <section class="sc" id="sc-grp">
+        <div id="grp-scroll">
+          <h4>黑暗时代·上</h4>
+          <p class="meta">主线 · 14 篇 · 1.3 万字</p>
+          <div class="sum"><span class="bl">梗概</span>失忆的博士在切尔诺伯格废墟中醒来，被阿米娅与罗德岛救出，一行人顶着整合运动的暴动突围撤离。</div>
+          <div class="chips"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i></div>
+          <div class="card" id="ch1"><div class="t">序章·上</div><div class="d">1831 字 · 4 位角色</div></div>
+          <div class="card"><div class="t">序章·下</div><div class="d">1332 字 · 6 位角色</div></div>
+          <div class="card"><div class="t">0-1 坍塌 行动前</div><div class="d">777 字 · 8 位角色</div></div>
+        </div>
+      </section>
+
+      <!-- 3 正文 -->
+      <section class="sc" id="sc-chap">
+        <div id="chap-scroll">
+          <h4 style="font-size:13px">序章·上 <span class="meta">· 1831 字</span></h4>
+          <div class="sum" style="font-size:10.5px"><span class="bl">小结</span>阿米娅说：原本负责这次行动的凯尔希医生，现在没办法参与指挥……</div>
+          <div class="sum" style="font-size:10.5px;background:transparent;padding:2px 0 0;border-left-color:var(--line)">
+            <span class="bl">速览</span>登场 <b>阿米娅</b> 等 4 人 ｜ 涉及 博士、凯尔希</div>
+          <div class="arts">
+            <div class="art"><div class="ph"></div><span>阿米娅</span></div>
+            <div class="art"><div class="ph"></div><span>医疗干员</span></div>
+            <div class="art"><div class="ph"></div><span>近卫干员</span></div>
+            <div class="art"><div class="ph"></div><span>整合运动</span></div>
+          </div>
+          <div class="scene dark"></div>
+          <p class="dlg"><b style="color:var(--c0)">阿米娅</b>博士，能听见我说话吗？</p>
+          <p class="dlg lit" id="dlg-lit"><b style="color:var(--c6)">医疗干员</b>生命体征稳定，只是……记忆好像出了问题。</p>
+          <p class="dlg"><b style="color:var(--c4)">近卫干员</b>先撤出去再说，整合运动快追上来了！</p>
+        </div>
+      </section>
+
+      <!-- 4 首页（结尾） -->
+      <section class="sc" id="sc-home2">
+        <h4>明日方舟 · 剧情全集</h4>
+        <div class="card" style="border-left:2px solid var(--acc)">
+          <div class="t">继续阅读</div>
+          <div class="d">序章·上 · 第 1/14 篇 · 2 小时前</div>
+          <div class="chips" style="margin-top:6px"><i>接着上次读</i><i>这页开头</i></div></div>
+        <div class="card"><div class="t">书签</div><div class="d">2 条 · 点标题直接跳转</div></div>
+        <div class="searchbar"><span id="stype">源</span><span class="cur"></span><span style="margin-left:auto" id="scnt"></span></div>
+        <div id="sres"></div>
+      </section>
+
+      <div class="tap" id="tap"></div>
+      <div class="mask" id="mask"></div>
+
+      <!-- 设置面板 -->
+      <div class="sheet" id="sheet-set">
+        <div class="grab"></div><h5>阅读设置</h5>
+        <div class="row"><span class="lab">字号</span><span class="track"><i class="knob" id="knob"></i></span>
+          <span id="fsv" style="width:26px;text-align:right">16px</span></div>
+        <div class="row"><span class="lab">行距</span><div class="seg"><i>1.5</i><i class="on">1.85</i><i>2.2</i></div></div>
+        <div class="row"><span class="lab">字重</span><div class="seg"><i>细</i><i class="on">常规</i><i>粗</i></div></div>
+        <div class="row"><span class="lab">配色</span><div class="ths" id="ths">
+          <i style="background:#faf8f4;color:#2b2823">纸白</i>
+          <i style="background:#f3e8d0;color:#3a3123">米黄</i>
+          <i style="background:#f4f1e8;color:#1f1d19">墨</i>
+          <i style="background:#1b1a18;color:#ddd8d0">深色</i>
+          <i id="th-ark" style="background:#0d0e10;color:#e8a33d">方舟</i></div></div>
+        <div class="row"><span class="lab">说话人</span><div class="seg"><i>关闭</i><i class="on">名字</i><i>整句</i></div></div>
+      </div>
+
+      <!-- 书签面板 -->
+      <div class="sheet" id="sheet-bm">
+        <div class="grab"></div><h5>书签</h5>
+        <div style="border:1px dashed var(--line);border-radius:5px;text-align:center;font-size:10.5px;
+             padding:6px;color:var(--mute);margin-bottom:4px">☆ 收藏当前位置</div>
+        <div class="bm" id="bm1"><span class="dot"></span><div><b>0-1 坍塌 行动前</b><small>黑暗时代·上 · 第 3/14 篇</small></div></div>
+        <div class="bm"><span class="dot"></span><div><b>0-7 感染 行动后</b><small>黑暗时代·上 · 第 9/14 篇</small></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="cap" id="cap">① 打开首页，先挑板块</div>
+  <div class="dots" id="dots"></div>
+</div>
+
+<script>
+(function(){
+  var stage=document.getElementById('stage');
+  var scenes=[['sc-home',0,3.2],['sc-grp',3.2,7.6],['sc-chap',7.6,12.6],
+              ['sc-chap',12.6,18.4],['sc-chap',18.4,22.6],['sc-home2',22.6,26.2]];
+  var caps=['① 打开首页，先挑板块','② 每组先看梗概，目录里挑章节','③ 正文有小结、速览、场景图和彩色人名',
+            '④ 右上「Aa」：字号、行距、配色随手调','⑤ 顶栏「☆」收藏，书签一点就跳回去',
+            '⑥ 回首页：继续阅读 / 全文搜索'];
+  var dots=document.getElementById('dots');
+  caps.forEach(function(){dots.appendChild(document.createElement('i'))});
+  var tap=document.getElementById('tap'), mask=document.getElementById('mask');
+  var sheetSet=document.getElementById('sheet-set'), sheetBm=document.getElementById('sheet-bm');
+  var knob=document.getElementById('knob'), fsv=document.getElementById('fsv');
+  var grp=document.getElementById('grp-scroll'), chap=document.getElementById('chap-scroll');
+  var S=document.getElementById('sc-home2'), sres=document.getElementById('sres'), stype=document.getElementById('stype');
+
+  function clamp(x,a,b){return Math.max(a,Math.min(b,x))}
+  function ease(p){return p<0?0:p>1?1:p*p*(3-2*p)}
+
+  function render(t){
+    var active=0;
+    for(var j=0;j<scenes.length;j++){if(t>=scenes[j][1]&&t<scenes[j][2]){active=j;break}}
+    for(var i=0;i<scenes.length;i++)dots.children[i].className=(i===active)?'on':'';
+    document.getElementById('cap').textContent=caps[active];
+    ['sc-home','sc-grp','sc-chap','sc-home2'].forEach(function(id){
+      var el=document.getElementById(id);
+      if(el)el.classList.toggle('on',scenes[active][0]===id);
+    });
+    // 场景 2：组页滚动 + 高亮第一章
+    var p2=clamp((t-3.9)/2.6,0,1);
+    grp.style.transform='translateY('+(-110*ease(p2))+'px)';
+    document.getElementById('ch1').style.background=(t>5.8)?'var(--sel)':'';
+    tap.classList.toggle('on',t>1.9&&t<2.6);
+    tap.style.left=(t>1.9?76:76)+'px'; tap.style.top='196px';
+    // 场景 3：正文滚动
+    var p3=clamp((t-8.4)/2.2,0,1);
+    chap.style.transform='translateY('+(-38*ease(p3))+'px)';
+    document.getElementById('dlg-lit').style.background=(t>10.4)?'var(--sel)':'transparent';
+    // 场景 4：设置面板
+    var openSet=t>13.0&&t<18.2;
+    sheetSet.classList.toggle('on',openSet);
+    var fp=clamp((t-14.2)/2.0,0,1);
+    knob.style.left=(fp*72)+'%';
+    fsv.textContent=Math.round(16+6*ease(fp))+'px';
+    var dark=t>17.0&&t<22.6;
+    stage.setAttribute('data-theme',dark?'ark':'');
+    document.getElementById('th-ark').style.outline=dark?'2px solid var(--acc)':'';
+    // 场景 5：书签
+    var openBm=t>18.8&&t<22.4;
+    sheetBm.classList.toggle('on',openBm);
+    mask.classList.toggle('on',openSet||openBm);
+    document.getElementById('bm1').classList.toggle('lit',t>20.2&&t<21.0);
+    // 场景 6：继续阅读 + 搜索
+    var typed=t>23.4? (t>24.6?'源石':'源'):'';
+    stype.textContent=typed;
+    sres.innerHTML=(t>25.0)?
+      '<p class="meta" style="margin:6px 0 2px">「源石」：章节 19 条，台词 3372 条</p>'+
+      '<div class="hit"><div class="h">苦难摇篮 · 7-19 11:15:38</div><div class="q"><b>凯尔希</b>这种<mark>源石</mark>结晶的形态，和切尔诺伯格那次不一样。</div></div>'+
+      '<div class="hit"><div class="h">局部坏死 · 6-3 同时走失 行动前</div><div class="q"><b>霜叶</b><mark>源石</mark>病不会等人，先撤。</div></div>':'';
+  }
+
+  var qs=new URLSearchParams(location.search);
+  if(qs.has('t')){render(parseFloat(qs.get('t')));return}
+  var t0=performance.now(), loop=true;
+  function tick(now){
+    if(!loop)return;
+    var t=(now-t0)/1000;
+    if(t>26.2){t0=performance.now();t=0}
+    render(t);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+  // rAF 在某些环境（后台标签、无头浏览器）会被暂停，用定时器兜底推进
+  setInterval(function(){if(!loop)return;render(((performance.now()-t0)/1000)%26.2)},120);
+})();
+</script>
+</body>
+</html>
