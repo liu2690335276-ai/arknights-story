@@ -1,0 +1,1971 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4">
+<title>主播U：全能系美少女 · 剧情 · 明日方舟剧情全集</title>
+<script>window.__TM={"": ["linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%)"], "light": ["#faf8f4"], "sepia": ["#f3e8d0"], "ink": ["#f4f1e8"], "green": ["#e7efe1"], "dark": ["#1b1a18"], "ark": ["#0d0e10"], "black": ["#000000"], "terminal": ["#07110b"]};window.__FF=["inherit", "\"PingFang SC\",\"Microsoft YaHei\",sans-serif", "\"Songti SC\",SimSun,serif", "\"Yuanti SC\",\"PingFang SC\",sans-serif"];</script>
+<script>(function(){
+var r=document.documentElement;
+function show(){
+  var c=String(r.className||"").replace(/ ?prehide/g,"");
+  if(c!==r.className)r.className=c;
+}
+function scrollToHash(){
+  var h=decodeURIComponent(location.hash||"").slice(1);
+  if(!h)return;
+  var el=document.getElementById(h);
+  if(el){try{el.scrollIntoView(true)}catch(e){}}
+}
+function restorePos(){
+  var p=null;
+  try{p=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  if(!p||!p.a)return;
+  var el=document.getElementById(p.a);
+  if(el){try{el.scrollIntoView(true)}catch(e){}window.scrollBy(0,p.off||0)}
+}
+try{
+  var s=JSON.parse(localStorage.getItem("rd_settings")||"{}")||{};
+  if(s.fs)r.style.setProperty("--fs",s.fs+"px");
+  if(s.lh)r.style.setProperty("--lh",(s.lh/100).toFixed(2));
+  if(s.fw)r.style.setProperty("--fw",s.fw);
+  if(s.ff!==undefined&&window.__FF[s.ff])r.style.setProperty("--ff",window.__FF[s.ff]);
+  if(s.acc)r.style.setProperty("--acc",s.acc);
+  var th=(s.th||"");
+  if(th&&window.__TM[th]){
+    r.setAttribute("data-theme",th);
+    r.style.background=window.__TM[th][0];
+    var m=document.querySelector("meta[name=theme-color]");
+    if(m)m.content=window.__TM[th][0];
+  }
+}catch(e){}
+try{
+  if("scrollRestoration" in history)history.scrollRestoration="manual";
+  var hasHash=!!location.hash;
+  var last=null;
+  try{last=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  var wantPos=!hasHash&&!!last&&!!last.a&&(last.y||0)>200;
+  if(hasHash||wantPos){
+    r.className=(r.className?r.className+" ":"")+"prehide";
+    var done=false;
+    var settle=function(){
+      if(done)return;
+      done=true;
+      try{if(hasHash)scrollToHash();else restorePos()}catch(e){}
+      setTimeout(show,60);
+    };
+    window.addEventListener("load",settle);
+    setTimeout(settle,900);
+  }
+}catch(e){show()}
+setTimeout(show,1500);
+})();</script>
+<style>
+:root{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--acc:#b0472f;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--fs:16px;--lh:1.85;--fw:400;--rad:12px;
+--ff:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;
+--acc:#e2705a;--card:#232220;--nar:#a8a29a;--sel:#2e2721;
+--spk-s:58%;--spk-l:72%;--spk-l2:80%}}
+html[data-theme="light"]{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+html[data-theme="sepia"]{--bg:#f3e8d0;--fg:#3a3123;--mute:#8b7f6a;--line:#e2d3b4;--card:#fbf3df;--acc:#9a5320;
+--nar:#5c523f;--sel:#f6e6c4;--spk-s:48%;--spk-l:34%;--spk-l2:44%}
+html[data-theme="green"]{--bg:#e7efe1;--fg:#26301f;--mute:#75836b;--line:#cfdcc4;--card:#f2f7ed;--acc:#3d6b31;
+--nar:#4b5943;--sel:#dcebd0;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="dark"]{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;--card:#232220;--acc:#e2705a;
+--nar:#a8a29a;--sel:#2e2721;--spk-s:58%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="black"]{--bg:#000;--fg:#cfcac2;--mute:#7e7870;--line:#2a2825;--card:#0e0e0d;--acc:#e2705a;
+--nar:#9d968c;--sel:#1c1b19;--spk-s:58%;--spk-l:74%;--spk-l2:82%}
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box}
+html{font-size:var(--fs);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-size:var(--fs);line-height:var(--lh);
+font-weight:var(--fw);font-family:var(--ff);
+-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:0 .95rem 4.5rem;
+padding-left:calc(.95rem + var(--sal));padding-right:calc(.95rem + var(--sar));
+padding-bottom:calc(4.5rem + var(--sab))}
+.topbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);
+padding-top:var(--sat)}
+.topbar .in{max-width:44rem;margin:0 auto;display:flex;align-items:center;gap:.15rem;
+padding:.4rem .6rem;overflow:hidden;padding-left:calc(.6rem + var(--sal));
+padding-right:calc(.6rem + var(--sar))}
+.topbar .navs{flex:1;min-width:0;display:flex;align-items:center;gap:.15rem;overflow-x:auto;
+scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent);
+mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent)}
+.topbar .navs::-webkit-scrollbar{display:none}
+.topbar .acts{flex:none;display:flex;align-items:center;gap:.3rem}
+.topbar a{color:var(--mute);font-size:.85rem;padding:.32rem .5rem;border-radius:8px;white-space:nowrap}
+.topbar a:hover{color:var(--fg);background:var(--card);text-decoration:none}
+.topbar a.on{color:var(--acc);font-weight:700}
+.topbar .home{color:var(--fg);font-weight:700}
+.topbar .sp{flex:1}
+.topbar button{background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:8px;
+font-size:.8rem;padding:.28rem .45rem;cursor:pointer}
+header.top{padding:1.6rem 0 .9rem;border-bottom:1px solid var(--line);margin-bottom:1.1rem}
+h1{font-size:1.55rem;margin:0 0 .3rem;line-height:1.35;letter-spacing:.02em}
+h2{font-size:1.2rem;margin:0 0 .2rem;line-height:1.45}
+h3{font-size:1rem}
+.sub,.meta{color:var(--mute);font-size:.85rem;margin:.15rem 0}
+.sub{font-size:.92rem}
+.sum{background:var(--sel);border-left:3px solid var(--acc);border-radius:0 9px 9px 0;
+padding:.5rem .75rem;margin:.55rem 0 .15rem;font-size:.9rem;line-height:1.75;color:var(--nar)}
+.sum b{color:var(--acc);font-size:.72rem;letter-spacing:.12em;margin-right:.45rem;font-weight:700}
+.sum.sm{font-size:.83rem;line-height:1.65;padding:.42rem .62rem;margin:.4rem 0 .1rem;border-left-width:2px}
+p.brief{margin:.1rem 0 .25rem;font-size:.83rem;line-height:1.72;color:var(--mute)}
+p.brief .bl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+padding:0 .28rem;border:1px solid var(--acc);border-radius:4px;opacity:.85}
+p.brief b{color:var(--fg);font-weight:600}
+p.brief .sep{margin:0 .4rem;color:var(--line)}
+p.brief em{font-style:normal;color:var(--nar)}
+p.note{margin:.5rem 0 .35rem;font-size:.9rem;line-height:1.78;color:var(--nar);
+padding:.34rem 0 .34rem .62rem;border-left:2px solid var(--acc);background:var(--sel);
+border-radius:0 8px 8px 0}
+p.note .nl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+vertical-align:.06em}
+p.note .nd{color:var(--mute);font-size:.74rem;margin-left:.45rem;white-space:nowrap}
+p.note.dlg{color:var(--fg);background:transparent;border-left-style:dashed}
+p.note.dlg .nl{color:var(--mute)}
+.fbnote{font-size:.74rem;color:var(--mute);margin:-.35rem 0 .85rem}
+figure.scene.fbscene{margin:.35rem 0 .4rem}
+nav.crumb{font-size:.82rem;color:var(--mute);padding:.7rem 0;display:flex;gap:.35rem;flex-wrap:wrap;
+align-items:center}
+nav.crumb a{color:var(--mute)}nav.crumb a:hover{color:var(--acc)}
+.tag{display:inline-block;font-size:.72rem;color:var(--mute);border:1px solid var(--line);
+border-radius:6px;padding:0 .35rem;margin-right:.3rem;line-height:1.6}
+.chhead{display:flex;gap:1rem;align-items:flex-end}
+.chhead .portrait{width:104px;height:104px;object-fit:cover;object-position:center 12%;
+border-radius:var(--rad);border:1px solid var(--line);flex:none;background:var(--card)}
+.cover{width:100%;aspect-ratio:12/5;object-fit:cover;object-position:center 25%;
+border-radius:var(--rad);border:1px solid var(--line);margin:.9rem 0;display:block;background:var(--card)}
+.cast{margin:.5rem 0 1.2rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:.55rem;margin:.7rem 0 1.2rem}
+.art{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-align:center;
+display:block;color:var(--fg)}
+.art:hover{text-decoration:none;border-color:var(--acc)}
+.art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 10%;display:block;
+background:linear-gradient(180deg,var(--sel),var(--card))}
+.art span{display:block;font-size:.72rem;line-height:1.35;padding:.25rem .1rem .35rem;color:var(--fg);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.art em{display:block;font-size:.66rem;color:var(--mute);font-style:normal;margin-top:-.2rem}
+section.ch{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:2.2rem;
+content-visibility:auto;contain-intrinsic-size:auto 800px}
+section.ch:first-of-type{border-top:0;margin-top:1rem}
+h3.sh{font-size:.95rem;color:var(--mute);font-weight:600;margin:1.8rem 0 .7rem;
+letter-spacing:.08em;border-left:3px solid var(--acc);padding-left:.6rem}
+p{margin:.5rem 0}
+p.nar{color:var(--nar)}
+p.dlg{display:block;margin:.6rem 0}
+p.dlg .nm{color:var(--acc);font-weight:600;margin-right:.5rem}
+figure.scene{margin:1.3rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+figure.scene img{width:100%;max-height:38vh;object-fit:cover;display:block}
+figure.cg{margin:1.4rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#0d0d0d}
+figure.cg img{width:100%;height:auto;display:block}
+.opt{border:1px dashed var(--line);background:var(--sel);border-radius:10px;padding:.6rem .8rem;
+margin:1rem 0;font-size:.9rem}
+.opt b{color:var(--acc);font-weight:600;margin-right:.4rem}
+.opt span{display:inline-block;margin:.12rem .8rem .12rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:1.6rem 0 0;font-size:.9rem}
+.pager a{max-width:48%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:.9rem 1rem;
+margin:.8rem 0}
+.card h3{margin:0 0 .2rem}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1rem 1.05rem;
+margin:.9rem 0}
+.grp h3{margin:0;font-size:1.06rem}
+.grp .gh{display:flex;gap:.85rem;align-items:center}
+.grp .gh img{width:56px;height:56px;border-radius:10px;object-fit:cover;object-position:center 12%;
+border:1px solid var(--line);flex:none;background:var(--sel)}
+.grp .gn{color:var(--mute);font-size:.8rem;margin:.15rem 0 0}
+ol.chs{margin:.7rem 0 0;padding-left:1.35rem;font-size:.92rem}
+ol.chs li{margin:.15rem 0;color:var(--mute)}
+ol.chs li a{color:var(--fg)}
+ol.chs li .wc{font-size:.74rem;color:var(--mute);margin-left:.3rem}
+ol.chs li .nl2{display:block;font-size:.78rem;color:var(--mute);line-height:1.55;
+margin:.1rem 0 .28rem;padding-left:.1rem;border-left:2px solid var(--line);padding-left:.45rem}
+ol.chs li .nl2::before{content:"小结";font-size:.66rem;letter-spacing:.08em;color:var(--acc);
+margin-right:.35rem;opacity:.75}
+.bar{position:sticky;top:2.55rem;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);
+padding:.5rem 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+#q{flex:1;min-width:9rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.92rem}
+#q:focus{outline:2px solid var(--acc);outline-offset:1px}
+select{padding:.42rem .5rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.85rem;max-width:45vw}
+.cnt{color:var(--mute);font-size:.78rem}
+.hidden{display:none!important}
+table.tb{width:100%;border-collapse:collapse;font-size:.86rem;margin:.4rem 0}
+table.tb th,table.tb td{border-bottom:1px solid var(--line);padding:.3rem .35rem;text-align:left;
+vertical-align:top}
+table.tb th{color:var(--mute);font-weight:600;white-space:nowrap}
+.kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .5rem;font-size:.88rem;margin:.5rem 0}
+.kv dt{color:var(--mute)}
+.kv dd{margin:0}
+.opcard{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.opcard img{width:46px;height:46px;border-radius:50%;flex:none;border:1px solid var(--line)}
+.opcard .st{width:8rem;flex:none}
+.opcard .st b{display:block;font-size:.94rem}
+.opcard .st small{color:var(--mute);font-size:.74rem}
+.opcard .ls{font-size:.83rem;line-height:1.7;color:var(--nar)}
+.ecard{display:grid;grid-template-columns:64px 1fr;gap:.7rem;padding:.7rem 0;border-bottom:1px solid var(--line);
+content-visibility:auto;contain-intrinsic-size:auto 120px}
+.ecard img{width:64px;height:64px;object-fit:contain;background:var(--sel);border-radius:10px;
+border:1px solid var(--line)}
+.ecard b{font-size:.94rem}
+.ecard .stats{color:var(--mute);font-size:.76rem;margin-top:.15rem}
+.ecard details{font-size:.82rem;color:var(--nar);margin-top:.25rem}
+.ecard summary{cursor:pointer;color:var(--mute);font-size:.78rem}
+.stg{display:flex;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid var(--line);
+font-size:.9rem;flex-wrap:wrap}
+.stg .cd{font-weight:700;color:var(--acc);min-width:4.2rem}
+.stg .m{color:var(--mute);font-size:.78rem}
+.actcard{display:grid;grid-template-columns:1fr;gap:.5rem;background:var(--card);border:1px solid var(--line);
+border-radius:var(--rad);padding:.7rem;margin:.8rem 0;content-visibility:auto;contain-intrinsic-size:auto 220px}
+.actcard img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:8px;background:var(--sel)}
+.actcard h3{margin:.1rem 0;font-size:1rem}
+.chipnav{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}
+.chipnav a{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;
+color:var(--mute);background:var(--card)}
+.chipnav a:hover{color:var(--fg);border-color:var(--acc);text-decoration:none}
+.tocbar{position:sticky;top:calc(2.55rem + var(--sat));z-index:19;background:var(--bg);padding:.4rem 0;
+border-bottom:1px solid var(--line);display:flex;gap:.5rem;align-items:center}
+.tocbar select{flex:1;max-width:none}
+.fab{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(.9rem + var(--sab));z-index:40;
+width:2.6rem;height:2.6rem;border-radius:50%;
+border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1rem;display:flex;
+align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+footer{margin-top:2.6rem;padding-top:.9rem;border-top:1px solid var(--line);color:var(--mute);font-size:.76rem}
+footer p{margin:0}footer p+p{margin-top:.55rem}
+footer .sig{font-size:.66rem;opacity:.7;letter-spacing:.05em}
+@media(max-width:600px){
+ .wrap{padding:0 .8rem 4rem;padding-left:calc(.8rem + var(--sal));
+ padding-right:calc(.8rem + var(--sar));padding-bottom:calc(4rem + var(--sab))}
+ h1{font-size:1.3rem}
+ h2{font-size:1.08rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:.45rem}
+ .art span{font-size:.66rem}
+ .chhead .portrait{width:76px;height:76px}
+ .opcard .st{width:6rem}
+ .cover{aspect-ratio:4/3}
+ figure.scene img{max-height:30vh}
+ .stg{font-size:.86rem}
+}
+/* ---- 平板 / 大屏：放宽正文宽度，放大图与立绘 ---- */
+@media(min-width:760px){
+ .wrap,.topbar .in{max-width:min(92vw,46rem)}
+ header.top{padding:1.9rem 0 1rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:.68rem}
+ .chhead .portrait{width:120px;height:120px}
+ figure.scene img{max-height:46vh}
+ .card{padding:1.05rem 1.2rem}
+}
+@media(min-width:1000px){
+ .wrap,.topbar .in{max-width:min(90vw,54rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+ figure.scene img{max-height:50vh}
+ figure.cg img{max-height:70vh;object-fit:contain}
+ .chhead .portrait{width:132px;height:132px}
+ h1{font-size:1.7rem}
+ h2{font-size:1.28rem}
+}
+@media(min-width:1400px){
+ .wrap,.topbar .in{max-width:min(84vw,64rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}
+ figure.scene img{max-height:56vh}
+}
+/* 横屏手机 / 矮屏：压缩纵向留白 */
+@media(orientation:landscape) and (max-height:560px){
+ header.top{padding:1rem 0 .7rem}
+ figure.scene img{max-height:52vh}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
+}
+/* ---- 说话人配色 ---- */
+body.spk1 p.dlg .nm,body.spk1 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+body.spk2 p.dlg{color:var(--spk-c,var(--fg))}
+body.spk2 p.dlg .nm,body.spk2 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+/* ---- 阅读设置面板 ---- */
+.fab.set{bottom:calc(4rem + var(--sab));font-size:1.05rem}
+.fab:active{transform:scale(.94)}
+#sheet{position:fixed;inset:0;z-index:60;display:none}
+#sheet.on{display:block}
+#sheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#sheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:88vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(.9rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateX(-50%) translateY(26px);opacity:.4}
+to{transform:translateX(-50%) translateY(0);opacity:1}}
+#sheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#sheet .hd{display:flex;align-items:center;gap:.5rem}
+#sheet .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#sheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#sheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+#sheet .pv{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.6rem .75rem;
+margin:.6rem 0 .1rem}
+#sheet .pv .who{font-size:.76rem;font-weight:600;color:var(--acc);margin-bottom:.2rem;letter-spacing:.03em}
+#sheet .pv p{margin:0;color:var(--nar);font-size:calc(var(--fs) * .95);line-height:var(--lh)}
+#sheet .sec{padding:.6rem 0;border-bottom:1px dashed var(--line)}
+#sheet .sec:last-of-type{border-bottom:0}
+#sheet .lbl{display:flex;align-items:baseline;justify-content:space-between;font-size:.76rem;
+color:var(--mute);margin-bottom:.42rem;letter-spacing:.04em}
+#sheet .lbl b{color:var(--fg);font-size:.82rem;font-weight:600;letter-spacing:0}
+#sheet .stp{display:grid;grid-template-columns:2.3rem 1fr 2.3rem;gap:.5rem;align-items:center}
+#sheet .stp button{height:1.9rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.82rem;cursor:pointer}
+#sheet .stp button:hover{border-color:var(--acc);color:var(--acc)}
+#sheet .stp input{width:100%;accent-color:var(--acc);height:1.3rem}
+#sheet .seg{display:flex;gap:.35rem;flex-wrap:wrap}
+#sheet .seg button{flex:1;min-width:3.2rem;padding:.42rem .3rem;border:1px solid var(--line);
+border-radius:9px;background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer;
+transition:.12s;white-space:nowrap}
+#sheet .seg button:hover{border-color:var(--acc)}
+#sheet .seg button.on{background:var(--acc);color:#fff;border-color:transparent;
+box-shadow:0 2px 9px rgba(0,0,0,.14)}
+#sheet .th{display:flex;gap:.4rem}
+#sheet .th button{flex:1;height:2.85rem;border-radius:11px;border:1px solid var(--line);cursor:pointer;
+font-size:.66rem;display:flex;align-items:flex-end;justify-content:center;padding:0 0 .22rem;
+color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5);transition:.12s;letter-spacing:.03em}
+#sheet .th button:hover{transform:translateY(-1px)}
+#sheet .th button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+#sheet .acc{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+#sheet .acc i{width:1.45rem;height:1.45rem;border-radius:50%;cursor:pointer;
+border:1px solid rgba(0,0,0,.14);display:inline-block;transition:.12s}
+#sheet .acc i:hover{transform:scale(1.12)}
+#sheet .acc i.on{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--acc)}
+#sheet .acc input[type=color]{width:2rem;height:1.85rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);padding:0;cursor:pointer}
+#sheet .acc button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:9px;
+padding:.38rem .55rem;font-size:.76rem;cursor:pointer}
+#sheet .acc button:hover{border-color:var(--acc)}
+#sheet .foot{display:flex;gap:.55rem;margin-top:.8rem}
+#sheet .foot button{flex:1;padding:.6rem;border-radius:11px;border:1px solid var(--line);
+background:var(--card);color:var(--fg);font-size:.86rem;cursor:pointer}
+#sheet .foot button.pri{background:var(--acc);color:#fff;border-color:transparent;font-weight:600}
+.sy{display:flex;flex-direction:column;gap:.42rem;margin-top:.15rem}
+.sy input{width:100%;padding:.45rem .6rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.82rem}
+.sy input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.syb{display:flex;gap:.4rem;margin-top:.45rem;flex-wrap:wrap}
+.syb button{flex:1;min-width:5.2rem;padding:.42rem .4rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer}
+.syb button:hover{border-color:var(--acc);color:var(--acc)}
+.syhint{color:var(--mute);font-size:.72rem;line-height:1.65;margin:.5rem 0 0}
+@media(max-width:600px){
+ #sheet .panel{max-width:none;border-radius:16px 16px 0 0;padding-left:.9rem;padding-right:.9rem}
+ #sheet .seg button{min-width:2.7rem;font-size:.74rem;padding:.4rem .2rem}
+ #sheet .th button{height:2.45rem;font-size:.6rem}
+ #sheet .pv p{font-size:calc(var(--fs) * .92)}
+}
+/* ---- 书签 / 阅读进度 ---- */
+#rdtoast{position:fixed;left:50%;bottom:5rem;transform:translate(-50%,10px);z-index:80;
+background:rgba(28,26,24,.93);color:#fff;font-size:.8rem;padding:.5rem .95rem;border-radius:999px;
+opacity:0;pointer-events:none;transition:.22s;max-width:86vw;text-align:center}
+#rdtoast.on{opacity:1;transform:translate(-50%,0)}
+.resume{position:fixed;left:calc(.8rem + var(--sal));bottom:calc(3.7rem + var(--sab));z-index:45;
+display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+border-radius:999px;padding:.4rem .35rem .4rem .8rem;font-size:.78rem;
+box-shadow:0 4px 18px rgba(0,0,0,.16);max-width:calc(100vw - 5.6rem);
+transition:opacity .55s,transform .55s}
+.resume.fade{opacity:0;transform:translateY(8px);pointer-events:none}
+.resume a{color:var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:15rem}
+.resume .x{border:0;background:transparent;color:var(--mute);font-size:.82rem;cursor:pointer;padding:.1rem .25rem}
+#bmsheet{position:fixed;inset:0;z-index:62;display:none}
+#bmsheet.on{display:block}
+#bmsheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#bmsheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:82vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.6rem 1rem calc(1rem + var(--sab));
+box-shadow:0 -10px 40px rgba(0,0,0,.22);animation:up .2s ease-out}
+#bmsheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#bmsheet .hd{display:flex;align-items:center;gap:.5rem}
+#bmsheet .hd h3{margin:0;font-size:1rem}
+#bmsheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.9rem;height:1.9rem;border-radius:9px}
+#bmsheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+.bm-add{width:100%;margin:.55rem 0 .2rem;padding:.6rem;border-radius:11px;border:1px dashed var(--line);
+background:var(--card);color:var(--fg);font-size:.88rem;cursor:pointer}
+.bm-add:hover{border-color:var(--acc);color:var(--acc)}
+.bm-list{display:flex;flex-direction:column}
+.bm-item{display:flex;gap:.5rem;align-items:flex-start;padding:.62rem 0;border-bottom:1px solid var(--line)}
+.bm-item:last-child{border-bottom:0}
+.bm-item a{flex:1;min-width:0;color:var(--fg);font-size:.9rem;line-height:1.45}
+.bm-item a:hover{color:var(--acc);text-decoration:none}
+.bm-item a b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bm-item a small{display:block;color:var(--mute);font-size:.72rem;margin-top:.12rem}
+.bm-item .del{border:0;background:transparent;color:var(--mute);font-size:.8rem;cursor:pointer;
+padding:.25rem .35rem;border-radius:8px}
+.bm-item .del:hover{background:var(--sel);color:var(--acc)}
+.bm-empty{color:var(--mute);font-size:.84rem;line-height:1.75;padding:.9rem 0}
+#rdhome .rdk{display:flex;align-items:center;gap:.7rem}
+#rdhome .rdk b{font-size:.92rem;font-weight:600}
+#rdhome .rdk span{color:var(--mute);font-size:.78rem}
+.sr{padding:.62rem 0;border-bottom:1px solid var(--line)}
+.sr .sh{display:flex;gap:.5rem;align-items:baseline;font-size:.76rem;color:var(--mute);margin-bottom:.18rem}
+.sr .sh a{color:var(--mute)}
+.sr .st{font-size:.85rem;line-height:1.65;color:var(--nar);margin:0}
+.sr .st b{color:var(--acc);font-weight:600;margin-right:.4rem}
+mark{background:var(--sel);color:var(--fg);border-bottom:1px solid var(--acc);padding:0 .05em}
+.sechit{display:flex;gap:.5rem;align-items:baseline;padding:.4rem 0;border-bottom:1px dashed var(--line);
+font-size:.86rem}
+.sechit small{color:var(--mute);font-size:.72rem}
+:root{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+@media (prefers-color-scheme:dark){:root{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}}
+html[data-theme="light"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="sepia"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="green"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="dark"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+html[data-theme="ark"]{--bg:#0d0e10;--fg:#e7e4dd;--mute:#8b8880;--line:#2a2d31;--card:#15171a;--nar:#b8b3a9;--sel:#1d1a13;--acc:#e8a33d;--spk-s:55%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="ink"]{--bg:#f4f1e8;--fg:#1f1d19;--mute:#7d776a;--line:#ddd7c8;--card:#fbf8f0;--nar:#4d483f;--sel:#e9e3d1;--acc:#2f5d50;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="terminal"]{--bg:#07110b;--fg:#b8f0c8;--mute:#6f9c7f;--line:#1e3a28;--card:#0c1a12;--nar:#8fc7a2;--sel:#0f2418;--acc:#46d17f;--spk-s:60%;--spk-l:70%;--spk-l2:80%}
+html[data-theme="black"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+p.dlg[data-c="0"]{--spk-c:var(--c0)}
+p.dlg[data-c="1"]{--spk-c:var(--c1)}
+p.dlg[data-c="2"]{--spk-c:var(--c2)}
+p.dlg[data-c="3"]{--spk-c:var(--c3)}
+p.dlg[data-c="4"]{--spk-c:var(--c4)}
+p.dlg[data-c="5"]{--spk-c:var(--c5)}
+p.dlg[data-c="6"]{--spk-c:var(--c6)}
+p.dlg[data-c="7"]{--spk-c:var(--c7)}
+p.dlg[data-c="8"]{--spk-c:var(--c8)}
+p.dlg[data-c="9"]{--spk-c:var(--c9)}
+p.dlg[data-c="10"]{--spk-c:var(--c10)}
+p.dlg[data-c="11"]{--spk-c:var(--c11)}
+p.dlg[data-c="12"]{--spk-c:var(--c12)}
+p.dlg[data-c="13"]{--spk-c:var(--c13)}
+
+/* ---- 视觉收紧：更小的圆角、更薄的描边、更克制的强调 ---- */
+.card,.grp,.opt,.actcard,figure.scene,figure.cg,.cover,.chhead .portrait{border-radius:5px}
+.art{border-radius:4px}
+#q,.topbar button,.topbar a,.chipnav a,.stg,.kv,.sheet .panel{border-radius:6px}
+.sum,.sum.sm,p.note{border-radius:0 4px 4px 0}
+.sum{border-left-width:2px}
+p.note{border-left-width:2px;background:transparent;padding-left:.7rem}
+.fab{box-shadow:0 1px 6px rgba(0,0,0,.18)}
+h1,h2{letter-spacing:.01em}
+.meta,.sub,.fbnote,.cnt{letter-spacing:.01em}
+#sheet .th{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+#sheet .th button{height:2.2rem;border-radius:5px;font-size:.6rem;font-weight:600}
+#sheet .th button[data-th=""]{text-shadow:0 1px 2px rgba(0,0,0,.7)}
+/* ---- v2.9：图片放大 / 章节指示 / 全部页面 / 章节单 ---- */
+#lb{position:fixed;inset:0;z-index:120;display:none;background:rgba(2,3,4,.94)}
+#lb.on{display:block}
+#lbin{position:absolute;inset:0;overflow:auto;-webkit-overflow-scrolling:touch;
+display:flex;align-items:flex-start;justify-content:center;padding:2.6rem .4rem calc(2.4rem + var(--sab))}
+#lb img{display:block;max-width:100%;margin:auto;border-radius:4px}
+#lb.z img{max-width:none}
+#lb .lbx{position:fixed;top:calc(.55rem + var(--sat));right:calc(.55rem + var(--sar));width:2.3rem;height:2.3rem;
+border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(18,19,22,.72);color:#eee;
+font-size:1rem;cursor:pointer;z-index:2;line-height:1}
+#lb .lbt{position:fixed;left:0;right:0;bottom:calc(.7rem + var(--sab));text-align:center;color:#cfcac2;
+font-size:.72rem;opacity:.78;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.6);letter-spacing:.02em}
+.rdchip{position:fixed;left:calc(.75rem + var(--sal));bottom:calc(.8rem + var(--sab));z-index:44;
+display:flex;align-items:center;gap:.45rem;background:rgba(12,13,15,.82);border:1px solid rgba(255,255,255,.16);
+color:var(--fg);border-radius:999px;padding:.44rem .8rem;font-size:.78rem;cursor:pointer;
+box-shadow:0 3px 12px rgba(0,0,0,.3);max-width:min(60vw,17rem);backdrop-filter:blur(6px)}
+.rdchip b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.rdchip i{font-style:normal;color:var(--mute);flex:none;font-size:.72rem}
+.rdchip.hide{display:none}
+.rdchip:active{transform:scale(.97)}
+p.brief a{color:var(--fg);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--line)}
+p.brief a:hover{color:var(--acc);border-color:var(--acc)}
+.chipnav.chnum{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.2rem;margin-bottom:.2rem}
+.chipnav.chnum::-webkit-scrollbar{display:none}
+.chipnav.chnum a{flex:none;min-width:2rem;text-align:center}
+.chipnav.chnum a.on{color:var(--acc);border-color:var(--acc);font-weight:700}
+#nvsheet,#chs{position:fixed;inset:0;z-index:63;display:none}
+#nvsheet.on,#chs.on{display:block}
+#nvsheet .mask,#chs .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#nvsheet .panel,#chs .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:86vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(1rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+#nvsheet .grab,#chs .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#nvsheet .hd,#chs .hd{display:flex;align-items:center;gap:.5rem}
+#nvsheet .hd h3,#chs .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#nvsheet .hd .x,#chs .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#nvsheet .hd .x:hover,#chs .hd .x:hover{background:var(--sel);color:var(--fg)}
+#nvsheet .nv{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.6rem 0 .3rem}
+#nvsheet .nv a{display:flex;flex-direction:column;align-items:center;justify-content:center;
+padding:.9rem .3rem;border:1px solid var(--line);border-radius:12px;background:var(--card);
+color:var(--fg);font-size:.86rem;font-weight:600;text-decoration:none}
+#nvsheet .nv a:active{transform:scale(.97)}
+#nvsheet .nv a.on{border-color:var(--acc);color:var(--acc)}
+#chs .list{margin:.5rem 0 .3rem}
+#chs .list a{display:flex;gap:.6rem;align-items:baseline;padding:.52rem .55rem;border-radius:9px;
+color:var(--fg);text-decoration:none;border-bottom:1px dashed var(--line)}
+#chs .list a:last-child{border-bottom:0}
+#chs .list a i{font-style:normal;color:var(--mute);font-size:.74rem;flex:none;min-width:1.7rem}
+#chs .list a span{font-size:.87rem;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#chs .list a.on{background:var(--sel)}
+#chs .list a.on i,#chs .list a.on span{color:var(--acc);font-weight:600}
+/* ---- v2.9：剧情演出悬浮播放器 ---- */
+#pfwin{position:fixed;z-index:70;width:340px;height:280px;background:#000;border:1px solid var(--line);
+border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}
+#pfwin.dragging .pfspr{transition:none!important}
+#pfwin.dragging .pfbox{backdrop-filter:none}
+#pfwin.dragging .pfbg{transition:none}
+#pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:
+ radial-gradient(circle at 50% 30%,#141822 0%,#07090d 100%);cursor:grab;touch-action:none}
+#pfwin .pfstage.drag{cursor:grabbing}
+#pfwin .pfbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55;
+filter:brightness(.8);transition:background-image .3s,opacity .3s}
+#pfwin .pfbg.cg{opacity:1;filter:none;background-size:contain;background-repeat:no-repeat;
+background-position:center}
+#pfwin .pfspr{position:absolute;bottom:12%;height:72%;width:42%;background-size:contain;
+background-repeat:no-repeat;background-position:bottom center;transform:translateX(-50%);
+transition:left .28s,opacity .28s,filter .28s;will-change:left}
+#pfwin .pfspr.dim{opacity:.4;filter:brightness(.4) saturate(.85)}
+#pfwin .pfspr.lit{opacity:1;filter:brightness(1.06) drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+#pfwin .pfspr.none{opacity:0}
+#pfwin .pfspr.ghost{
+border-radius:16px 16px 0 0;display:flex;align-items:flex-end;justify-content:center;
+color:#8d97a8;font-size:.62rem;padding-bottom:6px;text-align:center;
+text-shadow:0 1px 4px rgba(0,0,0,.9)}
+#pfwin .pfbox{position:absolute;left:0;right:0;bottom:0;background:rgba(8,9,12,.8);
+padding:.4rem .6rem .5rem;backdrop-filter:blur(4px)}
+#pfwin .pfname{font-size:.72rem;font-weight:700;color:var(--acc);margin-bottom:.12rem}
+#pfwin .pftext{font-size:.8rem;line-height:1.55;color:var(--fg);min-height:2.4em;max-height:4.3em;overflow:hidden}
+#pfwin .pftext.pfnar{color:#b9c4d4}
+#pfwin .pfbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:.28rem;
+padding:.28rem .4rem;background:linear-gradient(rgba(0,0,0,.6),transparent);z-index:5}
+#pfwin .pfbar button{border:1px solid rgba(255,255,255,.25);background:rgba(15,16,20,.65);color:#eee;
+border-radius:7px;font-size:.72rem;padding:.18rem .45rem;cursor:pointer;font-family:inherit}
+#pfwin .pfbar button:hover{border-color:var(--acc);color:var(--acc)}
+#pfwin .pfbar .sp{flex:1}
+#pfwin .pfbar .minb,#pfwin .pfbar .xb{width:1.5rem;height:1.5rem;padding:0;text-align:center}
+#pfwin .pfprog{position:absolute;top:.34rem;left:.4rem;font-size:.66rem;color:#aeb6c2;z-index:5;
+text-shadow:0 1px 3px rgba(0,0,0,.7);pointer-events:none}
+#pfwin .pfrs{position:absolute;right:0;bottom:0;width:18px;height:18px;cursor:nwse-resize;z-index:6;
+background:linear-gradient(135deg,transparent 50%,rgba(255,255,255,.5) 50%)}
+#pfmin{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(7.6rem + var(--sab));z-index:69;
+border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;
+padding:.4rem .85rem;font-size:.78rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25);display:none}
+body.pfnovel .pfmark{background:var(--sel);border-radius:8px;box-shadow:0 0 0 2px var(--sel)}
+html.prehide body{visibility:hidden}
+html.prehide body{visibility:hidden}
+body.pfnovel #pfwin .pfbox{display:none}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><div class="navs"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html" class="on">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div><div class="acts"><button onclick="pfToggle()" title="剧情演出：悬浮播放器（可拖动 / 缩放 / 最小化）">▷</button><button onclick="openNav()" title="全部页面">☰</button><button onclick="openBM()" title="书签">☆</button><button onclick="openSheet()" title="阅读设置：字号 · 配色 · 说话人颜色">Aa</button></div></div></div>
+<div class="wrap">
+<nav class="crumb"><a href="../index.html">目录</a><span>›</span><a href="../剧情/剧情.html">故事集与特殊剧情</a></nav>
+<header class="top chhead"><img class="portrait" src="../images/hero/d6c2daa7bb.webp" alt=""><div><h1>主播U：全能系美少女</h1><p class="sub">剧情 · 8 篇 · 1.3 万字</p><p class="sum"><b>梗概</b>卡达的直播企划，从美食到探险，全方位展示“主播 U”的日常。</p><p class="meta">共 1 位干员在本组出场，点立绘进干员页</p></div></header>
+<div class="tocbar"><select onchange="if(this.value)location.hash=this.value"><option value="">跳到章节…</option><option value="#c1">1. APF-2023</option><option value="#c2">2. UO-END-1</option><option value="#c3">3. UO-END-2</option><option value="#c4">4. UO-END-3</option><option value="#c5">5. UO-END-4</option><option value="#c6">6. UO-END-5</option><option value="#c7">7. UO-END-6</option><option value="#c8">8. UO-END-7</option></select></div>
+<div class="chipnav chnum"><a href="#c1">1</a><a href="#c2">2</a><a href="#c3">3</a><a href="#c4">4</a><a href="#c5">5</a><a href="#c6">6</a><a href="#c7">7</a><a href="#c8">8</a></div>
+<section class="ch" id="c1">
+<h2>APF-2023<span class="meta">  · 1241 字</span></h2>
+<p class="note dlg"><span class="nl">小结</span>尤里卡说：自从在多索雷斯被人解雇，又在阿卡胡拉被人抢了摄像机，我一路走到现在这座移动城市，从来没人对我这么好！</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>尤里卡、<a href="../干员/卡达.html">卡达</a>、顽皮的小孩？</b> 等 5 人<span class="sep">｜</span>涉及 <b>移动城市</b><span class="sep">｜</span><em>「这间房是你掏钱给我租的，这张床是你上街给我淘的，连这几天的饭都是你请我吃的！」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/APF-2023/NBT" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/卡达.html"><img src="../images/portrait/d6c2daa7bb.webp" alt="卡达" loading="lazy"><span>卡达</span><em>术师</em></a></div>
+<div class="body">
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>给，盒饭。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>卡达老师，我真的不能再白吃你的饭了！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>这间房是你掏钱给我租的，这张床是你上街给我淘的，连这几天的饭都是你请我吃的！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>再这么白吃白喝下去，我真的会无地自容的！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>这句话，从我请你吃第一顿饭你就开始说了。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>（目光躲闪）</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>（犹豫着伸出手）</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>（接过盒饭）</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>唉，吃饱了，吃饱了。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>但你说得对，我确实不能一直这么让你白吃白喝下去。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>卡达老师，有什么吩咐你尽管说！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>自从在多索雷斯被人解雇，又在阿卡胡拉被人抢了摄像机，我一路走到现在这座移动城市，从来没人对我这么好！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>要是也有人在你屁股后面追债，我一定帮你躲起来，谁都找不到！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>你到底想躲多久啊？</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>反正我已经努力好久了，可无论如何都还不上钱，能躲多久是多久咯。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>你啊……老是逃避解决不了任何问题！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>锵锵！你看，这是我给你淘来的终端和配套装备！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>还记得之前我跟你提到的网络主播吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>当时你不也觉得挺有兴趣吗？有了这些设备，就能亲自试试了！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>顺利的话，说不定你也能收获到自己真正的粉丝，赚一大笔钱！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>我、我真的可以吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>从第一次遇到你的时候我就看出来，你肯定很有主播天赋的！</p>
+<figure class="scene"><img src="../images/bg/4f1e0e10ac.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>这就是——你离开的理由——我懂——♪</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>感谢大家的支持！如果喜欢我的表演，请大家有钱的捧个——</p>
+<p class="dlg" data-c="3"><b class="nm">路人</b>快看，她背后那栋楼冒烟了！快跑啊！</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>当时我就想，这个歌手唱功还不错，有机会也许可以找她合作一下。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>后来，我再次遇到你，你正在给卖场做大减价的营销主持。</p>
+<figure class="scene"><img src="../images/bg/49d2552e3c.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>中奖的号码是——109号！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>是哪位幸运顾客获得了我们的现金大奖——哦！原来是这位老奶奶！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>恭喜，恭喜！请您上前来，我们——</p>
+<p class="dlg" data-c="3"><b class="nm">路人</b>老太太绊倒了！快叫救护车！</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>我当时觉得，你亲和力也不错，怎么就沦落到主持促销活动了呢？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>再后来，我还听说你连主持都不是，被骗到了奇怪的地方做促销了。</p>
+<figure class="scene"><img src="../images/bg/1b8c2efac0.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>小朋友，给，气球~</p>
+<p class="dlg" data-c="1"><b class="nm">顽皮的小孩？</b>嘿！哈！</p>
+<p class="dlg" data-c="1"><b class="nm">顽皮的小孩？</b>长眼睛了吗？你才是小朋友！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>别踢，别踢——</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>哇啊！</p>
+<p class="dlg" data-c="1"><b class="nm">顽皮的小孩？</b>摔倒了，哈哈哈——</p>
+<p class="dlg" data-c="7"><b class="nm">严肃的长胡子小孩？</b>你怎么回事？快，给人道歉！</p>
+<p class="dlg" data-c="1"><b class="nm">顽皮的小孩？</b>是她先说我是小屁孩的！我走了！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>没、没关系……但是能不能先扶我一把，我自己站不起来……</p>
+<p class="dlg" data-c="7"><b class="nm">严肃的长胡子小孩？</b>没问题——</p>
+<p class="dlg" data-c="7"><b class="nm">严肃的长胡子小孩？</b>啊，衣领卡在墙缝里了……我试试能不能用点力——</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>脖子要断了啊啊啊！</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>原来卡达老师关注了我这么长时间……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>根据我的观察和判断，以你的天赋和才能，要在主播这条路上做出点名堂，是完全没有问题的。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>这样一来，你的贷款至少不会越滚越大，也不用东躲西藏，可以稍微安稳一段时间。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>原来卡达老师一直在替我着想……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>别急，还没完呢。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>我即刻就启程去罗德岛，向他们反馈你的情况。要是顺利的话，你也可以和他们签订合同，这样就可以彻底稳定下来了。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>呜呜呜，卡达老师……我太感动了……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>但是，尤里卡，你的运气，是真的，很差。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>在罗德岛传来消息之前一定要撑住，千万不要被城际网络上五花八门的东西迷晕了头，最后误入歧途。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>（吸鼻子）</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>我一定不会的！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>那好，反正移动城市明天才停，你先熟悉一下设备操作和城际网络，我帮你盘算一下直播的具体内容该怎么办。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>该播点什么呢（来回踱步）……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>有了！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>我知道了，尤里卡，你这一路走来的见闻就是最好的直播素材——</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>你在干嘛？</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>卡达老师，这个太好玩了！你看，这两个主播联机打游戏，观众还可以押胜负的，只要在这里一点——</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/卡达.html">卡达</a></b>别点，别点啊！！</p>
+</div>
+<div class="pager"><a href="#c2" style="text-align:right">UO-END-1 →</a></div>
+</section>
+<section class="ch" id="c2">
+<h2>UO-END-1<span class="meta">  · 1683 字</span></h2>
+<p class="note"><span class="nl">小结</span>没过多久，她甚至被邀请主持了种种社会活动，最终到了连移动城市新地块的动工仪式都要请她主持的地步。 在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>主播U、工作人员</b><span class="sep">｜</span>涉及 <b>U-Official</b><span class="sep">｜</span><em>「在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/UO-END-1/NBT" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/U-Official.html"><img src="../images/portrait/747106b676.webp" alt="U-Official" loading="lazy"><span>U-Official</span><em>辅助</em></a></div>
+<div class="body">
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。</p>
+<p class="nar">在最初的手忙脚乱过后，她突然觉得自己抓住了直播的诀窍。</p>
+<p class="nar">她随便寻找的直播素材能在城际网络上变成红极一时的段子，她无意聊起的寻常话题能在观众里激起一波又一波讨论。</p>
+<p class="nar">就连她完全凭心情推荐的商品，都有几样卖到了供不应求。</p>
+<p class="nar">她的直播事业一路高歌猛进，U-Official很快成了城际网络上的红人。</p>
+<p class="nar">没过多久，她甚至被邀请主持了种种社会活动，最终到了连移动城市新地块的动工仪式都要请她主持的地步。</p>
+<p class="nar">主播U已经知道了自己成功的原因。</p>
+<p class="nar">因为，自己是，最后的，全能系，美少女。</p>
+<p class="nar">还有谁能比最后的全能系美少女更适合直播吗？不可能！</p>
+<p class="nar">直播就是自己的天职，无需规划，无需担忧，只要随便做做就能吸引所有人的目光，只要略下功夫就能火遍全城。</p>
+<p class="nar">如果自己命运的曲线是一个U形，那么，自己已经走过了低谷，马上就要攀上人生的下一个巅峰。</p>
+<figure class="scene"><img src="../images/bg/79fca09452.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>《城郊探奇》节目暂时就播送到这里，但是不要走开，一会儿还有下半场等着大家哦！我们稍后再见！</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>（关闭麦克风）</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>准备好了吗？中场休息才是这场节目的攻坚战！</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>攻、攻坚战？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>中场休息这二十分钟不是本来要播广告嘛，现在临时改成我和你的访谈。我已经和你们的制作人说好了。</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>啊？！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>最重要的是，这场访谈不是正常播出的，而是伪装成播出事故的形式——也就是说，以我忘了关麦克风的形式——向全城放送！</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>可是这又有什么意义呢？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>首先，给我们的节目增添轻松愉快的氛围，拉近观众和我们的距离，让他们觉得“哇，原来大主播也会像我们一样出错啊”！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>其次，在访谈过程中，我不仅会讲我自己的故事，还会替节目承上启下，勾起观众对下半场节目的兴趣！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>最后，也是最重要的一点！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>在哪里跌倒的，我就要在哪里爬起来！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>既然我的人生的U形曲线是从一场直播事故开始滑向谷底的，就一定要用一场直播事故冲上巅峰！</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>虽然我听不懂，但不知为什么，感觉自己也已经心潮澎湃起来了！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>那正好，我们这就开始！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>（打开麦克风）</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>U老师辛苦了，一会儿还有下半场，您先喝点水。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>多谢。</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>正好现在没在录节目，我想问问您，您究竟是如何从一个小主播发展到今天这一步的呢？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>好问题啊，好问题。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我想，这和很多要素都有关系，但最重要的，还是我的天资、美貌，以及深邃的思想。</p>
+<p class="nar">……</p>
+<p class="nar">二人就这样聊了起来。</p>
+<p class="nar">主播U口若悬河，滔滔不绝，向工作人员夸耀自己的种种过人之处。</p>
+<p class="nar">而这些本来应该被归类为“自吹自擂”的东西，经主播U的口中讲出，不知为何，反而变得极具感染力。</p>
+<p class="nar">不光是配合表演的工作人员，连那些发现似乎是出了什么直播事故，等着看主播U笑话的人，也感受到了发自心底的，敬畏与折服。</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>不过我还真的挺好奇，U老师去过那么多地方，眼界又这么高，抛开节目不谈，您觉得我们这儿的风景究竟怎么样？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>你真想听？</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>真是的，正和U老师聊到有趣的地方，怎么老是有人来电话啊，打了十四五通了，真烦人……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>没关系的，你先接电话也可以，不碍事，我去给我们俩泡点茶喝。</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>好的。唉，到底是哪个不长眼的……</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>喂？您好？</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>中场休息已经播了一个半小时了？！</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>主播的状态感觉已经收不住了？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>你脸色不太好啊。给，喝茶。</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>（嘴唇蠕动）</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>顺带一提，刚刚你那个问题我在泡茶的时候想了想，说实话，我的评价是……</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>（制止的目光）</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>要我说啊，你们这里虽然号称旅游胜地风景怡人，但是看来看去也就是些人造的小土坡。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>说气候吧，气候也不舒服，天气潮潮黏黏，你们这里是有什么湿气天灾吗？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>吃的喝的也不咋样，油炸油炸油炸，烂煮烂煮烂煮，连一点可选的清淡健康食物都没有。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>对，也没啥可娱乐的，我看到过的这里最大的活动也就是一个路边超市的促销活动。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>怎么说呢，总结一下的话。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>不如多索雷斯。</p>
+<p class="nar">即使是暴跳如雷的制作人也不能给尤里卡带来一点半点压力。</p>
+<p class="nar">临时停播公告，违约金，贷款，利息，贷款，利息，贷款。</p>
+<p class="nar">这都是些啥？尤里卡一点都不在意。</p>
+<p class="nar">毕竟，直言不讳的尤里卡已经彻底出名了。</p>
+<p class="nar">可惜的是，任何平台都不敢再相信尤里卡愿意老老实实做直播，没人知道她还会说出些什么来。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>好啦，今天就播到这里了。大家在公屏上打出我们的口号！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我们的评价是——</p>
+<p class="dlg" data-c="4"><b class="nm">成千上万条弹幕</b>不！如！多！索！雷！斯！！！</p>
+<p class="nar">这样就好了。</p>
+<p class="nar">关掉自己的私人渠道小型直播之后，尤里卡这样想着。</p>
+<p class="nar">一切都很完美。</p>
+<p class="nar">直播果然就是自己的天职。</p>
+</div>
+<div class="pager"><a href="#c1">← APF-2023</a><a href="#c3" style="text-align:right">UO-END-2 →</a></div>
+</section>
+<section class="ch" id="c3">
+<h2>UO-END-2<span class="meta">  · 1012 字</span></h2>
+<p class="note"><span class="nl">小结</span>在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。 平台的人和她聊了几次，虽然公事公办，但也是为了双方共同的利益着想，希望她能“更放开一点”，她却把这当成了警告。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>主播U、可疑的东国人</b><span class="sep">｜</span><em>「在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/UO-END-2/NBT" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/U-Official.html"><img src="../images/portrait/747106b676.webp" alt="U-Official" loading="lazy"><span>U-Official</span><em>辅助</em></a></div>
+<div class="body">
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。</p>
+<p class="nar">每天一觉醒来，一切都是新的，这当然也包括形形色色的弹幕，和弹幕在她的心中留下的伤痕。</p>
+<p class="nar">主播U一直都很紧张，紧张于观众们提出的任何一条负面反馈。</p>
+<p class="nar">说实话，并没有那么多人对主播U抱着恶意。</p>
+<p class="nar">她天资不差，时而展现出专业的一面，又那么努力，除了同行，有多少人会讨厌这样一个女生呢？</p>
+<p class="nar">然而，主播U总能在一百条弹幕中精准捕捉到唯一一行对自己冷嘲热讽的字，然后陷入无尽的恐慌、失落与自我怀疑之中。</p>
+<p class="nar">平台的人和她聊了几次，虽然公事公办，但也是为了双方共同的利益着想，希望她能“更放开一点”，她却把这当成了警告。</p>
+<p class="nar">她迫于不存在的压力“放开”地播了几次，每次的节目效果都惨不忍睹，粉丝不增反降——</p>
+<p class="nar">虽然每次只有几十个人取关，但主播U心中的压力终于达到了临界点。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="nar">这次，她在直播中说不出话了。</p>
+<p class="nar">她只是一脸死相地盯着镜头，足足盯了半个小时。</p>
+<p class="nar">然后，她说：</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>尤里卡！尤里卡！！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我悟了！</p>
+<p class="nar">无视弹幕里的关心、质疑和嘲讽，主播U下了播。</p>
+<p class="nar">第二天，当她上播时……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>新观众早日了悟，老观众慈悲为怀。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>大家好，我是谁不重要，我的直播也不重要，不过是不得不为罢了。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>接下来我为大家诵经，然后是冥想时间。无缘人右上红叉，有缘人随喜赞叹。请我的助手帮我翻到经书的指定位置。</p>
+<p class="dlg" data-c="11"><b class="nm">可疑的东国人</b>小僧来也！</p>
+<p class="dlg" data-c="11"><b class="nm">可疑的东国人</b>这是小僧几日前亲手雕刻的木鱼，请施主敲响！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>……不生不灭，不垢不净，不吃不喝——</p>
+<p class="dlg" data-c="11"><b class="nm">可疑的东国人</b>施主念错了，是“不增不减”。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>啊，不增不减……</p>
+<p class="dlg" data-c="11"><b class="nm">可疑的东国人</b>施主口诵吃喝，想必是肚子饿了。但时辰未到，忍耐也是修行的一环。</p>
+<p class="dlg" data-c="11"><b class="nm">可疑的东国人</b>请施主稍安勿躁，小僧正好用墙边这根拖把为施主作一刀舞，期盼能斩却施主心中妄念。</p>
+<p class="dlg" data-c="11"><b class="nm">可疑的东国人</b>斩却烦恼！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>无智亦无得……</p>
+<p class="dlg" data-c="11"><b class="nm">可疑的东国人</b>六根清净！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>以无所得故……</p>
+<p class="dlg" data-c="11"><b class="nm">可疑的东国人</b>纳豆拌饭！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>（肚子咕咕声）</p>
+<p class="dlg" data-c="11"><b class="nm">可疑的东国人</b>油炸豆腐！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>（吞口水）</p>
+<p class="nar">……</p>
+<p class="nar">老观众们把这当成某种奇妙的行为艺术，可几天直播下来，他们发现主播U好像是认真的。</p>
+<p class="nar">老观众纷纷取关，来找乐子的观众大批涌入。</p>
+<p class="nar">可主播U不是诵经就是冥想，再不就是跟那个东国人一起在出租屋里做些完全没意义的挑水劈柴，弹幕是一眼也不看。</p>
+<p class="nar">连乐子人也散去之后，反而真的有一帮跟主播U一起诵经和冥想的观众渐渐聚集起来。</p>
+<p class="nar">平台把这当成拯救过气主播的契机，可当他们找到主播U的出租屋的时候，里面已经没人了。</p>
+<p class="nar">再也没人见过主播U，或者说，尤里卡的身影。</p>
+<p class="nar">她留给这座城市的礼物，是一张写着“本来无一物”的纸条，一大笔坏账，还有一段传说。</p>
+<p class="nar">至于那间出租屋被打造成让人明心见性的旅游胜地的事，就不是我们的尤里卡能预见的了。</p>
+</div>
+<div class="pager"><a href="#c2">← UO-END-1</a><a href="#c4" style="text-align:right">UO-END-3 →</a></div>
+</section>
+<section class="ch" id="c4">
+<h2>UO-END-3<span class="meta">  · 1743 字</span></h2>
+<p class="note"><span class="nl">小结</span>在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。 仿佛大多数的观众都是匆匆看一眼就走，留下的人数量稀少，更别提打赏的了。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>主播U</b><span class="sep">｜</span>涉及 <b>拉特兰</b><span class="sep">｜</span><em>「今天我们来看经典电影《魂断拉特兰》！据说讲的是一位作家和萨科塔少年的故事！」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/UO-END-3/NBT" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/U-Official.html"><img src="../images/portrait/747106b676.webp" alt="U-Official" loading="lazy"><span>U-Official</span><em>辅助</em></a></div>
+<div class="body">
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。</p>
+<p class="nar">她努力直播，延长直播时间，增加直播频率，但收入总是寥寥无几。</p>
+<p class="nar">仿佛大多数的观众都是匆匆看一眼就走，留下的人数量稀少，更别提打赏的了。</p>
+<p class="nar">也许是自己努力的方向错了，她想。</p>
+<p class="nar">于是她试图拓宽直播路线，可几天一换的直播主题也并不太受认可。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>今天我们来看经典电影《魂断拉特兰》！据说讲的是一位作家和萨科塔少年的故事！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>这洁白庄严的建筑风格……一定是在拉特兰实景拍摄的吧！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>导演对作家和少年之间关系的微妙——微妙什么来着，忘了，我看看——不！不是看看！我绝对没在念稿！</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>大家好呀，今天我们来播怀旧游戏——</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>“昨天你半路下播了，电影后半截呢”？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>嗨，别在意，电影总能有时间看，今天是游戏之夜！</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>大家好！今天是主播U的歌曲纯享时间！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>第一首，来挑战一下难度极高的《林贡斯恋曲》——</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>“游戏打了一半怎么不打了？存档丢了？”</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>没关系，太阳每天都是新的，主播U每天带给大家的惊喜也都是新的！</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>今天来做吃播！主播以前也去过好多地方，见过无数美食，这次带大家品尝的是这款全新上市的雨林蘑菇味麻辣咸香沙虫腿！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>“还唱不唱歌了”……感觉也已经唱了一段时间，大家的反响——呃，没什么。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>不提那些，来，观众先吃！好了吗？我这就来尝一尝——</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>（咀嚼）</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>（艰难地吞咽）</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>等等，谁发的“干啥啥不行，吃饭第一名”？！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我生气了！我真的生、生、生——</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>（捂嘴）</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>主播、主播先离开一会儿！马上就回来！！不，不，今天就先到这里了！</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>唉，昨天吐了好久，现在胃还难受……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>换了这么多直播形式，为什么观众反而越来越少了呢？难道是对我本人有意见？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>肯定是他们的问题，他们根本不会欣赏主播U！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>不过，还是让我研究研究……他们平时是在哪里议论的？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>应该是这个论坛没错吧。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>注册新用户……用户名……ERK……</p>
+<p class="nar">意识到了普通的努力无法为自己带来帮助后，主播U加入了粉丝的论坛。</p>
+<p class="nar">在这里她默默地进行着各种学习，希望可以让自己得到提高。</p>
+<p class="nar">有功夫不负有心人，她确实产生了蜕变，成功成为了横行各个论坛区块的辩论大师。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我？我最讨厌那些网上的喷子了好吧，我从不跟别人争执，我只说事实真相的。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>直播当然不应该固定风格！这是主播擅长内容单一的体现！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我直播想换就换，你们爱爱看不爱看可以自行永别。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>不不不，你们喜欢看这些无趣的直播节目才是有问题。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>什么专精，什么主打，只不过是小主播们能力不全面的藉口罢了。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我看了这部电影的前10分钟，实在是太难看了根本没什么能让我看下去的地方。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>为什么要给这种导演发工资的，完全就是浪费钱！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>有什么好在意的，难道看了前10分钟我不喜欢还不能说它吗？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>真的要是好电影的话，凭什么一开局不能吸引到我？主播我阅片无数，根本不用像你们一样还得看完全片。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>主播U我啊，一直以来都勤俭节约的，都是靠自己的努力到现在。实在感谢大家这么长时间支持——</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>什么，你说什么有意见？你懂什么啊，不过就是看我的直播比较早嘛，我不播的时候的努力你知道吗？管好你自己。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>说起唱歌，听说隔壁唱片公司去年主推的某唱片获得的各种奖项都是靠花钱造假做数据来的。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>专辑销量也是靠他们内部自己回购堆起来的。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>你们不相信，我可是有不少认识的人就在他们公司，这些操作其实都是很正常的。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我？你们不懂，我以前从来没有认真投入去演唱过，就是看不起他们这趟混水。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>这家唱片公司之后必定会调整他们的策略，他们的上层还经常在我的小聊天室里面咨询我的意见呢。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>肯定跟我说的一模一样，你们走着瞧。这些企业啊，都一个样。</p>
+<p class="nar">主播U特色直播造成了不小的影响，粉丝更迭快速，因为很多人会被她喷走，又不停地有好奇的人前来。</p>
+<p class="nar">主播U从中居然还真就得到了不小的收益，平台甚至将其包装成了喷子主播专门为其开启了直播圈专区。</p>
+<p class="nar">吃到了甜头，主播U自然开始变本加厉。</p>
+<p class="nar">不出所料，很快她就因为胡乱捏造和诋毁众多个人以及企业的，并且散布各种谣言而收到了法院的传票。</p>
+<p class="nar">由于传播极广，主播U不得不赔付大量的补偿金，之前进账的收入仅仅是杯水车薪。</p>
+<p class="nar">看来对她来说，主播这个职业只能到此为止了。</p>
+<p class="nar">“我，我只是听别的朋友说的，我不知道这个是假的啊，我也就是想跟粉丝们分享分享，我也不是故意的！”</p>
+<p class="nar">“我道歉还不行吗，对不起我真的不是故意的，应该是那些后来传播的人的错。”</p>
+<p class="nar">“我真的认识到错误了，实在是非常对不起！”</p>
+<p class="nar">“……”</p>
+<p class="nar">“那，那我赔了钱，唱片公司还能考虑考虑我吗？”</p>
+</div>
+<div class="pager"><a href="#c3">← UO-END-2</a><a href="#c5" style="text-align:right">UO-END-4 →</a></div>
+</section>
+<section class="ch" id="c5">
+<h2>UO-END-4<span class="meta">  · 1909 字</span></h2>
+<p class="note"><span class="nl">小结</span>在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。 她渐渐收获了相当数量的粉丝，也和平台的对接人员打好了关系，避开了其他主播会遇到的种种陷阱。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>主播U、尤里卡、主播V</b> 等 5 人<span class="sep">｜</span><em>「在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/UO-END-4/NBT" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/U-Official.html"><img src="../images/portrait/747106b676.webp" alt="U-Official" loading="lazy"><span>U-Official</span><em>辅助</em></a></div>
+<div class="body">
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。</p>
+<p class="nar">她下定决心，和过去冒失而不幸的自己彻底告别。</p>
+<p class="nar">她苦心孤诣，长袖善舞。</p>
+<p class="nar">她八面玲珑，左右逢源。</p>
+<p class="nar">她愿意放弃整晚的睡眠来研究粉丝喜好，也愿意拿出一大半的收入请合同专家为自己保驾护航。</p>
+<p class="nar">她渐渐收获了相当数量的粉丝，也和平台的对接人员打好了关系，避开了其他主播会遇到的种种陷阱。</p>
+<p class="nar">终于，她的时代到来了。</p>
+<p class="nar">在那场梦幻般的直播里，打赏如流水般涌入她的直播间。</p>
+<p class="nar">密密麻麻的超级留言她甚至念不过来，只能对那些被系统刷下去的人不停道歉，却还是不能阻止粉丝们疯狂的打赏。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>大家今天真的好热情啊，照这个势头，感觉得趁热打铁来个一周连播什么的……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>看看这次收到的分红有多少——</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>这、这、这……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我——我是不是……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我是不是自由了？</p>
+<p class="nar">主播U颤抖着手捡起早已掉在地上的终端。</p>
+<p class="nar">终端的屏幕上摔了一道裂纹，换成平时，主播U肯定已经心疼得哭出声来。</p>
+<p class="nar">但此时此刻，看着屏幕上的数字，她张口结舌，一动不动，心中百感交集，傻站了好一会儿。</p>
+<p class="nar">然后，她朝着天花板高声宣泄心中的喜悦。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>是真的……是真的！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>卡达老师，你看到了吗，你看到了吗？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我做到了！我用一场直播把贷款连本带利还掉了还能用剩下的钱再买一个五百平米的直播间！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>财富自由万岁！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>耶！！</p>
+<p class="nar">狂喜过后，主播U并未放下心来，她怕再有什么飞来横祸，再次把她打回地狱里去。</p>
+<p class="nar">不过，现实证明她多虑了。</p>
+<p class="nar">平台很快把她应得的份额打到了她的账上，那些讨债人在得知她一夜暴富之后也无话可说，只能拿钱走人。</p>
+<p class="nar">粉丝也只增不减，就算打赏的热情没有之前那么猛烈，也足以让她的生活发生翻天覆地的变化。</p>
+<p class="nar">她其实很克制，只是开始进出稍微好些的餐厅，开始克制地逛奢侈品店，还买下了那间出租屋作为直播工作室。</p>
+<p class="nar">但她不敢停步。</p>
+<p class="nar">之前的惨痛经历时刻刺激着她，让她只有在看到银行账户余额稳步增长的时候才有安全感。</p>
+<p class="nar">但粉丝有增就有减，打赏有多就有少。</p>
+<p class="nar">就算主播U现在已经成了当地直播界的领军人物。</p>
+<p class="nar">就算当地报纸争相采访她，就算其他主播疯狂争抢一个和她共同出镜的机会，每次稍微出现一点情况，她心中的警报都会疯狂作响。</p>
+<p class="nar">她越是心事重重，直播时就越是心不在焉。尽管这给她的直播带来的影响微不足道，她还是觉得自己进入了某种恶性循环。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="nar">这绝对不行，主播U起床后第五次神经质地打开终端看银行存款增量时这么想——</p>
+<p class="nar">但她突然有了个主意，让线性增长化为指数级增长的主意。</p>
+<p class="nar">再没有什么比这个主意更适合自己了，她想，名声、和平台的良好关系、大量的闲置资金，都能完美地发挥应有的作用。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>喂？您好，是XX直播平台吗？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>对的，我是主播U，我打这个电话是想跟你们商量一件事情……</p>
+<p class="nar">计划顺利推进，几乎没有遇到任何阻力。</p>
+<p class="nar">直到那个命运之日的前夜，盘算着一片光明的未来，主播U终于稍微放下心来。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="10"><b class="nm">很像主播U的声音</b>哈喽哈喽！</p>
+<p class="dlg" data-c="4"><b class="nm">比较像主播U的声音</b>新观众初次见面！</p>
+<p class="dlg" data-c="9"><b class="nm">有点像主播U的声音</b>欢迎来到本次的特别节目——</p>
+<p class="dlg" data-c="8"><b class="nm">和主播U一模一样的声音</b>主播U的分身大盘点！</p>
+<p class="dlg" data-c="10"><b class="nm">四个声音</b>我们是——U's！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>这三位是小V、小X和小Y！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>锵锵！这位是小V，她是我的分身一号，唱功超强，跳舞也不在话下！</p>
+<p class="dlg" data-c="8"><b class="nm">主播V</b>U姐姐，你这么夸我，我会不好意思的啦！</p>
+<p class="dlg" data-c="8"><b class="nm">主播V</b>主播V，用唱跳给大家带来笑容！用手比一个V，笑容就会来到脸上哦！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>这位是小X，我的分身二号，最喜欢的是看电影！无论是名作还是烂片都来者不拒！</p>
+<p class="dlg" data-c="2"><b class="nm">主播X</b>请不要用喜好开玩笑，我对电影是认真的。</p>
+<p class="dlg" data-c="2"><b class="nm">主播X</b>速览我看过的782部电影，逐一检索计算……我最爱的情节，就是和小U、小V、小Y吵吵闹闹地生活在一起。计算完成。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>小Y，我的分身三号！最喜欢打游戏，但是操作水平不怎么样，那些下饭操作都是她的功劳！</p>
+<p class="dlg" data-c="9"><b class="nm">主播Y</b>U姐姐，你又欺负我了，真是的！以后不理你了！</p>
+<p class="dlg" data-c="9"><b class="nm">主播Y</b>（小声）但是，但是……人家还是最喜欢U姐姐了……</p>
+<p class="nar">这场史无前例的直播被无数粉丝铭记，他们亲切地将其称为——</p>
+<p class="nar">直播史上最烂的烂活，没有之一。</p>
+<p class="nar">同时，平台方面也记录到了堪比天灾过境般疯狂的取关狂潮。</p>
+<p class="nar">但主播U已经不能收手了。</p>
+<p class="nar">所有的资源都已经投入这个企划，继续做下去或许还有翻盘的希望，此时退出就等于一切从头开始。</p>
+<p class="nar">终于，直播出现了回暖的迹象。</p>
+<p class="nar">可U's粉丝的格局似乎出现了一些改变，平台和主播U的交流出现了莫名其妙的阻力，其余三位主播看她的眼神也越来越异样……</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>主播U，我们是来谈条件的……</p>
+<p class="dlg" data-c="8"><b class="nm">主播V</b>U姐姐，这也是为了U's整个企划的前途……</p>
+<p class="dlg" data-c="12"><b class="nm">粉丝代表</b>这是论坛里的观众反馈，你可以自己看看我们的评价……</p>
+<p class="nar">“毕业”之后，主播U连“主播U”这个名字都无法继续使用，直播事业一蹶不振。她又欠下了一些贷款，不多，但还不上。</p>
+<p class="nar">而U's的规模急剧扩张，从三个变成五个，变成十个，变成二十六个……</p>
+<p class="nar">最终宣布解散。</p>
+<p class="nar">U's正式解散的那天，我们的尤里卡搬了个小板凳，坐在直播间外面，决定数一数U's最后到底有多少人。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>一百零一，一百零二，一百零三……</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>最后是……一百零八个。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>啊。</p>
+<p class="nar">尤里卡习惯性地掏出终端。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>不算欠款，和我的余额一样多呢。</p>
+</div>
+<div class="pager"><a href="#c4">← UO-END-3</a><a href="#c6" style="text-align:right">UO-END-5 →</a></div>
+</section>
+<section class="ch" id="c6">
+<h2>UO-END-5<span class="meta">  · 1499 字</span></h2>
+<p class="note"><span class="nl">小结</span>她所求的不多，不过是在卡达归来，或是从罗德岛发来消息之前维持住直播间的热度，让贷款不至于越滚越大就好了。 既然卡达已经承认自己有在直播界站稳脚跟的实力，那就算不太努力，也一定是行得通的，对吧。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>主播U、奄奄一息的陌生人</b><span class="sep">｜</span><em>「在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/UO-END-5/NBT" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/U-Official.html"><img src="../images/portrait/747106b676.webp" alt="U-Official" loading="lazy"><span>U-Official</span><em>辅助</em></a></div>
+<div class="body">
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。</p>
+<p class="nar">她对未来的前景规划非常详细，她已经准备好一步一步将其付诸实施。</p>
+<p class="nar">她所求的不多，不过是在卡达归来，或是从罗德岛发来消息之前维持住直播间的热度，让贷款不至于越滚越大就好了。</p>
+<p class="nar">既然卡达已经承认自己有在直播界站稳脚跟的实力，那就算不太努力，也一定是行得通的，对吧。</p>
+<p class="nar">带着这样的念头，她开始了直播，播得很随性、很自由、很洒脱。</p>
+<p class="nar">游戏嫌烦不想打了就直接换，歌唱着累不想唱了就直接切，天聊着腻了不想接话就直接下播。</p>
+<p class="nar">确实有人喜欢这种风格，但更多的人看直播，不是为了看一个人有多任性、多善变、多不负责的。</p>
+<p class="nar">在移动城市一个小小的角落，主播U的第一个黑粉悄悄诞生。</p>
+<p class="nar">然后，主播U的黑粉就以指数级的增长速度暴增，很快攻占了直播间。</p>
+<p class="nar">一开始，面对铺天盖地的恶意弹幕，主播U并未退缩。</p>
+<p class="nar">就在她觉得黑粉也不过如此的时候，现实给了她无情的打击。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>“主播你有一份快递到了”？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>弹幕在搞什么啊，故弄玄虚——</p>
+<p class="dlg" data-c="5"><b class="nm">快递员</b>您好——您有一份快件到了——请出来签收一下——</p>
+<p class="nar">那是一封信，主播U拆开之后，看到上面用各种出版物上剪下来的字拼贴出了主播U的私人信息。</p>
+<p class="nar">结合那条弹幕，信的意义不言自明。</p>
+<p class="nar">“我们知道你是谁了。”</p>
+<p class="nar">在那之后，她收到的东西越来越离谱。</p>
+<p class="nar">但主播U决不后退一步，她就是要和黑粉正面对决，就是要在不卑躬屈膝的同时把直播做下去。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>统计一下统计一下，主播昨天收到的热心粉丝寄来的快递数量是——三件！来给大家展示一下！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>第一件，恐吓信！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>主播U，你如果……还播，看不大清楚……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>……我们一定会，找到，你的……找到我的什么呀！根本看不懂！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>这个字也太丑了，主播的建议是好好练练字呢！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>第二件，热心粉丝给我下单的，特上生鳞套餐十人份外卖，货到付款——可惜没送到主播手里呢。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我说你们能不能换换思路啊，常来我这儿的外送员都知道你们总捣鬼了。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>第三件——锵锵，一盒源石虫！</p>
+<p class="nar">……</p>
+<p class="nar">黑粉们的过激举动反而给主播U又添加了坚强悲情的人设，甚至让主播U收到的打赏慢慢增加，这让他们抓耳挠腮，寝食难安。</p>
+<p class="nar">终于，他们开始亲自到主播U的出租屋门外，涂鸦，倒垃圾，泼脏水……</p>
+<p class="nar">甚至还用口香糖堵锁眼。</p>
+<p class="nar">在这样的攻势之下，主播U终于显出了颓势。</p>
+<p class="nar">她上镜时，头发渐渐开始毛糙，脸上有时会挂着大大的黑眼圈，偶尔还脏兮兮的。</p>
+<p class="nar">她直播给黑粉快递开箱的环节也进行不下去了。</p>
+<p class="nar">看主播拆源石虫快递盒的包装还挺有趣的，但无论是谁看直播，都不会想看主播展示自家门上的污言秽语。</p>
+<p class="nar">黑粉们欢欣鼓舞。他们知道，主播U的末日已经一天比一天近了。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>接下来是主播U的泰拉环游——</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>哼哼……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>哈哈哈哈哈哈！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我花了好几个晚上在二楼设置的机关，终于逮住来搞事情的黑粉了！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>就是你用口香糖堵我家门锁的是吧！</p>
+<p class="dlg" data-c="6"><b class="nm">陌生人</b>不，你认错了——</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>还敢嘴硬？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>给我到房间里来，让大家看看你到底是如何被我教训的！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>这一拳！是为了口香糖！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>这一拳！是为了源石虫！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>这一铁锅！是为了！特上生鳞套餐！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>你知道我婉拒外送员的时候心有多痛吗！那可是特上！生鳞！套餐！我从来都没吃过！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>你知道，你知道……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>你知道外送员想要递给我的时候……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>它们看上去有多好吃吗！！</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>等等，这是——饭盒？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>都洒了一地，这是……生鳞？</p>
+<p class="dlg" data-c="7"><b class="nm">奄奄一息的陌生人</b>因为小U被那群黑粉搞得太可怜了……我就想着……既然黑粉擅自下单一些有的没的，我就偏偏要让小U吃到他们觉得你吃不起的东西……</p>
+<p class="dlg" data-c="7"><b class="nm">奄奄一息的陌生人</b>毕竟，小U，我可是你的……</p>
+<p class="dlg" data-c="7"><b class="nm">奄奄一息的陌生人</b>榜一啊！！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>什，什么！</p>
+<p class="nar">主播U看着伤心欲绝夺门逃走的榜一，好半天都没说出一句话。</p>
+<p class="nar">最后失魂落魄地回到终端前。</p>
+<p class="nar">她用颤抖的手拿起水杯，刚放到嘴边，就看到了屏幕上弹出的温馨提示：</p>
+<p class="nar">因您在直播过程中播出违规内容（分类：暴力），且不遵循管理员劝阻，您的直播间已被永久封禁。</p>
+<p class="nar">如有任何问题，请联系平台管理方。</p>
+<p class="nar">祝您度过愉快的一天。</p>
+</div>
+<div class="pager"><a href="#c5">← UO-END-4</a><a href="#c7" style="text-align:right">UO-END-6 →</a></div>
+</section>
+<section class="ch" id="c7">
+<h2>UO-END-6<span class="meta">  · 1673 字</span></h2>
+<p class="note"><span class="nl">小结</span>在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。 虽然从粉丝那里收到的打赏金额和大主播没得比，但主播U能从一笔笔款项中感受到大家对自己的爱。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>主播U、U-Gigamax</b><span class="sep">｜</span>涉及 <b>U-Official</b><span class="sep">｜</span><em>「在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/UO-END-6/NBT" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/U-Official.html"><img src="../images/portrait/747106b676.webp" alt="U-Official" loading="lazy"><span>U-Official</span><em>辅助</em></a></div>
+<div class="body">
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。</p>
+<p class="nar">她的身上仿佛有种奇异的魔力，能让进入她直播间的粉丝流连忘返。</p>
+<p class="nar">她的直播间是整个城际网络——不，也许放眼整个泰拉也是如此——最和谐的直播间。</p>
+<p class="nar">囊中羞涩者喝彩，一掷千金者打钱，口不择言者谨言慎行，心怀不轨者无处遁形。</p>
+<p class="nar">她下播之后，粉丝还要四处寻找她的直播切片，反复观摩，细细回味。</p>
+<p class="nar">虽然从粉丝那里收到的打赏金额和大主播没得比，但主播U能从一笔笔款项中感受到大家对自己的爱。</p>
+<p class="nar">就算这些钱用来还贷款还要好几年，但自己已经是这片大地上最幸福的主播了。</p>
+<p class="nar">是爱，而不是钱，支持着她度过了每一个负债累累的日子，她想。</p>
+<p class="nar">这样的日子似乎会永远持续下去……</p>
+<p class="nar">在某一个普通的一天里，主播U普通地患上了轻度感冒，应各方的要求，不得已休息停播一周。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>咳……没错，主播也很舍不得大家……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>但离别，是为了再一次相聚！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>一周之后，主播康复了回到这里的那一天，一定会把更多的爱，把更多的幸福和快乐带给大家！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>这是我们的，咳，约定！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>不，大家不要再打钱了！心意我已经感受到了，只要有大家的心意——咳、咳，我很快就会好起来的！</p>
+<p class="nar">这一周是何其漫长啊。</p>
+<p class="nar">主播U在床上叼着体温计，心里是满满的思念与焦灼。</p>
+<p class="nar">哪怕再早一天，只要早一天好起来，就能早一天见到粉丝……</p>
+<p class="nar">但无情的感冒还是持续了整整一个礼拜。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>新观众初次见面，老观众七天不见！大家好，主播终于康复啦！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>能见到大家，主播真是太高……兴……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>……欸？</p>
+<p class="nar">直播间里，观者寥寥，粉丝的数量已经大不如前。</p>
+<p class="nar">爱……是这样容易消散的东西吗？</p>
+<p class="nar">主播U不明白。</p>
+<p class="nar">这时，一位粉丝在弹幕里给出了一个链接，并告诉主播U，这里就是她的爱的去处。</p>
+<p class="nar">心急如焚的主播U立刻点了下去，然后看到了让自己一生难忘的画面。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>新观众初次见面，老观众一天不见！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>大家好，我是新人主播，U-Gigamax！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>Gigamax？</p>
+<p class="dlg" data-c="13"><b class="nm">U-Gigamax</b>欢迎新观众进入我的直播间！喔，这不是U-Official妈妈吗？妈妈，你好！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>妈妈？？</p>
+<p class="dlg" data-c="13"><b class="nm">U-Gigamax</b>我是基于雷神思考者-Psi型高智能交互平台开发的7*24小时直播特化型人工智能。</p>
+<p class="dlg" data-c="13"><b class="nm">U-Gigamax</b>调试和虚拟形象设计工作都由妈妈的忠实粉丝，网名Anonymous的爸爸完成！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>爸爸？！</p>
+<p class="dlg" data-c="13"><b class="nm">U-Gigamax</b>为了缓解见不到U-Official妈妈的痛苦，Anonymous爸爸参考妈妈的外形和语言习惯，独立完成了我的开发工作！</p>
+<p class="dlg" data-c="13"><b class="nm">U-Gigamax</b>妈妈在一星期前停播，我则是在五天前正式上线的！</p>
+<p class="dlg" data-c="13"><b class="nm">U-Gigamax</b>妈妈的粉丝给了我很大的鼓励和支持，我的粉丝数已经达到了妈妈的四分之三呢！</p>
+<p class="dlg" data-c="13"><b class="nm">U-Gigamax</b>妈妈，请你以后也一定要爱我哦！</p>
+<p class="nar">令人感动的母女相逢场面在城际网络引发了轰动。</p>
+<p class="nar">而在平台的催促和粉丝的怂恿下，主播U甚至还和U-Gigamax联机打了一场游戏对战，被人工智能狠狠地教训了一顿。</p>
+<p class="nar">粉丝们以为这样母慈女孝的场面能像他们对主播U的爱一样永远持续下去，但他们想错了。</p>
+<p class="nar">一个曾经得到了爱，却又失去了爱的人究竟会有多疯狂，他们永远都想象不到。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>（整理设备）</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>（对镜头摆姿势）</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>身上贴了这么多贴片，真不适应啊……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>但这一切都是值得的！没有什么是不值得的！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我现在可以开播了吗？</p>
+<p class="dlg" data-c="0"><b class="nm">工作人员</b>好了好了，可以开始了！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>呀嚯！新观众初次见面，老观众——同样初次见面！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我是你们的——主播U-G-Official！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>别看我的外表还是Gigamax，我的心可不是什么只会复读别人说话的AI……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我是主播U，是主播U本人啊！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>（哽咽）</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>从今往后，就让我继续为大家带来满~满的爱和幸福，大家也一定要给我最最热烈的爱，这是我们的……约定！</p>
+<p class="nar">为了向那位擅自让AI管自己叫爸爸，管主播U叫妈妈的Anonymous发起绝地反击，更为了夺回属于自己的爱。</p>
+<p class="nar">主播U拼上了一切——生活水平、人脉、存款、违约金，甚至尊严……只为了让U-Gigamax彻底在城际网络上消失。</p>
+<p class="nar">平台直白地告诉她，这不可能，于是，她退而求其次——</p>
+<p class="nar">她要宣誓爱的主权，她要侵占U-Gigamax的灵魂。</p>
+<p class="nar">她不允许任何一个看到这个虚拟形象的人想起略带机械感的AI语音，他们的脑海里必须回荡起自己的声音！</p>
+<p class="nar">可惜，她还是输了。</p>
+<p class="nar">主播U的传说，从此彻底成为了U-Gigamax的传奇故事背景。</p>
+<p class="nar">不过，至少主播U依靠着法律手段，拿到了一笔肖像授权补偿。</p>
+<p class="nar">当然，这笔钱并不够还完欠款。</p>
+</div>
+<div class="pager"><a href="#c6">← UO-END-5</a><a href="#c8" style="text-align:right">UO-END-7 →</a></div>
+</section>
+<section class="ch" id="c8">
+<h2>UO-END-7<span class="meta">  · 1947 字</span></h2>
+<p class="note"><span class="nl">小结</span>就像她当时向卡达保证的那样，她确实没有误入歧途，但她同样也错过了那些能让她在城际网络成为焦点的机会。 在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>主播U、尤里卡、Medic</b><span class="sep">｜</span>涉及 <b>卡达、多索雷斯</b><span class="sep">｜</span><em>「再加上她刚一回家就收到了卡达寄来的邀请函和录像带，」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/UO-END-7/NBT" target="_blank" rel="noopener">PRTS 原文</a></p>
+<p class="fbnote">本章原文没有对应立绘，以下为本组主要登场干员。</p>
+<div class="gallery"><a class="art" href="../干员/U-Official.html"><img src="../images/portrait/747106b676.webp" alt="U-Official" loading="lazy"><span>U-Official</span><em>辅助</em></a><a class="art" href="../干员/卡达.html"><img src="../images/portrait/d6c2daa7bb.webp" alt="卡达" loading="lazy"><span>卡达</span><em>术师</em></a></div>
+<div class="body">
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。</p>
+<p class="nar">她很普通。</p>
+<p class="nar">就像她当时向卡达保证的那样，她确实没有误入歧途，但她同样也错过了那些能让她在城际网络成为焦点的机会。</p>
+<p class="nar">她就这样普普通通地在出租屋里，起床，吃饭，上播，下播，睡觉。</p>
+<figure class="scene"><img src="../images/bg/8b3c6fcc51.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>明天就是开播一百天……可我总感觉我这个主播做不长久。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>要是卡达老师再因为什么事情耽搁了，或者罗德岛根本不要我，那可怎么办啊！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>在家里待了这么久，该出去走走了吧……</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我总有一种预感，有这么一位前辈，他一定可以给到我答案。</p>
+<p class="nar">主播U晃晃悠悠地出了门，连该去哪里都不知道。任凭双腿自行将她带上了一条从未有人走过的旅途。</p>
+<figure class="scene"><img src="../images/bg/ae3efd44dc.webp" alt="" loading="lazy"></figure>
+<p class="nar">她仿佛走过大街，仿佛走过小巷。</p>
+<p class="nar">仿佛走过高山，仿佛走过大河。</p>
+<figure class="scene"><img src="../images/bg/f08f6c607f.webp" alt="" loading="lazy"></figure>
+<p class="nar">仿佛从极北冰原一路走到焚风热土。</p>
+<p class="nar">仿佛一路走上天空，走入星辰。</p>
+<figure class="scene"><img src="../images/bg/2c73c4c2f0.webp" alt="" loading="lazy"></figure>
+<p class="nar">又仿佛一直在暗巷里打转。</p>
+<p class="nar">她也不知道自己要找的人究竟在哪里，也不知道那个人是谁，不过反正，最后的最后，她找到了。</p>
+<figure class="scene"><img src="../images/bg/4efa716ef1.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>您……您一定就是那位前辈吧！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>嗯。</p>
+<p class="nar">在那之后的事情，主播U记不太清，只记得自己和那位德高望重的前辈聊了一会儿，具体聊了什么，想不起来。</p>
+<p class="nar">再加上她刚一回家就收到了卡达寄来的邀请函和录像带，这件事就被她彻底抛到脑后了。</p>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="nar">数个月后</p>
+<p class="dlg" data-c="11"><b class="nm">Medic</b>体检结果已经出来了，尤里卡小姐，您没有感染，身体状况也基本良好。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>卡达老师现在在吗？她的宿舍在哪里？</p>
+<p class="dlg" data-c="11"><b class="nm">Medic</b>卡达干员本来是一直等着您的，不过昨天突然来了紧急任务，她出外勤去了。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>好吧……</p>
+<p class="dlg" data-c="11"><b class="nm">Medic</b>听卡达干员说，您在来罗德岛之前是城际网络里的主播。做主播一定很开心吧！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>做主播——</p>
+<p class="nar">正在斟酌用词的当口，尤里卡突然想起那天与那位前辈的对话。</p>
+<figure class="scene"><img src="../images/bg/4efa716ef1.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>您……您一定就是那位前辈吧！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>嗯。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>前辈，我觉得我快顶不住了！我感觉主播已经做不下去了！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>嗯。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>卡达也一直不来找我，我要是去不了她说的罗德岛怎么办啊！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>嗯。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>还有，我心情时好时坏，粉丝对我忽冷忽热，连平台给我的分红也像过山车一样。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>我有好几次都觉得自己马上要去做什么傻事了！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>嗯。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>前辈，你倒是说句话呀！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>（清嗓子）</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>关于主播生涯的问题，我的建议是别瞎忙活了，你这个主播做不下去的。不如锻炼锻炼腿脚，以后你还要去当导游呢。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>导游？？</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>至于第二个问题，你去不去得了罗德岛——</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>等等啊，你还没说我为什么做不下去主播了啊！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>别吵，别吵。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>——你当然去得了罗德岛啦。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>为什么？</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>你不去罗德岛，有一大帮人要找我麻烦的。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>为什么？谁要找前辈麻烦，我跟他们没完！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>呃……那不重要，至少对你来说不重要。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>然后是第三个问题，关于你为什么觉得有些东西老是变来变去——</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>你觉得自己所经历的一切都是真实的吗？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>真实？为什么不真实？</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>比如说，我们其实永远都不可能知道，自己是否是某个更高的意志的傀儡。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>更高的……意志的……傀儡？怎么就不可能知道了？</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>当它能控制你的一举一动，甚至所思所想，它不会允许你思考你是否是自由的。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>更可怕的是，它甚至可以允许你思考自己是否自由。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>但它会让你永远也无法得出结论，你只能怀疑这个意志是否存在，却永远不能得知真相！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>难道……前辈，你就是那个更高的意志？太可恶了！怎么可以这么对我！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>为什么你觉得那个意志是我，而不是平台、是粉丝、是你内心的压力，又或是操纵这些东西的人呢？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>呃，我开始听不懂了……</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>再说，意志之上也许还有更高的意志。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>如果我是在你之上的意志，在我之上的意志又是谁呢？如果意志之上总有更高的意志，那么这意志究竟有没有尽头？</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>到底是无限延伸下去，还是停在某一点上，甚至……是一个以头衔尾的循环？</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>你自认为是我的傀儡，可你的傀儡的傀儡的傀儡，说不定是凌驾在我头上的不可违逆的意志？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>那个，前辈，我是来找你救救我的人生的，不是来聊这种虚头八脑的东西的。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>不解风情，不解风情。</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>什么不解风情，我觉得你才是在装神弄鬼啊！</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>还有，我才认出来，你那一身穿搭是怎么回事，为什么戴着花环还穿着花衬衫，你是故意扮成多索雷斯的人搞我心态吗？</p>
+<p class="dlg" data-c="12"><b class="nm">主播U</b>该不会你根本不是什么直播界的前辈，只是个故弄玄虚的骗子吧！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>骗子？</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>没错，我就是以简简单单的一个ALL骗过了一切的男人！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>为了矫正你错误的认知，我就破例送你一个ALL——</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>让你把前方所有的坏结局轮流体验一下吧！！</p>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>呀啊啊啊啊啊啊啊！</p>
+<p class="dlg" data-c="11"><b class="nm">Medic</b>尤里卡小姐？！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>（顿悟）</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>Medic小姐，能不能，能不能给我倒杯茶？</p>
+<p class="dlg" data-c="11"><b class="nm">Medic</b>我这就去拿！</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>呼——</p>
+<p class="dlg" data-c="11"><b class="nm">Medic</b>尤里卡小姐，刚才到底是怎么了？难道做直播其实很痛苦？</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>（开始讲话的手势）</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>（张嘴）</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>（吸气）</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>（用做手势的手扶脸）</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>（游移的眼神）</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>（欲言又止）</p>
+<p class="dlg" data-c="11"><b class="nm">Medic</b>呃……尤里卡小姐？</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>虽然很难解释，我觉得应该是刚才自己的脑袋像我照相机的闪光灯一样短路了……</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>总之，就，不好不坏，平平淡淡，就那样吧。</p>
+<p class="dlg" data-c="11"><b class="nm">Medic</b>唔……</p>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>顺便问一句，我刚刚脑袋短路的时候隐约听人说我以后要当导游，罗德岛上有这方面的专家吗？</p>
+<p class="dlg" data-c="11"><b class="nm">Medic</b>还真有一个干员以前经常做导游的工作。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>真的真的？这个人是谁？男的女的？长得帅不帅？</p>
+<p class="dlg" data-c="11"><b class="nm">Medic</b>是个金发男性，多索雷斯人，代号是龙舌兰，本名是叫……</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>呃……</p>
+<p class="dlg" data-c="11"><b class="nm">Medic</b>埃内斯托·萨拉斯。</p>
+<p class="dlg" data-c="13"><b class="nm">尤里卡</b>呀啊啊啊啊啊啊啊！！</p>
+</div>
+<div class="pager"><a href="#c7">← UO-END-6</a></div>
+</section>
+<div class="pager" style="margin-top:2.4rem"><a href="../剧情/25_狂弹要塞！罗德大兵集结.html">← 狂弹要塞！罗德大兵集结</a><a href="../index.html">目录</a><a href="../剧情/27_好得不能再好了！泰拉投资大师课.html" style="text-align:right">好得不能再好了！泰拉投资大师课 →</a></div>
+<script>window.PFD={"0":[[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],null,[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],null,[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"顽皮的小孩？"},"m"],[{"m":"顽皮的小孩？"},"m"],[{"m":"尤里卡"},"m"],null,null,null,null,null,null,null,null,[{"m":"尤里卡"},"m"],[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"卡达"},"m"],[{"m":"尤里卡"},"m"],[{"m":"卡达"},"m"]],"1":[null,[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"工作人员"},"m"],[{"m":"主播U"},"m"],[{"m":"工作人员"},"m"],[{"m":"主播U"},"m"],[{"m":"工作人员"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"工作人员"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"工作人员"},"m"],[{"m":"主播U"},"m"],[{"m":"工作人员"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],null,[{"m":"主播U"},"m"],[{"m":"工作人员"},"m"],[{"m":"主播U"},"m"],[{"m":"工作人员"},"m"],[{"m":"工作人员"},"m"],[{"m":"工作人员"},"m"],[{"m":"工作人员"},"m"],[{"m":"主播U"},"m"],[{"m":"工作人员"},"m"],[{"m":"主播U"},"m"],[{"m":"工作人员"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"成千上万条弹幕"},"m"]],"2":[[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"可疑的东国人"},"m"],[{"m":"可疑的东国人"},"m"],[{"m":"主播U"},"m"],[{"m":"可疑的东国人"},"m"],[{"m":"主播U"},"m"],[{"m":"可疑的东国人"},"m"],[{"m":"可疑的东国人"},"m"],[{"m":"可疑的东国人"},"m"],[{"m":"主播U"},"m"],[{"m":"可疑的东国人"},"m"],[{"m":"主播U"},"m"],[{"m":"可疑的东国人"},"m"],[{"m":"主播U"},"m"],[{"m":"可疑的东国人"},"m"],[{"m":"主播U"},"m"]],"3":[[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],"4":[[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],"5":[[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],null,[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],null,null,null,null,null,null,null,[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],null,null,null,[{"m":"主播U"},"m"]],"6":[[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],null,null,[{"m":"主播U"},"m"],[{"m":"U-Gigamax"},"m"],[{"m":"主播U"},"m"],[{"m":"U-Gigamax"},"m"],[{"m":"U-Gigamax"},"m"],[{"m":"主播U"},"m"],[{"m":"U-Gigamax"},"m"],[{"m":"U-Gigamax"},"m"],[{"m":"U-Gigamax"},"m"],[{"m":"U-Gigamax"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],null,null,null,null,null,null,null],"7":[[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],null,[{"m":"Medic"},"m"],[{"m":"尤里卡"},"m"],[{"m":"Medic"},"m"],[{"m":"尤里卡"},"m"],[{"m":"Medic"},"m"],[{"m":"尤里卡"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"主播U"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"尤里卡"},"m"],[{"m":"Medic"},"m"],[{"m":"尤里卡"},"m"],[{"m":"尤里卡"},"m"],[{"m":"Medic"},"m"],null,null,null,null,null,null,null,null,null,null,null,null,[{"m":"尤里卡"},"m"],[{"m":"Medic"},"m"],[{"m":"尤里卡"},"m"],[{"m":"Medic"},"m"],[{"m":"尤里卡"},"m"],[{"m":"Medic"},"m"],null]};window.PFS={"尤里卡":"../images/npc2/avg_4091_ulika2_1-h3-s1.webp","卡达":"../images/npc2/char_328_cammou.webp","顽皮的小孩？":"../images/npc2/avg_4091_ulika2_1-h2-s1.webp","主播U":"../images/npc2/avg_4091_ulika_1-h3-s1.webp","工作人员":"../images/npc2/avg_npc_020.webp","成千上万条弹幕":"../images/npc2/avg_4091_ulika_1-h3-s1.webp","可疑的东国人":"../images/npc2/avg_4091_ulika_1-h5-s1.webp","陌生人":"../images/npc2/avg_npc_1984_1-h8-s1.webp","U-Gigamax":"../images/npc2/avg_4091_ulika_1-h1-s1.webp","Medic":"../images/npc2/char_016_medic.webp"};</script><footer><p>剧情文本与图片来自 <a href="https://prts.wiki/" target="_blank" rel="noopener">PRTS 明日方舟中文 Wiki</a>，感谢明日方舟 Wiki 的整理。仅供学习交流，不用于商业用途；剧情截至 7.5 周年。整理时间 2026-12-02 01:30 · v3.0。</p><p class="sig">by 旭旭只爱迷迭香</p></footer>
+</div>
+<button class="fab" onclick="scrollTo({top:0,behavior:'smooth'})" title="回到顶部">↑</button>
+<div id="sheet"><div class="mask" onclick="closeSheet()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>阅读设置</h3><button class="x" onclick="closeSheet()" title="关闭">✕</button></div><div class="pv"><div class="who">阿米娅</div><p>博士，今天的作战计划已经整理好了——先把故事读顺吧。</p></div><div class="sec"><div class="lbl"><span>字号</span><b id="vFs">16 px</b></div><div class="stp"><button onclick="fsDn()" title="减小字号">A−</button><input id="sFs" type="range" min="13" max="26" step="1"><button onclick="fsUp()" title="增大字号">A＋</button></div></div><div class="sec"><div class="lbl"><span>行距</span><b id="vLh">1.85</b></div><div class="seg" id="sLhSeg"><button data-v="150">1.5</button><button data-v="170">1.7</button><button data-v="185">1.85</button><button data-v="200">2.0</button><button data-v="220">2.2</button></div></div><div class="sec"><div class="lbl"><span>字重</span><b id="vFw">常规</b></div><div class="seg" id="sFwSeg"><button data-v="300">细</button><button data-v="400">常规</button><button data-v="500">中等</button><button data-v="600">中粗</button><button data-v="700">粗</button></div></div><div class="sec"><div class="lbl"><span>字体</span><b></b></div><div class="seg" id="sFfSeg"><button data-v="0" style="font-family:inherit">系统默认</button><button data-v="1" style="font-family:&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif">黑体</button><button data-v="2" style="font-family:&quot;Songti SC&quot;,SimSun,serif">宋体</button><button data-v="3" style="font-family:&quot;Yuanti SC&quot;,&quot;PingFang SC&quot;,sans-serif">圆体</button></div></div><div class="sec"><div class="lbl"><span>界面配色</span><b></b></div><div class="th" id="sTh"><button data-th="" style="background:linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%);color:#ffffff" title="自动">自动</button><button data-th="light" style="background:#faf8f4;color:#2b2823" title="纸白">纸白</button><button data-th="sepia" style="background:#f3e8d0;color:#3a3123" title="米黄">米黄</button><button data-th="ink" style="background:#f4f1e8;color:#1f1d19" title="墨">墨</button><button data-th="green" style="background:#e7efe1;color:#26301f" title="护眼">护眼</button><button data-th="dark" style="background:#1b1a18;color:#ddd8d0" title="深色">深色</button><button data-th="ark" style="background:#0d0e10;color:#e8a33d" title="方舟">方舟</button><button data-th="black" style="background:#000000;color:#cfcac2" title="纯黑">纯黑</button><button data-th="terminal" style="background:#07110b;color:#46d17f" title="终端">终端</button></div></div><div class="sec"><div class="lbl"><span>说话人配色</span><b></b></div><div class="seg" id="sSpkSeg"><button data-v="0">关闭</button><button data-v="1">名字</button><button data-v="2">整句</button></div></div><div class="sec"><div class="lbl"><span>强调色</span><b></b></div><div class="acc" id="acc"><i data-c="#b0472f" style="background:#b0472f" title="#b0472f"></i><i data-c="#c2410c" style="background:#c2410c" title="#c2410c"></i><i data-c="#a16207" style="background:#a16207" title="#a16207"></i><i data-c="#15803d" style="background:#15803d" title="#15803d"></i><i data-c="#0e7490" style="background:#0e7490" title="#0e7490"></i><i data-c="#1d4ed8" style="background:#1d4ed8" title="#1d4ed8"></i><i data-c="#7e22ce" style="background:#7e22ce" title="#7e22ce"></i><i data-c="#be123c" style="background:#be123c" title="#be123c"></i><input id="sAcc" type="color" value="#b0472f" title="自定义颜色"><button id="accOff">跟随主题</button></div></div><div class="sec"><div class="lbl"><span>云同步 · WebDAV</span><b id="syState">未设置</b></div><div class="sy"><input id="syUrl" placeholder="文件地址，如 https://dav.jianguoyun.com/dav/akni-sync.json" autocomplete="off"><input id="syUser" placeholder="账号（坚果云填登录邮箱）" autocomplete="off"><input id="syPass" type="password" placeholder="应用密码（不是登录密码）" autocomplete="off"></div><div class="syb"><button id="syTest">测试连接</button><button id="syNow">立即同步</button><button id="syAuto">自动同步：开</button></div><div class="syb"><button id="syExp">导出到文件</button><button id="syImp">从文件导入</button><input id="syFile" type="file" accept=".json,application/json" hidden></div><p class="syhint">只同步阅读进度和书签，数据存在你自己的网盘。坚果云：账号设置 → 安全选项 → 添加应用密码；地址填 <b>/dav/akni-sync.json</b>。网页版受浏览器跨域限制，同步请用 App。导出 / 导入在任何环境都能用。</p></div><div class="foot"><button id="rsReset">恢复默认</button><button class="pri" onclick="closeSheet()">完成</button></div></div></div>
+
+<div id="bmsheet"><div class="mask" onclick="closeBM()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>书签</h3><button class="x" onclick="closeBM()" title="关闭">✕</button></div><button class="bm-add" onclick="addBM()">☆ 收藏当前位置</button><div class="bm-list" id="bmList"></div></div></div>
+
+<div id="nvsheet"><div class="mask" onclick="closeNav()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>全部页面</h3><button class="x" onclick="closeNav()" title="关闭">✕</button></div><div class="nv"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div></div></div>
+
+
+<script>
+(function(){
+ var D={fs:16,lh:185,fw:400,ff:0,th:'',acc:'',spk:1};
+ var FF=[['系统默认','"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif'],
+         ['黑体','"PingFang SC","Microsoft YaHei","Heiti SC","Noto Sans CJK SC",sans-serif'],
+         ['宋体','"Songti SC","SimSun","Noto Serif CJK SC",serif'],
+         ['圆体','"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif']];
+ var K='rd_settings',S={};
+ try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){S={}}
+ for(var k in D){if(!(k in S))S[k]=D[k]}
+ var R=document.documentElement;
+ function $(id){return document.getElementById(id)}
+ function mark(sel, k){
+  var bs = document.querySelectorAll(sel + ' [data-v]');
+  for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', String(bs[i].dataset.v) === String(S[k]));
+ }
+ var FWN = {300:'细', 400:'常规', 500:'中等', 600:'中粗', 700:'粗'};
+ function sync(){
+  if($('sFs')) $('sFs').value = S.fs;
+  if($('vFs')) $('vFs').textContent = S.fs + ' px';
+  if($('vLh')) $('vLh').textContent = (S.lh / 100).toFixed(2);
+  if($('vFw')) $('vFw').textContent = FWN[S.fw] || S.fw;
+  mark('#sLhSeg', 'lh'); mark('#sFwSeg', 'fw'); mark('#sFfSeg', 'ff'); mark('#sSpkSeg', 'spk');
+  var tw = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < tw.length; i++) tw[i].classList.toggle('on', tw[i].dataset.th === S.th);
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].classList.toggle('on', (as[i].dataset.c || '').toLowerCase() === (S.acc || '').toLowerCase());
+  if($('sAcc') && S.acc) $('sAcc').value = S.acc;
+ }
+ function apply(){
+  R.style.setProperty('--fs',S.fs+'px');
+  R.style.setProperty('--lh',(S.lh/100).toFixed(2));
+  R.style.setProperty('--fw',S.fw);
+  R.style.setProperty('--ff',FF[S.ff][1]);
+  if(S.acc){R.style.setProperty('--acc',S.acc)}else{R.style.removeProperty('--acc')}
+  if(S.th){R.setAttribute('data-theme',S.th)}else{R.removeAttribute('data-theme')}
+  if(window.rdThemes){
+   var t = window.rdThemes[S.th || ''] || null;
+   var mc = document.querySelector('meta[name="theme-color"]');
+   if(t){ R.style.background = t; if(mc) mc.content = t; }
+   else { R.style.removeProperty('background'); if(mc) mc.content = '#faf8f4'; }
+  }
+  document.body.classList.toggle('spk1',+S.spk===1);
+  document.body.classList.toggle('spk2',+S.spk===2);
+  try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
+  sync();
+ }
+ window.rdApply=apply;
+ window.rdSet=function(k,v){S[k]=v;apply()};
+ window.rdReset=function(){S={};for(var k in D){S[k]=D[k]}apply()};
+ window.fsUp=function(){S.fs=Math.min(26,S.fs+1);apply()};
+ window.fsDn=function(){S.fs=Math.max(13,S.fs-1);apply()};
+ window.openSheet=function(){var s=$('sheet');if(s){s.classList.add('on')}};
+ window.closeSheet=function(){var s=$('sheet');if(s){s.classList.remove('on')}};
+ function seg(sel, k, cast){
+  var el = document.querySelector(sel);
+  if(!el) return;
+  el.onclick = function(e){
+   var b = e.target.closest('button');
+   if(!b || b.dataset.v === undefined) return;
+   S[k] = cast ? cast(b.dataset.v) : b.dataset.v;
+   apply();
+  };
+ }
+ function bind(){
+  if($('sFs')) $('sFs').oninput = function(){ S.fs = +this.value; apply(); };
+  seg('#sLhSeg', 'lh', Number); seg('#sFwSeg', 'fw', Number);
+  seg('#sFfSeg', 'ff', Number); seg('#sSpkSeg', 'spk', Number);
+  var th = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < th.length; i++) th[i].onclick = function(){ S.th = this.dataset.th; apply(); };
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].onclick = function(){ S.acc = this.dataset.c; apply(); };
+  if($('sAcc')) $('sAcc').oninput = function(){ S.acc = this.value; apply(); };
+  if($('accOff')) $('accOff').onclick = function(){ S.acc = ''; apply(); };
+  if($('rsReset')) $('rsReset').onclick = function(){ rdReset(); };
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeSheet(); });
+ }
+ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){bind();apply()})}
+ else{bind();apply()}
+})();
+function bindSearch(inputSel,itemSel,parentSel,cntSel){
+ var q=document.querySelector(inputSel);if(!q)return;
+ function run(){var v=q.value.trim().toLowerCase(),shown=0;
+  var items=document.querySelectorAll(itemSel);
+  for(var i=0;i<items.length;i++){var el=items[i];
+   var s=(el.dataset.s||el.textContent||'').toLowerCase();
+   var hit=!v||s.indexOf(v)>=0;
+   el.classList.toggle('hidden',!hit);if(hit)shown++;}
+  if(parentSel){document.querySelectorAll(parentSel).forEach(function(p){
+   var any=p.querySelectorAll(itemSel+':not(.hidden)').length>0;
+   p.classList.toggle('hidden',!any);});}
+  var c=document.querySelector(cntSel);if(c)c.textContent=v?shown+' 项匹配':'';}
+ q.addEventListener('input',run);run();
+}
+</script>
+
+
+<script>
+(function(){
+ var RK='rd_pos',LK='rd_last',BK='rd_marks',MAXB=120;
+ function $(id){return document.getElementById(id)}
+ function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v}catch(e){return d}}
+ function lss(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ function esc(x){return String(x).replace(/[&<>"]/g,function(c){
+  return c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':'&quot;'})}
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function pageName(){return (document.title||'').split(' · ')[0]||'未命名'}
+ function pkey(){return location.pathname}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function curSec(){var a=secs();if(!a.length)return null;var y=(window.pageYOffset||0)+100,b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function pos(){var s=curSec(),a=secs(),y=Math.round(window.pageYOffset||0);
+  if(!s)return {p:pkey(),t:pageName(),c:pageName(),a:'',i:0,n:0,off:y,y:y,ts:Date.now()};
+  var top=s.getBoundingClientRect().top+(window.pageYOffset||0);
+  return {p:pkey(),t:pageName(),c:secTitle(s),a:s.id||'',i:a.indexOf(s)+1,n:a.length,
+   off:Math.max(0,Math.round(y-top)),y:y,ts:Date.now()}}
+ function goTo(a,off){off=off||0;var el=a?document.getElementById(a):null;
+  if(el){el.scrollIntoView(true);window.setTimeout(function(){window.scrollBy(0,off)},170)}
+  else{window.scrollTo(0,off)}}
+ function save(){var r=pos(),all=ls(RK,{});all[r.p]=r;
+  var ks=Object.keys(all);
+  if(ks.length>80){ks.sort(function(x,y){return (all[x].ts||0)-(all[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete all[ks[i]]}
+  lss(RK,all);lss(LK,r)}
+ var tid=null,moved=false;
+ window.addEventListener('scroll',function(){moved=true;
+  if(tid)return;tid=setTimeout(function(){tid=null;if(moved)save()},1200)},{passive:true});
+ window.addEventListener('pagehide',function(){if(moved)save()});
+ document.addEventListener('visibilitychange',function(){if(document.hidden&&moved)save()});
+ var lastY=window.pageYOffset||0;
+ window.setInterval(function(){if(document.hidden)return;
+  var y=window.pageYOffset||0;
+  if(Math.abs(y-lastY)>40){moved=true;lastY=y}
+  if(moved)save()},5000);
+ function toast(m){var t=$('rdtoast');
+  if(!t){t=document.createElement('div');t.id='rdtoast';document.body.appendChild(t)}
+  t.textContent=m;t.className='on';clearTimeout(toast.t);
+  toast.t=setTimeout(function(){t.className=''},1900)}
+ function ago(ts){var d=(Date.now()-ts)/1000;
+  if(d<90)return '刚刚';if(d<3600)return Math.floor(d/60)+' 分钟前';
+  if(d<86400)return Math.floor(d/3600)+' 小时前';
+  if(d<1728000)return Math.floor(d/86400)+' 天前';
+  var t=new Date(ts);return (t.getMonth()+1)+' 月 '+t.getDate()+' 日'}
+ function renderBM(){var box=$('bmList');if(!box)return;
+  var all=ls(BK,[]).filter(function(x){return !x.del});box.innerHTML='';
+  if(!all.length){var p=document.createElement('p');p.className='bm-empty';
+   p.textContent='还没有书签。读到想记住的地方，点上面的「收藏当前位置」；以后在这里一点就能跳回来。';
+   box.appendChild(p);return}
+  all.forEach(function(x){
+   var row=document.createElement('div');row.className='bm-item';
+   var a=document.createElement('a');a.href=x.p+'#bm-'+x.id;
+   var b=document.createElement('b');b.textContent=x.c||x.t;a.appendChild(b);
+   var sm=document.createElement('small');
+   sm.textContent=x.t+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts);
+   a.appendChild(sm);
+   var del=document.createElement('button');del.className='del';del.textContent='✕';
+   del.title='删除这条书签';
+   del.onclick=function(ev){ev.preventDefault();ev.stopPropagation();delBM(x.id)};
+   row.appendChild(a);row.appendChild(del);box.appendChild(row)})}
+ function addBM(){var r=pos();
+  r.id='b'+Date.now().toString(36)+Math.floor(Math.random()*46656).toString(36);
+  var all=ls(BK,[]);all=all.filter(function(x){return !(x.p===r.p&&x.a===r.a)});
+  all.unshift(r);if(all.length>MAXB)all=all.slice(0,MAXB);
+  lss(BK,all);renderBM();toast('已收藏：'+(r.c||r.t))}
+ function delBM(id){var all=ls(BK,[]),hit=null;
+  all=all.filter(function(x){if(x.id===id){hit=x;return false}return true});
+  if(hit){hit.del=1;hit.ts=Date.now();all.push(hit)}
+  lss(BK,all);renderBM();toast('已删除书签')}
+ window.openBM=function(){renderBM();var s=$('bmsheet');if(s)s.classList.add('on')};
+ window.closeBM=function(){var s=$('bmsheet');if(s)s.classList.remove('on')};
+ window.addBM=addBM;
+ function pill(){if($('rdpill'))return;
+  var h=decodeURIComponent(location.hash||'');if(h)return;
+  var r=ls(RK,{})[pkey()];if(!r||!r.off||r.off<150)return;
+  var d=document.createElement('div');d.id='rdpill';d.className='resume';
+  var a=document.createElement('a');a.href='javascript:void(0)';
+  a.textContent='继续上次：'+(r.c||r.t)+(r.n?'（'+r.i+'/'+r.n+'）':'');
+  a.onclick=function(){goTo(r.a,r.off);if(d.parentNode)d.parentNode.removeChild(d)};
+  var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+  x.onclick=function(){if(d.parentNode)d.parentNode.removeChild(d)};
+  d.appendChild(a);d.appendChild(x);document.body.appendChild(d);
+  setTimeout(function(){d.classList.add('fade');
+   setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},650)},5000)}
+ function home(){var box=$('rdhome');if(!box)return;
+  var l=ls(LK,null),bm=ls(BK,[]).filter(function(x){return !x.del}),out='';
+  if(l){out+='<div class="card"><h3>继续阅读</h3><div class="rdk"><b>'+esc(l.c||l.t)+'</b>'
+   +'<span>'+(l.n?'第 '+l.i+'/'+l.n+' 篇 · ':'')+ago(l.ts)+'</span></div>'
+   +'<div class="chipnav"><a href="'+esc(l.p)+'#resume">接着上次读</a>'
+   +'<a href="'+esc(l.p)+'">这页开头</a></div></div>'}
+  if(bm.length){out+='<div class="card"><h3>书签</h3><p class="meta">'+bm.length+' 条 · 点标题直接跳转</p>';
+   bm.slice(0,6).forEach(function(x){
+    out+='<div class="bm-item"><a href="'+esc(x.p)+'#bm-'+esc(x.id)+'"><b>'+esc(x.c||x.t)+'</b>'
+     +'<small>'+esc(x.t)+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts)+'</small></a></div>'});
+   out+='<div class="chipnav"><a href="javascript:void(0)" onclick="openBM()">管理全部书签</a></div></div>'}
+  box.innerHTML=out}
+ function normMarks(a){var m={};(a||[]).forEach(function(x){
+   if(!x||!x.id)return;var o=m[x.id];if(!o||(x.ts||0)>(o.ts||0))m[x.id]=x});
+  var now=Date.now(),arr=[];
+  for(var k in m){var x=m[k];if(x.del&&now-(x.ts||0)>90*864e5)continue;arr.push(x)}
+  arr.sort(function(x,y){return (y.ts||0)-(x.ts||0)});
+  var live=arr.filter(function(x){return !x.del}),dead=arr.filter(function(x){return x.del});
+  return dead.concat(live).slice(0,200)}
+ function mergePos(a,b){var out={};[a||{},b||{}].forEach(function(o){for(var k in o){
+   var r=o[k];if(!r)continue;if(!out[k]||(r.ts||0)>(out[k].ts||0))out[k]=r}});
+  var ks=Object.keys(out);
+  if(ks.length>80){ks.sort(function(x,y){return (out[x].ts||0)-(out[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete out[ks[i]]}
+  return out}
+ function mergeLast(a,b){if(!a)return b||null;if(!b)return a;return (a.ts||0)>=(b.ts||0)?a:b}
+ function syCfg(){var c=ls('rd_sync',null)||{};return {url:c.url||'',user:c.user||'',pass:c.pass||'',
+  auto:c.auto===0?0:1,last:c.last||0}}
+ function dal(method,url,user,pass,body){
+  return new Promise(function(res,rej){
+   if(window.AndroidSync&&window.AndroidSync.request){
+    try{var raw=window.AndroidSync.request(method,url,user||'',pass||'',body||'');
+     var r=JSON.parse(raw);
+     if(r.err){rej(new Error(r.err));return}
+     res({status:r.status,text:r.text||''})}catch(e){rej(e)}
+    return}
+   var h={'Content-Type':'application/json'};
+   if(user||pass){try{h['Authorization']='Basic '+btoa(unescape(encodeURIComponent((user||'')+':'+(pass||''))))}catch(e){}}
+   fetch(url,{method:method,headers:h,body:(method==='PUT'?body:undefined),cache:'no-store',mode:'cors'})
+    .then(function(r){return r.text().then(function(t){res({status:r.status,text:t})})})
+    .catch(function(e){rej(e)})})}
+ function syState(t,cls){var e=$('syState');if(!e)return;e.textContent=t;
+  e.style.color=cls==='err'?'#c0392b':(cls==='ok'?'var(--acc)':'')}
+ function syFill(){var c=syCfg();
+  if($('syUrl'))$('syUrl').value=c.url;if($('syUser'))$('syUser').value=c.user;
+  if($('syPass'))$('syPass').value=c.pass;
+  if($('syAuto'))$('syAuto').textContent='自动同步：'+(c.auto?'开':'关');
+  if(c.url)syState(c.last?'上次 '+ago(c.last):'已设置')}
+ function sySave(){var c=syCfg();
+  c.url=($('syUrl')?$('syUrl').value.trim():'');c.user=($('syUser')?$('syUser').value.trim():'');
+  c.pass=($('syPass')?$('syPass').value:'');
+  lss('rd_sync',c);syState(c.url?'已设置':'未设置');return c}
+ function collect(){return {app:'akni',ver:1,updated:Date.now(),
+  pos:ls(RK,{}),last:ls(LK,null),marks:ls(BK,[])}}
+ function applyMerged(m){lss(RK,m.pos||{});if(m.last)lss(LK,m.last);lss(BK,m.marks||[]);
+  renderBM();home()}
+ function syUrlFix(u){u=(u||'').trim();if(u&&u.slice(-1)==='/')u+='akni-sync.json';return u}
+ function syncNow(silent){
+  var c=sySave();
+  if(!c.url){if(!silent)toast('先填 WebDAV 文件地址');return Promise.resolve(false)}
+  syState('同步中…');
+  return dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   var remote=null;
+   if(g.status===200&&g.text){try{remote=JSON.parse(g.text)}catch(e){remote=null}}
+   else if(g.status!==404&&g.status!==200){throw new Error('读取失败 HTTP '+g.status)}
+   var local=collect();
+   var merged={app:'akni',ver:1,updated:Date.now(),
+    pos:mergePos(local.pos,remote&&remote.pos),
+    last:mergeLast(local.last,remote&&remote.last),
+    marks:normMarks((local.marks||[]).concat((remote&&remote.marks)||[]))};
+   applyMerged(merged);
+   return dal('PUT',syUrlFix(c.url),c.user,c.pass,JSON.stringify(merged)).then(function(w){
+    if(w.status<200||w.status>=300)throw new Error('写入失败 HTTP '+w.status);
+    c.last=Date.now();lss('rd_sync',c);syState('已同步 '+(merged.marks.filter(function(x){return !x.del}).length)+' 书签','ok');
+    if(!silent)toast('同步完成');
+    return true})}).catch(function(e){
+    syState('失败：'+(e&&e.message?e.message:'网络错误'),'err');
+    if(!silent)toast('同步失败：'+(e&&e.message?e.message:'网络错误'));
+    return false})}
+ function syTest(){var c=sySave();
+  if(!c.url){toast('先填地址');return}
+  syState('测试中…');
+  dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   if(g.status===200)syState('连接成功','ok');
+   else if(g.status===404)syState('地址可达（还没有文件）','ok');
+   else if(g.status===401||g.status===403)syState('认证失败 401/403','err');
+   else syState('返回 HTTP '+g.status,'err')}).catch(function(e){
+   syState('连接失败','err')})}
+ window.rdSyncNow=syncNow;window.rdSyncTest=syTest;
+ function syExport(){var d=collect();
+  var blob=new Blob([JSON.stringify(d,null,1)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='akni-sync-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);
+   if(a.parentNode)a.parentNode.removeChild(a)},400);toast('已导出文件')}
+ function syImport(file){var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);
+   var local=collect();
+   applyMerged({pos:mergePos(local.pos,d.pos),last:mergeLast(local.last,d.last),
+    marks:normMarks((local.marks||[]).concat(d.marks||[]))});
+   toast('已导入并合并')}catch(e){toast('文件格式不对')}};
+  r.readAsText(file)}
+ function syBind(){
+  ['syUrl','syUser','syPass'].forEach(function(id){var e=$(id);if(e)e.onchange=function(){sySave()}});
+  if($('syNow'))$('syNow').onclick=function(){syncNow(false)};
+  if($('syTest'))$('syTest').onclick=syTest;
+  if($('syAuto'))$('syAuto').onclick=function(){var c=syCfg();c.auto=c.auto?0:1;lss('rd_sync',c);
+   this.textContent='自动同步：'+(c.auto?'开':'关')};
+  if($('syExp'))$('syExp').onclick=syExport;
+  if($('syImp')&&$('syFile')){$('syImp').onclick=function(){$('syFile').click()};
+   $('syFile').onchange=function(){if(this.files&&this.files[0])syImport(this.files[0]);this.value=''}}
+  syFill()}
+ function syAuto(){var c=syCfg();
+  if(!c.auto||!c.url)return;
+  if(Date.now()-(c.last||0)<3e5)return;
+  setTimeout(function(){syncNow(true)},2200)}
+ function handleHash(){var h=decodeURIComponent(location.hash||'');
+  if(h.indexOf('#bm-')===0){var id=h.slice(4);
+   var m=ls(BK,[]).filter(function(x){return x.id===id})[0];
+   if(m)setTimeout(function(){goTo(m.a,m.off)},220);return true}
+  if(h==='#resume'){var r=ls(RK,{})[pkey()];
+   if(r){setTimeout(function(){goTo(r.a,r.off)},220);return true}}
+  return false}
+ window.addEventListener('hashchange',function(){handleHash()});
+ function init(){syBind();var hit=handleHash();
+  if(hit)return;
+  if(secs().length)setTimeout(pill,700);
+  home();syAuto()}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+ else init();
+})();
+</script>
+
+<script>
+(function(){
+ function $(id){return document.getElementById(id)}
+
+ /* ---- 全部页面面板 ---- */
+ window.openNav=function(){var s=$('nvsheet');if(s)s.classList.add('on')};
+ window.closeNav=function(){var s=$('nvsheet');if(s)s.classList.remove('on')};
+
+ /* ---- 图片点击放大 ---- */
+ var lb=null,lbin=null,lbimg=null;
+ function buildLB(){
+  lb=document.createElement('div');lb.id='lb';
+  lbin=document.createElement('div');lbin.id='lbin';
+  lbimg=document.createElement('img');
+  lbin.appendChild(lbimg);lb.appendChild(lbin);
+  var x=document.createElement('button');x.className='lbx';x.textContent='✕';x.title='关闭';
+  x.onclick=function(e){e.stopPropagation();closeLB()};
+  var t=document.createElement('div');t.className='lbt';
+  t.textContent='点图片：原始大小 / 适应屏幕 · 点空白处关闭';
+  lb.appendChild(x);lb.appendChild(t);
+  lb.addEventListener('click',function(e){
+   if(e.target===lb||e.target===lbin)closeLB()});
+  lbimg.addEventListener('click',function(e){e.stopPropagation();
+   lb.classList.toggle('z');
+   if(lb.classList.contains('z')){
+    lbin.scrollLeft=(lbin.scrollWidth-lbin.clientWidth)/2;
+    lbin.scrollTop=(lbin.scrollHeight-lbin.clientHeight)/2}});
+  document.body.appendChild(lb)}
+ function openLB(src,txt){
+  if(!lb)buildLB();
+  lb.classList.remove('z');lbimg.src=src;lbimg.alt=txt||'';
+  lbin.scrollTop=0;lbin.scrollLeft=0;
+  lb.classList.add('on');document.documentElement.style.overflow='hidden'}
+ function closeLB(){if(!lb)return;
+  lb.classList.remove('on');lbimg.src='';
+  document.documentElement.style.overflow=''}
+ document.addEventListener('click',function(e){
+  var im=e.target&&e.target.closest?e.target.closest('figure.cg img,figure.scene img,.chhead .portrait'):null;
+  if(im){e.preventDefault();openLB(im.getAttribute('src'),im.alt)}},true);
+
+ /* ---- 当前章节指示条 ---- */
+ var chip=null,cur=0;
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function short(s,n){s=(s||'').trim();return s.length>n?s.slice(0,n-1)+'…':s}
+ function curSec(){var a=secs(),y=(window.pageYOffset||0)+Math.round(innerHeight*0.35),b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function buildChip(){
+  chip=document.createElement('button');chip.className='rdchip hide';chip.type='button';
+  chip.title='打开章节单';
+  var b=document.createElement('b');var i=document.createElement('i');
+  chip.appendChild(b);chip.appendChild(i);
+  chip.onclick=function(){openChs()};
+  document.body.appendChild(chip)}
+ function updChip(){
+  var a=secs();
+  if(a.length<2){if(chip)chip.classList.add('hide');return}
+  if(!chip)buildChip();
+  var s=curSec(),idx=a.indexOf(s)+1;
+  chip.firstChild.textContent=short(secTitle(s),12);
+  chip.lastChild.textContent=' '+idx+'/'+a.length;
+  chip.classList.remove('hide');
+  if(idx!==cur){cur=idx;
+   var ns=document.querySelectorAll('.chipnav.chnum a');
+   for(var k=0;k<ns.length;k++)ns[k].classList.toggle('on',k===idx-1)}}
+ var chipTid=null;
+ window.addEventListener('scroll',function(){
+  if(chipTid)return;chipTid=setTimeout(function(){chipTid=null;updChip()},260)},{passive:true});
+
+ /* ---- 章节单 ---- */
+ var chs=null;
+ function openChs(){
+  var a=secs();if(!a.length)return;
+  if(!chs){
+   chs=document.createElement('div');chs.id='chs';
+   var mask=document.createElement('div');mask.className='mask';
+   var panel=document.createElement('div');panel.className='panel';
+   var grab=document.createElement('div');grab.className='grab';
+   var hd=document.createElement('div');hd.className='hd';
+   hd.innerHTML='<h3>跳到章节</h3>';
+   var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+   x.onclick=closeChs;hd.appendChild(x);
+   var list=document.createElement('div');list.className='list';
+   for(var i=0;i<a.length;i++){
+    var row=document.createElement('a');row.href='#'+(a[i].id||'');
+    var num=document.createElement('i');num.textContent=(i+1);
+    var sp=document.createElement('span');sp.textContent=secTitle(a[i]);
+    row.appendChild(num);row.appendChild(sp);
+    row.onclick=function(){setTimeout(closeChs,150)};
+    list.appendChild(row)}
+   panel.appendChild(grab);panel.appendChild(hd);panel.appendChild(list);
+   chs.appendChild(mask);chs.appendChild(panel);
+   document.body.appendChild(chs);
+   mask.onclick=closeChs}
+  else{
+   var rows=chs.querySelectorAll('.list a');
+   for(var k=0;k<rows.length;k++)rows[k].classList.toggle('on',k===cur-1)}
+  chs.classList.add('on');
+  var on=chs.querySelector('.list a.on');
+  if(on&&on.scrollIntoView)on.scrollIntoView({block:'center'})}
+ function closeChs(){if(chs)chs.classList.remove('on')}
+
+ /* ---- Esc 关闭全部浮层 ---- */
+ document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape')return;
+  closeNav();closeLB();closeChs();
+  if(window.closeBM)window.closeBM()});
+
+
+ /* ---- 左右滑动切换章节（组页 / 密录页） ---- */
+ (function(){
+  var a = secs(); if (a.length < 2) return;
+  var sx = 0, sy = 0, st0 = 0, ok = false;
+  function cur(){ var y = (window.pageYOffset||0) + innerHeight*0.35, b = 0;
+   for (var i=0;i<a.length;i++){ var t = a[i].getBoundingClientRect().top + (window.pageYOffset||0);
+    if (t<=y) b=i; else break; } return b; }
+  document.addEventListener("touchstart", function(e){
+   if (e.touches.length !== 1) { ok = false; return; }
+   var t = e.target;
+   if (t.closest && t.closest('.topbar,#lb,.panel,#pfwin,#rgstar,.chnum,.rgtools2,.fab,#nvsheet,#chs,#sheet,#bmsheet')) { ok = false; return; }
+   sx = e.touches[0].clientX; sy = e.touches[0].clientY; st0 = Date.now(); ok = true;
+  }, {passive: true});
+  document.addEventListener("touchend", function(e){
+   if (!ok) return; ok = false;
+   var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+   if (Date.now() - st0 > 800 || Math.abs(dx) < 72 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+   var ci = cur(), ni = ci + (dx < 0 ? 1 : -1);
+   if (ni < 0 || ni >= a.length) return;
+   try { a[ni].scrollIntoView({behavior: 'smooth', block: 'start'}); } catch (err) { a[ni].scrollIntoView(true); }
+  }, {passive: true});
+ })();
+
+ /* ---- 启动 ---- */
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',updChip);
+ else updChip();
+})();
+</script>
+(
+<script>
+(function(){
+ var win = null, stage = null, bgEl = null, spBox = null, boxWrap = null, boxName = null,
+     boxText = null, playBtn = null, modeBtn = null, progEl = null, minBtn = null;
+ var secs = function(){ return [].slice.call(document.querySelectorAll('section.ch')); };
+ function secTitle(sec){ var h = sec.querySelector('h2'); if(!h) return '';
+  var c = h.cloneNode(true), m = c.querySelector('.meta'); if(m && m.parentNode) m.parentNode.removeChild(m);
+  return (c.textContent || '').trim(); }
+ var segs = [], curCh = 0, idx = 0, playing = true, mode = 'stage', timer = null;
+ var pool = {};
+ var pfx = 0, pfy = 0, pfRaf = 0, rsRaf = 0, rsTw = 0, rsTh = 0;
+ function place(){ if (win) win.style.transform = 'translate(' + pfx + 'px,' + pfy + 'px)'; }
+ var PF_SIL = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 480"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232936"/><stop offset="1" stop-color="#04050a"/></linearGradient></defs><ellipse cx="100" cy="58" rx="34" ry="38" fill="#232936"/><path fill="url(#g)" d="M100 96 C56 96 42 124 38 154 L16 474 L184 474 L162 154 C158 124 144 96 100 96 Z"/><path fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" d="M100 96 C56 96 42 124 38 154 L20 462"/></svg>') + '")';
+ try{ mode = localStorage.getItem('rd_pf_mode') === 'novel' ? 'novel' : 'stage'; }catch(e){}
+ var geo = null;
+ try{ geo = JSON.parse(localStorage.getItem('rd_pf') || 'null'); }catch(e){}
+
+ /* 当前章节的节拍：标题 / 章内小标题 / 对白（含站位数据）/ 旁白 / 场景 / CG / 选项 */
+ function buildCh(ch){
+  var sec = secs()[ch]; if(!sec) return [];
+  var out = [{t: 'h', el: sec.querySelector('h2'), text: secTitle(sec)}];
+  var body = sec.querySelector('.body');
+  if (!body) return out;
+  var els = body.querySelectorAll('h3.sh, p.dlg, p.nar, figure.scene img, figure.cg img, div.opt');
+  var di = 0;
+  var perf = (window.PFD && window.PFD[ch]) || null;
+  for (var i = 0; i < els.length; i++) {
+   var el = els[i];
+   if (el.tagName === 'H3') { out.push({t: 'h3', el: el, text: el.textContent.trim()}); continue; }
+   if (el.tagName === 'IMG') {
+    var fig = el.closest('figure');
+    out.push({t: fig && fig.classList.contains('cg') ? 'cg' : 'bg', el: fig, src: el.getAttribute('src')});
+    continue;
+   }
+   if (el.hasAttribute('style')) continue;
+   if (el.classList.contains('dlg')) {
+    var nm = el.querySelector('.nm');
+    var rest = el.cloneNode(true); var n2 = rest.querySelector('.nm');
+    if(n2 && n2.parentNode) n2.parentNode.removeChild(n2);
+    out.push({t: 'd', el: el, name: nm ? nm.textContent.trim() : '',
+              text: (rest.textContent || '').trim(),
+              pf: perf && perf[di] ? perf[di] : null});
+    di++;
+   } else if (el.classList.contains('opt')) {
+    out.push({t: 'opt', el: el, text: (el.textContent || '').trim()});
+   } else {
+    out.push({t: 'n', el: el, text: (el.textContent || '').trim()});
+   }
+  }
+  return out;
+ }
+ function curSecIdx(){
+  var a = secs(); if(!a.length) return 0;
+  var y = (window.pageYOffset || 0) + Math.round(innerHeight * 0.35), b = 0;
+  for(var i = 0; i < a.length; i++){
+   var t = a[i].getBoundingClientRect().top + (window.pageYOffset || 0);
+   if(t <= y) b = i; else break;
+  }
+  return b;
+ }
+ function mark(b){
+  var old = document.querySelectorAll('.pfmark');
+  for(var k = 0; k < old.length; k++) old[k].classList.remove('pfmark');
+  if(!b || !b.el || !b.el.classList) return;
+  b.el.classList.add('pfmark');
+  if(mode === 'novel'){ try{ b.el.scrollIntoView({block: 'center', behavior: 'smooth'}); }catch(e){} }
+ }
+ var seekPlay = true;
+ try{ seekPlay = localStorage.getItem('rd_pf_seekplay') !== '0'; }catch(e){}
+ function applyBgFor(i_){
+  var i2 = i_;
+  while (i2 >= 0) { if (segs[i2] && segs[i2].t === 'bg') break; i2--; }
+  if (i2 < 0) { i2 = i_ + 1; while (i2 < segs.length) { if (segs[i2] && segs[i2].t === 'bg') break; i2++; } }
+  if (i2 >= 0 && i2 < segs.length && segs[i2] && segs[i2].t === 'bg') {
+   bgEl.style.backgroundImage = 'url(' + segs[i2].src + ')';
+   bgEl.style.backgroundSize = 'cover';
+   bgEl.classList.remove('cg');
+  }
+ }
+ var SLOTX = {l: 26, m: 50, r: 74};
+ function renderStage(b){
+  var st = b.pf && b.pf[0], f = b.pf && b.pf[1];
+  if (b.t === 'cg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'contain'; bgEl.classList.add('cg'); for (var pn0 in pool) pool[pn0].className = 'pfspr none'; return; }
+  if (b.t === 'bg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'cover'; bgEl.classList.remove('cg'); return; }
+  var want = {};
+  if (st) { for (var sl in st) { var nm2 = st[sl];
+    if (nm2) want[nm2] = SLOTX[sl] || 50; } }
+  if (!Object.keys(want).length && b.name) want[b.name] = 50;
+  for (var nm in pool) if (!(nm in want)) pool[nm].className = 'pfspr none';
+  for (var nm3 in want) {
+   var el = pool[nm3];
+   if (!el) {
+    el = document.createElement('div');
+    var url = window.PFS[nm3] || PF_SIL;
+    el.style.backgroundImage = (url === PF_SIL) ? url : 'url("' + url + '")';
+    var ghost = url === PF_SIL;
+    el.className = 'pfspr none' + (ghost ? ' ghost' : '');
+    el.setAttribute('data-nm', nm3);
+    if (ghost) el.textContent = nm3;
+    spBox.appendChild(el); pool[nm3] = el;
+   }
+   el.style.left = want[nm3] + '%';
+   var lit = f ? (st && st[f] === nm3) : (nm3 === b.name);
+   el.className = 'pfspr ' + (lit ? 'lit' : 'dim');
+  }
+ }
+ function renderBox(b){
+  if (mode === 'novel' || b.t === 'bg' || b.t === 'cg') { boxWrap.style.display = 'none'; return; }
+  boxWrap.style.display = 'block';
+  if (b.t === 'd') {
+   boxName.textContent = b.name || ''; boxName.style.display = b.name ? 'block' : 'none';
+   boxText.textContent = b.text || '……'; boxText.className = 'pftext';
+  } else if (b.t === 'n') {
+   boxName.style.display = 'none'; boxText.textContent = b.text || '……';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'h' || b.t === 'h3') {
+   boxName.style.display = 'none'; boxText.textContent = '—— ' + b.text + ' ——';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'opt') {
+   boxName.style.display = 'none'; boxText.textContent = '『选择』' + b.text;
+   boxText.className = 'pftext pfnar';
+  }
+ }
+ function render(i_){
+  var b = segs[i_]; if(!b) return;
+  mark(b); renderStage(b); renderBox(b);
+  if (progEl) progEl.textContent = '第 ' + (curCh + 1) + '/' + secs().length + ' 章 · ' +
+   (i_ + 1) + '/' + segs.length;
+ }
+ function arm(){ clearTimeout(timer); if (!playing) return;
+  var b = segs[idx]; if (!b) return;
+  var ms = 800 + Math.min(4600, (b.text || '').length * 40) + (b.t === 'bg' || b.t === 'cg' ? 700 : 0);
+  timer = setTimeout(function(){ if (!playing) return; advance(); }, ms); }
+ function advance(){
+  idx++;
+  if (idx >= segs.length) {
+   if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; applyBgFor(0); }
+   else { playing = false; updateBtn();
+    boxWrap.style.display = 'block'; boxName.style.display = 'none';
+    boxText.textContent = '—— 本页演出结束 ——'; return; }
+  }
+  render(idx); arm(); }
+ function updateBtn(){ if (playBtn) playBtn.textContent = playing ? '⏸' : '▶'; }
+ function play(){ playing = true; updateBtn(); arm(); }
+ function pause(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function halt(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function clamp(v, a, b2){ return Math.max(a, Math.min(b2, v)); }
+ function saveGeo(){
+  try{ localStorage.setItem('rd_pf', JSON.stringify({
+   x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight, mode: mode})); }catch(e){} }
+ function applyMode(){
+  document.body.classList.toggle('pfnovel', mode === 'novel');
+  if (modeBtn) modeBtn.textContent = mode === 'stage' ? '小说模式' : '演出模式';
+  if (segs.length) render(idx);
+  try{ localStorage.setItem('rd_pf_mode', mode); }catch(e){}
+ }
+ function build(){
+  win = document.createElement('div'); win.id = 'pfwin';
+   win.style.left = '0px'; win.style.top = '0px';
+  stage = document.createElement('div'); stage.className = 'pfstage';
+  bgEl = document.createElement('div'); bgEl.className = 'pfbg';
+  spBox = document.createElement('div');
+  boxWrap = document.createElement('div'); boxWrap.className = 'pfbox';
+  boxName = document.createElement('div'); boxName.className = 'pfname';
+  boxText = document.createElement('div'); boxText.className = 'pftext';
+  boxWrap.appendChild(boxName); boxWrap.appendChild(boxText);
+  var barEl = document.createElement('div'); barEl.className = 'pfbar';
+  progEl = document.createElement('div'); progEl.className = 'pfprog';
+  function btn(label, title, fn){
+   var b = document.createElement('button'); b.textContent = label; b.title = title;
+   b.onclick = function(ev){ ev.stopPropagation(); fn(); };
+   barEl.appendChild(b); return b; }
+  btn('⏮', '上一章', function(){ if (curCh > 0) { curCh--; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  playBtn = btn('⏸', '自动播放 / 手动点按', function(){ playing ? pause() : play(); });
+  btn('⏭', '下一章', function(){ if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  modeBtn = btn('', '切换：演出对话框 / 小说阅读', function(){
+   mode = mode === 'stage' ? 'novel' : 'stage'; applyMode(); });
+  var seekBtn = btn(seekPlay ? '联动▶' : '联动⏸', '开关：点正文后是否自动播放（▶=自动播放 / ⏸=仅跳转暂停）', function(){
+   seekPlay = !seekPlay;
+   try{ localStorage.setItem('rd_pf_seekplay', seekPlay ? '1' : '0'); }catch(e){}
+   seekBtn.textContent = seekPlay ? '联动▶' : '联动⏸';
+  });
+  var sp = document.createElement('span'); sp.className = 'sp'; barEl.appendChild(sp);
+  var mb = btn('─', '最小化到角落', function(){ minimize(); }); mb.className = 'minb';
+  var xb = btn('✕', '关闭演出', function(){ pfToggle(); }); xb.className = 'xb';
+  barEl.appendChild(progEl);
+  stage.appendChild(bgEl); stage.appendChild(spBox);
+  stage.appendChild(boxWrap); stage.appendChild(barEl);
+  var rs = document.createElement('div'); rs.className = 'pfrs'; rs.title = '拖拽调整大小';
+  win.appendChild(stage); win.appendChild(rs);
+  document.body.appendChild(win);
+  minBtn = document.createElement('button'); minBtn.id = 'pfmin'; minBtn.textContent = '▷ 演出中 · 点击恢复';
+  minBtn.onclick = function(){ restore(); };
+  document.body.appendChild(minBtn);
+  /* 拖动 / 点按推进 */
+  var dst = null;
+  stage.addEventListener('pointerdown', function(e){
+   if (e.target.closest('.pfbar') || e.target.closest('.pfrs')) return;
+   dst = {x: e.clientX, y: e.clientY, gx: pfx, gy: pfy, moved: false, id: e.pointerId};
+   try{ stage.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  stage.addEventListener('pointermove', function(e){
+   if (!dst || e.pointerId !== dst.id) return;
+   var dx = e.clientX - dst.x, dy = e.clientY - dst.y;
+   if (!dst.moved && Math.abs(dx) + Math.abs(dy) < 9) return;
+   dst.moved = true; stage.classList.add('drag');
+   win.classList.add('dragging');
+   pfx = clamp(dst.gx + dx, 4, innerWidth - 64); pfy = clamp(dst.gy + dy, 4, innerHeight - 64);
+   if (!pfRaf) { pfRaf = requestAnimationFrame(function(){ pfRaf = 0; place(); }); }
+  });
+  stage.addEventListener('pointerup', function(e){
+   stage.classList.remove('drag');
+   if (dst && !dst.moved && e.pointerId === dst.id) advance();
+   dst = null; win.classList.remove('dragging'); place(); saveGeo();
+  });
+  stage.addEventListener('pointercancel', function(){ stage.classList.remove('drag'); dst = null; });
+  /* 缩放 */
+  var rs2 = rs;
+  rs2.addEventListener('pointerdown', function(e){
+   e.stopPropagation();
+   var rs0 = {x: e.clientX, y: e.clientY, w: win.offsetWidth, h: win.offsetHeight, id: e.pointerId};
+   function mv(ev){
+    if (ev.pointerId !== rs0.id) return;
+    rsTw = clamp(rs0.w + (ev.clientX - rs0.x), 240, innerWidth - 16);
+    rsTh = clamp(rs0.h + (ev.clientY - rs0.y), 200, innerHeight - 16);
+    if (!rsRaf) { rsRaf = requestAnimationFrame(function(){ rsRaf = 0; win.style.width = rsTw + 'px'; win.style.height = rsTh + 'px'; }); } }
+   function up(){ window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); saveGeo(); }
+   window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up);
+  });
+ }
+ function minimize(){ if (win) win.style.display = 'none'; if (minBtn) minBtn.style.display = 'block'; }
+ function restore(){ if (win) win.style.display = 'block'; if (minBtn) minBtn.style.display = 'none'; }
+ window.pfToggle = function(){
+  var a = secs();
+  if (!win) build();
+  if (win.style.display === 'block') { halt(); win.style.display = 'none';
+   if (minBtn) minBtn.style.display = 'none'; saveGeo(); return; }
+  if (!a.length) { boxText.textContent = '本页没有可演出的剧情'; boxWrap.style.display = 'block';
+   win.style.display = 'block'; return; }
+  var vw = innerWidth, vh = innerHeight;
+  var w = geo && geo.w ? geo.w : Math.min(360, vw - 24);
+  var h = geo && geo.h ? geo.h : Math.min(300, vh - 130);
+  var x = geo && geo.x !== undefined ? geo.x : vw - w - 12;
+  var y = geo && geo.y !== undefined ? geo.y : vh - h - 96;
+  win.style.width = w + 'px'; win.style.height = h + 'px';
+  pfx = clamp(x, 4, vw - 60); pfy = clamp(y, 4, vh - 60); place();
+  win.style.display = 'block'; restore();
+  applyMode();
+  curCh = curSecIdx(); segs = buildCh(curCh); idx = 0;
+  render(idx); playing = true; updateBtn(); arm();
+ };
+ document.addEventListener('click', function(e){
+  if (!win || win.style.display !== 'block') return;
+  if (e.target.closest && (e.target.closest('a') || e.target.closest('#pfwin'))) return;
+  var el = e.target.closest ? e.target.closest('p.dlg, p.nar') : null;
+  if (!el) return;
+  var sec = el.closest('section.ch'); if (!sec) return;
+  var a = secs(), ch = a.indexOf(sec); if (ch < 0) return;
+  var bs = (ch === curCh) ? segs : buildCh(ch);
+  var k = -1; for (var i = 0; i < bs.length; i++) if (bs[i].el === el) { k = i; break; }
+  if (k < 0) return;
+  curCh = ch; segs = bs; idx = k;
+  if (bs[k] && bs[k].t !== 'bg' && bs[k].t !== 'cg') applyBgFor(k);
+  render(idx);
+  if (seekPlay) { if (!playing) { playing = true; updateBtn(); } arm(); }
+  else { clearTimeout(timer); playing = false; updateBtn(); }
+ });
+ window.addEventListener('pagehide', function(){ halt(); });
+})();
+</script>
+)
+
+</body>
+</html>

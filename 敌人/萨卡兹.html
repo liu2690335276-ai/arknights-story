@@ -1,0 +1,1447 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4">
+<title>萨卡兹 · 敌人档案 · 明日方舟剧情全集</title>
+<script>window.__TM={"": ["linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%)"], "light": ["#faf8f4"], "sepia": ["#f3e8d0"], "ink": ["#f4f1e8"], "green": ["#e7efe1"], "dark": ["#1b1a18"], "ark": ["#0d0e10"], "black": ["#000000"], "terminal": ["#07110b"]};window.__FF=["inherit", "\"PingFang SC\",\"Microsoft YaHei\",sans-serif", "\"Songti SC\",SimSun,serif", "\"Yuanti SC\",\"PingFang SC\",sans-serif"];</script>
+<script>(function(){
+var r=document.documentElement;
+function show(){
+  var c=String(r.className||"").replace(/ ?prehide/g,"");
+  if(c!==r.className)r.className=c;
+}
+function scrollToHash(){
+  var h=decodeURIComponent(location.hash||"").slice(1);
+  if(!h)return;
+  var el=document.getElementById(h);
+  if(el){try{el.scrollIntoView(true)}catch(e){}}
+}
+function restorePos(){
+  var p=null;
+  try{p=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  if(!p||!p.a)return;
+  var el=document.getElementById(p.a);
+  if(el){try{el.scrollIntoView(true)}catch(e){}window.scrollBy(0,p.off||0)}
+}
+try{
+  var s=JSON.parse(localStorage.getItem("rd_settings")||"{}")||{};
+  if(s.fs)r.style.setProperty("--fs",s.fs+"px");
+  if(s.lh)r.style.setProperty("--lh",(s.lh/100).toFixed(2));
+  if(s.fw)r.style.setProperty("--fw",s.fw);
+  if(s.ff!==undefined&&window.__FF[s.ff])r.style.setProperty("--ff",window.__FF[s.ff]);
+  if(s.acc)r.style.setProperty("--acc",s.acc);
+  var th=(s.th||"");
+  if(th&&window.__TM[th]){
+    r.setAttribute("data-theme",th);
+    r.style.background=window.__TM[th][0];
+    var m=document.querySelector("meta[name=theme-color]");
+    if(m)m.content=window.__TM[th][0];
+  }
+}catch(e){}
+try{
+  if("scrollRestoration" in history)history.scrollRestoration="manual";
+  var hasHash=!!location.hash;
+  var last=null;
+  try{last=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  var wantPos=!hasHash&&!!last&&!!last.a&&(last.y||0)>200;
+  if(hasHash||wantPos){
+    r.className=(r.className?r.className+" ":"")+"prehide";
+    var done=false;
+    var settle=function(){
+      if(done)return;
+      done=true;
+      try{if(hasHash)scrollToHash();else restorePos()}catch(e){}
+      setTimeout(show,60);
+    };
+    window.addEventListener("load",settle);
+    setTimeout(settle,900);
+  }
+}catch(e){show()}
+setTimeout(show,1500);
+})();</script>
+<style>
+:root{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--acc:#b0472f;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--fs:16px;--lh:1.85;--fw:400;--rad:12px;
+--ff:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;
+--acc:#e2705a;--card:#232220;--nar:#a8a29a;--sel:#2e2721;
+--spk-s:58%;--spk-l:72%;--spk-l2:80%}}
+html[data-theme="light"]{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+html[data-theme="sepia"]{--bg:#f3e8d0;--fg:#3a3123;--mute:#8b7f6a;--line:#e2d3b4;--card:#fbf3df;--acc:#9a5320;
+--nar:#5c523f;--sel:#f6e6c4;--spk-s:48%;--spk-l:34%;--spk-l2:44%}
+html[data-theme="green"]{--bg:#e7efe1;--fg:#26301f;--mute:#75836b;--line:#cfdcc4;--card:#f2f7ed;--acc:#3d6b31;
+--nar:#4b5943;--sel:#dcebd0;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="dark"]{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;--card:#232220;--acc:#e2705a;
+--nar:#a8a29a;--sel:#2e2721;--spk-s:58%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="black"]{--bg:#000;--fg:#cfcac2;--mute:#7e7870;--line:#2a2825;--card:#0e0e0d;--acc:#e2705a;
+--nar:#9d968c;--sel:#1c1b19;--spk-s:58%;--spk-l:74%;--spk-l2:82%}
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box}
+html{font-size:var(--fs);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-size:var(--fs);line-height:var(--lh);
+font-weight:var(--fw);font-family:var(--ff);
+-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:0 .95rem 4.5rem;
+padding-left:calc(.95rem + var(--sal));padding-right:calc(.95rem + var(--sar));
+padding-bottom:calc(4.5rem + var(--sab))}
+.topbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);
+padding-top:var(--sat)}
+.topbar .in{max-width:44rem;margin:0 auto;display:flex;align-items:center;gap:.15rem;
+padding:.4rem .6rem;overflow:hidden;padding-left:calc(.6rem + var(--sal));
+padding-right:calc(.6rem + var(--sar))}
+.topbar .navs{flex:1;min-width:0;display:flex;align-items:center;gap:.15rem;overflow-x:auto;
+scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent);
+mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent)}
+.topbar .navs::-webkit-scrollbar{display:none}
+.topbar .acts{flex:none;display:flex;align-items:center;gap:.3rem}
+.topbar a{color:var(--mute);font-size:.85rem;padding:.32rem .5rem;border-radius:8px;white-space:nowrap}
+.topbar a:hover{color:var(--fg);background:var(--card);text-decoration:none}
+.topbar a.on{color:var(--acc);font-weight:700}
+.topbar .home{color:var(--fg);font-weight:700}
+.topbar .sp{flex:1}
+.topbar button{background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:8px;
+font-size:.8rem;padding:.28rem .45rem;cursor:pointer}
+header.top{padding:1.6rem 0 .9rem;border-bottom:1px solid var(--line);margin-bottom:1.1rem}
+h1{font-size:1.55rem;margin:0 0 .3rem;line-height:1.35;letter-spacing:.02em}
+h2{font-size:1.2rem;margin:0 0 .2rem;line-height:1.45}
+h3{font-size:1rem}
+.sub,.meta{color:var(--mute);font-size:.85rem;margin:.15rem 0}
+.sub{font-size:.92rem}
+.sum{background:var(--sel);border-left:3px solid var(--acc);border-radius:0 9px 9px 0;
+padding:.5rem .75rem;margin:.55rem 0 .15rem;font-size:.9rem;line-height:1.75;color:var(--nar)}
+.sum b{color:var(--acc);font-size:.72rem;letter-spacing:.12em;margin-right:.45rem;font-weight:700}
+.sum.sm{font-size:.83rem;line-height:1.65;padding:.42rem .62rem;margin:.4rem 0 .1rem;border-left-width:2px}
+p.brief{margin:.1rem 0 .25rem;font-size:.83rem;line-height:1.72;color:var(--mute)}
+p.brief .bl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+padding:0 .28rem;border:1px solid var(--acc);border-radius:4px;opacity:.85}
+p.brief b{color:var(--fg);font-weight:600}
+p.brief .sep{margin:0 .4rem;color:var(--line)}
+p.brief em{font-style:normal;color:var(--nar)}
+p.note{margin:.5rem 0 .35rem;font-size:.9rem;line-height:1.78;color:var(--nar);
+padding:.34rem 0 .34rem .62rem;border-left:2px solid var(--acc);background:var(--sel);
+border-radius:0 8px 8px 0}
+p.note .nl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+vertical-align:.06em}
+p.note .nd{color:var(--mute);font-size:.74rem;margin-left:.45rem;white-space:nowrap}
+p.note.dlg{color:var(--fg);background:transparent;border-left-style:dashed}
+p.note.dlg .nl{color:var(--mute)}
+.fbnote{font-size:.74rem;color:var(--mute);margin:-.35rem 0 .85rem}
+figure.scene.fbscene{margin:.35rem 0 .4rem}
+nav.crumb{font-size:.82rem;color:var(--mute);padding:.7rem 0;display:flex;gap:.35rem;flex-wrap:wrap;
+align-items:center}
+nav.crumb a{color:var(--mute)}nav.crumb a:hover{color:var(--acc)}
+.tag{display:inline-block;font-size:.72rem;color:var(--mute);border:1px solid var(--line);
+border-radius:6px;padding:0 .35rem;margin-right:.3rem;line-height:1.6}
+.chhead{display:flex;gap:1rem;align-items:flex-end}
+.chhead .portrait{width:104px;height:104px;object-fit:cover;object-position:center 12%;
+border-radius:var(--rad);border:1px solid var(--line);flex:none;background:var(--card)}
+.cover{width:100%;aspect-ratio:12/5;object-fit:cover;object-position:center 25%;
+border-radius:var(--rad);border:1px solid var(--line);margin:.9rem 0;display:block;background:var(--card)}
+.cast{margin:.5rem 0 1.2rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:.55rem;margin:.7rem 0 1.2rem}
+.art{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-align:center;
+display:block;color:var(--fg)}
+.art:hover{text-decoration:none;border-color:var(--acc)}
+.art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 10%;display:block;
+background:linear-gradient(180deg,var(--sel),var(--card))}
+.art span{display:block;font-size:.72rem;line-height:1.35;padding:.25rem .1rem .35rem;color:var(--fg);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.art em{display:block;font-size:.66rem;color:var(--mute);font-style:normal;margin-top:-.2rem}
+section.ch{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:2.2rem;
+content-visibility:auto;contain-intrinsic-size:auto 800px}
+section.ch:first-of-type{border-top:0;margin-top:1rem}
+h3.sh{font-size:.95rem;color:var(--mute);font-weight:600;margin:1.8rem 0 .7rem;
+letter-spacing:.08em;border-left:3px solid var(--acc);padding-left:.6rem}
+p{margin:.5rem 0}
+p.nar{color:var(--nar)}
+p.dlg{display:block;margin:.6rem 0}
+p.dlg .nm{color:var(--acc);font-weight:600;margin-right:.5rem}
+figure.scene{margin:1.3rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+figure.scene img{width:100%;max-height:38vh;object-fit:cover;display:block}
+figure.cg{margin:1.4rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#0d0d0d}
+figure.cg img{width:100%;height:auto;display:block}
+.opt{border:1px dashed var(--line);background:var(--sel);border-radius:10px;padding:.6rem .8rem;
+margin:1rem 0;font-size:.9rem}
+.opt b{color:var(--acc);font-weight:600;margin-right:.4rem}
+.opt span{display:inline-block;margin:.12rem .8rem .12rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:1.6rem 0 0;font-size:.9rem}
+.pager a{max-width:48%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:.9rem 1rem;
+margin:.8rem 0}
+.card h3{margin:0 0 .2rem}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1rem 1.05rem;
+margin:.9rem 0}
+.grp h3{margin:0;font-size:1.06rem}
+.grp .gh{display:flex;gap:.85rem;align-items:center}
+.grp .gh img{width:56px;height:56px;border-radius:10px;object-fit:cover;object-position:center 12%;
+border:1px solid var(--line);flex:none;background:var(--sel)}
+.grp .gn{color:var(--mute);font-size:.8rem;margin:.15rem 0 0}
+ol.chs{margin:.7rem 0 0;padding-left:1.35rem;font-size:.92rem}
+ol.chs li{margin:.15rem 0;color:var(--mute)}
+ol.chs li a{color:var(--fg)}
+ol.chs li .wc{font-size:.74rem;color:var(--mute);margin-left:.3rem}
+ol.chs li .nl2{display:block;font-size:.78rem;color:var(--mute);line-height:1.55;
+margin:.1rem 0 .28rem;padding-left:.1rem;border-left:2px solid var(--line);padding-left:.45rem}
+ol.chs li .nl2::before{content:"小结";font-size:.66rem;letter-spacing:.08em;color:var(--acc);
+margin-right:.35rem;opacity:.75}
+.bar{position:sticky;top:2.55rem;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);
+padding:.5rem 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+#q{flex:1;min-width:9rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.92rem}
+#q:focus{outline:2px solid var(--acc);outline-offset:1px}
+select{padding:.42rem .5rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.85rem;max-width:45vw}
+.cnt{color:var(--mute);font-size:.78rem}
+.hidden{display:none!important}
+table.tb{width:100%;border-collapse:collapse;font-size:.86rem;margin:.4rem 0}
+table.tb th,table.tb td{border-bottom:1px solid var(--line);padding:.3rem .35rem;text-align:left;
+vertical-align:top}
+table.tb th{color:var(--mute);font-weight:600;white-space:nowrap}
+.kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .5rem;font-size:.88rem;margin:.5rem 0}
+.kv dt{color:var(--mute)}
+.kv dd{margin:0}
+.opcard{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.opcard img{width:46px;height:46px;border-radius:50%;flex:none;border:1px solid var(--line)}
+.opcard .st{width:8rem;flex:none}
+.opcard .st b{display:block;font-size:.94rem}
+.opcard .st small{color:var(--mute);font-size:.74rem}
+.opcard .ls{font-size:.83rem;line-height:1.7;color:var(--nar)}
+.ecard{display:grid;grid-template-columns:64px 1fr;gap:.7rem;padding:.7rem 0;border-bottom:1px solid var(--line);
+content-visibility:auto;contain-intrinsic-size:auto 120px}
+.ecard img{width:64px;height:64px;object-fit:contain;background:var(--sel);border-radius:10px;
+border:1px solid var(--line)}
+.ecard b{font-size:.94rem}
+.ecard .stats{color:var(--mute);font-size:.76rem;margin-top:.15rem}
+.ecard details{font-size:.82rem;color:var(--nar);margin-top:.25rem}
+.ecard summary{cursor:pointer;color:var(--mute);font-size:.78rem}
+.stg{display:flex;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid var(--line);
+font-size:.9rem;flex-wrap:wrap}
+.stg .cd{font-weight:700;color:var(--acc);min-width:4.2rem}
+.stg .m{color:var(--mute);font-size:.78rem}
+.actcard{display:grid;grid-template-columns:1fr;gap:.5rem;background:var(--card);border:1px solid var(--line);
+border-radius:var(--rad);padding:.7rem;margin:.8rem 0;content-visibility:auto;contain-intrinsic-size:auto 220px}
+.actcard img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:8px;background:var(--sel)}
+.actcard h3{margin:.1rem 0;font-size:1rem}
+.chipnav{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}
+.chipnav a{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;
+color:var(--mute);background:var(--card)}
+.chipnav a:hover{color:var(--fg);border-color:var(--acc);text-decoration:none}
+.tocbar{position:sticky;top:calc(2.55rem + var(--sat));z-index:19;background:var(--bg);padding:.4rem 0;
+border-bottom:1px solid var(--line);display:flex;gap:.5rem;align-items:center}
+.tocbar select{flex:1;max-width:none}
+.fab{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(.9rem + var(--sab));z-index:40;
+width:2.6rem;height:2.6rem;border-radius:50%;
+border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1rem;display:flex;
+align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+footer{margin-top:2.6rem;padding-top:.9rem;border-top:1px solid var(--line);color:var(--mute);font-size:.76rem}
+footer p{margin:0}footer p+p{margin-top:.55rem}
+footer .sig{font-size:.66rem;opacity:.7;letter-spacing:.05em}
+@media(max-width:600px){
+ .wrap{padding:0 .8rem 4rem;padding-left:calc(.8rem + var(--sal));
+ padding-right:calc(.8rem + var(--sar));padding-bottom:calc(4rem + var(--sab))}
+ h1{font-size:1.3rem}
+ h2{font-size:1.08rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:.45rem}
+ .art span{font-size:.66rem}
+ .chhead .portrait{width:76px;height:76px}
+ .opcard .st{width:6rem}
+ .cover{aspect-ratio:4/3}
+ figure.scene img{max-height:30vh}
+ .stg{font-size:.86rem}
+}
+/* ---- 平板 / 大屏：放宽正文宽度，放大图与立绘 ---- */
+@media(min-width:760px){
+ .wrap,.topbar .in{max-width:min(92vw,46rem)}
+ header.top{padding:1.9rem 0 1rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:.68rem}
+ .chhead .portrait{width:120px;height:120px}
+ figure.scene img{max-height:46vh}
+ .card{padding:1.05rem 1.2rem}
+}
+@media(min-width:1000px){
+ .wrap,.topbar .in{max-width:min(90vw,54rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+ figure.scene img{max-height:50vh}
+ figure.cg img{max-height:70vh;object-fit:contain}
+ .chhead .portrait{width:132px;height:132px}
+ h1{font-size:1.7rem}
+ h2{font-size:1.28rem}
+}
+@media(min-width:1400px){
+ .wrap,.topbar .in{max-width:min(84vw,64rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}
+ figure.scene img{max-height:56vh}
+}
+/* 横屏手机 / 矮屏：压缩纵向留白 */
+@media(orientation:landscape) and (max-height:560px){
+ header.top{padding:1rem 0 .7rem}
+ figure.scene img{max-height:52vh}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
+}
+/* ---- 说话人配色 ---- */
+body.spk1 p.dlg .nm,body.spk1 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+body.spk2 p.dlg{color:var(--spk-c,var(--fg))}
+body.spk2 p.dlg .nm,body.spk2 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+/* ---- 阅读设置面板 ---- */
+.fab.set{bottom:calc(4rem + var(--sab));font-size:1.05rem}
+.fab:active{transform:scale(.94)}
+#sheet{position:fixed;inset:0;z-index:60;display:none}
+#sheet.on{display:block}
+#sheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#sheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:88vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(.9rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateX(-50%) translateY(26px);opacity:.4}
+to{transform:translateX(-50%) translateY(0);opacity:1}}
+#sheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#sheet .hd{display:flex;align-items:center;gap:.5rem}
+#sheet .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#sheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#sheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+#sheet .pv{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.6rem .75rem;
+margin:.6rem 0 .1rem}
+#sheet .pv .who{font-size:.76rem;font-weight:600;color:var(--acc);margin-bottom:.2rem;letter-spacing:.03em}
+#sheet .pv p{margin:0;color:var(--nar);font-size:calc(var(--fs) * .95);line-height:var(--lh)}
+#sheet .sec{padding:.6rem 0;border-bottom:1px dashed var(--line)}
+#sheet .sec:last-of-type{border-bottom:0}
+#sheet .lbl{display:flex;align-items:baseline;justify-content:space-between;font-size:.76rem;
+color:var(--mute);margin-bottom:.42rem;letter-spacing:.04em}
+#sheet .lbl b{color:var(--fg);font-size:.82rem;font-weight:600;letter-spacing:0}
+#sheet .stp{display:grid;grid-template-columns:2.3rem 1fr 2.3rem;gap:.5rem;align-items:center}
+#sheet .stp button{height:1.9rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.82rem;cursor:pointer}
+#sheet .stp button:hover{border-color:var(--acc);color:var(--acc)}
+#sheet .stp input{width:100%;accent-color:var(--acc);height:1.3rem}
+#sheet .seg{display:flex;gap:.35rem;flex-wrap:wrap}
+#sheet .seg button{flex:1;min-width:3.2rem;padding:.42rem .3rem;border:1px solid var(--line);
+border-radius:9px;background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer;
+transition:.12s;white-space:nowrap}
+#sheet .seg button:hover{border-color:var(--acc)}
+#sheet .seg button.on{background:var(--acc);color:#fff;border-color:transparent;
+box-shadow:0 2px 9px rgba(0,0,0,.14)}
+#sheet .th{display:flex;gap:.4rem}
+#sheet .th button{flex:1;height:2.85rem;border-radius:11px;border:1px solid var(--line);cursor:pointer;
+font-size:.66rem;display:flex;align-items:flex-end;justify-content:center;padding:0 0 .22rem;
+color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5);transition:.12s;letter-spacing:.03em}
+#sheet .th button:hover{transform:translateY(-1px)}
+#sheet .th button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+#sheet .acc{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+#sheet .acc i{width:1.45rem;height:1.45rem;border-radius:50%;cursor:pointer;
+border:1px solid rgba(0,0,0,.14);display:inline-block;transition:.12s}
+#sheet .acc i:hover{transform:scale(1.12)}
+#sheet .acc i.on{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--acc)}
+#sheet .acc input[type=color]{width:2rem;height:1.85rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);padding:0;cursor:pointer}
+#sheet .acc button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:9px;
+padding:.38rem .55rem;font-size:.76rem;cursor:pointer}
+#sheet .acc button:hover{border-color:var(--acc)}
+#sheet .foot{display:flex;gap:.55rem;margin-top:.8rem}
+#sheet .foot button{flex:1;padding:.6rem;border-radius:11px;border:1px solid var(--line);
+background:var(--card);color:var(--fg);font-size:.86rem;cursor:pointer}
+#sheet .foot button.pri{background:var(--acc);color:#fff;border-color:transparent;font-weight:600}
+.sy{display:flex;flex-direction:column;gap:.42rem;margin-top:.15rem}
+.sy input{width:100%;padding:.45rem .6rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.82rem}
+.sy input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.syb{display:flex;gap:.4rem;margin-top:.45rem;flex-wrap:wrap}
+.syb button{flex:1;min-width:5.2rem;padding:.42rem .4rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer}
+.syb button:hover{border-color:var(--acc);color:var(--acc)}
+.syhint{color:var(--mute);font-size:.72rem;line-height:1.65;margin:.5rem 0 0}
+@media(max-width:600px){
+ #sheet .panel{max-width:none;border-radius:16px 16px 0 0;padding-left:.9rem;padding-right:.9rem}
+ #sheet .seg button{min-width:2.7rem;font-size:.74rem;padding:.4rem .2rem}
+ #sheet .th button{height:2.45rem;font-size:.6rem}
+ #sheet .pv p{font-size:calc(var(--fs) * .92)}
+}
+/* ---- 书签 / 阅读进度 ---- */
+#rdtoast{position:fixed;left:50%;bottom:5rem;transform:translate(-50%,10px);z-index:80;
+background:rgba(28,26,24,.93);color:#fff;font-size:.8rem;padding:.5rem .95rem;border-radius:999px;
+opacity:0;pointer-events:none;transition:.22s;max-width:86vw;text-align:center}
+#rdtoast.on{opacity:1;transform:translate(-50%,0)}
+.resume{position:fixed;left:calc(.8rem + var(--sal));bottom:calc(3.7rem + var(--sab));z-index:45;
+display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+border-radius:999px;padding:.4rem .35rem .4rem .8rem;font-size:.78rem;
+box-shadow:0 4px 18px rgba(0,0,0,.16);max-width:calc(100vw - 5.6rem);
+transition:opacity .55s,transform .55s}
+.resume.fade{opacity:0;transform:translateY(8px);pointer-events:none}
+.resume a{color:var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:15rem}
+.resume .x{border:0;background:transparent;color:var(--mute);font-size:.82rem;cursor:pointer;padding:.1rem .25rem}
+#bmsheet{position:fixed;inset:0;z-index:62;display:none}
+#bmsheet.on{display:block}
+#bmsheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#bmsheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:82vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.6rem 1rem calc(1rem + var(--sab));
+box-shadow:0 -10px 40px rgba(0,0,0,.22);animation:up .2s ease-out}
+#bmsheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#bmsheet .hd{display:flex;align-items:center;gap:.5rem}
+#bmsheet .hd h3{margin:0;font-size:1rem}
+#bmsheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.9rem;height:1.9rem;border-radius:9px}
+#bmsheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+.bm-add{width:100%;margin:.55rem 0 .2rem;padding:.6rem;border-radius:11px;border:1px dashed var(--line);
+background:var(--card);color:var(--fg);font-size:.88rem;cursor:pointer}
+.bm-add:hover{border-color:var(--acc);color:var(--acc)}
+.bm-list{display:flex;flex-direction:column}
+.bm-item{display:flex;gap:.5rem;align-items:flex-start;padding:.62rem 0;border-bottom:1px solid var(--line)}
+.bm-item:last-child{border-bottom:0}
+.bm-item a{flex:1;min-width:0;color:var(--fg);font-size:.9rem;line-height:1.45}
+.bm-item a:hover{color:var(--acc);text-decoration:none}
+.bm-item a b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bm-item a small{display:block;color:var(--mute);font-size:.72rem;margin-top:.12rem}
+.bm-item .del{border:0;background:transparent;color:var(--mute);font-size:.8rem;cursor:pointer;
+padding:.25rem .35rem;border-radius:8px}
+.bm-item .del:hover{background:var(--sel);color:var(--acc)}
+.bm-empty{color:var(--mute);font-size:.84rem;line-height:1.75;padding:.9rem 0}
+#rdhome .rdk{display:flex;align-items:center;gap:.7rem}
+#rdhome .rdk b{font-size:.92rem;font-weight:600}
+#rdhome .rdk span{color:var(--mute);font-size:.78rem}
+.sr{padding:.62rem 0;border-bottom:1px solid var(--line)}
+.sr .sh{display:flex;gap:.5rem;align-items:baseline;font-size:.76rem;color:var(--mute);margin-bottom:.18rem}
+.sr .sh a{color:var(--mute)}
+.sr .st{font-size:.85rem;line-height:1.65;color:var(--nar);margin:0}
+.sr .st b{color:var(--acc);font-weight:600;margin-right:.4rem}
+mark{background:var(--sel);color:var(--fg);border-bottom:1px solid var(--acc);padding:0 .05em}
+.sechit{display:flex;gap:.5rem;align-items:baseline;padding:.4rem 0;border-bottom:1px dashed var(--line);
+font-size:.86rem}
+.sechit small{color:var(--mute);font-size:.72rem}
+:root{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+@media (prefers-color-scheme:dark){:root{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}}
+html[data-theme="light"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="sepia"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="green"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="dark"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+html[data-theme="ark"]{--bg:#0d0e10;--fg:#e7e4dd;--mute:#8b8880;--line:#2a2d31;--card:#15171a;--nar:#b8b3a9;--sel:#1d1a13;--acc:#e8a33d;--spk-s:55%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="ink"]{--bg:#f4f1e8;--fg:#1f1d19;--mute:#7d776a;--line:#ddd7c8;--card:#fbf8f0;--nar:#4d483f;--sel:#e9e3d1;--acc:#2f5d50;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="terminal"]{--bg:#07110b;--fg:#b8f0c8;--mute:#6f9c7f;--line:#1e3a28;--card:#0c1a12;--nar:#8fc7a2;--sel:#0f2418;--acc:#46d17f;--spk-s:60%;--spk-l:70%;--spk-l2:80%}
+html[data-theme="black"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+p.dlg[data-c="0"]{--spk-c:var(--c0)}
+p.dlg[data-c="1"]{--spk-c:var(--c1)}
+p.dlg[data-c="2"]{--spk-c:var(--c2)}
+p.dlg[data-c="3"]{--spk-c:var(--c3)}
+p.dlg[data-c="4"]{--spk-c:var(--c4)}
+p.dlg[data-c="5"]{--spk-c:var(--c5)}
+p.dlg[data-c="6"]{--spk-c:var(--c6)}
+p.dlg[data-c="7"]{--spk-c:var(--c7)}
+p.dlg[data-c="8"]{--spk-c:var(--c8)}
+p.dlg[data-c="9"]{--spk-c:var(--c9)}
+p.dlg[data-c="10"]{--spk-c:var(--c10)}
+p.dlg[data-c="11"]{--spk-c:var(--c11)}
+p.dlg[data-c="12"]{--spk-c:var(--c12)}
+p.dlg[data-c="13"]{--spk-c:var(--c13)}
+
+/* ---- 视觉收紧：更小的圆角、更薄的描边、更克制的强调 ---- */
+.card,.grp,.opt,.actcard,figure.scene,figure.cg,.cover,.chhead .portrait{border-radius:5px}
+.art{border-radius:4px}
+#q,.topbar button,.topbar a,.chipnav a,.stg,.kv,.sheet .panel{border-radius:6px}
+.sum,.sum.sm,p.note{border-radius:0 4px 4px 0}
+.sum{border-left-width:2px}
+p.note{border-left-width:2px;background:transparent;padding-left:.7rem}
+.fab{box-shadow:0 1px 6px rgba(0,0,0,.18)}
+h1,h2{letter-spacing:.01em}
+.meta,.sub,.fbnote,.cnt{letter-spacing:.01em}
+#sheet .th{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+#sheet .th button{height:2.2rem;border-radius:5px;font-size:.6rem;font-weight:600}
+#sheet .th button[data-th=""]{text-shadow:0 1px 2px rgba(0,0,0,.7)}
+/* ---- v2.9：图片放大 / 章节指示 / 全部页面 / 章节单 ---- */
+#lb{position:fixed;inset:0;z-index:120;display:none;background:rgba(2,3,4,.94)}
+#lb.on{display:block}
+#lbin{position:absolute;inset:0;overflow:auto;-webkit-overflow-scrolling:touch;
+display:flex;align-items:flex-start;justify-content:center;padding:2.6rem .4rem calc(2.4rem + var(--sab))}
+#lb img{display:block;max-width:100%;margin:auto;border-radius:4px}
+#lb.z img{max-width:none}
+#lb .lbx{position:fixed;top:calc(.55rem + var(--sat));right:calc(.55rem + var(--sar));width:2.3rem;height:2.3rem;
+border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(18,19,22,.72);color:#eee;
+font-size:1rem;cursor:pointer;z-index:2;line-height:1}
+#lb .lbt{position:fixed;left:0;right:0;bottom:calc(.7rem + var(--sab));text-align:center;color:#cfcac2;
+font-size:.72rem;opacity:.78;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.6);letter-spacing:.02em}
+.rdchip{position:fixed;left:calc(.75rem + var(--sal));bottom:calc(.8rem + var(--sab));z-index:44;
+display:flex;align-items:center;gap:.45rem;background:rgba(12,13,15,.82);border:1px solid rgba(255,255,255,.16);
+color:var(--fg);border-radius:999px;padding:.44rem .8rem;font-size:.78rem;cursor:pointer;
+box-shadow:0 3px 12px rgba(0,0,0,.3);max-width:min(60vw,17rem);backdrop-filter:blur(6px)}
+.rdchip b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.rdchip i{font-style:normal;color:var(--mute);flex:none;font-size:.72rem}
+.rdchip.hide{display:none}
+.rdchip:active{transform:scale(.97)}
+p.brief a{color:var(--fg);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--line)}
+p.brief a:hover{color:var(--acc);border-color:var(--acc)}
+.chipnav.chnum{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.2rem;margin-bottom:.2rem}
+.chipnav.chnum::-webkit-scrollbar{display:none}
+.chipnav.chnum a{flex:none;min-width:2rem;text-align:center}
+.chipnav.chnum a.on{color:var(--acc);border-color:var(--acc);font-weight:700}
+#nvsheet,#chs{position:fixed;inset:0;z-index:63;display:none}
+#nvsheet.on,#chs.on{display:block}
+#nvsheet .mask,#chs .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#nvsheet .panel,#chs .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:86vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(1rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+#nvsheet .grab,#chs .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#nvsheet .hd,#chs .hd{display:flex;align-items:center;gap:.5rem}
+#nvsheet .hd h3,#chs .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#nvsheet .hd .x,#chs .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#nvsheet .hd .x:hover,#chs .hd .x:hover{background:var(--sel);color:var(--fg)}
+#nvsheet .nv{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.6rem 0 .3rem}
+#nvsheet .nv a{display:flex;flex-direction:column;align-items:center;justify-content:center;
+padding:.9rem .3rem;border:1px solid var(--line);border-radius:12px;background:var(--card);
+color:var(--fg);font-size:.86rem;font-weight:600;text-decoration:none}
+#nvsheet .nv a:active{transform:scale(.97)}
+#nvsheet .nv a.on{border-color:var(--acc);color:var(--acc)}
+#chs .list{margin:.5rem 0 .3rem}
+#chs .list a{display:flex;gap:.6rem;align-items:baseline;padding:.52rem .55rem;border-radius:9px;
+color:var(--fg);text-decoration:none;border-bottom:1px dashed var(--line)}
+#chs .list a:last-child{border-bottom:0}
+#chs .list a i{font-style:normal;color:var(--mute);font-size:.74rem;flex:none;min-width:1.7rem}
+#chs .list a span{font-size:.87rem;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#chs .list a.on{background:var(--sel)}
+#chs .list a.on i,#chs .list a.on span{color:var(--acc);font-weight:600}
+/* ---- v2.9：剧情演出悬浮播放器 ---- */
+#pfwin{position:fixed;z-index:70;width:340px;height:280px;background:#000;border:1px solid var(--line);
+border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}
+#pfwin.dragging .pfspr{transition:none!important}
+#pfwin.dragging .pfbox{backdrop-filter:none}
+#pfwin.dragging .pfbg{transition:none}
+#pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:
+ radial-gradient(circle at 50% 30%,#141822 0%,#07090d 100%);cursor:grab;touch-action:none}
+#pfwin .pfstage.drag{cursor:grabbing}
+#pfwin .pfbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55;
+filter:brightness(.8);transition:background-image .3s,opacity .3s}
+#pfwin .pfbg.cg{opacity:1;filter:none;background-size:contain;background-repeat:no-repeat;
+background-position:center}
+#pfwin .pfspr{position:absolute;bottom:12%;height:72%;width:42%;background-size:contain;
+background-repeat:no-repeat;background-position:bottom center;transform:translateX(-50%);
+transition:left .28s,opacity .28s,filter .28s;will-change:left}
+#pfwin .pfspr.dim{opacity:.4;filter:brightness(.4) saturate(.85)}
+#pfwin .pfspr.lit{opacity:1;filter:brightness(1.06) drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+#pfwin .pfspr.none{opacity:0}
+#pfwin .pfspr.ghost{
+border-radius:16px 16px 0 0;display:flex;align-items:flex-end;justify-content:center;
+color:#8d97a8;font-size:.62rem;padding-bottom:6px;text-align:center;
+text-shadow:0 1px 4px rgba(0,0,0,.9)}
+#pfwin .pfbox{position:absolute;left:0;right:0;bottom:0;background:rgba(8,9,12,.8);
+padding:.4rem .6rem .5rem;backdrop-filter:blur(4px)}
+#pfwin .pfname{font-size:.72rem;font-weight:700;color:var(--acc);margin-bottom:.12rem}
+#pfwin .pftext{font-size:.8rem;line-height:1.55;color:var(--fg);min-height:2.4em;max-height:4.3em;overflow:hidden}
+#pfwin .pftext.pfnar{color:#b9c4d4}
+#pfwin .pfbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:.28rem;
+padding:.28rem .4rem;background:linear-gradient(rgba(0,0,0,.6),transparent);z-index:5}
+#pfwin .pfbar button{border:1px solid rgba(255,255,255,.25);background:rgba(15,16,20,.65);color:#eee;
+border-radius:7px;font-size:.72rem;padding:.18rem .45rem;cursor:pointer;font-family:inherit}
+#pfwin .pfbar button:hover{border-color:var(--acc);color:var(--acc)}
+#pfwin .pfbar .sp{flex:1}
+#pfwin .pfbar .minb,#pfwin .pfbar .xb{width:1.5rem;height:1.5rem;padding:0;text-align:center}
+#pfwin .pfprog{position:absolute;top:.34rem;left:.4rem;font-size:.66rem;color:#aeb6c2;z-index:5;
+text-shadow:0 1px 3px rgba(0,0,0,.7);pointer-events:none}
+#pfwin .pfrs{position:absolute;right:0;bottom:0;width:18px;height:18px;cursor:nwse-resize;z-index:6;
+background:linear-gradient(135deg,transparent 50%,rgba(255,255,255,.5) 50%)}
+#pfmin{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(7.6rem + var(--sab));z-index:69;
+border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;
+padding:.4rem .85rem;font-size:.78rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25);display:none}
+body.pfnovel .pfmark{background:var(--sel);border-radius:8px;box-shadow:0 0 0 2px var(--sel)}
+html.prehide body{visibility:hidden}
+html.prehide body{visibility:hidden}
+body.pfnovel #pfwin .pfbox{display:none}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><div class="navs"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html" class="on">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div><div class="acts"><button onclick="pfToggle()" title="剧情演出：悬浮播放器（可拖动 / 缩放 / 最小化）">▷</button><button onclick="openNav()" title="全部页面">☰</button><button onclick="openBM()" title="书签">☆</button><button onclick="openSheet()" title="阅读设置：字号 · 配色 · 说话人颜色">Aa</button></div></div></div>
+<div class="wrap">
+<nav class="crumb"><a href="../index.html">目录</a><span>›</span><a href="index.html">敌人档案</a></nav>
+<header class="top"><h1>萨卡兹</h1><p class="sub">126 个单位</p></header>
+<div class="bar"><input id="q" placeholder="搜索名称 / 描述 / 登场活动"><select id="rk"><option value="">全部级别</option><option>普通</option><option>精英</option><option>领袖</option></select><span class="cnt" id="cnt"></span></div>
+<div class="ecard" data-s="w 整合运动干部，萨卡兹雇佣兵，携带形似拉特兰铳的武器，但几乎只是用爆破物和投掷物进行攻击。常使用大量活性源石爆破物在侧面战场进行破坏。行动非常诡异，让人摸不着头脑…… 初始 萨卡兹" data-rk="领袖"><img src="../images/enemy/2493a9039e.webp" alt="" loading="lazy"><div><b>W</b><span class="tag">领袖</span><span class="tag">初始</span><div class="stats">生命 10000 · 攻击 470 · 防御 100 · 法抗 50 · 重量 5 · 间隔 4.0</div><details><summary>描述与详情</summary><p>整合运动干部，萨卡兹雇佣兵，携带形似拉特兰铳的武器，但几乎只是用爆破物和投掷物进行攻击。常使用大量活性源石爆破物在侧面战场进行破坏。行动非常诡异，让人摸不着头脑……</p><p class="meta">W 物理 远程 地面 · <a href="https://prts.wiki/w/W%28%E6%95%8C%E6%96%B9%29" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="凋零骑士 散发着恐怖气息的断角萨卡兹骑士，有明显过度使用药物的痕迹。使用咒弓作战。能同时射击多个目标，并栽下凋零法术的种子。当腐败溃退时，他将肩负起完成使命的职责，大幅提升作战能力。与之敌对的骑士终将归于凋零。 玛莉娅临光 萨卡兹" data-rk="领袖"><img src="../images/enemy/b108d0b4c7.webp" alt="" loading="lazy"><div><b>凋零骑士</b><span class="tag">领袖</span><span class="tag">玛莉娅临光</span><div class="stats">生命 40000 · 攻击 500 · 防御 600 · 法抗 70 · 重量 6 · 间隔 4.0</div><details><summary>描述与详情</summary><p>散发着恐怖气息的断角萨卡兹骑士，有明显过度使用药物的痕迹。使用咒弓作战。能同时射击多个目标，并栽下凋零法术的种子。当腐败溃退时，他将肩负起完成使命的职责，大幅提升作战能力。与之敌对的骑士终将归于凋零。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>40000</td><td>500</td><td>600</td><td>70</td></tr><tr><td>级别1</td><td>60000</td><td>650</td><td></td><td></td></tr></table><p class="meta">DK2 法术 远程 地面 · <a href="https://prts.wiki/w/%E5%87%8B%E9%9B%B6%E9%AA%91%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="博卓卡斯替，圣卫铳骑 守卫圣城大门的教宗骑士。他相信秩序，愿意为律法治下的和平服务，但从不放弃心中的质疑。在未来，他将成为卡兹戴尔真正的“爱国者”。 萨卡兹的无终奇语 萨卡兹" data-rk="领袖"><img src="../images/enemy/613380748a.webp" alt="" loading="lazy"><div><b>博卓卡斯替，圣卫铳骑</b><span class="tag">领袖</span><span class="tag">萨卡兹的无终奇语</span><div class="stats">生命 150000 · 攻击 3000 · 防御 5000 · 法抗 80 · 重量 10 · 间隔 3.8</div><details><summary>描述与详情</summary><p>守卫圣城大门的教宗骑士。他相信秩序，愿意为律法治下的和平服务，但从不放弃心中的质疑。在未来，他将成为卡兹戴尔真正的“爱国者”。</p><p class="meta">SPT 物理 近战 远程 地面 · <a href="https://prts.wiki/w/%E5%8D%9A%E5%8D%93%E5%8D%A1%E6%96%AF%E6%9B%BF%EF%BC%8C%E5%9C%A3%E5%8D%AB%E9%93%B3%E9%AA%91" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="奎隆，摩诃萨埵权化 泰拉的觉者，阿纳萨。“文明的存续”为其宝轮，破碎的利剑为其法门。若众生有意解脱，他便要留在这尘土与石屑间，传经说法，再行苦路。 萨卡兹的无终奇语 萨卡兹" data-rk="领袖"><img src="../images/enemy/ef5ad68757.webp" alt="" loading="lazy"><div><b>奎隆，摩诃萨埵权化</b><span class="tag">领袖</span><span class="tag">萨卡兹的无终奇语</span><div class="stats">生命 300000 · 攻击 1800 · 防御 2000 · 法抗 75 · 重量 9 · 间隔 5.0</div><details><summary>描述与详情</summary><p>泰拉的觉者，阿纳萨。“文明的存续”为其宝轮，破碎的利剑为其法门。若众生有意解脱，他便要留在这尘土与石屑间，传经说法，再行苦路。</p><p class="meta">QLN 物理 近战 地面 · <a href="https://prts.wiki/w/%E5%A5%8E%E9%9A%86%EF%BC%8C%E6%91%A9%E8%AF%83%E8%90%A8%E5%9F%B5%E6%9D%83%E5%8C%96" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="女妖河谷的拂哀菈 只要能再做些什么，为河谷，为女妖，为那个孩子。 未许之地 萨卡兹" data-rk="领袖"><img src="../images/enemy/b6a2700be4.webp" alt="" loading="lazy"><div><b>女妖河谷的拂哀菈</b><span class="tag">领袖</span><span class="tag">未许之地</span><div class="stats">生命 70000 · 攻击 1200 · 防御 2000 · 法抗 50 · 重量 5 · 间隔 6.0</div><details><summary>描述与详情</summary><p>只要能再做些什么，为河谷，为女妖，为那个孩子。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>70000</td><td>1200</td><td>2000</td><td>50</td></tr><tr><td>级别1</td><td>110000</td><td>1700</td><td>2400</td><td></td></tr></table><p class="meta">VOV 物理 法术 近战 飞行 · <a href="https://prts.wiki/w/%E5%A5%B3%E5%A6%96%E6%B2%B3%E8%B0%B7%E7%9A%84%E6%8B%82%E5%93%80%E8%8F%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="引火的死魂灵 以自我为柴薪，以仇恨为火种，愤怒的烈焰永不熄灭。 主线第十四章 萨卡兹" data-rk="领袖"><img src="../images/enemy/7a20aa3e8a.webp" alt="" loading="lazy"><div><b>引火的死魂灵</b><span class="tag">领袖</span><span class="tag">主线第十四章</span><div class="stats">生命 500000 · 攻击 800 · 防御 200 · 法抗 50 · 重量 4 · 间隔 3.5</div><details><summary>描述与详情</summary><p>以自我为柴薪，以仇恨为火种，愤怒的烈焰永不熄灭。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>500000</td><td>800</td><td>200</td><td>50</td></tr><tr><td>级别1</td><td></td><td></td><td></td><td></td></tr></table><p class="meta">DS 法术 远程 地面 · <a href="https://prts.wiki/w/%E5%BC%95%E7%81%AB%E7%9A%84%E6%AD%BB%E9%AD%82%E7%81%B5" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="弗莱蒙特，诸思之解答 巫妖的领袖，卡兹戴尔民事纠纷的最高裁决者之一，老教师。你们在熔炉内的所为并未得到他的首肯，很危险，他的干涉纯粹是为了你们好。 萨卡兹的无终奇语 萨卡兹" data-rk="领袖"><img src="../images/enemy/9c35bf3ef1.webp" alt="" loading="lazy"><div><b>弗莱蒙特，诸思之解答</b><span class="tag">领袖</span><span class="tag">萨卡兹的无终奇语</span><div class="stats">生命 100000 · 攻击 1250 · 防御 1500 · 法抗 80 · 重量 7 · 间隔 3.5</div><details><summary>描述与详情</summary><p>巫妖的领袖，卡兹戴尔民事纠纷的最高裁决者之一，老教师。你们在熔炉内的所为并未得到他的首肯，很危险，他的干涉纯粹是为了你们好。</p><p class="meta">FMT 法术 远程 地面 · <a href="https://prts.wiki/w/%E5%BC%97%E8%8E%B1%E8%92%99%E7%89%B9%EF%BC%8C%E8%AF%B8%E6%80%9D%E4%B9%8B%E8%A7%A3%E7%AD%94" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="曼弗雷德 卡兹戴尔军事委员会成员，年轻的萨卡兹将军。在伦蒂尼姆收编了大量雇佣兵，组建并训练了一支拥有全新风貌的军队。持有的施术单元“提卡兹之根”为卡兹戴尔摄政王特雷西斯赐予，使用的剑术也由特雷西斯亲授。 主线第十章 萨卡兹" data-rk="领袖"><img src="../images/enemy/375b0804a7.webp" alt="" loading="lazy"><div><b>曼弗雷德</b><span class="tag">领袖</span><span class="tag">主线第十章</span><div class="stats">生命 40000 · 攻击 1000 · 防御 600 · 法抗 40 · 重量 8 · 间隔 5.0</div><details><summary>描述与详情</summary><p>卡兹戴尔军事委员会成员，年轻的萨卡兹将军。在伦蒂尼姆收编了大量雇佣兵，组建并训练了一支拥有全新风貌的军队。持有的施术单元“提卡兹之根”为卡兹戴尔摄政王特雷西斯赐予，使用的剑术也由特雷西斯亲授。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>40000</td><td>1000</td><td>600</td><td>40</td></tr><tr><td>级别1</td><td>60000</td><td>1200</td><td></td><td></td></tr></table><p class="meta">MAN 法术 远程 地面 · <a href="https://prts.wiki/w/%E6%9B%BC%E5%BC%97%E9%9B%B7%E5%BE%B7" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="歌利亚 最强的歌利亚勇士，即使从不提起自己的名字，亦将跻身“六英雄”之列——他的理想比他的力量更加配得上“英雄”的称号。 萨卡兹的无终奇语 萨卡兹" data-rk="领袖"><img src="../images/enemy/544eda6f44.webp" alt="" loading="lazy"><div><b>歌利亚</b><span class="tag">领袖</span><span class="tag">萨卡兹的无终奇语</span><div class="stats">生命 80000 · 攻击 2350 · 防御 1000 · 法抗 25 · 重量 5 · 间隔 6.0</div><details><summary>描述与详情</summary><p>最强的歌利亚勇士，即使从不提起自己的名字，亦将跻身“六英雄”之列——他的理想比他的力量更加配得上“英雄”的称号。</p><p class="meta">GLT 物理 近战 地面 · <a href="https://prts.wiki/w/%E6%AD%8C%E5%88%A9%E4%BA%9A" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="泥岩 年龄不详，性别不详，履历不详，在莱塔尼亚诸城之间的荒野间流浪的感染者组织领袖，曾是整合运动的一员，如今被迫走上战场的泥岩究竟抱着何种念想？ 沃伦姆德的薄暮 萨卡兹" data-rk="领袖"><img src="../images/enemy/a60983862f.webp" alt="" loading="lazy"><div><b>泥岩</b><span class="tag">领袖</span><span class="tag">沃伦姆德的薄暮</span><div class="stats">生命 45000 · 攻击 800 · 防御 1000 · 法抗 30 · 重量 6 · 间隔 4.5</div><details><summary>描述与详情</summary><p>年龄不详，性别不详，履历不详，在莱塔尼亚诸城之间的荒野间流浪的感染者组织领袖，曾是整合运动的一员，如今被迫走上战场的泥岩究竟抱着何种念想？</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>45000</td><td>800</td><td>1000</td><td>30</td></tr><tr><td>级别1</td><td>55000</td><td>1000</td><td></td><td></td></tr></table><p class="meta">MR 物理 近战 地面 · <a href="https://prts.wiki/w/%E6%B3%A5%E5%B2%A9%28%E6%95%8C%E6%96%B9%29" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="熔戈者，护王余火 从谴罚氏族中最年轻的将领，到最后一位炎魔。面对围攻，他戍守在君王的遗骨前三天三夜。终于，在最后的火光中，他见到了那许诺里的故乡。 纷争演绎 萨卡兹" data-rk="领袖"><img src="../images/enemy/3c08a32913.webp" alt="" loading="lazy"><div><b>熔戈者，护王余火</b><span class="tag">领袖</span><span class="tag">纷争演绎</span><div class="stats">生命 40000 · 攻击 1500 · 防御 1500 · 法抗 50 · 重量 8 · 间隔 4.5</div><details><summary>描述与详情</summary><p>从谴罚氏族中最年轻的将领，到最后一位炎魔。面对围攻，他戍守在君王的遗骨前三天三夜。终于，在最后的火光中，他见到了那许诺里的故乡。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别B</td><td>40000</td><td>1500</td><td>1500</td><td>50</td></tr><tr><td>级别A</td><td>70000</td><td>2200</td><td></td><td></td></tr><tr><td>级别S</td><td>100000</td><td>3000</td><td>2000</td><td>60</td></tr></table><p class="meta">SFR01 物理 法术 近战 地面 · <a href="https://prts.wiki/w/%E7%86%94%E6%88%88%E8%80%85%EF%BC%8C%E6%8A%A4%E7%8E%8B%E4%BD%99%E7%81%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="爱国者 年久失修的铠甲多处破损，曾经坚锐的巨戟锋蚀刃锈。但爱国者永不动摇，绝不退缩，从不怜悯。他与命运较量许久，他要割开命运的咽喉。 主线第七章 萨卡兹" data-rk="领袖"><img src="../images/enemy/0b682bb796.webp" alt="" loading="lazy"><div><b>爱国者</b><span class="tag">领袖</span><span class="tag">主线第七章</span><div class="stats">生命 45000 · 攻击 1600 · 防御 500 · 法抗 45 · 重量 7 · 间隔 4.0</div><details><summary>描述与详情</summary><p>年久失修的铠甲多处破损，曾经坚锐的巨戟锋蚀刃锈。但爱国者永不动摇，绝不退缩，从不怜悯。他与命运较量许久，他要割开命运的咽喉。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>45000</td><td>1600</td><td>500</td><td>45</td></tr><tr><td>级别1</td><td>60000</td><td>2000</td><td></td><td></td></tr></table><p class="meta">PT 物理 近战 地面 · <a href="https://prts.wiki/w/%E7%88%B1%E5%9B%BD%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="特蕾西娅 早已逝去之人，早已宽恕之罪。 主线第十四章 萨卡兹" data-rk="领袖"><img src="../images/enemy/db13afe8b9.webp" alt="" loading="lazy"><div><b>特蕾西娅</b><span class="tag">领袖</span><span class="tag">主线第十四章</span><div class="stats">生命 50000 · 攻击 200 · 防御 500 · 法抗 60 · 重量 4 · 间隔 3.5</div><details><summary>描述与详情</summary><p>早已逝去之人，早已宽恕之罪。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>50000</td><td>200</td><td>500</td><td>60</td></tr><tr><td>级别1</td><td>80000</td><td>300</td><td></td><td>80</td></tr></table><p class="meta">THA3 法术 远程 地面 · <a href="https://prts.wiki/w/%E7%89%B9%E8%95%BE%E8%A5%BF%E5%A8%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="特蕾西娅，“魔王” 一位谦卑的英雄，一个瑰丽的梦想。未来在她眼中凝聚，道路在她脚下消散。 巴别塔 萨卡兹" data-rk="领袖"><img src="../images/enemy/6605dd7713.webp" alt="" loading="lazy"><div><b>特蕾西娅，“魔王”</b><span class="tag">领袖</span><span class="tag">巴别塔</span><div class="stats">生命 20000 · 攻击 1500 · 防御 2000 · 法抗 80 · 重量 3 · 间隔 1.0</div><details><summary>描述与详情</summary><p>一位谦卑的英雄，一个瑰丽的梦想。未来在她眼中凝聚，道路在她脚下消散。</p><p class="meta">THA1 无 不攻击 地面 · <a href="https://prts.wiki/w/%E7%89%B9%E8%95%BE%E8%A5%BF%E5%A8%85%EF%BC%8C%E2%80%9C%E9%AD%94%E7%8E%8B%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="特雷西斯 特雷西斯，卡兹戴尔摄政王。已于伦蒂尼姆召集萨卡兹大军，并占领碎片大厦。如果无法阻止他向大公爵宣战，全面战争一触即发。 主线第十一章 萨卡兹" data-rk="领袖"><img src="../images/enemy/3b81ff338a.webp" alt="" loading="lazy"><div><b>特雷西斯</b><span class="tag">领袖</span><span class="tag">主线第十一章</span><div class="stats">生命 50000 · 攻击 0 · 防御 3000 · 法抗 90 · 重量 6 · 间隔 4.0</div><details><summary>描述与详情</summary><p>特雷西斯，卡兹戴尔摄政王。已于伦蒂尼姆召集萨卡兹大军，并占领碎片大厦。如果无法阻止他向大公爵宣战，全面战争一触即发。</p><p class="meta">THE 物理 近战 地面 · <a href="https://prts.wiki/w/%E7%89%B9%E9%9B%B7%E8%A5%BF%E6%96%AF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="特雷西斯，黑冠尊主 大地的征服者，但他手中的笔并未在那张仪式性的地契上留下任何痕迹。赋予他和妹妹的真正责任还未到来，王冠的重量随时提醒着他们这一点。 萨卡兹的无终奇语 萨卡兹" data-rk="领袖"><img src="../images/enemy/30812b584b.webp" alt="" loading="lazy"><div><b>特雷西斯，黑冠尊主</b><span class="tag">领袖</span><span class="tag">萨卡兹的无终奇语</span><div class="stats">生命 120000 · 攻击 1800 · 防御 2000 · 法抗 60 · 重量 5 · 间隔 3.8</div><details><summary>描述与详情</summary><p>大地的征服者，但他手中的笔并未在那张仪式性的地契上留下任何痕迹。赋予他和妹妹的真正责任还未到来，王冠的重量随时提醒着他们这一点。</p><p class="meta">TRS 物理 近战 地面 · <a href="https://prts.wiki/w/%E7%89%B9%E9%9B%B7%E8%A5%BF%E6%96%AF%EF%BC%8C%E9%BB%91%E5%86%A0%E5%B0%8A%E4%B8%BB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="编织泪水的术师 年轻的咒术大师，未来的女妖之主，亦将跻身“六英雄”之列——但无论是那面纱，还是她用来涂抹大地的漆料，都并不来自你所知的卡兹戴尔。 萨卡兹的无终奇语 萨卡兹" data-rk="领袖"><img src="../images/enemy/78080decea.webp" alt="" loading="lazy"><div><b>编织泪水的术师</b><span class="tag">领袖</span><span class="tag">萨卡兹的无终奇语</span><div class="stats">生命 55000 · 攻击 350 · 防御 500 · 法抗 70 · 重量 5 · 间隔 3.9</div><details><summary>描述与详情</summary><p>年轻的咒术大师，未来的女妖之主，亦将跻身“六英雄”之列——但无论是那面纱，还是她用来涂抹大地的漆料，都并不来自你所知的卡兹戴尔。</p><p class="meta">LMS 法术 远程 地面 · <a href="https://prts.wiki/w/%E7%BC%96%E7%BB%87%E6%B3%AA%E6%B0%B4%E7%9A%84%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="腐败骑士 散发着恐怖气息的断角萨卡兹骑士，有明显过度使用药物的痕迹。使用战锤作战。拥有粉碎敌人的可怕力量，眼中只有目标。当凋零溃退时，他将肩负起完成使命的职责，大幅提升作战能力。他踏出的每一步都是为了散播腐败。 玛莉娅临光 萨卡兹" data-rk="领袖"><img src="../images/enemy/6408063a85.webp" alt="" loading="lazy"><div><b>腐败骑士</b><span class="tag">领袖</span><span class="tag">玛莉娅临光</span><div class="stats">生命 40000 · 攻击 1200 · 防御 1200 · 法抗 30 · 重量 6 · 间隔 4.0</div><details><summary>描述与详情</summary><p>散发着恐怖气息的断角萨卡兹骑士，有明显过度使用药物的痕迹。使用战锤作战。拥有粉碎敌人的可怕力量，眼中只有目标。当凋零溃退时，他将肩负起完成使命的职责，大幅提升作战能力。他踏出的每一步都是为了散播腐败。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>40000</td><td>1200</td><td>1200</td><td>30</td></tr><tr><td>级别1</td><td>60000</td><td>1400</td><td></td><td></td></tr></table><p class="meta">DK1 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%85%90%E8%B4%A5%E9%AA%91%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="菈玛莲 年轻的咒术大师，未来的女妖之主，亦将跻身“六英雄”之列——但她展现出的并不是这一种印象，那个笑容并不属于二百年前的她。 萨卡兹的无终奇语 萨卡兹" data-rk="领袖"><img src="../images/enemy/98883afa6e.webp" alt="" loading="lazy"><div><b>菈玛莲</b><span class="tag">领袖</span><span class="tag">萨卡兹的无终奇语</span><div class="stats">生命 55000 · 攻击 900 · 防御 500 · 法抗 70 · 重量 5 · 间隔 3.9</div><details><summary>描述与详情</summary><p>年轻的咒术大师，未来的女妖之主，亦将跻身“六英雄”之列——但她展现出的并不是这一种印象，那个笑容并不属于二百年前的她。</p><p class="meta">LMR 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%8F%88%E7%8E%9B%E8%8E%B2" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹百夫长 整合运动干部，萨卡兹雇佣兵。带领一部分萨卡兹雇佣兵进行正面作战。有限的情报显示他平时较为沉默寡言，无法从其口中获得情报。 初始 萨卡兹" data-rk="领袖"><img src="../images/enemy/b05c2cd2c8.webp" alt="" loading="lazy"><div><b>萨卡兹百夫长</b><span class="tag">领袖</span><span class="tag">初始</span><div class="stats">生命 15000 · 攻击 700 · 防御 250 · 法抗 35 · 重量 5 · 间隔 5.0</div><details><summary>描述与详情</summary><p>整合运动干部，萨卡兹雇佣兵。带领一部分萨卡兹雇佣兵进行正面作战。有限的情报显示他平时较为沉默寡言，无法从其口中获得情报。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>15000</td><td>700</td><td>250</td><td>35</td></tr><tr><td>级别1</td><td>23000</td><td>950</td><td></td><td></td></tr></table><p class="meta">SC 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%99%BE%E5%A4%AB%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="遗忘创伤的战士 最强的歌利亚勇士，即使从不提起自己的名字，亦将跻身“六英雄”之列——他选择了忘记那些致命伤口，为他信赖的朋友和君王奉献一切。 萨卡兹的无终奇语 萨卡兹" data-rk="领袖"><img src="../images/enemy/2b72929aa9.webp" alt="" loading="lazy"><div><b>遗忘创伤的战士</b><span class="tag">领袖</span><span class="tag">萨卡兹的无终奇语</span><div class="stats">生命 80000 · 攻击 1850 · 防御 1000 · 法抗 20 · 重量 5 · 间隔 6.0</div><details><summary>描述与详情</summary><p>最强的歌利亚勇士，即使从不提起自己的名字，亦将跻身“六英雄”之列——他选择了忘记那些致命伤口，为他信赖的朋友和君王奉献一切。</p><p class="meta">GLS 物理 近战 地面 · <a href="https://prts.wiki/w/%E9%81%97%E5%BF%98%E5%88%9B%E4%BC%A4%E7%9A%84%E6%88%98%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="“慰朽灵幛” “慰朽灵幛”，抚慰枯朽遗骸的衣袍。他曾经因暴食而臃肿，但如今，他却反过来哺育着自己欲壑难填的同胞。吞噬与滋养，贪婪与奉献，本就是食腐者的一体两面。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/f0e529f0fa.webp" alt="" loading="lazy"><div><b>“慰朽灵幛”</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 18000 · 攻击 1200 · 防御 500 · 法抗 50 · 重量 4 · 间隔 5.0</div><details><summary>描述与详情</summary><p>“慰朽灵幛”，抚慰枯朽遗骸的衣袍。他曾经因暴食而臃肿，但如今，他却反过来哺育着自己欲壑难填的同胞。吞噬与滋养，贪婪与奉献，本就是食腐者的一体两面。</p><p class="meta">NAC25 物理 远程 地面 · <a href="https://prts.wiki/w/%E2%80%9C%E6%85%B0%E6%9C%BD%E7%81%B5%E5%B9%9B%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="“灵幛” “灵幛”，缠裹已死之躯的衣袍。他曾经因饥饿而干瘪，但如今，他被食腐者之王的力量哺育着。吞噬与滋养，贪婪与奉献，本就是食腐者的一体两面。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/3815ff2565.webp" alt="" loading="lazy"><div><b>“灵幛”</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 15000 · 攻击 900 · 防御 500 · 法抗 50 · 重量 4 · 间隔 5.0</div><details><summary>描述与详情</summary><p>“灵幛”，缠裹已死之躯的衣袍。他曾经因饥饿而干瘪，但如今，他被食腐者之王的力量哺育着。吞噬与滋养，贪婪与奉献，本就是食腐者的一体两面。</p><p class="meta">NAC24 物理 远程 地面 · <a href="https://prts.wiki/w/%E2%80%9C%E7%81%B5%E5%B9%9B%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="增强型爆燃厨具巨人 佣兵们能够把任何合适的素材制作成像样的武器。这个摇晃前行的巨大机械构装体挥舞着产自拉特兰的厨具，试图把面前的敌人通通打烂。 巴别塔 萨卡兹" data-rk="精英"><img src="../images/enemy/9f4534f60a.webp" alt="" loading="lazy"><div><b>增强型爆燃厨具巨人</b><span class="tag">精英</span><span class="tag">巴别塔</span><div class="stats">生命 12000 · 攻击 700 · 防御 3200 · 法抗 80 · 重量 5 · 间隔 6.0</div><details><summary>描述与详情</summary><p>佣兵们能够把任何合适的素材制作成像样的武器。这个摇晃前行的巨大机械构装体挥舞着产自拉特兰的厨具，试图把面前的敌人通通打烂。</p><p class="meta">SMN10 物理 远程 地面 · <a href="https://prts.wiki/w/%E5%A2%9E%E5%BC%BA%E5%9E%8B%E7%88%86%E7%87%83%E5%8E%A8%E5%85%B7%E5%B7%A8%E4%BA%BA" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="孽罪奇美拉 赦罪师制造的扭曲造物，融合了多种萨卡兹部族血脉的生物兵器，它的身上极易沾染源石粉尘，在巨翼的扇动下，这些粉尘会弥散到一切它所踏足的地方。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/37ae3aa706.webp" alt="" loading="lazy"><div><b>孽罪奇美拉</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 20000 · 攻击 800 · 防御 1000 · 法抗 50 · 重量 4 · 间隔 5.0</div><details><summary>描述与详情</summary><p>赦罪师制造的扭曲造物，融合了多种萨卡兹部族血脉的生物兵器，它的身上极易沾染源石粉尘，在巨翼的扇动下，这些粉尘会弥散到一切它所踏足的地方。</p><p class="meta">ABS1 物理 法术 近战 地面 · <a href="https://prts.wiki/w/%E5%AD%BD%E7%BD%AA%E5%A5%87%E7%BE%8E%E6%8B%89" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="孽茨雷，“食腐者之王” 飘荡的身形和枯朽的法术彰显着千疮之躯的凛然意志——战争已至。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/9a49cddb6b.webp" alt="" loading="lazy"><div><b>孽茨雷，“食腐者之王”</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 100000 · 攻击 400 · 防御 600 · 法抗 50 · 重量 4 · 间隔 3.5</div><details><summary>描述与详情</summary><p>飘荡的身形和枯朽的法术彰显着千疮之躯的凛然意志——战争已至。</p><p class="meta">近战 地面 · <a href="https://prts.wiki/w/%E5%AD%BD%E8%8C%A8%E9%9B%B7%EF%BC%8C%E2%80%9C%E9%A3%9F%E8%85%90%E8%80%85%E4%B9%8B%E7%8E%8B%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="愧悔魂灵圣杯 因死魂灵的意志而诞生的魂灵圣杯，盛着无限的悔恨，往事已不可追，它却仍会因往昔而苦。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/e3a06c1ac7.webp" alt="" loading="lazy"><div><b>愧悔魂灵圣杯</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 100000 · 攻击 0 · 防御 0 · 法抗 30 · 重量 7 · 间隔 4.0</div><details><summary>描述与详情</summary><p>因死魂灵的意志而诞生的魂灵圣杯，盛着无限的悔恨，往事已不可追，它却仍会因往昔而苦。</p><p class="meta">ABS6 无 不攻击 飞行 · <a href="https://prts.wiki/w/%E6%84%A7%E6%82%94%E9%AD%82%E7%81%B5%E5%9C%A3%E6%9D%AF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="抗拒之火炎熔 罗德岛干员炎熔，正在接受多名精英干员的指导训练。她在法术领域展露的天赋只是一方面，精英干员们愿意倾囊相授，更是因为看重她拥有绝不轻易放弃使命的决心。 矢量突破s2 萨卡兹" data-rk="精英"><img src="../images/enemy/9269faeb88.webp" alt="" loading="lazy"><div><b>抗拒之火炎熔</b><span class="tag">精英</span><span class="tag">矢量突破S2</span><div class="stats">生命 70000 · 攻击 700 · 防御 800 · 法抗 60 · 重量 1 · 间隔 2.5</div><details><summary>描述与详情</summary><p>罗德岛干员炎熔，正在接受多名精英干员的指导训练。她在法术领域展露的天赋只是一方面，精英干员们愿意倾囊相授，更是因为看重她拥有绝不轻易放弃使命的决心。</p><p class="meta">SFR13 法术 近战 地面 · <a href="https://prts.wiki/w/%E6%8A%97%E6%8B%92%E4%B9%8B%E7%81%AB%E7%82%8E%E7%86%94" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="指挥官厄尔苏拉 “生命脊椎”的指挥官，军事委员会最年轻的少校厄尔苏拉，她为之而战的不是某些具体的人或组织，而是卡兹戴尔将来能真正成为一个国家的可能。 主线第十三章 萨卡兹" data-rk="精英"><img src="../images/enemy/19853afb67.webp" alt="" loading="lazy"><div><b>指挥官厄尔苏拉</b><span class="tag">精英</span><span class="tag">主线第十三章</span><div class="stats">生命 30000 · 攻击 800 · 防御 800 · 法抗 50 · 重量 7 · 间隔 3.7</div><details><summary>描述与详情</summary><p>“生命脊椎”的指挥官，军事委员会最年轻的少校厄尔苏拉，她为之而战的不是某些具体的人或组织，而是卡兹戴尔将来能真正成为一个国家的可能。</p><p class="meta">SSK11 法术 远程 地面 · <a href="https://prts.wiki/w/%E6%8C%87%E6%8C%A5%E5%AE%98%E5%8E%84%E5%B0%94%E8%8B%8F%E6%8B%89" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="棱镜魂灵残迹 因死魂灵的意志而诞生的高级魂灵残迹，吸纳了那些徘徊的涡流后，磅礴的巫术与情感会同时释放出来，贯穿面前与身后的所有敌人。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/e6483b5a5e.webp" alt="" loading="lazy"><div><b>棱镜魂灵残迹</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 10000 · 攻击 400 · 防御 400 · 法抗 50 · 重量 4 · 间隔 4.0</div><details><summary>描述与详情</summary><p>因死魂灵的意志而诞生的高级魂灵残迹，吸纳了那些徘徊的涡流后，磅礴的巫术与情感会同时释放出来，贯穿面前与身后的所有敌人。</p><p class="meta">ABS5 法术 远程 地面 · <a href="https://prts.wiki/w/%E6%A3%B1%E9%95%9C%E9%AD%82%E7%81%B5%E6%AE%8B%E8%BF%B9" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="殉亡魂灵圣杯 因死魂灵的意志而诞生的高级魂灵圣杯，盛着无限的决意，未来尚不可问，而结局早已注定。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/9b20bf126c.webp" alt="" loading="lazy"><div><b>殉亡魂灵圣杯</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 125000 · 攻击 0 · 防御 0 · 法抗 30 · 重量 7 · 间隔 4.0</div><details><summary>描述与详情</summary><p>因死魂灵的意志而诞生的高级魂灵圣杯，盛着无限的决意，未来尚不可问，而结局早已注定。</p><p class="meta">ABS7 无 不攻击 飞行 · <a href="https://prts.wiki/w/%E6%AE%89%E4%BA%A1%E9%AD%82%E7%81%B5%E5%9C%A3%E6%9D%AF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="泥岩小队掷能者 泥岩的萨卡兹小队。将萨卡兹的战术与莱塔尼亚法术相融合，投掷出的能量块具有物理杀伤效果，会优先攻击占领协议入口的我方单位 沃伦姆德的薄暮 萨卡兹" data-rk="精英"><img src="../images/enemy/108f4f4699.webp" alt="" loading="lazy"><div><b>泥岩小队掷能者</b><span class="tag">精英</span><span class="tag">沃伦姆德的薄暮</span><div class="stats">生命 7000 · 攻击 400 · 防御 400 · 法抗 30 · 重量 3 · 间隔 2.6</div><details><summary>描述与详情</summary><p>泥岩的萨卡兹小队。将萨卡兹的战术与莱塔尼亚法术相融合，投掷出的能量块具有物理杀伤效果，会优先攻击占领协议入口的我方单位</p><p class="meta">L9 物理 远程 地面 · <a href="https://prts.wiki/w/%E6%B3%A5%E5%B2%A9%E5%B0%8F%E9%98%9F%E6%8E%B7%E8%83%BD%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="泥岩小队掷能者组长 泥岩的萨卡兹小队。将萨卡兹的战术与莱塔尼亚法术相融合，具有更强的法术天赋，投掷出的能量块具有物理杀伤效果，会优先攻击占领协议入口的我方单位 沃伦姆德的薄暮 萨卡兹" data-rk="精英"><img src="../images/enemy/d588ace7e0.webp" alt="" loading="lazy"><div><b>泥岩小队掷能者组长</b><span class="tag">精英</span><span class="tag">沃伦姆德的薄暮</span><div class="stats">生命 10000 · 攻击 500 · 防御 500 · 法抗 30 · 重量 3 · 间隔 2.6</div><details><summary>描述与详情</summary><p>泥岩的萨卡兹小队。将萨卡兹的战术与莱塔尼亚法术相融合，具有更强的法术天赋，投掷出的能量块具有物理杀伤效果，会优先攻击占领协议入口的我方单位</p><p class="meta">L10 物理 远程 地面 · <a href="https://prts.wiki/w/%E6%B3%A5%E5%B2%A9%E5%B0%8F%E9%98%9F%E6%8E%B7%E8%83%BD%E8%80%85%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="泥岩小队践行者 泥岩的萨卡兹小队。与领袖出生入死的经验使得他们拥有独特的战术体系，法术共鸣产生的屏障可以抵挡法术伤害，屏障存在时增加生命上限及攻击速度。 沃伦姆德的薄暮 萨卡兹" data-rk="精英"><img src="../images/enemy/e4ecbe6703.webp" alt="" loading="lazy"><div><b>泥岩小队践行者</b><span class="tag">精英</span><span class="tag">沃伦姆德的薄暮</span><div class="stats">生命 10000 · 攻击 900 · 防御 800 · 法抗 30 · 重量 3 · 间隔 3.5</div><details><summary>描述与详情</summary><p>泥岩的萨卡兹小队。与领袖出生入死的经验使得他们拥有独特的战术体系，法术共鸣产生的屏障可以抵挡法术伤害，屏障存在时增加生命上限及攻击速度。</p><p class="meta">L11 物理 近战 地面 · <a href="https://prts.wiki/w/%E6%B3%A5%E5%B2%A9%E5%B0%8F%E9%98%9F%E8%B7%B5%E8%A1%8C%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="泥岩小队践行者组长 泥岩的萨卡兹小队精英。与领袖出生入死的经验使得他们拥有独特的战术体系，法术共鸣产生的屏障可以抵挡法术伤害，屏障存在时增加生命上限及攻击速度。 沃伦姆德的薄暮 萨卡兹" data-rk="精英"><img src="../images/enemy/bc8d6e30c3.webp" alt="" loading="lazy"><div><b>泥岩小队践行者组长</b><span class="tag">精英</span><span class="tag">沃伦姆德的薄暮</span><div class="stats">生命 13000 · 攻击 1000 · 防御 800 · 法抗 30 · 重量 3 · 间隔 3.5</div><details><summary>描述与详情</summary><p>泥岩的萨卡兹小队精英。与领袖出生入死的经验使得他们拥有独特的战术体系，法术共鸣产生的屏障可以抵挡法术伤害，屏障存在时增加生命上限及攻击速度。</p><p class="meta">L12 物理 近战 地面 · <a href="https://prts.wiki/w/%E6%B3%A5%E5%B2%A9%E5%B0%8F%E9%98%9F%E8%B7%B5%E8%A1%8C%E8%80%85%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="注能魂灵法骸 因死魂灵的意志而诞生的魂灵法骸，记忆中无数英雄的战斗技巧皆加诸其身。英雄尽死，只余早已模糊的背影。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/da7a76fde2.webp" alt="" loading="lazy"><div><b>注能魂灵法骸</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 15000 · 攻击 900 · 防御 800 · 法抗 50 · 重量 4 · 间隔 3.5</div><details><summary>描述与详情</summary><p>因死魂灵的意志而诞生的魂灵法骸，记忆中无数英雄的战斗技巧皆加诸其身。英雄尽死，只余早已模糊的背影。</p><p class="meta">ABS8 物理 法术 近战 地面 · <a href="https://prts.wiki/w/%E6%B3%A8%E8%83%BD%E9%AD%82%E7%81%B5%E6%B3%95%E9%AA%B8" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="流浪佣兵“剪刀手” 将聚成一团的锋利刀刃作为武器的佣兵，据说经常误伤队友，因此找不到伙伴。 巴别塔 萨卡兹" data-rk="精英"><img src="../images/enemy/40f91907ad.webp" alt="" loading="lazy"><div><b>流浪佣兵“剪刀手”</b><span class="tag">精英</span><span class="tag">巴别塔</span><div class="stats">生命 13000 · 攻击 700 · 防御 700 · 法抗 20 · 重量 3 · 间隔 4.0</div><details><summary>描述与详情</summary><p>将聚成一团的锋利刀刃作为武器的佣兵，据说经常误伤队友，因此找不到伙伴。</p><p class="meta">SMN13 物理 近战 地面 · <a href="https://prts.wiki/w/%E6%B5%81%E6%B5%AA%E4%BD%A3%E5%85%B5%E2%80%9C%E5%89%AA%E5%88%80%E6%89%8B%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="流浪佣兵“编织者” 能够熟练运用新式装备的佣兵，水平精进甚至可以利用手头的装备灵活地操作纺织机。 巴别塔 萨卡兹" data-rk="精英"><img src="../images/enemy/2180dd9f68.webp" alt="" loading="lazy"><div><b>流浪佣兵“编织者”</b><span class="tag">精英</span><span class="tag">巴别塔</span><div class="stats">生命 18000 · 攻击 820 · 防御 900 · 法抗 20 · 重量 3 · 间隔 4.0</div><details><summary>描述与详情</summary><p>能够熟练运用新式装备的佣兵，水平精进甚至可以利用手头的装备灵活地操作纺织机。</p><p class="meta">SMN14 物理 近战 地面 · <a href="https://prts.wiki/w/%E6%B5%81%E6%B5%AA%E4%BD%A3%E5%85%B5%E2%80%9C%E7%BC%96%E7%BB%87%E8%80%85%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="渎罪奇美拉 赦罪师精心制造的扭曲造物，融合了多种萨卡兹部族纯净血脉的生物兵器，它的身上极易沾染源石粉尘，在巨翼的扇动下，这些粉尘会弥散到一切它所踏足的地方，宣泄它无尽的怒火。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/15d484aa65.webp" alt="" loading="lazy"><div><b>渎罪奇美拉</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 25000 · 攻击 1200 · 防御 1200 · 法抗 50 · 重量 4 · 间隔 5.0</div><details><summary>描述与详情</summary><p>赦罪师精心制造的扭曲造物，融合了多种萨卡兹部族纯净血脉的生物兵器，它的身上极易沾染源石粉尘，在巨翼的扇动下，这些粉尘会弥散到一切它所踏足的地方，宣泄它无尽的怒火。</p><p class="meta">ABS2 物理 法术 近战 地面 · <a href="https://prts.wiki/w/%E6%B8%8E%E7%BD%AA%E5%A5%87%E7%BE%8E%E6%8B%89" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="游击队萨卡兹战士 拥护爱国者的游击队萨卡兹战士，无法理解游击队的特殊作战术语。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的攻击变为法术伤害。 主线第七章 萨卡兹" data-rk="精英"><img src="../images/enemy/0cb1b392eb.webp" alt="" loading="lazy"><div><b>游击队萨卡兹战士</b><span class="tag">精英</span><span class="tag">主线第七章</span><div class="stats">生命 8000 · 攻击 480 · 防御 400 · 法抗 50 · 重量 2 · 间隔 2.5</div><details><summary>描述与详情</summary><p>拥护爱国者的游击队萨卡兹战士，无法理解游击队的特殊作战术语。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的攻击变为法术伤害。</p><p class="meta">SP6 物理 近战 地面 · <a href="https://prts.wiki/w/%E6%B8%B8%E5%87%BB%E9%98%9F%E8%90%A8%E5%8D%A1%E5%85%B9%E6%88%98%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="游击队萨卡兹战士组长 相比普通萨卡兹战士，拥有更强破坏力的游击队菁英，无法理解游击队的作战术语。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的攻击变为法术伤害。 主线第七章 萨卡兹" data-rk="精英"><img src="../images/enemy/fba8b7c111.webp" alt="" loading="lazy"><div><b>游击队萨卡兹战士组长</b><span class="tag">精英</span><span class="tag">主线第七章</span><div class="stats">生命 12000 · 攻击 580 · 防御 400 · 法抗 50 · 重量 2 · 间隔 2.5</div><details><summary>描述与详情</summary><p>相比普通萨卡兹战士，拥有更强破坏力的游击队菁英，无法理解游击队的作战术语。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的攻击变为法术伤害。</p><p class="meta">SP7 物理 近战 地面 · <a href="https://prts.wiki/w/%E6%B8%B8%E5%87%BB%E9%98%9F%E8%90%A8%E5%8D%A1%E5%85%B9%E6%88%98%E5%A3%AB%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="游击队萨卡兹术师 拥护爱国者的游击队萨卡兹术师，无法理解游击队的特殊作战术语。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的施术范围增加。 主线第七章 萨卡兹" data-rk="精英"><img src="../images/enemy/5aaa04a55e.webp" alt="" loading="lazy"><div><b>游击队萨卡兹术师</b><span class="tag">精英</span><span class="tag">主线第七章</span><div class="stats">生命 7000 · 攻击 350 · 防御 400 · 法抗 50 · 重量 2 · 间隔 5.0</div><details><summary>描述与详情</summary><p>拥护爱国者的游击队萨卡兹术师，无法理解游击队的特殊作战术语。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的施术范围增加。</p><p class="meta">SP8 法术 远程 地面 · <a href="https://prts.wiki/w/%E6%B8%B8%E5%87%BB%E9%98%9F%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="游击队萨卡兹术师组长 相比普通萨卡兹术师，拥有更强破坏力的游击队精英。无法理解游击队的作战术语。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的施术范围增加。 主线第七章 萨卡兹" data-rk="精英"><img src="../images/enemy/2715b61c6f.webp" alt="" loading="lazy"><div><b>游击队萨卡兹术师组长</b><span class="tag">精英</span><span class="tag">主线第七章</span><div class="stats">生命 10000 · 攻击 450 · 防御 400 · 法抗 50 · 重量 2 · 间隔 5.0</div><details><summary>描述与详情</summary><p>相比普通萨卡兹术师，拥有更强破坏力的游击队精英。无法理解游击队的作战术语。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的施术范围增加。</p><p class="meta">SP9 法术 远程 地面 · <a href="https://prts.wiki/w/%E6%B8%B8%E5%87%BB%E9%98%9F%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9C%AF%E5%B8%88%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="爆燃厨具巨人 佣兵们能够把任何合适的素材制作成像样的武器。这个摇晃前行的巨大机械构装体挥舞着产自拉特兰的厨具，行动时一边漏出燃料一边发出噗噗的响声。 巴别塔 萨卡兹" data-rk="精英"><img src="../images/enemy/4555ed24d6.webp" alt="" loading="lazy"><div><b>爆燃厨具巨人</b><span class="tag">精英</span><span class="tag">巴别塔</span><div class="stats">生命 10000 · 攻击 600 · 防御 2600 · 法抗 80 · 重量 5 · 间隔 6.0</div><details><summary>描述与详情</summary><p>佣兵们能够把任何合适的素材制作成像样的武器。这个摇晃前行的巨大机械构装体挥舞着产自拉特兰的厨具，行动时一边漏出燃料一边发出噗噗的响声。</p><p class="meta">SMN9 物理 远程 地面 · <a href="https://prts.wiki/w/%E7%88%86%E7%87%83%E5%8E%A8%E5%85%B7%E5%B7%A8%E4%BA%BA" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="粹影魂灵法骸 因死魂灵的意志而诞生的高级魂灵法骸，记忆中无数英雄的战斗技巧皆加诸其身。英雄尽死，那些背影却因反复回忆而愈加清晰。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/dbbd65f8f9.webp" alt="" loading="lazy"><div><b>粹影魂灵法骸</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 18000 · 攻击 1200 · 防御 800 · 法抗 50 · 重量 4 · 间隔 3.5</div><details><summary>描述与详情</summary><p>因死魂灵的意志而诞生的高级魂灵法骸，记忆中无数英雄的战斗技巧皆加诸其身。英雄尽死，那些背影却因反复回忆而愈加清晰。</p><p class="meta">ABS9 物理 法术 近战 地面 · <a href="https://prts.wiki/w/%E7%B2%B9%E5%BD%B1%E9%AD%82%E7%81%B5%E6%B3%95%E9%AA%B8" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="聚焦魂灵残迹 因死魂灵的意志而诞生的魂灵残迹，吸纳了那些徘徊的涡流后，汹涌的巫术与情感会同时喷薄而出，贯穿面前与身后的所有敌人。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/35d0056f42.webp" alt="" loading="lazy"><div><b>聚焦魂灵残迹</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 8000 · 攻击 400 · 防御 400 · 法抗 50 · 重量 4 · 间隔 4.0</div><details><summary>描述与详情</summary><p>因死魂灵的意志而诞生的魂灵残迹，吸纳了那些徘徊的涡流后，汹涌的巫术与情感会同时喷薄而出，贯穿面前与身后的所有敌人。</p><p class="meta">ABS4 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%81%9A%E7%84%A6%E9%AD%82%E7%81%B5%E6%AE%8B%E8%BF%B9" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="自由佣兵“主音吉他” 将佣兵职业与演出生活完美结合的金属乐队成员，其演出时激流般的节奏点燃了所有听众——字面意义的“点燃”。 巴别塔 萨卡兹" data-rk="精英"><img src="../images/enemy/b3fb2cda27.webp" alt="" loading="lazy"><div><b>自由佣兵“主音吉他”</b><span class="tag">精英</span><span class="tag">巴别塔</span><div class="stats">生命 15000 · 攻击 800 · 防御 360 · 法抗 70 · 重量 4 · 间隔 5.0</div><details><summary>描述与详情</summary><p>将佣兵职业与演出生活完美结合的金属乐队成员，其演出时激流般的节奏点燃了所有听众——字面意义的“点燃”。</p><p class="meta">SMN16 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%87%AA%E7%94%B1%E4%BD%A3%E5%85%B5%E2%80%9C%E4%B8%BB%E9%9F%B3%E5%90%89%E4%BB%96%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="自由佣兵“贝斯” 急躁的节奏和猛烈的轰鸣组成了移动城市卡兹戴尔的韵律。金属乐队的成员们试图将佣兵职业与演出生活结合起来，所以为武器附加了演奏功能。 巴别塔 萨卡兹" data-rk="精英"><img src="../images/enemy/e5c082388a.webp" alt="" loading="lazy"><div><b>自由佣兵“贝斯”</b><span class="tag">精英</span><span class="tag">巴别塔</span><div class="stats">生命 12000 · 攻击 600 · 防御 300 · 法抗 60 · 重量 4 · 间隔 5.0</div><details><summary>描述与详情</summary><p>急躁的节奏和猛烈的轰鸣组成了移动城市卡兹戴尔的韵律。金属乐队的成员们试图将佣兵职业与演出生活结合起来，所以为武器附加了演奏功能。</p><p class="meta">SMN15 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%87%AA%E7%94%B1%E4%BD%A3%E5%85%B5%E2%80%9C%E8%B4%9D%E6%96%AF%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹大剑手 萨卡兹雇佣兵。体内源石可能更进一步强化了他的体能，使他可以自如运用更大的武器，且更难以被击倒。 初始 萨卡兹" data-rk="精英"><img src="../images/enemy/7a415ad086.webp" alt="" loading="lazy"><div><b>萨卡兹大剑手</b><span class="tag">精英</span><span class="tag">初始</span><div class="stats">生命 7500 · 攻击 600 · 防御 230 · 法抗 50 · 重量 2 · 间隔 2.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵。体内源石可能更进一步强化了他的体能，使他可以自如运用更大的武器，且更难以被击倒。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>7500</td><td>600</td><td>230</td><td>50</td></tr><tr><td>级别1</td><td>10000</td><td>900</td><td>350</td><td></td></tr></table><p class="meta">S1 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%A4%A7%E5%89%91%E6%89%8B" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹大剑组长 萨卡兹雇佣兵，比一般萨卡兹大剑手更具威胁。体内源石可能更进一步强化了他的体能，使他可以自如运用更大的武器，且更难以被击倒。 初始 萨卡兹" data-rk="精英"><img src="../images/enemy/79650795aa.webp" alt="" loading="lazy"><div><b>萨卡兹大剑组长</b><span class="tag">精英</span><span class="tag">初始</span><div class="stats">生命 15000 · 攻击 750 · 防御 250 · 法抗 50 · 重量 2 · 间隔 2.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵，比一般萨卡兹大剑手更具威胁。体内源石可能更进一步强化了他的体能，使他可以自如运用更大的武器，且更难以被击倒。</p><p class="meta">S2 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%A4%A7%E5%89%91%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔惩戒者 受到血魔大君赐福的萨卡兹王庭军精锐开路者，据说曾忤逆鲜血之主的意志。但血魔大君并没有惩戒他们，作为回报，这些战士将自己心中的懊悔化为无尽的杀戮，用鲜血洗去罪责。 主线第十三章 萨卡兹" data-rk="精英"><img src="../images/enemy/45e870b60e.webp" alt="" loading="lazy"><div><b>萨卡兹子裔惩戒者</b><span class="tag">精英</span><span class="tag">主线第十三章</span><div class="stats">生命 35000 · 攻击 1500 · 防御 100 · 法抗 40 · 重量 5 · 间隔 4.0</div><details><summary>描述与详情</summary><p>受到血魔大君赐福的萨卡兹王庭军精锐开路者，据说曾忤逆鲜血之主的意志。但血魔大君并没有惩戒他们，作为回报，这些战士将自己心中的懊悔化为无尽的杀戮，用鲜血洗去罪责。</p><p class="meta">SCI24 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E6%83%A9%E6%88%92%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔责罚者 受到血魔大君赐福的萨卡兹王庭军开路者，据说曾触犯王庭之内的禁忌。但血魔大君并没有责罚他们，作为回报，这些战士将本该落于自己身上的痛苦施加于敌人。 主线第十三章 萨卡兹" data-rk="精英"><img src="../images/enemy/930cd79404.webp" alt="" loading="lazy"><div><b>萨卡兹子裔责罚者</b><span class="tag">精英</span><span class="tag">主线第十三章</span><div class="stats">生命 25000 · 攻击 1200 · 防御 100 · 法抗 40 · 重量 5 · 间隔 4.0</div><details><summary>描述与详情</summary><p>受到血魔大君赐福的萨卡兹王庭军开路者，据说曾触犯王庭之内的禁忌。但血魔大君并没有责罚他们，作为回报，这些战士将本该落于自己身上的痛苦施加于敌人。</p><p class="meta">SCI23 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E8%B4%A3%E7%BD%9A%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔链术师 受到血魔大君赐福的萨卡兹王庭军术师。经过王庭的训练，他们的法术在战场上会带来大范围的威胁。 主线第十章 萨卡兹" data-rk="精英"><img src="../images/enemy/b6670a4f85.webp" alt="" loading="lazy"><div><b>萨卡兹子裔链术师</b><span class="tag">精英</span><span class="tag">主线第十章</span><div class="stats">生命 12000 · 攻击 420 · 防御 450 · 法抗 50 · 重量 3 · 间隔 4.0</div><details><summary>描述与详情</summary><p>受到血魔大君赐福的萨卡兹王庭军术师。经过王庭的训练，他们的法术在战场上会带来大范围的威胁。</p><p class="meta">SCI11 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E9%93%BE%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔链术师组长 受到血魔大君赐福的萨卡兹王庭军术师组长，比一般的术师更有经验。经过王庭的训练，他们的法术在战场上会带来大范围的威胁。 主线第十章 萨卡兹" data-rk="精英"><img src="../images/enemy/240795f8e0.webp" alt="" loading="lazy"><div><b>萨卡兹子裔链术师组长</b><span class="tag">精英</span><span class="tag">主线第十章</span><div class="stats">生命 16000 · 攻击 550 · 防御 550 · 法抗 50 · 重量 3 · 间隔 4.0</div><details><summary>描述与详情</summary><p>受到血魔大君赐福的萨卡兹王庭军术师组长，比一般的术师更有经验。经过王庭的训练，他们的法术在战场上会带来大范围的威胁。</p><p class="meta">SCI12 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E9%93%BE%E6%9C%AF%E5%B8%88%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔集怒者 受到血魔大君赐福的萨卡兹王庭军精锐战士。战场上阵亡同胞们的怒火积聚在他们体内，令他们渴望着撕碎所有萨卡兹的敌人。 主线第十章 萨卡兹" data-rk="精英"><img src="../images/enemy/aa2e351c60.webp" alt="" loading="lazy"><div><b>萨卡兹子裔集怒者</b><span class="tag">精英</span><span class="tag">主线第十章</span><div class="stats">生命 20000 · 攻击 1200 · 防御 800 · 法抗 20 · 重量 4 · 间隔 5.0</div><details><summary>描述与详情</summary><p>受到血魔大君赐福的萨卡兹王庭军精锐战士。战场上阵亡同胞们的怒火积聚在他们体内，令他们渴望着撕碎所有萨卡兹的敌人。</p><p class="meta">SCI14 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E9%9B%86%E6%80%92%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔集恨者 受到血魔大君赐福的萨卡兹王庭军战士。战场上阵亡同胞们的恨意积聚在他们体内，令他们渴望着撕碎萨卡兹的敌人。 主线第十章 萨卡兹" data-rk="精英"><img src="../images/enemy/8876c7dbe4.webp" alt="" loading="lazy"><div><b>萨卡兹子裔集恨者</b><span class="tag">精英</span><span class="tag">主线第十章</span><div class="stats">生命 14000 · 攻击 1000 · 防御 800 · 法抗 20 · 重量 4 · 间隔 5.0</div><details><summary>描述与详情</summary><p>受到血魔大君赐福的萨卡兹王庭军战士。战场上阵亡同胞们的恨意积聚在他们体内，令他们渴望着撕碎萨卡兹的敌人。</p><p class="meta">SCI13 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E9%9B%86%E6%81%A8%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹恶咒者 萨卡兹雇佣兵，精锐的战地法术单位。被源石侵袭的身体成为了便利的施术单元，累积的愤懑成为了力量。待命时不会攻击，进入临战状态后，他们会毫不留情的压榨自我，夺取生命。 生于黑夜 萨卡兹" data-rk="精英"><img src="../images/enemy/2d29c84a38.webp" alt="" loading="lazy"><div><b>萨卡兹恶咒者</b><span class="tag">精英</span><span class="tag">生于黑夜</span><div class="stats">生命 22000 · 攻击 850 · 防御 300 · 法抗 50 · 重量 3 · 间隔 5.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵，精锐的战地法术单位。被源石侵袭的身体成为了便利的施术单元，累积的愤懑成为了力量。待命时不会攻击，进入临战状态后，他们会毫不留情的压榨自我，夺取生命。</p><p class="meta">S14 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%81%B6%E5%92%92%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹悖谬暴虐兵 变形者集群与军事委员会合作的产物，萨卡兹士兵在变形者集群的教导下，学会了利用源石技艺将躯体变形改造成更具压迫感的样子。但这种外力干扰也影响了他们的大脑，缺乏理性思考的能力让他们在作战时更加暴虐。 主线第十二章 萨卡兹" data-rk="精英"><img src="../images/enemy/d30ebe2cab.webp" alt="" loading="lazy"><div><b>萨卡兹悖谬暴虐兵</b><span class="tag">精英</span><span class="tag">主线第十二章</span><div class="stats">生命 20000 · 攻击 800 · 防御 700 · 法抗 20 · 重量 5 · 间隔 2.9</div><details><summary>描述与详情</summary><p>变形者集群与军事委员会合作的产物，萨卡兹士兵在变形者集群的教导下，学会了利用源石技艺将躯体变形改造成更具压迫感的样子。但这种外力干扰也影响了他们的大脑，缺乏理性思考的能力让他们在作战时更加暴虐。</p><p class="meta">SHD5 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%82%96%E8%B0%AC%E6%9A%B4%E8%99%90%E5%85%B5" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹悖谬暴虐兵长 变形者集群与军事委员会合作的产物，能充分利用源石技艺完成肉体的自我改造。对于肉体变形的精妙操控让他们的大脑免于受到损伤，他们也更习惯于利用恐怖肉体的压迫感在作战中取得优势。 主线第十二章 萨卡兹" data-rk="精英"><img src="../images/enemy/27efeab50d.webp" alt="" loading="lazy"><div><b>萨卡兹悖谬暴虐兵长</b><span class="tag">精英</span><span class="tag">主线第十二章</span><div class="stats">生命 25000 · 攻击 1200 · 防御 800 · 法抗 20 · 重量 5 · 间隔 2.9</div><details><summary>描述与详情</summary><p>变形者集群与军事委员会合作的产物，能充分利用源石技艺完成肉体的自我改造。对于肉体变形的精妙操控让他们的大脑免于受到损伤，他们也更习惯于利用恐怖肉体的压迫感在作战中取得优势。</p><p class="meta">SHD6 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%82%96%E8%B0%AC%E6%9A%B4%E8%99%90%E5%85%B5%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹敛血行者 鲜血王庭中的特殊存在，每一抹殷红对于血液的主宰都不容浪费。他们会收集战场上血液凝成的精华，等待它们重新被血族古老的仪式赋予形体。 主线第十三章 萨卡兹" data-rk="精英"><img src="../images/enemy/c9afd9765f.webp" alt="" loading="lazy"><div><b>萨卡兹敛血行者</b><span class="tag">精英</span><span class="tag">主线第十三章</span><div class="stats">生命 10000 · 攻击 100 · 防御 350 · 法抗 50 · 重量 2 · 间隔 1.0</div><details><summary>描述与详情</summary><p>鲜血王庭中的特殊存在，每一抹殷红对于血液的主宰都不容浪费。他们会收集战场上血液凝成的精华，等待它们重新被血族古老的仪式赋予形体。</p><p class="meta">SSK8 无 不攻击 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%95%9B%E8%A1%80%E8%A1%8C%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹术师 萨卡兹雇佣兵。使用复杂的法术进行攻击的作战人员，需要小心应对。 初始 萨卡兹" data-rk="精英"><img src="../images/enemy/d9c380846e.webp" alt="" loading="lazy"><div><b>萨卡兹术师</b><span class="tag">精英</span><span class="tag">初始</span><div class="stats">生命 12000 · 攻击 500 · 防御 200 · 法抗 50 · 重量 2 · 间隔 4.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵。使用复杂的法术进行攻击的作战人员，需要小心应对。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>12000</td><td>500</td><td>200</td><td>50</td></tr><tr><td>级别1</td><td>12000</td><td>700</td><td>300</td><td></td></tr></table><p class="meta">S5 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹术师组长 萨卡兹雇佣兵，比一般萨卡兹术师更具威胁。使用复杂的法术进行攻击的作战人员，需要小心应对。 初始 萨卡兹" data-rk="精英"><img src="../images/enemy/098d9a8c7a.webp" alt="" loading="lazy"><div><b>萨卡兹术师组长</b><span class="tag">精英</span><span class="tag">初始</span><div class="stats">生命 18000 · 攻击 700 · 防御 200 · 法抗 50 · 重量 2 · 间隔 4.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵，比一般萨卡兹术师更具威胁。使用复杂的法术进行攻击的作战人员，需要小心应对。</p><p class="meta">S6 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9C%AF%E5%B8%88%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹枯朽吞噬者 食腐者大军成员之一，能够吞噬前进路上的阻挡者。生者也可以被吞噬，只要是能够汲取力量的，皆为食粮。 主线第十一章 萨卡兹" data-rk="精英"><img src="../images/enemy/b7a670296d.webp" alt="" loading="lazy"><div><b>萨卡兹枯朽吞噬者</b><span class="tag">精英</span><span class="tag">主线第十一章</span><div class="stats">生命 30000 · 攻击 1050 · 防御 0 · 法抗 20 · 重量 4 · 间隔 3.5</div><details><summary>描述与详情</summary><p>食腐者大军成员之一，能够吞噬前进路上的阻挡者。生者也可以被吞噬，只要是能够汲取力量的，皆为食粮。</p><p class="meta">NAC10 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9E%AF%E6%9C%BD%E5%90%9E%E5%99%AC%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹枯朽吸纳者 食腐者大军精锐成员之一，能够吞噬前进路上的阻挡者，直至自身死亡才被迫返还。生者也可以被吞噬，只要是能够汲取力量的，皆为食粮。 主线第十一章 萨卡兹" data-rk="精英"><img src="../images/enemy/1da469af3f.webp" alt="" loading="lazy"><div><b>萨卡兹枯朽吸纳者</b><span class="tag">精英</span><span class="tag">主线第十一章</span><div class="stats">生命 40000 · 攻击 1350 · 防御 0 · 法抗 20 · 重量 4 · 间隔 3.5</div><details><summary>描述与详情</summary><p>食腐者大军精锐成员之一，能够吞噬前进路上的阻挡者，直至自身死亡才被迫返还。生者也可以被吞噬，只要是能够汲取力量的，皆为食粮。</p><p class="meta">NAC11 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9E%AF%E6%9C%BD%E5%90%B8%E7%BA%B3%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹渴血术师 这类术师四处播撒血裔的饥渴，好让萨卡兹饱尝敌人的败亡。 卫戍协议2024 萨卡兹" data-rk="精英"><img src="../images/enemy/f48882f0f5.webp" alt="" loading="lazy"><div><b>萨卡兹渴血术师</b><span class="tag">精英</span><span class="tag">卫戍协议2024</span><div class="stats">生命 15000 · 攻击 400 · 防御 100 · 法抗 60 · 重量 2 · 间隔 4.0</div><details><summary>描述与详情</summary><p>这类术师四处播撒血裔的饥渴，好让萨卡兹饱尝敌人的败亡。</p><p class="meta">PM02 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%B8%B4%E8%A1%80%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹狙击手 萨卡兹雇佣兵。庞大的身躯没有影响他的射击能力，反而比其他人更为强韧的身体使他可以自如运用威力更大的远程武器，且更难以被击倒。 初始 萨卡兹" data-rk="精英"><img src="../images/enemy/a42d104b33.webp" alt="" loading="lazy"><div><b>萨卡兹狙击手</b><span class="tag">精英</span><span class="tag">初始</span><div class="stats">生命 6000 · 攻击 450 · 防御 200 · 法抗 50 · 重量 2 · 间隔 3.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵。庞大的身躯没有影响他的射击能力，反而比其他人更为强韧的身体使他可以自如运用威力更大的远程武器，且更难以被击倒。</p><table class="tb"><tr><th>级别</th><th>生命</th><th>攻击</th><th>防御</th><th>法抗</th></tr><tr><td>级别0</td><td>6000</td><td>450</td><td>200</td><td>50</td></tr><tr><td>级别1</td><td>6700</td><td>660</td><td>300</td><td></td></tr></table><p class="meta">S3 物理 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%8B%99%E5%87%BB%E6%89%8B" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹狙击组长 萨卡兹雇佣兵，比一般萨卡兹狙击手更具威胁。庞大的身躯没有影响他的射击能力，反而比其他人更为强韧的身体使他可以自如运用威力更大的远程武器，且更难以被击倒。 初始 萨卡兹" data-rk="精英"><img src="../images/enemy/a4bcc95415.webp" alt="" loading="lazy"><div><b>萨卡兹狙击组长</b><span class="tag">精英</span><span class="tag">初始</span><div class="stats">生命 12000 · 攻击 570 · 防御 200 · 法抗 50 · 重量 2 · 间隔 3.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵，比一般萨卡兹狙击手更具威胁。庞大的身躯没有影响他的射击能力，反而比其他人更为强韧的身体使他可以自如运用威力更大的远程武器，且更难以被击倒。</p><p class="meta">S4 物理 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%8B%99%E5%87%BB%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹王庭军术师 萨卡兹王庭军术师，萨卡兹的巫术在战场上常常要比许多机械军事设备更加难以应对。他们的作战风格既有萨卡兹特色，又更具纪律性。 主线第十一章 萨卡兹" data-rk="精英"><img src="../images/enemy/9610a8e6d6.webp" alt="" loading="lazy"><div><b>萨卡兹王庭军术师</b><span class="tag">精英</span><span class="tag">主线第十一章</span><div class="stats">生命 12000 · 攻击 450 · 防御 250 · 法抗 50 · 重量 2 · 间隔 4.0</div><details><summary>描述与详情</summary><p>萨卡兹王庭军术师，萨卡兹的巫术在战场上常常要比许多机械军事设备更加难以应对。他们的作战风格既有萨卡兹特色，又更具纪律性。</p><p class="meta">NAC14 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%8E%8B%E5%BA%AD%E5%86%9B%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹王庭军精锐术师 萨卡兹王庭精锐军术师，萨卡兹的巫术在战场上常常要比许多机械军事设备更加难以应对。除却纪律性，在近几年的训练中，他们也表现出了极强的专业性。 主线第十一章 萨卡兹" data-rk="精英"><img src="../images/enemy/af0d61ea06.webp" alt="" loading="lazy"><div><b>萨卡兹王庭军精锐术师</b><span class="tag">精英</span><span class="tag">主线第十一章</span><div class="stats">生命 14000 · 攻击 500 · 防御 250 · 法抗 50 · 重量 2 · 间隔 4.0</div><details><summary>描述与详情</summary><p>萨卡兹王庭精锐军术师，萨卡兹的巫术在战场上常常要比许多机械军事设备更加难以应对。除却纪律性，在近几年的训练中，他们也表现出了极强的专业性。</p><p class="meta">NAC15 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%8E%8B%E5%BA%AD%E5%86%9B%E7%B2%BE%E9%94%90%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹祭坛奉养者 食腐者军团中的高级工程术师，他们将自己的死亡献给随身携带的祭坛，就如同落叶归于贫瘠的大地，随即，苦难的风暴会如约而来。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/6e0c42d282.webp" alt="" loading="lazy"><div><b>萨卡兹祭坛奉养者</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 15000 · 攻击 0 · 防御 250 · 法抗 10 · 重量 3 · 间隔 4.0</div><details><summary>描述与详情</summary><p>食腐者军团中的高级工程术师，他们将自己的死亡献给随身携带的祭坛，就如同落叶归于贫瘠的大地，随即，苦难的风暴会如约而来。</p><p class="meta">NAC23 无 不攻击 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%A5%AD%E5%9D%9B%E5%A5%89%E5%85%BB%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹祭坛看护者 食腐者军团中的工程术师，他们将随身携带的祭坛设置在战场上，就如同把钉子钉上战争织就的地毯，随即，苦难的风暴会尾随而至。 主线第十四章 萨卡兹" data-rk="精英"><img src="../images/enemy/5a26b7cddc.webp" alt="" loading="lazy"><div><b>萨卡兹祭坛看护者</b><span class="tag">精英</span><span class="tag">主线第十四章</span><div class="stats">生命 12000 · 攻击 0 · 防御 200 · 法抗 10 · 重量 3 · 间隔 4.0</div><details><summary>描述与详情</summary><p>食腐者军团中的工程术师，他们将随身携带的祭坛设置在战场上，就如同把钉子钉上战争织就的地毯，随即，苦难的风暴会尾随而至。</p><p class="meta">NAC22 无 不攻击 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%A5%AD%E5%9D%9B%E7%9C%8B%E6%8A%A4%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹积怨者 萨卡兹雇佣兵。被源石侵袭的身体成为了便利的施术单元，不依赖法杖释放法术。待命时不会攻击，进入临战状态后，他们会毫不留情的压榨自我，夺取生命。 生于黑夜 萨卡兹" data-rk="精英"><img src="../images/enemy/58251904fc.webp" alt="" loading="lazy"><div><b>萨卡兹积怨者</b><span class="tag">精英</span><span class="tag">生于黑夜</span><div class="stats">生命 15000 · 攻击 700 · 防御 250 · 法抗 50 · 重量 3 · 间隔 5.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵。被源石侵袭的身体成为了便利的施术单元，不依赖法杖释放法术。待命时不会攻击，进入临战状态后，他们会毫不留情的压榨自我，夺取生命。</p><p class="meta">S13 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%A7%AF%E6%80%A8%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹穿刺手 萨卡兹雇佣兵。经过特殊训练，能够手持长枪发起冲锋，速度越快，对防线造成的冲击也越大。 生于黑夜 萨卡兹" data-rk="精英"><img src="../images/enemy/a68c8ec068.webp" alt="" loading="lazy"><div><b>萨卡兹穿刺手</b><span class="tag">精英</span><span class="tag">生于黑夜</span><div class="stats">生命 6000 · 攻击 450 · 防御 150 · 法抗 40 · 重量 3 · 间隔 4.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵。经过特殊训练，能够手持长枪发起冲锋，速度越快，对防线造成的冲击也越大。</p><p class="meta">S9 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%A9%BF%E5%88%BA%E6%89%8B" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹穿刺手组长 萨卡兹雇佣兵，比普通的穿刺手更具威胁。经过特殊训练，能够手持长枪发起冲锋，速度越快，对防线造成的冲击也越大。 生于黑夜 萨卡兹" data-rk="精英"><img src="../images/enemy/a27e2dbf0b.webp" alt="" loading="lazy"><div><b>萨卡兹穿刺手组长</b><span class="tag">精英</span><span class="tag">生于黑夜</span><div class="stats">生命 8000 · 攻击 500 · 防御 230 · 法抗 40 · 重量 3 · 间隔 4.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵，比普通的穿刺手更具威胁。经过特殊训练，能够手持长枪发起冲锋，速度越快，对防线造成的冲击也越大。</p><p class="meta">S10 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%A9%BF%E5%88%BA%E6%89%8B%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹萃血行者 鲜血王庭中极端特殊的存在，每一丝血痕都在编织王庭的君主发出的谕令。他们会收集战场上血液凝成的精华，等待它们重新被血族古老的仪式送入杀戮的轮回。 主线第十三章 萨卡兹" data-rk="精英"><img src="../images/enemy/ed693e99b8.webp" alt="" loading="lazy"><div><b>萨卡兹萃血行者</b><span class="tag">精英</span><span class="tag">主线第十三章</span><div class="stats">生命 15000 · 攻击 100 · 防御 400 · 法抗 50 · 重量 2 · 间隔 1.0</div><details><summary>描述与详情</summary><p>鲜血王庭中极端特殊的存在，每一丝血痕都在编织王庭的君主发出的谕令。他们会收集战场上血液凝成的精华，等待它们重新被血族古老的仪式送入杀戮的轮回。</p><p class="meta">SSK9 无 不攻击 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E8%90%83%E8%A1%80%E8%A1%8C%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹迷宫织咒者 警戒的巫妖，知识圣殿的众多照管人之一。他以丝线纠缠着魂灵熔炉中迸发的火星，救助误入者，惩戒擅闯者。 萨卡兹的无终奇语 萨卡兹" data-rk="精英"><img src="../images/enemy/7e74d8ed7a.webp" alt="" loading="lazy"><div><b>萨卡兹迷宫织咒者</b><span class="tag">精英</span><span class="tag">萨卡兹的无终奇语</span><div class="stats">生命 15000 · 攻击 600 · 防御 350 · 法抗 60 · 重量 3 · 间隔 3.5</div><details><summary>描述与详情</summary><p>警戒的巫妖，知识圣殿的众多照管人之一。他以丝线纠缠着魂灵熔炉中迸发的火星，救助误入者，惩戒擅闯者。</p><p class="meta">SFF4 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E8%BF%B7%E5%AE%AB%E7%BB%87%E5%92%92%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹骸骨卫士 负责守护巨兽骸骨的卫士，军事委员会最忠诚的拥趸，他们不惜一切代价履行自己的职责，哪怕献上自己的鲜血。 主线第十三章 萨卡兹" data-rk="精英"><img src="../images/enemy/4a2ee59e37.webp" alt="" loading="lazy"><div><b>萨卡兹骸骨卫士</b><span class="tag">精英</span><span class="tag">主线第十三章</span><div class="stats">生命 12000 · 攻击 900 · 防御 1200 · 法抗 0 · 重量 4 · 间隔 3.8</div><details><summary>描述与详情</summary><p>负责守护巨兽骸骨的卫士，军事委员会最忠诚的拥趸，他们不惜一切代价履行自己的职责，哪怕献上自己的鲜血。</p><p class="meta">SSK2 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E9%AA%B8%E9%AA%A8%E5%8D%AB%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹骸骨卫士长 负责守护巨兽骸骨的卫士长，军事委员会最狂热的拥趸，他们不惜一切代价实现军事委员会的理想，哪怕流干自己的鲜血。 主线第十三章 萨卡兹" data-rk="精英"><img src="../images/enemy/c2b24a8667.webp" alt="" loading="lazy"><div><b>萨卡兹骸骨卫士长</b><span class="tag">精英</span><span class="tag">主线第十三章</span><div class="stats">生命 15000 · 攻击 1100 · 防御 1500 · 法抗 0 · 重量 4 · 间隔 3.8</div><details><summary>描述与详情</summary><p>负责守护巨兽骸骨的卫士长，军事委员会最狂热的拥趸，他们不惜一切代价实现军事委员会的理想，哪怕流干自己的鲜血。</p><p class="meta">SSK3 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E9%AA%B8%E9%AA%A8%E5%8D%AB%E5%A3%AB%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹骸骨拷打者 负责守护巨兽骸骨的精英武装人员，从军事委员会资历最老的成员中精挑细选而出，他们与巨兽神经的共融已非常人可以理解，古老的巫术亦钉入了他们体内。 主线第十三章 萨卡兹" data-rk="精英"><img src="../images/enemy/4d86adda23.webp" alt="" loading="lazy"><div><b>萨卡兹骸骨拷打者</b><span class="tag">精英</span><span class="tag">主线第十三章</span><div class="stats">生命 25000 · 攻击 1200 · 防御 1200 · 法抗 20 · 重量 4 · 间隔 3.0</div><details><summary>描述与详情</summary><p>负责守护巨兽骸骨的精英武装人员，从军事委员会资历最老的成员中精挑细选而出，他们与巨兽神经的共融已非常人可以理解，古老的巫术亦钉入了他们体内。</p><p class="meta">SSK5 物理 近战 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E9%AA%B8%E9%AA%A8%E6%8B%B7%E6%89%93%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹骸骨鞭笞者 负责守护巨兽骸骨的专业武装人员，从军事委员会中精挑细选而出，他们用巫术将自己与巨兽的神经相连，整具骸骨都能成为他们的武器。 主线第十三章 萨卡兹" data-rk="精英"><img src="../images/enemy/2c5980b0d1.webp" alt="" loading="lazy"><div><b>萨卡兹骸骨鞭笞者</b><span class="tag">精英</span><span class="tag">主线第十三章</span><div class="stats">生命 20000 · 攻击 900 · 防御 900 · 法抗 20 · 重量 4 · 间隔 3.0</div><details><summary>描述与详情</summary><p>负责守护巨兽骸骨的专业武装人员，从军事委员会中精挑细选而出，他们用巫术将自己与巨兽的神经相连，整具骸骨都能成为他们的武器。</p><p class="meta">SSK4 物理 近战 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E9%AA%B8%E9%AA%A8%E9%9E%AD%E7%AC%9E%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹魔剑士 萨卡兹雇佣兵。血液中流淌的源石允许他们握住这些粗糙改造的法术巨剑。待命时不会攻击，进入临战状态后，将会造成近战法术伤害。 生于黑夜 萨卡兹" data-rk="精英"><img src="../images/enemy/b34a337a20.webp" alt="" loading="lazy"><div><b>萨卡兹魔剑士</b><span class="tag">精英</span><span class="tag">生于黑夜</span><div class="stats">生命 6500 · 攻击 400 · 防御 200 · 法抗 50 · 重量 2 · 间隔 2.5</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵。血液中流淌的源石允许他们握住这些粗糙改造的法术巨剑。待命时不会攻击，进入临战状态后，将会造成近战法术伤害。</p><p class="meta">S15 法术 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E9%AD%94%E5%89%91%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹魔剑士组长 萨卡兹雇佣兵，将法术与剑术完美结合的精锐战士。血液中流淌的源石允许他们握住这些粗糙改造的法术巨剑。待命时不会攻击，进入临战状态后，将会造成近战法术伤害。 生于黑夜 萨卡兹" data-rk="精英"><img src="../images/enemy/faf03bc613.webp" alt="" loading="lazy"><div><b>萨卡兹魔剑士组长</b><span class="tag">精英</span><span class="tag">生于黑夜</span><div class="stats">生命 9500 · 攻击 500 · 防御 250 · 法抗 50 · 重量 2 · 间隔 2.5</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵，将法术与剑术完美结合的精锐战士。血液中流淌的源石允许他们握住这些粗糙改造的法术巨剑。待命时不会攻击，进入临战状态后，将会造成近战法术伤害。</p><p class="meta">S16 法术 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E9%AD%94%E5%89%91%E5%A3%AB%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="裹骸死士 抛却名字，自断犄角的萨卡兹刺客。紧束的裹布之中，乃是赤诚的狂热和既定的命运。 巴别塔 萨卡兹" data-rk="精英"><img src="../images/enemy/1d59358408.webp" alt="" loading="lazy"><div><b>裹骸死士</b><span class="tag">精英</span><span class="tag">巴别塔</span><div class="stats">生命 24000 · 攻击 1500 · 防御 800 · 法抗 60 · 重量 4 · 间隔 3.0</div><details><summary>描述与详情</summary><p>抛却名字，自断犄角的萨卡兹刺客。紧束的裹布之中，乃是赤诚的狂热和既定的命运。</p><p class="meta">UDF1 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%A3%B9%E9%AA%B8%E6%AD%BB%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="赏金猎人“大骑士” 精通巫术的赏金猎人，打算赚到足够赏金后就去卡西米尔参加骑士竞赛。现在，他们最大的乐趣，就是通过追猎来折磨任务目标。 巴别塔 萨卡兹" data-rk="精英"><img src="../images/enemy/89d4e66f0a.webp" alt="" loading="lazy"><div><b>赏金猎人“大骑士”</b><span class="tag">精英</span><span class="tag">巴别塔</span><div class="stats">生命 10000 · 攻击 500 · 防御 240 · 法抗 60 · 重量 3 · 间隔 4.0</div><details><summary>描述与详情</summary><p>精通巫术的赏金猎人，打算赚到足够赏金后就去卡西米尔参加骑士竞赛。现在，他们最大的乐趣，就是通过追猎来折磨任务目标。</p><p class="meta">SMN8 法术 近战 地面 · <a href="https://prts.wiki/w/%E8%B5%8F%E9%87%91%E7%8C%8E%E4%BA%BA%E2%80%9C%E5%A4%A7%E9%AA%91%E5%A3%AB%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="赏金猎人“骑士” 精通巫术的赏金猎人，自制装备时参考了卡西米尔骑士的造型。在执行任务时，他们通过追猎来折磨任务目标，获得乐趣。 巴别塔 萨卡兹" data-rk="精英"><img src="../images/enemy/73de47ebd2.webp" alt="" loading="lazy"><div><b>赏金猎人“骑士”</b><span class="tag">精英</span><span class="tag">巴别塔</span><div class="stats">生命 9000 · 攻击 400 · 防御 200 · 法抗 60 · 重量 3 · 间隔 4.0</div><details><summary>描述与详情</summary><p>精通巫术的赏金猎人，自制装备时参考了卡西米尔骑士的造型。在执行任务时，他们通过追猎来折磨任务目标，获得乐趣。</p><p class="meta">SMN7 法术 近战 地面 · <a href="https://prts.wiki/w/%E8%B5%8F%E9%87%91%E7%8C%8E%E4%BA%BA%E2%80%9C%E9%AA%91%E5%A3%AB%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="雇佣军萨卡兹战士 效忠塔露拉的萨卡兹雇佣军战士。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的攻击变为法术伤害。 主线第七章 萨卡兹" data-rk="精英"><img src="../images/enemy/e416ab0f75.webp" alt="" loading="lazy"><div><b>雇佣军萨卡兹战士</b><span class="tag">精英</span><span class="tag">主线第七章</span><div class="stats">生命 8000 · 攻击 480 · 防御 400 · 法抗 50 · 重量 2 · 间隔 2.5</div><details><summary>描述与详情</summary><p>效忠塔露拉的萨卡兹雇佣军战士。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的攻击变为法术伤害。</p><p class="meta">TL1 物理 近战 地面 · <a href="https://prts.wiki/w/%E9%9B%87%E4%BD%A3%E5%86%9B%E8%90%A8%E5%8D%A1%E5%85%B9%E6%88%98%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="雇佣军萨卡兹术师 效忠塔露拉的萨卡兹雇佣军术师。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的施术范围增加。 主线第七章 萨卡兹" data-rk="精英"><img src="../images/enemy/447fc6b842.webp" alt="" loading="lazy"><div><b>雇佣军萨卡兹术师</b><span class="tag">精英</span><span class="tag">主线第七章</span><div class="stats">生命 7000 · 攻击 350 · 防御 400 · 法抗 50 · 重量 2 · 间隔 5.0</div><details><summary>描述与详情</summary><p>效忠塔露拉的萨卡兹雇佣军术师。源石祭坛维持的萨卡兹仪式不会对他们造成伤害，更能强化他们的身体，让他们的施术范围增加。</p><p class="meta">TL2 法术 远程 地面 · <a href="https://prts.wiki/w/%E9%9B%87%E4%BD%A3%E5%86%9B%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="食腐使徒 食腐者大军成员之一，生存时间越久，越难以击倒。在传言中，他们能吸取敌人的力量，直到自身成长为一种最可怖的存在。 主线第十一章 萨卡兹" data-rk="精英"><img src="../images/enemy/05dc6ac416.webp" alt="" loading="lazy"><div><b>食腐使徒</b><span class="tag">精英</span><span class="tag">主线第十一章</span><div class="stats">生命 40000 · 攻击 2000 · 防御 1000 · 法抗 30 · 重量 4 · 间隔 3.0</div><details><summary>描述与详情</summary><p>食腐者大军成员之一，生存时间越久，越难以击倒。在传言中，他们能吸取敌人的力量，直到自身成长为一种最可怖的存在。</p><p class="meta">NAC1 物理 近战 地面 · <a href="https://prts.wiki/w/%E9%A3%9F%E8%85%90%E4%BD%BF%E5%BE%92" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="“锅盖头”劲弩射手 头盔装有维多利亚透镜，武器装备良好的佣兵。他们从未听清过疤痕商场的其他佣兵在背后偷笑的声音，因为头盔的密封性很好。 巴别塔 萨卡兹" data-rk="普通"><img src="../images/enemy/0a73b66f88.webp" alt="" loading="lazy"><div><b>“锅盖头”劲弩射手</b><span class="tag">普通</span><span class="tag">巴别塔</span><div class="stats">生命 4800 · 攻击 420 · 防御 240 · 法抗 60 · 重量 1 · 间隔 3.0</div><details><summary>描述与详情</summary><p>头盔装有维多利亚透镜，武器装备良好的佣兵。他们从未听清过疤痕商场的其他佣兵在背后偷笑的声音，因为头盔的密封性很好。</p><p class="meta">SMN4 物理 远程 地面 · <a href="https://prts.wiki/w/%E2%80%9C%E9%94%85%E7%9B%96%E5%A4%B4%E2%80%9D%E5%8A%B2%E5%BC%A9%E5%B0%84%E6%89%8B" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="“锅盖头”射手 头盔装有维多利亚透镜的佣兵。他们从未听清过疤痕商场的其他佣兵在背后偷笑的声音，因为头盔的密封性很好。 巴别塔 萨卡兹" data-rk="普通"><img src="../images/enemy/73944696b1.webp" alt="" loading="lazy"><div><b>“锅盖头”射手</b><span class="tag">普通</span><span class="tag">巴别塔</span><div class="stats">生命 4000 · 攻击 350 · 防御 200 · 法抗 60 · 重量 1 · 间隔 3.0</div><details><summary>描述与详情</summary><p>头盔装有维多利亚透镜的佣兵。他们从未听清过疤痕商场的其他佣兵在背后偷笑的声音，因为头盔的密封性很好。</p><p class="meta">SMN3 物理 远程 地面 · <a href="https://prts.wiki/w/%E2%80%9C%E9%94%85%E7%9B%96%E5%A4%B4%E2%80%9D%E5%B0%84%E6%89%8B" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="“飞鞋党”佣兵 将喷射气瓶踩在脚下，推动身体高速前进的雇佣兵。“飞鞋党”佣兵们享受着疾驰如飞的劫掠人生。 巴别塔 萨卡兹" data-rk="普通"><img src="../images/enemy/09cd14b31c.webp" alt="" loading="lazy"><div><b>“飞鞋党”佣兵</b><span class="tag">普通</span><span class="tag">巴别塔</span><div class="stats">生命 4000 · 攻击 300 · 防御 100 · 法抗 40 · 重量 1 · 间隔 2.0</div><details><summary>描述与详情</summary><p>将喷射气瓶踩在脚下，推动身体高速前进的雇佣兵。“飞鞋党”佣兵们享受着疾驰如飞的劫掠人生。</p><p class="meta">SMN1 物理 近战 地面 · <a href="https://prts.wiki/w/%E2%80%9C%E9%A3%9E%E9%9E%8B%E5%85%9A%E2%80%9D%E4%BD%A3%E5%85%B5" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="“飞鞋党”精锐佣兵 将喷射气瓶踩在脚下，推动身体高速前进的雇佣兵。总是优先劫掠乌萨斯商队，简单耐用的乌萨斯制品是他们的最爱。 巴别塔 萨卡兹" data-rk="普通"><img src="../images/enemy/99f29f5118.webp" alt="" loading="lazy"><div><b>“飞鞋党”精锐佣兵</b><span class="tag">普通</span><span class="tag">巴别塔</span><div class="stats">生命 5200 · 攻击 360 · 防御 120 · 法抗 40 · 重量 1 · 间隔 2.0</div><details><summary>描述与详情</summary><p>将喷射气瓶踩在脚下，推动身体高速前进的雇佣兵。总是优先劫掠乌萨斯商队，简单耐用的乌萨斯制品是他们的最爱。</p><p class="meta">SMN2 物理 近战 地面 · <a href="https://prts.wiki/w/%E2%80%9C%E9%A3%9E%E9%9E%8B%E5%85%9A%E2%80%9D%E7%B2%BE%E9%94%90%E4%BD%A3%E5%85%B5" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="流浪工匠“修补工” 执着于研发飞行装置的萨卡兹工匠，层层叠叠的补丁缝的不止气球，还有追求理想的心。 巴别塔 萨卡兹" data-rk="普通"><img src="../images/enemy/bb42728719.webp" alt="" loading="lazy"><div><b>流浪工匠“修补工”</b><span class="tag">普通</span><span class="tag">巴别塔</span><div class="stats">生命 5000 · 攻击 150 · 防御 200 · 法抗 60 · 重量 5 · 间隔 3.5</div><details><summary>描述与详情</summary><p>执着于研发飞行装置的萨卡兹工匠，层层叠叠的补丁缝的不止气球，还有追求理想的心。</p><p class="meta">SMN17 法术 远程 地面 · <a href="https://prts.wiki/w/%E6%B5%81%E6%B5%AA%E5%B7%A5%E5%8C%A0%E2%80%9C%E4%BF%AE%E8%A1%A5%E5%B7%A5%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="流浪工匠“修补工头” 终于研发出靠谱飞行装置的萨卡兹工匠，也许他们所使用的技术在很多年后会应用于威力更加巨大的飞行战争装备。 巴别塔 萨卡兹" data-rk="普通"><img src="../images/enemy/482f294004.webp" alt="" loading="lazy"><div><b>流浪工匠“修补工头”</b><span class="tag">普通</span><span class="tag">巴别塔</span><div class="stats">生命 6000 · 攻击 180 · 防御 240 · 法抗 60 · 重量 5 · 间隔 3.5</div><details><summary>描述与详情</summary><p>终于研发出靠谱飞行装置的萨卡兹工匠，也许他们所使用的技术在很多年后会应用于威力更加巨大的飞行战争装备。</p><p class="meta">SMN18 法术 远程 地面 · <a href="https://prts.wiki/w/%E6%B5%81%E6%B5%AA%E5%B7%A5%E5%8C%A0%E2%80%9C%E4%BF%AE%E8%A1%A5%E5%B7%A5%E5%A4%B4%E2%80%9D" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="破烂发明家 已经制造过很多新式装备的发明家，但迟迟没有完成飞行和降落装备的设计优化工作。 巴别塔 萨卡兹" data-rk="普通"><img src="../images/enemy/76753e5614.webp" alt="" loading="lazy"><div><b>破烂发明家</b><span class="tag">普通</span><span class="tag">巴别塔</span><div class="stats">生命 7200 · 攻击 660 · 防御 1400 · 法抗 60 · 重量 2 · 间隔 1.2</div><details><summary>描述与详情</summary><p>已经制造过很多新式装备的发明家，但迟迟没有完成飞行和降落装备的设计优化工作。</p><p class="meta">SMN6 物理 近战 地面 · <a href="https://prts.wiki/w/%E7%A0%B4%E7%83%82%E5%8F%91%E6%98%8E%E5%AE%B6" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="破烂拼凑者 热衷于制造新式装备的佣兵，想要尝试利用大功率设备推动更沉重的装备。 巴别塔 萨卡兹" data-rk="普通"><img src="../images/enemy/d45e85740f.webp" alt="" loading="lazy"><div><b>破烂拼凑者</b><span class="tag">普通</span><span class="tag">巴别塔</span><div class="stats">生命 6000 · 攻击 600 · 防御 1200 · 法抗 60 · 重量 2 · 间隔 1.2</div><details><summary>描述与详情</summary><p>热衷于制造新式装备的佣兵，想要尝试利用大功率设备推动更沉重的装备。</p><p class="meta">SMN5 物理 近战 地面 · <a href="https://prts.wiki/w/%E7%A0%B4%E7%83%82%E6%8B%BC%E5%87%91%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="茧缚  主线第十四章 萨卡兹" data-rk="普通"><img alt=""><div><b>茧缚</b><span class="tag">普通</span><span class="tag">主线第十四章</span><div class="stats">生命 3500 · 攻击 0 · 防御 100 · 法抗 50 · 重量 1 · 间隔 3.0</div><details><summary>描述与详情</summary><p>（无描述）</p><p class="meta">近战 地面 · <a href="https://prts.wiki/w/%E8%8C%A7%E7%BC%9A" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹刀兵 萨卡兹雇佣兵。长年累月的战争使他们伤痕累累，如今依旧为了完成雇主的命令而不断征战。 生于黑夜 萨卡兹" data-rk="普通"><img src="../images/enemy/571fdaab99.webp" alt="" loading="lazy"><div><b>萨卡兹刀兵</b><span class="tag">普通</span><span class="tag">生于黑夜</span><div class="stats">生命 2800 · 攻击 300 · 防御 70 · 法抗 50 · 重量 1 · 间隔 2.5</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵。长年累月的战争使他们伤痕累累，如今依旧为了完成雇主的命令而不断征战。</p><p class="meta">S7 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%88%80%E5%85%B5" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹刀术师 萨卡兹雇佣兵，比一般的刀兵更加技艺精湛。长年累月的战争使他们伤痕累累，如今依旧为了完成雇主的命令而不断征战。 生于黑夜 萨卡兹" data-rk="普通"><img src="../images/enemy/96f2bab485.webp" alt="" loading="lazy"><div><b>萨卡兹刀术师</b><span class="tag">普通</span><span class="tag">生于黑夜</span><div class="stats">生命 4000 · 攻击 370 · 防御 100 · 法抗 50 · 重量 1 · 间隔 2.5</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵，比一般的刀兵更加技艺精湛。长年累月的战争使他们伤痕累累，如今依旧为了完成雇主的命令而不断征战。</p><p class="meta">S8 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%88%80%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹哨兵 萨卡兹雇佣兵。负责整支队伍的侦查、巡逻和预警任务。一旦遭受攻击，哨兵会立刻发出警告使全军获得强化，并让附近待命的萨卡兹同僚进入临战状态 生于黑夜 萨卡兹" data-rk="普通"><img src="../images/enemy/5db427b3cd.webp" alt="" loading="lazy"><div><b>萨卡兹哨兵</b><span class="tag">普通</span><span class="tag">生于黑夜</span><div class="stats">生命 4000 · 攻击 0 · 防御 100 · 法抗 30 · 重量 1 · 间隔 1.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵。负责整支队伍的侦查、巡逻和预警任务。一旦遭受攻击，哨兵会立刻发出警告使全军获得强化，并让附近待命的萨卡兹同僚进入临战状态</p><p class="meta">S11 无 不攻击 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%93%A8%E5%85%B5" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹哨兵组长 萨卡兹雇佣兵，身经百战的哨兵。负责整支队伍的侦查、巡逻和预警任务。一旦遭受攻击，哨兵会立刻发出警告使全军获得强化，并让附近待命的萨卡兹同僚进入临战状态。 生于黑夜 萨卡兹" data-rk="普通"><img src="../images/enemy/2684f2c0b9.webp" alt="" loading="lazy"><div><b>萨卡兹哨兵组长</b><span class="tag">普通</span><span class="tag">生于黑夜</span><div class="stats">生命 5000 · 攻击 0 · 防御 160 · 法抗 30 · 重量 1 · 间隔 1.0</div><details><summary>描述与详情</summary><p>萨卡兹雇佣兵，身经百战的哨兵。负责整支队伍的侦查、巡逻和预警任务。一旦遭受攻击，哨兵会立刻发出警告使全军获得强化，并让附近待命的萨卡兹同僚进入临战状态。</p><p class="meta">S12 无 不攻击 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%93%A8%E5%85%B5%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔工匠 受到血魔大君活体血液赐福的萨卡兹王庭军工匠。他们掌握了一部分维多利亚的工程学知识，负责操作伦蒂尼姆城防炮的装填系统。 主线第十章 萨卡兹" data-rk="普通"><img src="../images/enemy/c0e0473197.webp" alt="" loading="lazy"><div><b>萨卡兹子裔工匠</b><span class="tag">普通</span><span class="tag">主线第十章</span><div class="stats">生命 6000 · 攻击 300 · 防御 250 · 法抗 20 · 重量 1 · 间隔 2.0</div><details><summary>描述与详情</summary><p>受到血魔大君活体血液赐福的萨卡兹王庭军工匠。他们掌握了一部分维多利亚的工程学知识，负责操作伦蒂尼姆城防炮的装填系统。</p><p class="meta">SCI7 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E5%B7%A5%E5%8C%A0" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔工匠组长 受到血魔大君活体血液赐福的萨卡兹王庭军工匠组长。他们掌握了更多维多利亚的工程学知识，负责操作伦蒂尼姆城防炮的装填系统。 主线第十章 萨卡兹" data-rk="普通"><img src="../images/enemy/f9880c5406.webp" alt="" loading="lazy"><div><b>萨卡兹子裔工匠组长</b><span class="tag">普通</span><span class="tag">主线第十章</span><div class="stats">生命 8000 · 攻击 380 · 防御 350 · 法抗 20 · 重量 1 · 间隔 2.0</div><details><summary>描述与详情</summary><p>受到血魔大君活体血液赐福的萨卡兹王庭军工匠组长。他们掌握了更多维多利亚的工程学知识，负责操作伦蒂尼姆城防炮的装填系统。</p><p class="meta">SCI8 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E5%B7%A5%E5%8C%A0%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔战士 受到血魔大君活体血液赐福的萨卡兹王庭军战士。在第一次倒下后，他的血液将会替代他继续前进。 主线第十章 萨卡兹" data-rk="普通"><img src="../images/enemy/975d1764ca.webp" alt="" loading="lazy"><div><b>萨卡兹子裔战士</b><span class="tag">普通</span><span class="tag">主线第十章</span><div class="stats">生命 3600 · 攻击 340 · 防御 120 · 法抗 30 · 重量 1 · 间隔 2.0</div><details><summary>描述与详情</summary><p>受到血魔大君活体血液赐福的萨卡兹王庭军战士。在第一次倒下后，他的血液将会替代他继续前进。</p><p class="meta">SCI5 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E6%88%98%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔战士组长 受到血魔大君活体血液赐福的萨卡兹王庭军战士组长，比普通的王庭军战士更具威胁性。在第一次倒下后，他的血液将会替代他继续前进。 主线第十章 萨卡兹" data-rk="普通"><img src="../images/enemy/da44ed7e0e.webp" alt="" loading="lazy"><div><b>萨卡兹子裔战士组长</b><span class="tag">普通</span><span class="tag">主线第十章</span><div class="stats">生命 4500 · 攻击 400 · 防御 210 · 法抗 30 · 重量 1 · 间隔 2.0</div><details><summary>描述与详情</summary><p>受到血魔大君活体血液赐福的萨卡兹王庭军战士组长，比普通的王庭军战士更具威胁性。在第一次倒下后，他的血液将会替代他继续前进。</p><p class="meta">SCI6 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E6%88%98%E5%A3%AB%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔毁击者 受到血魔大君赐福的萨卡兹王庭军精锐远程轰击手，他们不聚焦任何具体的地方，他们不瞄准任何有形的敌人，他们只永远注视着毁灭本身。 主线第十三章 萨卡兹" data-rk="普通"><img src="../images/enemy/9901e3e2fc.webp" alt="" loading="lazy"><div><b>萨卡兹子裔毁击者</b><span class="tag">普通</span><span class="tag">主线第十三章</span><div class="stats">生命 8000 · 攻击 550 · 防御 150 · 法抗 40 · 重量 1 · 间隔 3.0</div><details><summary>描述与详情</summary><p>受到血魔大君赐福的萨卡兹王庭军精锐远程轰击手，他们不聚焦任何具体的地方，他们不瞄准任何有形的敌人，他们只永远注视着毁灭本身。</p><p class="meta">SCI22 物理 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E6%AF%81%E5%87%BB%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹子裔轰击者 受到血魔大君赐福的萨卡兹王庭军远程轰击手，他们所聚焦的地方将会化作火海，他们所瞄准的地方最终只留废墟。 主线第十三章 萨卡兹" data-rk="普通"><img src="../images/enemy/a17b4b91d4.webp" alt="" loading="lazy"><div><b>萨卡兹子裔轰击者</b><span class="tag">普通</span><span class="tag">主线第十三章</span><div class="stats">生命 6000 · 攻击 450 · 防御 150 · 法抗 40 · 重量 1 · 间隔 3.0</div><details><summary>描述与详情</summary><p>受到血魔大君赐福的萨卡兹王庭军远程轰击手，他们所聚焦的地方将会化作火海，他们所瞄准的地方最终只留废墟。</p><p class="meta">SCI21 物理 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E5%AD%90%E8%A3%94%E8%BD%B0%E5%87%BB%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹悖谬裂变学徒 变形者集群与军事委员会合作的产物，天赋异禀的萨卡兹在变形者集群的教导下，学会了利用源石技艺完成自身的分裂。但每一次的分裂不仅会给施术者带来严重的身体负担，其不完美的分身也更容易成为战场中的靶子。 主线第十二章 萨卡兹" data-rk="普通"><img src="../images/enemy/95dad275fc.webp" alt="" loading="lazy"><div><b>萨卡兹悖谬裂变学徒</b><span class="tag">普通</span><span class="tag">主线第十二章</span><div class="stats">生命 9000 · 攻击 550 · 防御 200 · 法抗 50 · 重量 3 · 间隔 3.8</div><details><summary>描述与详情</summary><p>变形者集群与军事委员会合作的产物，天赋异禀的萨卡兹在变形者集群的教导下，学会了利用源石技艺完成自身的分裂。但每一次的分裂不仅会给施术者带来严重的身体负担，其不完美的分身也更容易成为战场中的靶子。</p><p class="meta">SHD3 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%82%96%E8%B0%AC%E8%A3%82%E5%8F%98%E5%AD%A6%E5%BE%92" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹悖谬裂变术师 变形者集群与军事委员会合作的产物，能灵活使用源石技艺完成自身的分裂。他们能更加灵活地运用自己不完美的分身来吸引敌方的注意力，为自己的行动取得先机。 主线第十二章 萨卡兹" data-rk="普通"><img src="../images/enemy/1b6b379091.webp" alt="" loading="lazy"><div><b>萨卡兹悖谬裂变术师</b><span class="tag">普通</span><span class="tag">主线第十二章</span><div class="stats">生命 12000 · 攻击 650 · 防御 250 · 法抗 60 · 重量 3 · 间隔 3.8</div><details><summary>描述与详情</summary><p>变形者集群与军事委员会合作的产物，能灵活使用源石技艺完成自身的分裂。他们能更加灵活地运用自己不完美的分身来吸引敌方的注意力，为自己的行动取得先机。</p><p class="meta">SHD4 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%82%96%E8%B0%AC%E8%A3%82%E5%8F%98%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹悖谬谍报官 隶属于军事委员会的特编谍报人员，不仅承担各项情报收集和人员培训的工作，同时还负责执行削弱敌方阵线的任务。这支部队的实际领导人成谜，且他们出乎意料地总能第一时间出现在军事委员会行动的地方。 主线第十二章 萨卡兹" data-rk="普通"><img src="../images/enemy/3d1d3aa701.webp" alt="" loading="lazy"><div><b>萨卡兹悖谬谍报官</b><span class="tag">普通</span><span class="tag">主线第十二章</span><div class="stats">生命 6000 · 攻击 600 · 防御 300 · 法抗 35 · 重量 3 · 间隔 3.5</div><details><summary>描述与详情</summary><p>隶属于军事委员会的特编谍报人员，不仅承担各项情报收集和人员培训的工作，同时还负责执行削弱敌方阵线的任务。这支部队的实际领导人成谜，且他们出乎意料地总能第一时间出现在军事委员会行动的地方。</p><p class="meta">SHD1 物理 近战 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%82%96%E8%B0%AC%E8%B0%8D%E6%8A%A5%E5%AE%98" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹悖谬谍报长 隶属于军事委员会的特编谍报人员，主要负责执行秘密处决特定目标的任务。他们在执行任务时甚至会先于下属到达目的地，以不可思议的速度削弱敌方阵线，同时规划后续行动。 主线第十二章 萨卡兹" data-rk="普通"><img src="../images/enemy/785ab2e87c.webp" alt="" loading="lazy"><div><b>萨卡兹悖谬谍报长</b><span class="tag">普通</span><span class="tag">主线第十二章</span><div class="stats">生命 7500 · 攻击 650 · 防御 350 · 法抗 35 · 重量 3 · 间隔 3.5</div><details><summary>描述与详情</summary><p>隶属于军事委员会的特编谍报人员，主要负责执行秘密处决特定目标的任务。他们在执行任务时甚至会先于下属到达目的地，以不可思议的速度削弱敌方阵线，同时规划后续行动。</p><p class="meta">SHD2 物理 近战 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%82%96%E8%B0%AC%E8%B0%8D%E6%8A%A5%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹枯朽不屈宿卫 食腐者之王军团中的顶尖铁壁卫士，也许有一天他会被敌人的军阵淹没，但战争与仇恨的铁壁却屹立不倒。 主线第十四章 萨卡兹" data-rk="普通"><img src="../images/enemy/cd5c5b8499.webp" alt="" loading="lazy"><div><b>萨卡兹枯朽不屈宿卫</b><span class="tag">普通</span><span class="tag">主线第十四章</span><div class="stats">生命 8000 · 攻击 700 · 防御 4000 · 法抗 90 · 重量 4 · 间隔 5.0</div><details><summary>描述与详情</summary><p>食腐者之王军团中的顶尖铁壁卫士，也许有一天他会被敌人的军阵淹没，但战争与仇恨的铁壁却屹立不倒。</p><p class="meta">NAC21 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9E%AF%E6%9C%BD%E4%B8%8D%E5%B1%88%E5%AE%BF%E5%8D%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹枯朽前锋 食腐者之王军团中的精锐，早已经习惯在恶劣的源石环境中作战，他会将弥漫的源石粉尘化作自己的力量，直到死亡，而死亡会哺育更多的同袍。 主线第十四章 萨卡兹" data-rk="普通"><img src="../images/enemy/c974ceee3b.webp" alt="" loading="lazy"><div><b>萨卡兹枯朽前锋</b><span class="tag">普通</span><span class="tag">主线第十四章</span><div class="stats">生命 4700 · 攻击 300 · 防御 100 · 法抗 40 · 重量 1 · 间隔 3.0</div><details><summary>描述与详情</summary><p>食腐者之王军团中的精锐，早已经习惯在恶劣的源石环境中作战，他会将弥漫的源石粉尘化作自己的力量，直到死亡，而死亡会哺育更多的同袍。</p><p class="meta">NAC18 物理 法术 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9E%AF%E6%9C%BD%E5%89%8D%E9%94%8B" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹枯朽宿卫 食腐者之王军团中的铁壁卫士，他知道自己注定倒下，而这面涂满了鲜血的巨盾总有下一个人接手。 主线第十四章 萨卡兹" data-rk="普通"><img src="../images/enemy/62410cf06f.webp" alt="" loading="lazy"><div><b>萨卡兹枯朽宿卫</b><span class="tag">普通</span><span class="tag">主线第十四章</span><div class="stats">生命 6500 · 攻击 650 · 防御 4000 · 法抗 90 · 重量 4 · 间隔 5.0</div><details><summary>描述与详情</summary><p>食腐者之王军团中的铁壁卫士，他知道自己注定倒下，而这面涂满了鲜血的巨盾总有下一个人接手。</p><p class="meta">NAC20 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9E%AF%E6%9C%BD%E5%AE%BF%E5%8D%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹枯朽战士 食腐者大军成员之一，已被污染侵蚀，即使死亡也无法阻断他们对周围土地的污染。在倒下后，腐躯仍旧存在。 主线第十一章 萨卡兹" data-rk="普通"><img src="../images/enemy/0bfe3cd26f.webp" alt="" loading="lazy"><div><b>萨卡兹枯朽战士</b><span class="tag">普通</span><span class="tag">主线第十一章</span><div class="stats">生命 4500 · 攻击 380 · 防御 100 · 法抗 20 · 重量 1 · 间隔 2.5</div><details><summary>描述与详情</summary><p>食腐者大军成员之一，已被污染侵蚀，即使死亡也无法阻断他们对周围土地的污染。在倒下后，腐躯仍旧存在。</p><p class="meta">NAC2 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9E%AF%E6%9C%BD%E6%88%98%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹枯朽战士组长 食腐者大军精锐成员之一，周身已被污染彻底侵蚀，死亡只会让他们造成更多污染，被污染的土地任何生灵都难以存活。在倒下后，腐躯难以彻底消失。 主线第十一章 萨卡兹" data-rk="普通"><img src="../images/enemy/62c56ff524.webp" alt="" loading="lazy"><div><b>萨卡兹枯朽战士组长</b><span class="tag">普通</span><span class="tag">主线第十一章</span><div class="stats">生命 5500 · 攻击 450 · 防御 100 · 法抗 20 · 重量 1 · 间隔 2.5</div><details><summary>描述与详情</summary><p>食腐者大军精锐成员之一，周身已被污染彻底侵蚀，死亡只会让他们造成更多污染，被污染的土地任何生灵都难以存活。在倒下后，腐躯难以彻底消失。</p><p class="meta">NAC3 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9E%AF%E6%9C%BD%E6%88%98%E5%A3%AB%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹枯朽术师 食腐者大军成员之一，在攻击敌人的同时，他们掌握了一部分治愈同类的力量。吞噬是食腐的起点，共享为生命的最终合流。 主线第十一章 萨卡兹" data-rk="普通"><img src="../images/enemy/66789c7741.webp" alt="" loading="lazy"><div><b>萨卡兹枯朽术师</b><span class="tag">普通</span><span class="tag">主线第十一章</span><div class="stats">生命 6500 · 攻击 320 · 防御 200 · 法抗 50 · 重量 2 · 间隔 3.0</div><details><summary>描述与详情</summary><p>食腐者大军成员之一，在攻击敌人的同时，他们掌握了一部分治愈同类的力量。吞噬是食腐的起点，共享为生命的最终合流。</p><p class="meta">NAC4 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9E%AF%E6%9C%BD%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹枯朽术师组长 食腐者大军精锐成员之一，在攻击敌人的同时，他们完全掌握了治愈同类的力量。吞噬是食腐的起点，共享为生命的最终合流。 主线第十一章 萨卡兹" data-rk="普通"><img src="../images/enemy/2ee0a3a902.webp" alt="" loading="lazy"><div><b>萨卡兹枯朽术师组长</b><span class="tag">普通</span><span class="tag">主线第十一章</span><div class="stats">生命 8000 · 攻击 380 · 防御 200 · 法抗 50 · 重量 2 · 间隔 3.0</div><details><summary>描述与详情</summary><p>食腐者大军精锐成员之一，在攻击敌人的同时，他们完全掌握了治愈同类的力量。吞噬是食腐的起点，共享为生命的最终合流。</p><p class="meta">NAC5 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9E%AF%E6%9C%BD%E6%9C%AF%E5%B8%88%E7%BB%84%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹枯朽辟路前锋 食腐者之王军团中的精锐领队，早已经习惯在极端恶劣的源石环境中作战，他会以弥漫的源石粉尘砥砺屠戮敌人的锋刃，直到死亡。他的死亡必为军团提供助力。 主线第十四章 萨卡兹" data-rk="普通"><img src="../images/enemy/e080a59932.webp" alt="" loading="lazy"><div><b>萨卡兹枯朽辟路前锋</b><span class="tag">普通</span><span class="tag">主线第十四章</span><div class="stats">生命 5500 · 攻击 350 · 防御 100 · 法抗 40 · 重量 1 · 间隔 3.0</div><details><summary>描述与详情</summary><p>食腐者之王军团中的精锐领队，早已经习惯在极端恶劣的源石环境中作战，他会以弥漫的源石粉尘砥砺屠戮敌人的锋刃，直到死亡。他的死亡必为军团提供助力。</p><p class="meta">NAC19 物理 法术 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E6%9E%AF%E6%9C%BD%E8%BE%9F%E8%B7%AF%E5%89%8D%E9%94%8B" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹王庭军战士 萨卡兹王庭军战士。伦蒂尼姆的军工厂正源源不断地为萨卡兹的战士们生产武器。他们的作战风格既有萨卡兹特色，又更具纪律性。 主线第十章 萨卡兹" data-rk="普通"><img src="../images/enemy/01024f12c6.webp" alt="" loading="lazy"><div><b>萨卡兹王庭军战士</b><span class="tag">普通</span><span class="tag">主线第十章</span><div class="stats">生命 4200 · 攻击 240 · 防御 220 · 法抗 40 · 重量 1 · 间隔 2.5</div><details><summary>描述与详情</summary><p>萨卡兹王庭军战士。伦蒂尼姆的军工厂正源源不断地为萨卡兹的战士们生产武器。他们的作战风格既有萨卡兹特色，又更具纪律性。</p><p class="meta">SCI19 法术 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%8E%8B%E5%BA%AD%E5%86%9B%E6%88%98%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹王庭军精锐战士 萨卡兹王庭军中的精锐战士。在曼弗雷德的训练下，除了作战能力更强之外，他们也具备更强的职业素养。 主线第十章 萨卡兹" data-rk="普通"><img src="../images/enemy/88494d1c16.webp" alt="" loading="lazy"><div><b>萨卡兹王庭军精锐战士</b><span class="tag">普通</span><span class="tag">主线第十章</span><div class="stats">生命 5500 · 攻击 380 · 防御 280 · 法抗 40 · 重量 1 · 间隔 2.5</div><details><summary>描述与详情</summary><p>萨卡兹王庭军中的精锐战士。在曼弗雷德的训练下，除了作战能力更强之外，他们也具备更强的职业素养。</p><p class="meta">SCI20 法术 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E7%8E%8B%E5%BA%AD%E5%86%9B%E7%B2%BE%E9%94%90%E6%88%98%E5%A3%AB" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹迷宫劝导者 徘徊的巫妖，曾是知识圣殿的众多照管人之一。他在熔炉的幻景中迷失已久，有可能并不来自你所知的卡兹戴尔。 萨卡兹的无终奇语 萨卡兹" data-rk="普通"><img src="../images/enemy/9cee32e6a4.webp" alt="" loading="lazy"><div><b>萨卡兹迷宫劝导者</b><span class="tag">普通</span><span class="tag">萨卡兹的无终奇语</span><div class="stats">生命 5000 · 攻击 260 · 防御 100 · 法抗 50 · 重量 1 · 间隔 3.2</div><details><summary>描述与详情</summary><p>徘徊的巫妖，曾是知识圣殿的众多照管人之一。他在熔炉的幻景中迷失已久，有可能并不来自你所知的卡兹戴尔。</p><p class="meta">SFF1 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E8%BF%B7%E5%AE%AB%E5%8A%9D%E5%AF%BC%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹迷宫归乡者 温迪戈战士，因家园的许诺而来。他背上的墓碑刻满同胞的名字，压得他一次次屈膝，又驱使他一次次站起。 萨卡兹的无终奇语 萨卡兹" data-rk="普通"><img src="../images/enemy/f1466e5bfe.webp" alt="" loading="lazy"><div><b>萨卡兹迷宫归乡者</b><span class="tag">普通</span><span class="tag">萨卡兹的无终奇语</span><div class="stats">生命 10000 · 攻击 800 · 防御 700 · 法抗 20 · 重量 3 · 间隔 3.5</div><details><summary>描述与详情</summary><p>温迪戈战士，因家园的许诺而来。他背上的墓碑刻满同胞的名字，压得他一次次屈膝，又驱使他一次次站起。</p><p class="meta">SFF2 物理 近战 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E8%BF%B7%E5%AE%AB%E5%BD%92%E4%B9%A1%E8%80%85" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹骸骨漂泊术师 负责守护巨兽骸骨的萨卡兹术师，因常年跟随巨兽在时空中漂流，性情变得古怪。他们会在危急之时借用巨兽的能力，让自己消失于敌人的视野之中，等到合适的时机便会再度归来。 主线第十三章 萨卡兹" data-rk="普通"><img src="../images/enemy/abc9dca656.webp" alt="" loading="lazy"><div><b>萨卡兹骸骨漂泊术师</b><span class="tag">普通</span><span class="tag">主线第十三章</span><div class="stats">生命 5000 · 攻击 350 · 防御 200 · 法抗 60 · 重量 2 · 间隔 3.0</div><details><summary>描述与详情</summary><p>负责守护巨兽骸骨的萨卡兹术师，因常年跟随巨兽在时空中漂流，性情变得古怪。他们会在危急之时借用巨兽的能力，让自己消失于敌人的视野之中，等到合适的时机便会再度归来。</p><p class="meta">SSK6 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E9%AA%B8%E9%AA%A8%E6%BC%82%E6%B3%8A%E6%9C%AF%E5%B8%88" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="萨卡兹骸骨漂泊术师长 负责守护巨兽骸骨的萨卡兹术师长，因常年跟随巨兽在时空中漂流，连存在都变得难以捉摸。他们会在危急之时借用巨兽的能力，躲藏进时空的乱流之中，伺机归来给予敌人致命一击。 主线第十三章 萨卡兹" data-rk="普通"><img src="../images/enemy/00320268e2.webp" alt="" loading="lazy"><div><b>萨卡兹骸骨漂泊术师长</b><span class="tag">普通</span><span class="tag">主线第十三章</span><div class="stats">生命 7000 · 攻击 420 · 防御 300 · 法抗 60 · 重量 2 · 间隔 3.0</div><details><summary>描述与详情</summary><p>负责守护巨兽骸骨的萨卡兹术师长，因常年跟随巨兽在时空中漂流，连存在都变得难以捉摸。他们会在危急之时借用巨兽的能力，躲藏进时空的乱流之中，伺机归来给予敌人致命一击。</p><p class="meta">SSK7 法术 远程 地面 · <a href="https://prts.wiki/w/%E8%90%A8%E5%8D%A1%E5%85%B9%E9%AA%B8%E9%AA%A8%E6%BC%82%E6%B3%8A%E6%9C%AF%E5%B8%88%E9%95%BF" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<div class="ecard" data-s="魂灵涡流 因死魂灵的意志而诞生的魂灵碎片，无数极端的情感在其中交杂，千万年的混乱记忆最终凝聚成了有形的涡流。 主线第十四章 萨卡兹" data-rk="普通"><img src="../images/enemy/73323e2211.webp" alt="" loading="lazy"><div><b>魂灵涡流</b><span class="tag">普通</span><span class="tag">主线第十四章</span><div class="stats">生命 3500 · 攻击 300 · 防御 100 · 法抗 50 · 重量 1 · 间隔 3.0</div><details><summary>描述与详情</summary><p>因死魂灵的意志而诞生的魂灵碎片，无数极端的情感在其中交杂，千万年的混乱记忆最终凝聚成了有形的涡流。</p><p class="meta">ABS3 物理 近战 地面 · <a href="https://prts.wiki/w/%E9%AD%82%E7%81%B5%E6%B6%A1%E6%B5%81" target="_blank" rel="noopener">PRTS</a></p></details></div></div>
+<footer><p>剧情文本与图片来自 <a href="https://prts.wiki/" target="_blank" rel="noopener">PRTS 明日方舟中文 Wiki</a>，感谢明日方舟 Wiki 的整理。仅供学习交流，不用于商业用途；剧情截至 7.5 周年。整理时间 2026-12-02 01:30 · v3.0。</p><p class="sig">by 旭旭只爱迷迭香</p></footer>
+</div>
+<button class="fab" onclick="scrollTo({top:0,behavior:'smooth'})" title="回到顶部">↑</button>
+<div id="sheet"><div class="mask" onclick="closeSheet()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>阅读设置</h3><button class="x" onclick="closeSheet()" title="关闭">✕</button></div><div class="pv"><div class="who">阿米娅</div><p>博士，今天的作战计划已经整理好了——先把故事读顺吧。</p></div><div class="sec"><div class="lbl"><span>字号</span><b id="vFs">16 px</b></div><div class="stp"><button onclick="fsDn()" title="减小字号">A−</button><input id="sFs" type="range" min="13" max="26" step="1"><button onclick="fsUp()" title="增大字号">A＋</button></div></div><div class="sec"><div class="lbl"><span>行距</span><b id="vLh">1.85</b></div><div class="seg" id="sLhSeg"><button data-v="150">1.5</button><button data-v="170">1.7</button><button data-v="185">1.85</button><button data-v="200">2.0</button><button data-v="220">2.2</button></div></div><div class="sec"><div class="lbl"><span>字重</span><b id="vFw">常规</b></div><div class="seg" id="sFwSeg"><button data-v="300">细</button><button data-v="400">常规</button><button data-v="500">中等</button><button data-v="600">中粗</button><button data-v="700">粗</button></div></div><div class="sec"><div class="lbl"><span>字体</span><b></b></div><div class="seg" id="sFfSeg"><button data-v="0" style="font-family:inherit">系统默认</button><button data-v="1" style="font-family:&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif">黑体</button><button data-v="2" style="font-family:&quot;Songti SC&quot;,SimSun,serif">宋体</button><button data-v="3" style="font-family:&quot;Yuanti SC&quot;,&quot;PingFang SC&quot;,sans-serif">圆体</button></div></div><div class="sec"><div class="lbl"><span>界面配色</span><b></b></div><div class="th" id="sTh"><button data-th="" style="background:linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%);color:#ffffff" title="自动">自动</button><button data-th="light" style="background:#faf8f4;color:#2b2823" title="纸白">纸白</button><button data-th="sepia" style="background:#f3e8d0;color:#3a3123" title="米黄">米黄</button><button data-th="ink" style="background:#f4f1e8;color:#1f1d19" title="墨">墨</button><button data-th="green" style="background:#e7efe1;color:#26301f" title="护眼">护眼</button><button data-th="dark" style="background:#1b1a18;color:#ddd8d0" title="深色">深色</button><button data-th="ark" style="background:#0d0e10;color:#e8a33d" title="方舟">方舟</button><button data-th="black" style="background:#000000;color:#cfcac2" title="纯黑">纯黑</button><button data-th="terminal" style="background:#07110b;color:#46d17f" title="终端">终端</button></div></div><div class="sec"><div class="lbl"><span>说话人配色</span><b></b></div><div class="seg" id="sSpkSeg"><button data-v="0">关闭</button><button data-v="1">名字</button><button data-v="2">整句</button></div></div><div class="sec"><div class="lbl"><span>强调色</span><b></b></div><div class="acc" id="acc"><i data-c="#b0472f" style="background:#b0472f" title="#b0472f"></i><i data-c="#c2410c" style="background:#c2410c" title="#c2410c"></i><i data-c="#a16207" style="background:#a16207" title="#a16207"></i><i data-c="#15803d" style="background:#15803d" title="#15803d"></i><i data-c="#0e7490" style="background:#0e7490" title="#0e7490"></i><i data-c="#1d4ed8" style="background:#1d4ed8" title="#1d4ed8"></i><i data-c="#7e22ce" style="background:#7e22ce" title="#7e22ce"></i><i data-c="#be123c" style="background:#be123c" title="#be123c"></i><input id="sAcc" type="color" value="#b0472f" title="自定义颜色"><button id="accOff">跟随主题</button></div></div><div class="sec"><div class="lbl"><span>云同步 · WebDAV</span><b id="syState">未设置</b></div><div class="sy"><input id="syUrl" placeholder="文件地址，如 https://dav.jianguoyun.com/dav/akni-sync.json" autocomplete="off"><input id="syUser" placeholder="账号（坚果云填登录邮箱）" autocomplete="off"><input id="syPass" type="password" placeholder="应用密码（不是登录密码）" autocomplete="off"></div><div class="syb"><button id="syTest">测试连接</button><button id="syNow">立即同步</button><button id="syAuto">自动同步：开</button></div><div class="syb"><button id="syExp">导出到文件</button><button id="syImp">从文件导入</button><input id="syFile" type="file" accept=".json,application/json" hidden></div><p class="syhint">只同步阅读进度和书签，数据存在你自己的网盘。坚果云：账号设置 → 安全选项 → 添加应用密码；地址填 <b>/dav/akni-sync.json</b>。网页版受浏览器跨域限制，同步请用 App。导出 / 导入在任何环境都能用。</p></div><div class="foot"><button id="rsReset">恢复默认</button><button class="pri" onclick="closeSheet()">完成</button></div></div></div>
+
+<div id="bmsheet"><div class="mask" onclick="closeBM()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>书签</h3><button class="x" onclick="closeBM()" title="关闭">✕</button></div><button class="bm-add" onclick="addBM()">☆ 收藏当前位置</button><div class="bm-list" id="bmList"></div></div></div>
+
+<div id="nvsheet"><div class="mask" onclick="closeNav()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>全部页面</h3><button class="x" onclick="closeNav()" title="关闭">✕</button></div><div class="nv"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div></div></div>
+
+
+<script>
+(function(){
+ var D={fs:16,lh:185,fw:400,ff:0,th:'',acc:'',spk:1};
+ var FF=[['系统默认','"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif'],
+         ['黑体','"PingFang SC","Microsoft YaHei","Heiti SC","Noto Sans CJK SC",sans-serif'],
+         ['宋体','"Songti SC","SimSun","Noto Serif CJK SC",serif'],
+         ['圆体','"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif']];
+ var K='rd_settings',S={};
+ try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){S={}}
+ for(var k in D){if(!(k in S))S[k]=D[k]}
+ var R=document.documentElement;
+ function $(id){return document.getElementById(id)}
+ function mark(sel, k){
+  var bs = document.querySelectorAll(sel + ' [data-v]');
+  for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', String(bs[i].dataset.v) === String(S[k]));
+ }
+ var FWN = {300:'细', 400:'常规', 500:'中等', 600:'中粗', 700:'粗'};
+ function sync(){
+  if($('sFs')) $('sFs').value = S.fs;
+  if($('vFs')) $('vFs').textContent = S.fs + ' px';
+  if($('vLh')) $('vLh').textContent = (S.lh / 100).toFixed(2);
+  if($('vFw')) $('vFw').textContent = FWN[S.fw] || S.fw;
+  mark('#sLhSeg', 'lh'); mark('#sFwSeg', 'fw'); mark('#sFfSeg', 'ff'); mark('#sSpkSeg', 'spk');
+  var tw = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < tw.length; i++) tw[i].classList.toggle('on', tw[i].dataset.th === S.th);
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].classList.toggle('on', (as[i].dataset.c || '').toLowerCase() === (S.acc || '').toLowerCase());
+  if($('sAcc') && S.acc) $('sAcc').value = S.acc;
+ }
+ function apply(){
+  R.style.setProperty('--fs',S.fs+'px');
+  R.style.setProperty('--lh',(S.lh/100).toFixed(2));
+  R.style.setProperty('--fw',S.fw);
+  R.style.setProperty('--ff',FF[S.ff][1]);
+  if(S.acc){R.style.setProperty('--acc',S.acc)}else{R.style.removeProperty('--acc')}
+  if(S.th){R.setAttribute('data-theme',S.th)}else{R.removeAttribute('data-theme')}
+  if(window.rdThemes){
+   var t = window.rdThemes[S.th || ''] || null;
+   var mc = document.querySelector('meta[name="theme-color"]');
+   if(t){ R.style.background = t; if(mc) mc.content = t; }
+   else { R.style.removeProperty('background'); if(mc) mc.content = '#faf8f4'; }
+  }
+  document.body.classList.toggle('spk1',+S.spk===1);
+  document.body.classList.toggle('spk2',+S.spk===2);
+  try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
+  sync();
+ }
+ window.rdApply=apply;
+ window.rdSet=function(k,v){S[k]=v;apply()};
+ window.rdReset=function(){S={};for(var k in D){S[k]=D[k]}apply()};
+ window.fsUp=function(){S.fs=Math.min(26,S.fs+1);apply()};
+ window.fsDn=function(){S.fs=Math.max(13,S.fs-1);apply()};
+ window.openSheet=function(){var s=$('sheet');if(s){s.classList.add('on')}};
+ window.closeSheet=function(){var s=$('sheet');if(s){s.classList.remove('on')}};
+ function seg(sel, k, cast){
+  var el = document.querySelector(sel);
+  if(!el) return;
+  el.onclick = function(e){
+   var b = e.target.closest('button');
+   if(!b || b.dataset.v === undefined) return;
+   S[k] = cast ? cast(b.dataset.v) : b.dataset.v;
+   apply();
+  };
+ }
+ function bind(){
+  if($('sFs')) $('sFs').oninput = function(){ S.fs = +this.value; apply(); };
+  seg('#sLhSeg', 'lh', Number); seg('#sFwSeg', 'fw', Number);
+  seg('#sFfSeg', 'ff', Number); seg('#sSpkSeg', 'spk', Number);
+  var th = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < th.length; i++) th[i].onclick = function(){ S.th = this.dataset.th; apply(); };
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].onclick = function(){ S.acc = this.dataset.c; apply(); };
+  if($('sAcc')) $('sAcc').oninput = function(){ S.acc = this.value; apply(); };
+  if($('accOff')) $('accOff').onclick = function(){ S.acc = ''; apply(); };
+  if($('rsReset')) $('rsReset').onclick = function(){ rdReset(); };
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeSheet(); });
+ }
+ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){bind();apply()})}
+ else{bind();apply()}
+})();
+function bindSearch(inputSel,itemSel,parentSel,cntSel){
+ var q=document.querySelector(inputSel);if(!q)return;
+ function run(){var v=q.value.trim().toLowerCase(),shown=0;
+  var items=document.querySelectorAll(itemSel);
+  for(var i=0;i<items.length;i++){var el=items[i];
+   var s=(el.dataset.s||el.textContent||'').toLowerCase();
+   var hit=!v||s.indexOf(v)>=0;
+   el.classList.toggle('hidden',!hit);if(hit)shown++;}
+  if(parentSel){document.querySelectorAll(parentSel).forEach(function(p){
+   var any=p.querySelectorAll(itemSel+':not(.hidden)').length>0;
+   p.classList.toggle('hidden',!any);});}
+  var c=document.querySelector(cntSel);if(c)c.textContent=v?shown+' 项匹配':'';}
+ q.addEventListener('input',run);run();
+}
+</script>
+
+
+<script>
+(function(){
+ var RK='rd_pos',LK='rd_last',BK='rd_marks',MAXB=120;
+ function $(id){return document.getElementById(id)}
+ function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v}catch(e){return d}}
+ function lss(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ function esc(x){return String(x).replace(/[&<>"]/g,function(c){
+  return c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':'&quot;'})}
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function pageName(){return (document.title||'').split(' · ')[0]||'未命名'}
+ function pkey(){return location.pathname}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function curSec(){var a=secs();if(!a.length)return null;var y=(window.pageYOffset||0)+100,b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function pos(){var s=curSec(),a=secs(),y=Math.round(window.pageYOffset||0);
+  if(!s)return {p:pkey(),t:pageName(),c:pageName(),a:'',i:0,n:0,off:y,y:y,ts:Date.now()};
+  var top=s.getBoundingClientRect().top+(window.pageYOffset||0);
+  return {p:pkey(),t:pageName(),c:secTitle(s),a:s.id||'',i:a.indexOf(s)+1,n:a.length,
+   off:Math.max(0,Math.round(y-top)),y:y,ts:Date.now()}}
+ function goTo(a,off){off=off||0;var el=a?document.getElementById(a):null;
+  if(el){el.scrollIntoView(true);window.setTimeout(function(){window.scrollBy(0,off)},170)}
+  else{window.scrollTo(0,off)}}
+ function save(){var r=pos(),all=ls(RK,{});all[r.p]=r;
+  var ks=Object.keys(all);
+  if(ks.length>80){ks.sort(function(x,y){return (all[x].ts||0)-(all[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete all[ks[i]]}
+  lss(RK,all);lss(LK,r)}
+ var tid=null,moved=false;
+ window.addEventListener('scroll',function(){moved=true;
+  if(tid)return;tid=setTimeout(function(){tid=null;if(moved)save()},1200)},{passive:true});
+ window.addEventListener('pagehide',function(){if(moved)save()});
+ document.addEventListener('visibilitychange',function(){if(document.hidden&&moved)save()});
+ var lastY=window.pageYOffset||0;
+ window.setInterval(function(){if(document.hidden)return;
+  var y=window.pageYOffset||0;
+  if(Math.abs(y-lastY)>40){moved=true;lastY=y}
+  if(moved)save()},5000);
+ function toast(m){var t=$('rdtoast');
+  if(!t){t=document.createElement('div');t.id='rdtoast';document.body.appendChild(t)}
+  t.textContent=m;t.className='on';clearTimeout(toast.t);
+  toast.t=setTimeout(function(){t.className=''},1900)}
+ function ago(ts){var d=(Date.now()-ts)/1000;
+  if(d<90)return '刚刚';if(d<3600)return Math.floor(d/60)+' 分钟前';
+  if(d<86400)return Math.floor(d/3600)+' 小时前';
+  if(d<1728000)return Math.floor(d/86400)+' 天前';
+  var t=new Date(ts);return (t.getMonth()+1)+' 月 '+t.getDate()+' 日'}
+ function renderBM(){var box=$('bmList');if(!box)return;
+  var all=ls(BK,[]).filter(function(x){return !x.del});box.innerHTML='';
+  if(!all.length){var p=document.createElement('p');p.className='bm-empty';
+   p.textContent='还没有书签。读到想记住的地方，点上面的「收藏当前位置」；以后在这里一点就能跳回来。';
+   box.appendChild(p);return}
+  all.forEach(function(x){
+   var row=document.createElement('div');row.className='bm-item';
+   var a=document.createElement('a');a.href=x.p+'#bm-'+x.id;
+   var b=document.createElement('b');b.textContent=x.c||x.t;a.appendChild(b);
+   var sm=document.createElement('small');
+   sm.textContent=x.t+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts);
+   a.appendChild(sm);
+   var del=document.createElement('button');del.className='del';del.textContent='✕';
+   del.title='删除这条书签';
+   del.onclick=function(ev){ev.preventDefault();ev.stopPropagation();delBM(x.id)};
+   row.appendChild(a);row.appendChild(del);box.appendChild(row)})}
+ function addBM(){var r=pos();
+  r.id='b'+Date.now().toString(36)+Math.floor(Math.random()*46656).toString(36);
+  var all=ls(BK,[]);all=all.filter(function(x){return !(x.p===r.p&&x.a===r.a)});
+  all.unshift(r);if(all.length>MAXB)all=all.slice(0,MAXB);
+  lss(BK,all);renderBM();toast('已收藏：'+(r.c||r.t))}
+ function delBM(id){var all=ls(BK,[]),hit=null;
+  all=all.filter(function(x){if(x.id===id){hit=x;return false}return true});
+  if(hit){hit.del=1;hit.ts=Date.now();all.push(hit)}
+  lss(BK,all);renderBM();toast('已删除书签')}
+ window.openBM=function(){renderBM();var s=$('bmsheet');if(s)s.classList.add('on')};
+ window.closeBM=function(){var s=$('bmsheet');if(s)s.classList.remove('on')};
+ window.addBM=addBM;
+ function pill(){if($('rdpill'))return;
+  var h=decodeURIComponent(location.hash||'');if(h)return;
+  var r=ls(RK,{})[pkey()];if(!r||!r.off||r.off<150)return;
+  var d=document.createElement('div');d.id='rdpill';d.className='resume';
+  var a=document.createElement('a');a.href='javascript:void(0)';
+  a.textContent='继续上次：'+(r.c||r.t)+(r.n?'（'+r.i+'/'+r.n+'）':'');
+  a.onclick=function(){goTo(r.a,r.off);if(d.parentNode)d.parentNode.removeChild(d)};
+  var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+  x.onclick=function(){if(d.parentNode)d.parentNode.removeChild(d)};
+  d.appendChild(a);d.appendChild(x);document.body.appendChild(d);
+  setTimeout(function(){d.classList.add('fade');
+   setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},650)},5000)}
+ function home(){var box=$('rdhome');if(!box)return;
+  var l=ls(LK,null),bm=ls(BK,[]).filter(function(x){return !x.del}),out='';
+  if(l){out+='<div class="card"><h3>继续阅读</h3><div class="rdk"><b>'+esc(l.c||l.t)+'</b>'
+   +'<span>'+(l.n?'第 '+l.i+'/'+l.n+' 篇 · ':'')+ago(l.ts)+'</span></div>'
+   +'<div class="chipnav"><a href="'+esc(l.p)+'#resume">接着上次读</a>'
+   +'<a href="'+esc(l.p)+'">这页开头</a></div></div>'}
+  if(bm.length){out+='<div class="card"><h3>书签</h3><p class="meta">'+bm.length+' 条 · 点标题直接跳转</p>';
+   bm.slice(0,6).forEach(function(x){
+    out+='<div class="bm-item"><a href="'+esc(x.p)+'#bm-'+esc(x.id)+'"><b>'+esc(x.c||x.t)+'</b>'
+     +'<small>'+esc(x.t)+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts)+'</small></a></div>'});
+   out+='<div class="chipnav"><a href="javascript:void(0)" onclick="openBM()">管理全部书签</a></div></div>'}
+  box.innerHTML=out}
+ function normMarks(a){var m={};(a||[]).forEach(function(x){
+   if(!x||!x.id)return;var o=m[x.id];if(!o||(x.ts||0)>(o.ts||0))m[x.id]=x});
+  var now=Date.now(),arr=[];
+  for(var k in m){var x=m[k];if(x.del&&now-(x.ts||0)>90*864e5)continue;arr.push(x)}
+  arr.sort(function(x,y){return (y.ts||0)-(x.ts||0)});
+  var live=arr.filter(function(x){return !x.del}),dead=arr.filter(function(x){return x.del});
+  return dead.concat(live).slice(0,200)}
+ function mergePos(a,b){var out={};[a||{},b||{}].forEach(function(o){for(var k in o){
+   var r=o[k];if(!r)continue;if(!out[k]||(r.ts||0)>(out[k].ts||0))out[k]=r}});
+  var ks=Object.keys(out);
+  if(ks.length>80){ks.sort(function(x,y){return (out[x].ts||0)-(out[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete out[ks[i]]}
+  return out}
+ function mergeLast(a,b){if(!a)return b||null;if(!b)return a;return (a.ts||0)>=(b.ts||0)?a:b}
+ function syCfg(){var c=ls('rd_sync',null)||{};return {url:c.url||'',user:c.user||'',pass:c.pass||'',
+  auto:c.auto===0?0:1,last:c.last||0}}
+ function dal(method,url,user,pass,body){
+  return new Promise(function(res,rej){
+   if(window.AndroidSync&&window.AndroidSync.request){
+    try{var raw=window.AndroidSync.request(method,url,user||'',pass||'',body||'');
+     var r=JSON.parse(raw);
+     if(r.err){rej(new Error(r.err));return}
+     res({status:r.status,text:r.text||''})}catch(e){rej(e)}
+    return}
+   var h={'Content-Type':'application/json'};
+   if(user||pass){try{h['Authorization']='Basic '+btoa(unescape(encodeURIComponent((user||'')+':'+(pass||''))))}catch(e){}}
+   fetch(url,{method:method,headers:h,body:(method==='PUT'?body:undefined),cache:'no-store',mode:'cors'})
+    .then(function(r){return r.text().then(function(t){res({status:r.status,text:t})})})
+    .catch(function(e){rej(e)})})}
+ function syState(t,cls){var e=$('syState');if(!e)return;e.textContent=t;
+  e.style.color=cls==='err'?'#c0392b':(cls==='ok'?'var(--acc)':'')}
+ function syFill(){var c=syCfg();
+  if($('syUrl'))$('syUrl').value=c.url;if($('syUser'))$('syUser').value=c.user;
+  if($('syPass'))$('syPass').value=c.pass;
+  if($('syAuto'))$('syAuto').textContent='自动同步：'+(c.auto?'开':'关');
+  if(c.url)syState(c.last?'上次 '+ago(c.last):'已设置')}
+ function sySave(){var c=syCfg();
+  c.url=($('syUrl')?$('syUrl').value.trim():'');c.user=($('syUser')?$('syUser').value.trim():'');
+  c.pass=($('syPass')?$('syPass').value:'');
+  lss('rd_sync',c);syState(c.url?'已设置':'未设置');return c}
+ function collect(){return {app:'akni',ver:1,updated:Date.now(),
+  pos:ls(RK,{}),last:ls(LK,null),marks:ls(BK,[])}}
+ function applyMerged(m){lss(RK,m.pos||{});if(m.last)lss(LK,m.last);lss(BK,m.marks||[]);
+  renderBM();home()}
+ function syUrlFix(u){u=(u||'').trim();if(u&&u.slice(-1)==='/')u+='akni-sync.json';return u}
+ function syncNow(silent){
+  var c=sySave();
+  if(!c.url){if(!silent)toast('先填 WebDAV 文件地址');return Promise.resolve(false)}
+  syState('同步中…');
+  return dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   var remote=null;
+   if(g.status===200&&g.text){try{remote=JSON.parse(g.text)}catch(e){remote=null}}
+   else if(g.status!==404&&g.status!==200){throw new Error('读取失败 HTTP '+g.status)}
+   var local=collect();
+   var merged={app:'akni',ver:1,updated:Date.now(),
+    pos:mergePos(local.pos,remote&&remote.pos),
+    last:mergeLast(local.last,remote&&remote.last),
+    marks:normMarks((local.marks||[]).concat((remote&&remote.marks)||[]))};
+   applyMerged(merged);
+   return dal('PUT',syUrlFix(c.url),c.user,c.pass,JSON.stringify(merged)).then(function(w){
+    if(w.status<200||w.status>=300)throw new Error('写入失败 HTTP '+w.status);
+    c.last=Date.now();lss('rd_sync',c);syState('已同步 '+(merged.marks.filter(function(x){return !x.del}).length)+' 书签','ok');
+    if(!silent)toast('同步完成');
+    return true})}).catch(function(e){
+    syState('失败：'+(e&&e.message?e.message:'网络错误'),'err');
+    if(!silent)toast('同步失败：'+(e&&e.message?e.message:'网络错误'));
+    return false})}
+ function syTest(){var c=sySave();
+  if(!c.url){toast('先填地址');return}
+  syState('测试中…');
+  dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   if(g.status===200)syState('连接成功','ok');
+   else if(g.status===404)syState('地址可达（还没有文件）','ok');
+   else if(g.status===401||g.status===403)syState('认证失败 401/403','err');
+   else syState('返回 HTTP '+g.status,'err')}).catch(function(e){
+   syState('连接失败','err')})}
+ window.rdSyncNow=syncNow;window.rdSyncTest=syTest;
+ function syExport(){var d=collect();
+  var blob=new Blob([JSON.stringify(d,null,1)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='akni-sync-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);
+   if(a.parentNode)a.parentNode.removeChild(a)},400);toast('已导出文件')}
+ function syImport(file){var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);
+   var local=collect();
+   applyMerged({pos:mergePos(local.pos,d.pos),last:mergeLast(local.last,d.last),
+    marks:normMarks((local.marks||[]).concat(d.marks||[]))});
+   toast('已导入并合并')}catch(e){toast('文件格式不对')}};
+  r.readAsText(file)}
+ function syBind(){
+  ['syUrl','syUser','syPass'].forEach(function(id){var e=$(id);if(e)e.onchange=function(){sySave()}});
+  if($('syNow'))$('syNow').onclick=function(){syncNow(false)};
+  if($('syTest'))$('syTest').onclick=syTest;
+  if($('syAuto'))$('syAuto').onclick=function(){var c=syCfg();c.auto=c.auto?0:1;lss('rd_sync',c);
+   this.textContent='自动同步：'+(c.auto?'开':'关')};
+  if($('syExp'))$('syExp').onclick=syExport;
+  if($('syImp')&&$('syFile')){$('syImp').onclick=function(){$('syFile').click()};
+   $('syFile').onchange=function(){if(this.files&&this.files[0])syImport(this.files[0]);this.value=''}}
+  syFill()}
+ function syAuto(){var c=syCfg();
+  if(!c.auto||!c.url)return;
+  if(Date.now()-(c.last||0)<3e5)return;
+  setTimeout(function(){syncNow(true)},2200)}
+ function handleHash(){var h=decodeURIComponent(location.hash||'');
+  if(h.indexOf('#bm-')===0){var id=h.slice(4);
+   var m=ls(BK,[]).filter(function(x){return x.id===id})[0];
+   if(m)setTimeout(function(){goTo(m.a,m.off)},220);return true}
+  if(h==='#resume'){var r=ls(RK,{})[pkey()];
+   if(r){setTimeout(function(){goTo(r.a,r.off)},220);return true}}
+  return false}
+ window.addEventListener('hashchange',function(){handleHash()});
+ function init(){syBind();var hit=handleHash();
+  if(hit)return;
+  if(secs().length)setTimeout(pill,700);
+  home();syAuto()}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+ else init();
+})();
+</script>
+
+<script>
+(function(){
+ function $(id){return document.getElementById(id)}
+
+ /* ---- 全部页面面板 ---- */
+ window.openNav=function(){var s=$('nvsheet');if(s)s.classList.add('on')};
+ window.closeNav=function(){var s=$('nvsheet');if(s)s.classList.remove('on')};
+
+ /* ---- 图片点击放大 ---- */
+ var lb=null,lbin=null,lbimg=null;
+ function buildLB(){
+  lb=document.createElement('div');lb.id='lb';
+  lbin=document.createElement('div');lbin.id='lbin';
+  lbimg=document.createElement('img');
+  lbin.appendChild(lbimg);lb.appendChild(lbin);
+  var x=document.createElement('button');x.className='lbx';x.textContent='✕';x.title='关闭';
+  x.onclick=function(e){e.stopPropagation();closeLB()};
+  var t=document.createElement('div');t.className='lbt';
+  t.textContent='点图片：原始大小 / 适应屏幕 · 点空白处关闭';
+  lb.appendChild(x);lb.appendChild(t);
+  lb.addEventListener('click',function(e){
+   if(e.target===lb||e.target===lbin)closeLB()});
+  lbimg.addEventListener('click',function(e){e.stopPropagation();
+   lb.classList.toggle('z');
+   if(lb.classList.contains('z')){
+    lbin.scrollLeft=(lbin.scrollWidth-lbin.clientWidth)/2;
+    lbin.scrollTop=(lbin.scrollHeight-lbin.clientHeight)/2}});
+  document.body.appendChild(lb)}
+ function openLB(src,txt){
+  if(!lb)buildLB();
+  lb.classList.remove('z');lbimg.src=src;lbimg.alt=txt||'';
+  lbin.scrollTop=0;lbin.scrollLeft=0;
+  lb.classList.add('on');document.documentElement.style.overflow='hidden'}
+ function closeLB(){if(!lb)return;
+  lb.classList.remove('on');lbimg.src='';
+  document.documentElement.style.overflow=''}
+ document.addEventListener('click',function(e){
+  var im=e.target&&e.target.closest?e.target.closest('figure.cg img,figure.scene img,.chhead .portrait'):null;
+  if(im){e.preventDefault();openLB(im.getAttribute('src'),im.alt)}},true);
+
+ /* ---- 当前章节指示条 ---- */
+ var chip=null,cur=0;
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function short(s,n){s=(s||'').trim();return s.length>n?s.slice(0,n-1)+'…':s}
+ function curSec(){var a=secs(),y=(window.pageYOffset||0)+Math.round(innerHeight*0.35),b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function buildChip(){
+  chip=document.createElement('button');chip.className='rdchip hide';chip.type='button';
+  chip.title='打开章节单';
+  var b=document.createElement('b');var i=document.createElement('i');
+  chip.appendChild(b);chip.appendChild(i);
+  chip.onclick=function(){openChs()};
+  document.body.appendChild(chip)}
+ function updChip(){
+  var a=secs();
+  if(a.length<2){if(chip)chip.classList.add('hide');return}
+  if(!chip)buildChip();
+  var s=curSec(),idx=a.indexOf(s)+1;
+  chip.firstChild.textContent=short(secTitle(s),12);
+  chip.lastChild.textContent=' '+idx+'/'+a.length;
+  chip.classList.remove('hide');
+  if(idx!==cur){cur=idx;
+   var ns=document.querySelectorAll('.chipnav.chnum a');
+   for(var k=0;k<ns.length;k++)ns[k].classList.toggle('on',k===idx-1)}}
+ var chipTid=null;
+ window.addEventListener('scroll',function(){
+  if(chipTid)return;chipTid=setTimeout(function(){chipTid=null;updChip()},260)},{passive:true});
+
+ /* ---- 章节单 ---- */
+ var chs=null;
+ function openChs(){
+  var a=secs();if(!a.length)return;
+  if(!chs){
+   chs=document.createElement('div');chs.id='chs';
+   var mask=document.createElement('div');mask.className='mask';
+   var panel=document.createElement('div');panel.className='panel';
+   var grab=document.createElement('div');grab.className='grab';
+   var hd=document.createElement('div');hd.className='hd';
+   hd.innerHTML='<h3>跳到章节</h3>';
+   var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+   x.onclick=closeChs;hd.appendChild(x);
+   var list=document.createElement('div');list.className='list';
+   for(var i=0;i<a.length;i++){
+    var row=document.createElement('a');row.href='#'+(a[i].id||'');
+    var num=document.createElement('i');num.textContent=(i+1);
+    var sp=document.createElement('span');sp.textContent=secTitle(a[i]);
+    row.appendChild(num);row.appendChild(sp);
+    row.onclick=function(){setTimeout(closeChs,150)};
+    list.appendChild(row)}
+   panel.appendChild(grab);panel.appendChild(hd);panel.appendChild(list);
+   chs.appendChild(mask);chs.appendChild(panel);
+   document.body.appendChild(chs);
+   mask.onclick=closeChs}
+  else{
+   var rows=chs.querySelectorAll('.list a');
+   for(var k=0;k<rows.length;k++)rows[k].classList.toggle('on',k===cur-1)}
+  chs.classList.add('on');
+  var on=chs.querySelector('.list a.on');
+  if(on&&on.scrollIntoView)on.scrollIntoView({block:'center'})}
+ function closeChs(){if(chs)chs.classList.remove('on')}
+
+ /* ---- Esc 关闭全部浮层 ---- */
+ document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape')return;
+  closeNav();closeLB();closeChs();
+  if(window.closeBM)window.closeBM()});
+
+
+ /* ---- 左右滑动切换章节（组页 / 密录页） ---- */
+ (function(){
+  var a = secs(); if (a.length < 2) return;
+  var sx = 0, sy = 0, st0 = 0, ok = false;
+  function cur(){ var y = (window.pageYOffset||0) + innerHeight*0.35, b = 0;
+   for (var i=0;i<a.length;i++){ var t = a[i].getBoundingClientRect().top + (window.pageYOffset||0);
+    if (t<=y) b=i; else break; } return b; }
+  document.addEventListener("touchstart", function(e){
+   if (e.touches.length !== 1) { ok = false; return; }
+   var t = e.target;
+   if (t.closest && t.closest('.topbar,#lb,.panel,#pfwin,#rgstar,.chnum,.rgtools2,.fab,#nvsheet,#chs,#sheet,#bmsheet')) { ok = false; return; }
+   sx = e.touches[0].clientX; sy = e.touches[0].clientY; st0 = Date.now(); ok = true;
+  }, {passive: true});
+  document.addEventListener("touchend", function(e){
+   if (!ok) return; ok = false;
+   var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+   if (Date.now() - st0 > 800 || Math.abs(dx) < 72 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+   var ci = cur(), ni = ci + (dx < 0 ? 1 : -1);
+   if (ni < 0 || ni >= a.length) return;
+   try { a[ni].scrollIntoView({behavior: 'smooth', block: 'start'}); } catch (err) { a[ni].scrollIntoView(true); }
+  }, {passive: true});
+ })();
+
+ /* ---- 启动 ---- */
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',updChip);
+ else updChip();
+})();
+</script>
+(
+<script>
+(function(){
+ var win = null, stage = null, bgEl = null, spBox = null, boxWrap = null, boxName = null,
+     boxText = null, playBtn = null, modeBtn = null, progEl = null, minBtn = null;
+ var secs = function(){ return [].slice.call(document.querySelectorAll('section.ch')); };
+ function secTitle(sec){ var h = sec.querySelector('h2'); if(!h) return '';
+  var c = h.cloneNode(true), m = c.querySelector('.meta'); if(m && m.parentNode) m.parentNode.removeChild(m);
+  return (c.textContent || '').trim(); }
+ var segs = [], curCh = 0, idx = 0, playing = true, mode = 'stage', timer = null;
+ var pool = {};
+ var pfx = 0, pfy = 0, pfRaf = 0, rsRaf = 0, rsTw = 0, rsTh = 0;
+ function place(){ if (win) win.style.transform = 'translate(' + pfx + 'px,' + pfy + 'px)'; }
+ var PF_SIL = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 480"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232936"/><stop offset="1" stop-color="#04050a"/></linearGradient></defs><ellipse cx="100" cy="58" rx="34" ry="38" fill="#232936"/><path fill="url(#g)" d="M100 96 C56 96 42 124 38 154 L16 474 L184 474 L162 154 C158 124 144 96 100 96 Z"/><path fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" d="M100 96 C56 96 42 124 38 154 L20 462"/></svg>') + '")';
+ try{ mode = localStorage.getItem('rd_pf_mode') === 'novel' ? 'novel' : 'stage'; }catch(e){}
+ var geo = null;
+ try{ geo = JSON.parse(localStorage.getItem('rd_pf') || 'null'); }catch(e){}
+
+ /* 当前章节的节拍：标题 / 章内小标题 / 对白（含站位数据）/ 旁白 / 场景 / CG / 选项 */
+ function buildCh(ch){
+  var sec = secs()[ch]; if(!sec) return [];
+  var out = [{t: 'h', el: sec.querySelector('h2'), text: secTitle(sec)}];
+  var body = sec.querySelector('.body');
+  if (!body) return out;
+  var els = body.querySelectorAll('h3.sh, p.dlg, p.nar, figure.scene img, figure.cg img, div.opt');
+  var di = 0;
+  var perf = (window.PFD && window.PFD[ch]) || null;
+  for (var i = 0; i < els.length; i++) {
+   var el = els[i];
+   if (el.tagName === 'H3') { out.push({t: 'h3', el: el, text: el.textContent.trim()}); continue; }
+   if (el.tagName === 'IMG') {
+    var fig = el.closest('figure');
+    out.push({t: fig && fig.classList.contains('cg') ? 'cg' : 'bg', el: fig, src: el.getAttribute('src')});
+    continue;
+   }
+   if (el.hasAttribute('style')) continue;
+   if (el.classList.contains('dlg')) {
+    var nm = el.querySelector('.nm');
+    var rest = el.cloneNode(true); var n2 = rest.querySelector('.nm');
+    if(n2 && n2.parentNode) n2.parentNode.removeChild(n2);
+    out.push({t: 'd', el: el, name: nm ? nm.textContent.trim() : '',
+              text: (rest.textContent || '').trim(),
+              pf: perf && perf[di] ? perf[di] : null});
+    di++;
+   } else if (el.classList.contains('opt')) {
+    out.push({t: 'opt', el: el, text: (el.textContent || '').trim()});
+   } else {
+    out.push({t: 'n', el: el, text: (el.textContent || '').trim()});
+   }
+  }
+  return out;
+ }
+ function curSecIdx(){
+  var a = secs(); if(!a.length) return 0;
+  var y = (window.pageYOffset || 0) + Math.round(innerHeight * 0.35), b = 0;
+  for(var i = 0; i < a.length; i++){
+   var t = a[i].getBoundingClientRect().top + (window.pageYOffset || 0);
+   if(t <= y) b = i; else break;
+  }
+  return b;
+ }
+ function mark(b){
+  var old = document.querySelectorAll('.pfmark');
+  for(var k = 0; k < old.length; k++) old[k].classList.remove('pfmark');
+  if(!b || !b.el || !b.el.classList) return;
+  b.el.classList.add('pfmark');
+  if(mode === 'novel'){ try{ b.el.scrollIntoView({block: 'center', behavior: 'smooth'}); }catch(e){} }
+ }
+ var seekPlay = true;
+ try{ seekPlay = localStorage.getItem('rd_pf_seekplay') !== '0'; }catch(e){}
+ function applyBgFor(i_){
+  var i2 = i_;
+  while (i2 >= 0) { if (segs[i2] && segs[i2].t === 'bg') break; i2--; }
+  if (i2 < 0) { i2 = i_ + 1; while (i2 < segs.length) { if (segs[i2] && segs[i2].t === 'bg') break; i2++; } }
+  if (i2 >= 0 && i2 < segs.length && segs[i2] && segs[i2].t === 'bg') {
+   bgEl.style.backgroundImage = 'url(' + segs[i2].src + ')';
+   bgEl.style.backgroundSize = 'cover';
+   bgEl.classList.remove('cg');
+  }
+ }
+ var SLOTX = {l: 26, m: 50, r: 74};
+ function renderStage(b){
+  var st = b.pf && b.pf[0], f = b.pf && b.pf[1];
+  if (b.t === 'cg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'contain'; bgEl.classList.add('cg'); for (var pn0 in pool) pool[pn0].className = 'pfspr none'; return; }
+  if (b.t === 'bg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'cover'; bgEl.classList.remove('cg'); return; }
+  var want = {};
+  if (st) { for (var sl in st) { var nm2 = st[sl];
+    if (nm2) want[nm2] = SLOTX[sl] || 50; } }
+  if (!Object.keys(want).length && b.name) want[b.name] = 50;
+  for (var nm in pool) if (!(nm in want)) pool[nm].className = 'pfspr none';
+  for (var nm3 in want) {
+   var el = pool[nm3];
+   if (!el) {
+    el = document.createElement('div');
+    var url = window.PFS[nm3] || PF_SIL;
+    el.style.backgroundImage = (url === PF_SIL) ? url : 'url("' + url + '")';
+    var ghost = url === PF_SIL;
+    el.className = 'pfspr none' + (ghost ? ' ghost' : '');
+    el.setAttribute('data-nm', nm3);
+    if (ghost) el.textContent = nm3;
+    spBox.appendChild(el); pool[nm3] = el;
+   }
+   el.style.left = want[nm3] + '%';
+   var lit = f ? (st && st[f] === nm3) : (nm3 === b.name);
+   el.className = 'pfspr ' + (lit ? 'lit' : 'dim');
+  }
+ }
+ function renderBox(b){
+  if (mode === 'novel' || b.t === 'bg' || b.t === 'cg') { boxWrap.style.display = 'none'; return; }
+  boxWrap.style.display = 'block';
+  if (b.t === 'd') {
+   boxName.textContent = b.name || ''; boxName.style.display = b.name ? 'block' : 'none';
+   boxText.textContent = b.text || '……'; boxText.className = 'pftext';
+  } else if (b.t === 'n') {
+   boxName.style.display = 'none'; boxText.textContent = b.text || '……';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'h' || b.t === 'h3') {
+   boxName.style.display = 'none'; boxText.textContent = '—— ' + b.text + ' ——';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'opt') {
+   boxName.style.display = 'none'; boxText.textContent = '『选择』' + b.text;
+   boxText.className = 'pftext pfnar';
+  }
+ }
+ function render(i_){
+  var b = segs[i_]; if(!b) return;
+  mark(b); renderStage(b); renderBox(b);
+  if (progEl) progEl.textContent = '第 ' + (curCh + 1) + '/' + secs().length + ' 章 · ' +
+   (i_ + 1) + '/' + segs.length;
+ }
+ function arm(){ clearTimeout(timer); if (!playing) return;
+  var b = segs[idx]; if (!b) return;
+  var ms = 800 + Math.min(4600, (b.text || '').length * 40) + (b.t === 'bg' || b.t === 'cg' ? 700 : 0);
+  timer = setTimeout(function(){ if (!playing) return; advance(); }, ms); }
+ function advance(){
+  idx++;
+  if (idx >= segs.length) {
+   if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; applyBgFor(0); }
+   else { playing = false; updateBtn();
+    boxWrap.style.display = 'block'; boxName.style.display = 'none';
+    boxText.textContent = '—— 本页演出结束 ——'; return; }
+  }
+  render(idx); arm(); }
+ function updateBtn(){ if (playBtn) playBtn.textContent = playing ? '⏸' : '▶'; }
+ function play(){ playing = true; updateBtn(); arm(); }
+ function pause(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function halt(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function clamp(v, a, b2){ return Math.max(a, Math.min(b2, v)); }
+ function saveGeo(){
+  try{ localStorage.setItem('rd_pf', JSON.stringify({
+   x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight, mode: mode})); }catch(e){} }
+ function applyMode(){
+  document.body.classList.toggle('pfnovel', mode === 'novel');
+  if (modeBtn) modeBtn.textContent = mode === 'stage' ? '小说模式' : '演出模式';
+  if (segs.length) render(idx);
+  try{ localStorage.setItem('rd_pf_mode', mode); }catch(e){}
+ }
+ function build(){
+  win = document.createElement('div'); win.id = 'pfwin';
+   win.style.left = '0px'; win.style.top = '0px';
+  stage = document.createElement('div'); stage.className = 'pfstage';
+  bgEl = document.createElement('div'); bgEl.className = 'pfbg';
+  spBox = document.createElement('div');
+  boxWrap = document.createElement('div'); boxWrap.className = 'pfbox';
+  boxName = document.createElement('div'); boxName.className = 'pfname';
+  boxText = document.createElement('div'); boxText.className = 'pftext';
+  boxWrap.appendChild(boxName); boxWrap.appendChild(boxText);
+  var barEl = document.createElement('div'); barEl.className = 'pfbar';
+  progEl = document.createElement('div'); progEl.className = 'pfprog';
+  function btn(label, title, fn){
+   var b = document.createElement('button'); b.textContent = label; b.title = title;
+   b.onclick = function(ev){ ev.stopPropagation(); fn(); };
+   barEl.appendChild(b); return b; }
+  btn('⏮', '上一章', function(){ if (curCh > 0) { curCh--; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  playBtn = btn('⏸', '自动播放 / 手动点按', function(){ playing ? pause() : play(); });
+  btn('⏭', '下一章', function(){ if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  modeBtn = btn('', '切换：演出对话框 / 小说阅读', function(){
+   mode = mode === 'stage' ? 'novel' : 'stage'; applyMode(); });
+  var seekBtn = btn(seekPlay ? '联动▶' : '联动⏸', '开关：点正文后是否自动播放（▶=自动播放 / ⏸=仅跳转暂停）', function(){
+   seekPlay = !seekPlay;
+   try{ localStorage.setItem('rd_pf_seekplay', seekPlay ? '1' : '0'); }catch(e){}
+   seekBtn.textContent = seekPlay ? '联动▶' : '联动⏸';
+  });
+  var sp = document.createElement('span'); sp.className = 'sp'; barEl.appendChild(sp);
+  var mb = btn('─', '最小化到角落', function(){ minimize(); }); mb.className = 'minb';
+  var xb = btn('✕', '关闭演出', function(){ pfToggle(); }); xb.className = 'xb';
+  barEl.appendChild(progEl);
+  stage.appendChild(bgEl); stage.appendChild(spBox);
+  stage.appendChild(boxWrap); stage.appendChild(barEl);
+  var rs = document.createElement('div'); rs.className = 'pfrs'; rs.title = '拖拽调整大小';
+  win.appendChild(stage); win.appendChild(rs);
+  document.body.appendChild(win);
+  minBtn = document.createElement('button'); minBtn.id = 'pfmin'; minBtn.textContent = '▷ 演出中 · 点击恢复';
+  minBtn.onclick = function(){ restore(); };
+  document.body.appendChild(minBtn);
+  /* 拖动 / 点按推进 */
+  var dst = null;
+  stage.addEventListener('pointerdown', function(e){
+   if (e.target.closest('.pfbar') || e.target.closest('.pfrs')) return;
+   dst = {x: e.clientX, y: e.clientY, gx: pfx, gy: pfy, moved: false, id: e.pointerId};
+   try{ stage.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  stage.addEventListener('pointermove', function(e){
+   if (!dst || e.pointerId !== dst.id) return;
+   var dx = e.clientX - dst.x, dy = e.clientY - dst.y;
+   if (!dst.moved && Math.abs(dx) + Math.abs(dy) < 9) return;
+   dst.moved = true; stage.classList.add('drag');
+   win.classList.add('dragging');
+   pfx = clamp(dst.gx + dx, 4, innerWidth - 64); pfy = clamp(dst.gy + dy, 4, innerHeight - 64);
+   if (!pfRaf) { pfRaf = requestAnimationFrame(function(){ pfRaf = 0; place(); }); }
+  });
+  stage.addEventListener('pointerup', function(e){
+   stage.classList.remove('drag');
+   if (dst && !dst.moved && e.pointerId === dst.id) advance();
+   dst = null; win.classList.remove('dragging'); place(); saveGeo();
+  });
+  stage.addEventListener('pointercancel', function(){ stage.classList.remove('drag'); dst = null; });
+  /* 缩放 */
+  var rs2 = rs;
+  rs2.addEventListener('pointerdown', function(e){
+   e.stopPropagation();
+   var rs0 = {x: e.clientX, y: e.clientY, w: win.offsetWidth, h: win.offsetHeight, id: e.pointerId};
+   function mv(ev){
+    if (ev.pointerId !== rs0.id) return;
+    rsTw = clamp(rs0.w + (ev.clientX - rs0.x), 240, innerWidth - 16);
+    rsTh = clamp(rs0.h + (ev.clientY - rs0.y), 200, innerHeight - 16);
+    if (!rsRaf) { rsRaf = requestAnimationFrame(function(){ rsRaf = 0; win.style.width = rsTw + 'px'; win.style.height = rsTh + 'px'; }); } }
+   function up(){ window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); saveGeo(); }
+   window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up);
+  });
+ }
+ function minimize(){ if (win) win.style.display = 'none'; if (minBtn) minBtn.style.display = 'block'; }
+ function restore(){ if (win) win.style.display = 'block'; if (minBtn) minBtn.style.display = 'none'; }
+ window.pfToggle = function(){
+  var a = secs();
+  if (!win) build();
+  if (win.style.display === 'block') { halt(); win.style.display = 'none';
+   if (minBtn) minBtn.style.display = 'none'; saveGeo(); return; }
+  if (!a.length) { boxText.textContent = '本页没有可演出的剧情'; boxWrap.style.display = 'block';
+   win.style.display = 'block'; return; }
+  var vw = innerWidth, vh = innerHeight;
+  var w = geo && geo.w ? geo.w : Math.min(360, vw - 24);
+  var h = geo && geo.h ? geo.h : Math.min(300, vh - 130);
+  var x = geo && geo.x !== undefined ? geo.x : vw - w - 12;
+  var y = geo && geo.y !== undefined ? geo.y : vh - h - 96;
+  win.style.width = w + 'px'; win.style.height = h + 'px';
+  pfx = clamp(x, 4, vw - 60); pfy = clamp(y, 4, vh - 60); place();
+  win.style.display = 'block'; restore();
+  applyMode();
+  curCh = curSecIdx(); segs = buildCh(curCh); idx = 0;
+  render(idx); playing = true; updateBtn(); arm();
+ };
+ document.addEventListener('click', function(e){
+  if (!win || win.style.display !== 'block') return;
+  if (e.target.closest && (e.target.closest('a') || e.target.closest('#pfwin'))) return;
+  var el = e.target.closest ? e.target.closest('p.dlg, p.nar') : null;
+  if (!el) return;
+  var sec = el.closest('section.ch'); if (!sec) return;
+  var a = secs(), ch = a.indexOf(sec); if (ch < 0) return;
+  var bs = (ch === curCh) ? segs : buildCh(ch);
+  var k = -1; for (var i = 0; i < bs.length; i++) if (bs[i].el === el) { k = i; break; }
+  if (k < 0) return;
+  curCh = ch; segs = bs; idx = k;
+  if (bs[k] && bs[k].t !== 'bg' && bs[k].t !== 'cg') applyBgFor(k);
+  render(idx);
+  if (seekPlay) { if (!playing) { playing = true; updateBtn(); } arm(); }
+  else { clearTimeout(timer); playing = false; updateBtn(); }
+ });
+ window.addEventListener('pagehide', function(){ halt(); });
+})();
+</script>
+)
+
+</body>
+</html>
+<script>
+bindSearch("#q",".ecard",null,"#cnt");
+var rk=document.getElementById('rk');
+rk.addEventListener('change',function(){var v=rk.value;
+ document.querySelectorAll('.ecard').forEach(function(e){
+  e.classList.toggle('hidden',!!v&&e.dataset.rk!==v);});
+ document.getElementById('q').dispatchEvent(new Event('input'));});
+</script>

@@ -1,0 +1,1932 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4">
+<title>微风 · 干员密录 · 明日方舟剧情全集</title>
+<script>window.__TM={"": ["linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%)"], "light": ["#faf8f4"], "sepia": ["#f3e8d0"], "ink": ["#f4f1e8"], "green": ["#e7efe1"], "dark": ["#1b1a18"], "ark": ["#0d0e10"], "black": ["#000000"], "terminal": ["#07110b"]};window.__FF=["inherit", "\"PingFang SC\",\"Microsoft YaHei\",sans-serif", "\"Songti SC\",SimSun,serif", "\"Yuanti SC\",\"PingFang SC\",sans-serif"];</script>
+<script>(function(){
+var r=document.documentElement;
+function show(){
+  var c=String(r.className||"").replace(/ ?prehide/g,"");
+  if(c!==r.className)r.className=c;
+}
+function scrollToHash(){
+  var h=decodeURIComponent(location.hash||"").slice(1);
+  if(!h)return;
+  var el=document.getElementById(h);
+  if(el){try{el.scrollIntoView(true)}catch(e){}}
+}
+function restorePos(){
+  var p=null;
+  try{p=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  if(!p||!p.a)return;
+  var el=document.getElementById(p.a);
+  if(el){try{el.scrollIntoView(true)}catch(e){}window.scrollBy(0,p.off||0)}
+}
+try{
+  var s=JSON.parse(localStorage.getItem("rd_settings")||"{}")||{};
+  if(s.fs)r.style.setProperty("--fs",s.fs+"px");
+  if(s.lh)r.style.setProperty("--lh",(s.lh/100).toFixed(2));
+  if(s.fw)r.style.setProperty("--fw",s.fw);
+  if(s.ff!==undefined&&window.__FF[s.ff])r.style.setProperty("--ff",window.__FF[s.ff]);
+  if(s.acc)r.style.setProperty("--acc",s.acc);
+  var th=(s.th||"");
+  if(th&&window.__TM[th]){
+    r.setAttribute("data-theme",th);
+    r.style.background=window.__TM[th][0];
+    var m=document.querySelector("meta[name=theme-color]");
+    if(m)m.content=window.__TM[th][0];
+  }
+}catch(e){}
+try{
+  if("scrollRestoration" in history)history.scrollRestoration="manual";
+  var hasHash=!!location.hash;
+  var last=null;
+  try{last=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  var wantPos=!hasHash&&!!last&&!!last.a&&(last.y||0)>200;
+  if(hasHash||wantPos){
+    r.className=(r.className?r.className+" ":"")+"prehide";
+    var done=false;
+    var settle=function(){
+      if(done)return;
+      done=true;
+      try{if(hasHash)scrollToHash();else restorePos()}catch(e){}
+      setTimeout(show,60);
+    };
+    window.addEventListener("load",settle);
+    setTimeout(settle,900);
+  }
+}catch(e){show()}
+setTimeout(show,1500);
+})();</script>
+<style>
+:root{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--acc:#b0472f;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--fs:16px;--lh:1.85;--fw:400;--rad:12px;
+--ff:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;
+--acc:#e2705a;--card:#232220;--nar:#a8a29a;--sel:#2e2721;
+--spk-s:58%;--spk-l:72%;--spk-l2:80%}}
+html[data-theme="light"]{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+html[data-theme="sepia"]{--bg:#f3e8d0;--fg:#3a3123;--mute:#8b7f6a;--line:#e2d3b4;--card:#fbf3df;--acc:#9a5320;
+--nar:#5c523f;--sel:#f6e6c4;--spk-s:48%;--spk-l:34%;--spk-l2:44%}
+html[data-theme="green"]{--bg:#e7efe1;--fg:#26301f;--mute:#75836b;--line:#cfdcc4;--card:#f2f7ed;--acc:#3d6b31;
+--nar:#4b5943;--sel:#dcebd0;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="dark"]{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;--card:#232220;--acc:#e2705a;
+--nar:#a8a29a;--sel:#2e2721;--spk-s:58%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="black"]{--bg:#000;--fg:#cfcac2;--mute:#7e7870;--line:#2a2825;--card:#0e0e0d;--acc:#e2705a;
+--nar:#9d968c;--sel:#1c1b19;--spk-s:58%;--spk-l:74%;--spk-l2:82%}
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box}
+html{font-size:var(--fs);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-size:var(--fs);line-height:var(--lh);
+font-weight:var(--fw);font-family:var(--ff);
+-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:0 .95rem 4.5rem;
+padding-left:calc(.95rem + var(--sal));padding-right:calc(.95rem + var(--sar));
+padding-bottom:calc(4.5rem + var(--sab))}
+.topbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);
+padding-top:var(--sat)}
+.topbar .in{max-width:44rem;margin:0 auto;display:flex;align-items:center;gap:.15rem;
+padding:.4rem .6rem;overflow:hidden;padding-left:calc(.6rem + var(--sal));
+padding-right:calc(.6rem + var(--sar))}
+.topbar .navs{flex:1;min-width:0;display:flex;align-items:center;gap:.15rem;overflow-x:auto;
+scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent);
+mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent)}
+.topbar .navs::-webkit-scrollbar{display:none}
+.topbar .acts{flex:none;display:flex;align-items:center;gap:.3rem}
+.topbar a{color:var(--mute);font-size:.85rem;padding:.32rem .5rem;border-radius:8px;white-space:nowrap}
+.topbar a:hover{color:var(--fg);background:var(--card);text-decoration:none}
+.topbar a.on{color:var(--acc);font-weight:700}
+.topbar .home{color:var(--fg);font-weight:700}
+.topbar .sp{flex:1}
+.topbar button{background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:8px;
+font-size:.8rem;padding:.28rem .45rem;cursor:pointer}
+header.top{padding:1.6rem 0 .9rem;border-bottom:1px solid var(--line);margin-bottom:1.1rem}
+h1{font-size:1.55rem;margin:0 0 .3rem;line-height:1.35;letter-spacing:.02em}
+h2{font-size:1.2rem;margin:0 0 .2rem;line-height:1.45}
+h3{font-size:1rem}
+.sub,.meta{color:var(--mute);font-size:.85rem;margin:.15rem 0}
+.sub{font-size:.92rem}
+.sum{background:var(--sel);border-left:3px solid var(--acc);border-radius:0 9px 9px 0;
+padding:.5rem .75rem;margin:.55rem 0 .15rem;font-size:.9rem;line-height:1.75;color:var(--nar)}
+.sum b{color:var(--acc);font-size:.72rem;letter-spacing:.12em;margin-right:.45rem;font-weight:700}
+.sum.sm{font-size:.83rem;line-height:1.65;padding:.42rem .62rem;margin:.4rem 0 .1rem;border-left-width:2px}
+p.brief{margin:.1rem 0 .25rem;font-size:.83rem;line-height:1.72;color:var(--mute)}
+p.brief .bl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+padding:0 .28rem;border:1px solid var(--acc);border-radius:4px;opacity:.85}
+p.brief b{color:var(--fg);font-weight:600}
+p.brief .sep{margin:0 .4rem;color:var(--line)}
+p.brief em{font-style:normal;color:var(--nar)}
+p.note{margin:.5rem 0 .35rem;font-size:.9rem;line-height:1.78;color:var(--nar);
+padding:.34rem 0 .34rem .62rem;border-left:2px solid var(--acc);background:var(--sel);
+border-radius:0 8px 8px 0}
+p.note .nl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+vertical-align:.06em}
+p.note .nd{color:var(--mute);font-size:.74rem;margin-left:.45rem;white-space:nowrap}
+p.note.dlg{color:var(--fg);background:transparent;border-left-style:dashed}
+p.note.dlg .nl{color:var(--mute)}
+.fbnote{font-size:.74rem;color:var(--mute);margin:-.35rem 0 .85rem}
+figure.scene.fbscene{margin:.35rem 0 .4rem}
+nav.crumb{font-size:.82rem;color:var(--mute);padding:.7rem 0;display:flex;gap:.35rem;flex-wrap:wrap;
+align-items:center}
+nav.crumb a{color:var(--mute)}nav.crumb a:hover{color:var(--acc)}
+.tag{display:inline-block;font-size:.72rem;color:var(--mute);border:1px solid var(--line);
+border-radius:6px;padding:0 .35rem;margin-right:.3rem;line-height:1.6}
+.chhead{display:flex;gap:1rem;align-items:flex-end}
+.chhead .portrait{width:104px;height:104px;object-fit:cover;object-position:center 12%;
+border-radius:var(--rad);border:1px solid var(--line);flex:none;background:var(--card)}
+.cover{width:100%;aspect-ratio:12/5;object-fit:cover;object-position:center 25%;
+border-radius:var(--rad);border:1px solid var(--line);margin:.9rem 0;display:block;background:var(--card)}
+.cast{margin:.5rem 0 1.2rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:.55rem;margin:.7rem 0 1.2rem}
+.art{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-align:center;
+display:block;color:var(--fg)}
+.art:hover{text-decoration:none;border-color:var(--acc)}
+.art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 10%;display:block;
+background:linear-gradient(180deg,var(--sel),var(--card))}
+.art span{display:block;font-size:.72rem;line-height:1.35;padding:.25rem .1rem .35rem;color:var(--fg);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.art em{display:block;font-size:.66rem;color:var(--mute);font-style:normal;margin-top:-.2rem}
+section.ch{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:2.2rem;
+content-visibility:auto;contain-intrinsic-size:auto 800px}
+section.ch:first-of-type{border-top:0;margin-top:1rem}
+h3.sh{font-size:.95rem;color:var(--mute);font-weight:600;margin:1.8rem 0 .7rem;
+letter-spacing:.08em;border-left:3px solid var(--acc);padding-left:.6rem}
+p{margin:.5rem 0}
+p.nar{color:var(--nar)}
+p.dlg{display:block;margin:.6rem 0}
+p.dlg .nm{color:var(--acc);font-weight:600;margin-right:.5rem}
+figure.scene{margin:1.3rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+figure.scene img{width:100%;max-height:38vh;object-fit:cover;display:block}
+figure.cg{margin:1.4rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#0d0d0d}
+figure.cg img{width:100%;height:auto;display:block}
+.opt{border:1px dashed var(--line);background:var(--sel);border-radius:10px;padding:.6rem .8rem;
+margin:1rem 0;font-size:.9rem}
+.opt b{color:var(--acc);font-weight:600;margin-right:.4rem}
+.opt span{display:inline-block;margin:.12rem .8rem .12rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:1.6rem 0 0;font-size:.9rem}
+.pager a{max-width:48%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:.9rem 1rem;
+margin:.8rem 0}
+.card h3{margin:0 0 .2rem}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1rem 1.05rem;
+margin:.9rem 0}
+.grp h3{margin:0;font-size:1.06rem}
+.grp .gh{display:flex;gap:.85rem;align-items:center}
+.grp .gh img{width:56px;height:56px;border-radius:10px;object-fit:cover;object-position:center 12%;
+border:1px solid var(--line);flex:none;background:var(--sel)}
+.grp .gn{color:var(--mute);font-size:.8rem;margin:.15rem 0 0}
+ol.chs{margin:.7rem 0 0;padding-left:1.35rem;font-size:.92rem}
+ol.chs li{margin:.15rem 0;color:var(--mute)}
+ol.chs li a{color:var(--fg)}
+ol.chs li .wc{font-size:.74rem;color:var(--mute);margin-left:.3rem}
+ol.chs li .nl2{display:block;font-size:.78rem;color:var(--mute);line-height:1.55;
+margin:.1rem 0 .28rem;padding-left:.1rem;border-left:2px solid var(--line);padding-left:.45rem}
+ol.chs li .nl2::before{content:"小结";font-size:.66rem;letter-spacing:.08em;color:var(--acc);
+margin-right:.35rem;opacity:.75}
+.bar{position:sticky;top:2.55rem;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);
+padding:.5rem 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+#q{flex:1;min-width:9rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.92rem}
+#q:focus{outline:2px solid var(--acc);outline-offset:1px}
+select{padding:.42rem .5rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.85rem;max-width:45vw}
+.cnt{color:var(--mute);font-size:.78rem}
+.hidden{display:none!important}
+table.tb{width:100%;border-collapse:collapse;font-size:.86rem;margin:.4rem 0}
+table.tb th,table.tb td{border-bottom:1px solid var(--line);padding:.3rem .35rem;text-align:left;
+vertical-align:top}
+table.tb th{color:var(--mute);font-weight:600;white-space:nowrap}
+.kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .5rem;font-size:.88rem;margin:.5rem 0}
+.kv dt{color:var(--mute)}
+.kv dd{margin:0}
+.opcard{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.opcard img{width:46px;height:46px;border-radius:50%;flex:none;border:1px solid var(--line)}
+.opcard .st{width:8rem;flex:none}
+.opcard .st b{display:block;font-size:.94rem}
+.opcard .st small{color:var(--mute);font-size:.74rem}
+.opcard .ls{font-size:.83rem;line-height:1.7;color:var(--nar)}
+.ecard{display:grid;grid-template-columns:64px 1fr;gap:.7rem;padding:.7rem 0;border-bottom:1px solid var(--line);
+content-visibility:auto;contain-intrinsic-size:auto 120px}
+.ecard img{width:64px;height:64px;object-fit:contain;background:var(--sel);border-radius:10px;
+border:1px solid var(--line)}
+.ecard b{font-size:.94rem}
+.ecard .stats{color:var(--mute);font-size:.76rem;margin-top:.15rem}
+.ecard details{font-size:.82rem;color:var(--nar);margin-top:.25rem}
+.ecard summary{cursor:pointer;color:var(--mute);font-size:.78rem}
+.stg{display:flex;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid var(--line);
+font-size:.9rem;flex-wrap:wrap}
+.stg .cd{font-weight:700;color:var(--acc);min-width:4.2rem}
+.stg .m{color:var(--mute);font-size:.78rem}
+.actcard{display:grid;grid-template-columns:1fr;gap:.5rem;background:var(--card);border:1px solid var(--line);
+border-radius:var(--rad);padding:.7rem;margin:.8rem 0;content-visibility:auto;contain-intrinsic-size:auto 220px}
+.actcard img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:8px;background:var(--sel)}
+.actcard h3{margin:.1rem 0;font-size:1rem}
+.chipnav{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}
+.chipnav a{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;
+color:var(--mute);background:var(--card)}
+.chipnav a:hover{color:var(--fg);border-color:var(--acc);text-decoration:none}
+.tocbar{position:sticky;top:calc(2.55rem + var(--sat));z-index:19;background:var(--bg);padding:.4rem 0;
+border-bottom:1px solid var(--line);display:flex;gap:.5rem;align-items:center}
+.tocbar select{flex:1;max-width:none}
+.fab{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(.9rem + var(--sab));z-index:40;
+width:2.6rem;height:2.6rem;border-radius:50%;
+border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1rem;display:flex;
+align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+footer{margin-top:2.6rem;padding-top:.9rem;border-top:1px solid var(--line);color:var(--mute);font-size:.76rem}
+footer p{margin:0}footer p+p{margin-top:.55rem}
+footer .sig{font-size:.66rem;opacity:.7;letter-spacing:.05em}
+@media(max-width:600px){
+ .wrap{padding:0 .8rem 4rem;padding-left:calc(.8rem + var(--sal));
+ padding-right:calc(.8rem + var(--sar));padding-bottom:calc(4rem + var(--sab))}
+ h1{font-size:1.3rem}
+ h2{font-size:1.08rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:.45rem}
+ .art span{font-size:.66rem}
+ .chhead .portrait{width:76px;height:76px}
+ .opcard .st{width:6rem}
+ .cover{aspect-ratio:4/3}
+ figure.scene img{max-height:30vh}
+ .stg{font-size:.86rem}
+}
+/* ---- 平板 / 大屏：放宽正文宽度，放大图与立绘 ---- */
+@media(min-width:760px){
+ .wrap,.topbar .in{max-width:min(92vw,46rem)}
+ header.top{padding:1.9rem 0 1rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:.68rem}
+ .chhead .portrait{width:120px;height:120px}
+ figure.scene img{max-height:46vh}
+ .card{padding:1.05rem 1.2rem}
+}
+@media(min-width:1000px){
+ .wrap,.topbar .in{max-width:min(90vw,54rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+ figure.scene img{max-height:50vh}
+ figure.cg img{max-height:70vh;object-fit:contain}
+ .chhead .portrait{width:132px;height:132px}
+ h1{font-size:1.7rem}
+ h2{font-size:1.28rem}
+}
+@media(min-width:1400px){
+ .wrap,.topbar .in{max-width:min(84vw,64rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}
+ figure.scene img{max-height:56vh}
+}
+/* 横屏手机 / 矮屏：压缩纵向留白 */
+@media(orientation:landscape) and (max-height:560px){
+ header.top{padding:1rem 0 .7rem}
+ figure.scene img{max-height:52vh}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
+}
+/* ---- 说话人配色 ---- */
+body.spk1 p.dlg .nm,body.spk1 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+body.spk2 p.dlg{color:var(--spk-c,var(--fg))}
+body.spk2 p.dlg .nm,body.spk2 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+/* ---- 阅读设置面板 ---- */
+.fab.set{bottom:calc(4rem + var(--sab));font-size:1.05rem}
+.fab:active{transform:scale(.94)}
+#sheet{position:fixed;inset:0;z-index:60;display:none}
+#sheet.on{display:block}
+#sheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#sheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:88vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(.9rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateX(-50%) translateY(26px);opacity:.4}
+to{transform:translateX(-50%) translateY(0);opacity:1}}
+#sheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#sheet .hd{display:flex;align-items:center;gap:.5rem}
+#sheet .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#sheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#sheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+#sheet .pv{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.6rem .75rem;
+margin:.6rem 0 .1rem}
+#sheet .pv .who{font-size:.76rem;font-weight:600;color:var(--acc);margin-bottom:.2rem;letter-spacing:.03em}
+#sheet .pv p{margin:0;color:var(--nar);font-size:calc(var(--fs) * .95);line-height:var(--lh)}
+#sheet .sec{padding:.6rem 0;border-bottom:1px dashed var(--line)}
+#sheet .sec:last-of-type{border-bottom:0}
+#sheet .lbl{display:flex;align-items:baseline;justify-content:space-between;font-size:.76rem;
+color:var(--mute);margin-bottom:.42rem;letter-spacing:.04em}
+#sheet .lbl b{color:var(--fg);font-size:.82rem;font-weight:600;letter-spacing:0}
+#sheet .stp{display:grid;grid-template-columns:2.3rem 1fr 2.3rem;gap:.5rem;align-items:center}
+#sheet .stp button{height:1.9rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.82rem;cursor:pointer}
+#sheet .stp button:hover{border-color:var(--acc);color:var(--acc)}
+#sheet .stp input{width:100%;accent-color:var(--acc);height:1.3rem}
+#sheet .seg{display:flex;gap:.35rem;flex-wrap:wrap}
+#sheet .seg button{flex:1;min-width:3.2rem;padding:.42rem .3rem;border:1px solid var(--line);
+border-radius:9px;background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer;
+transition:.12s;white-space:nowrap}
+#sheet .seg button:hover{border-color:var(--acc)}
+#sheet .seg button.on{background:var(--acc);color:#fff;border-color:transparent;
+box-shadow:0 2px 9px rgba(0,0,0,.14)}
+#sheet .th{display:flex;gap:.4rem}
+#sheet .th button{flex:1;height:2.85rem;border-radius:11px;border:1px solid var(--line);cursor:pointer;
+font-size:.66rem;display:flex;align-items:flex-end;justify-content:center;padding:0 0 .22rem;
+color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5);transition:.12s;letter-spacing:.03em}
+#sheet .th button:hover{transform:translateY(-1px)}
+#sheet .th button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+#sheet .acc{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+#sheet .acc i{width:1.45rem;height:1.45rem;border-radius:50%;cursor:pointer;
+border:1px solid rgba(0,0,0,.14);display:inline-block;transition:.12s}
+#sheet .acc i:hover{transform:scale(1.12)}
+#sheet .acc i.on{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--acc)}
+#sheet .acc input[type=color]{width:2rem;height:1.85rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);padding:0;cursor:pointer}
+#sheet .acc button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:9px;
+padding:.38rem .55rem;font-size:.76rem;cursor:pointer}
+#sheet .acc button:hover{border-color:var(--acc)}
+#sheet .foot{display:flex;gap:.55rem;margin-top:.8rem}
+#sheet .foot button{flex:1;padding:.6rem;border-radius:11px;border:1px solid var(--line);
+background:var(--card);color:var(--fg);font-size:.86rem;cursor:pointer}
+#sheet .foot button.pri{background:var(--acc);color:#fff;border-color:transparent;font-weight:600}
+.sy{display:flex;flex-direction:column;gap:.42rem;margin-top:.15rem}
+.sy input{width:100%;padding:.45rem .6rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.82rem}
+.sy input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.syb{display:flex;gap:.4rem;margin-top:.45rem;flex-wrap:wrap}
+.syb button{flex:1;min-width:5.2rem;padding:.42rem .4rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer}
+.syb button:hover{border-color:var(--acc);color:var(--acc)}
+.syhint{color:var(--mute);font-size:.72rem;line-height:1.65;margin:.5rem 0 0}
+@media(max-width:600px){
+ #sheet .panel{max-width:none;border-radius:16px 16px 0 0;padding-left:.9rem;padding-right:.9rem}
+ #sheet .seg button{min-width:2.7rem;font-size:.74rem;padding:.4rem .2rem}
+ #sheet .th button{height:2.45rem;font-size:.6rem}
+ #sheet .pv p{font-size:calc(var(--fs) * .92)}
+}
+/* ---- 书签 / 阅读进度 ---- */
+#rdtoast{position:fixed;left:50%;bottom:5rem;transform:translate(-50%,10px);z-index:80;
+background:rgba(28,26,24,.93);color:#fff;font-size:.8rem;padding:.5rem .95rem;border-radius:999px;
+opacity:0;pointer-events:none;transition:.22s;max-width:86vw;text-align:center}
+#rdtoast.on{opacity:1;transform:translate(-50%,0)}
+.resume{position:fixed;left:calc(.8rem + var(--sal));bottom:calc(3.7rem + var(--sab));z-index:45;
+display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+border-radius:999px;padding:.4rem .35rem .4rem .8rem;font-size:.78rem;
+box-shadow:0 4px 18px rgba(0,0,0,.16);max-width:calc(100vw - 5.6rem);
+transition:opacity .55s,transform .55s}
+.resume.fade{opacity:0;transform:translateY(8px);pointer-events:none}
+.resume a{color:var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:15rem}
+.resume .x{border:0;background:transparent;color:var(--mute);font-size:.82rem;cursor:pointer;padding:.1rem .25rem}
+#bmsheet{position:fixed;inset:0;z-index:62;display:none}
+#bmsheet.on{display:block}
+#bmsheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#bmsheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:82vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.6rem 1rem calc(1rem + var(--sab));
+box-shadow:0 -10px 40px rgba(0,0,0,.22);animation:up .2s ease-out}
+#bmsheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#bmsheet .hd{display:flex;align-items:center;gap:.5rem}
+#bmsheet .hd h3{margin:0;font-size:1rem}
+#bmsheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.9rem;height:1.9rem;border-radius:9px}
+#bmsheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+.bm-add{width:100%;margin:.55rem 0 .2rem;padding:.6rem;border-radius:11px;border:1px dashed var(--line);
+background:var(--card);color:var(--fg);font-size:.88rem;cursor:pointer}
+.bm-add:hover{border-color:var(--acc);color:var(--acc)}
+.bm-list{display:flex;flex-direction:column}
+.bm-item{display:flex;gap:.5rem;align-items:flex-start;padding:.62rem 0;border-bottom:1px solid var(--line)}
+.bm-item:last-child{border-bottom:0}
+.bm-item a{flex:1;min-width:0;color:var(--fg);font-size:.9rem;line-height:1.45}
+.bm-item a:hover{color:var(--acc);text-decoration:none}
+.bm-item a b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bm-item a small{display:block;color:var(--mute);font-size:.72rem;margin-top:.12rem}
+.bm-item .del{border:0;background:transparent;color:var(--mute);font-size:.8rem;cursor:pointer;
+padding:.25rem .35rem;border-radius:8px}
+.bm-item .del:hover{background:var(--sel);color:var(--acc)}
+.bm-empty{color:var(--mute);font-size:.84rem;line-height:1.75;padding:.9rem 0}
+#rdhome .rdk{display:flex;align-items:center;gap:.7rem}
+#rdhome .rdk b{font-size:.92rem;font-weight:600}
+#rdhome .rdk span{color:var(--mute);font-size:.78rem}
+.sr{padding:.62rem 0;border-bottom:1px solid var(--line)}
+.sr .sh{display:flex;gap:.5rem;align-items:baseline;font-size:.76rem;color:var(--mute);margin-bottom:.18rem}
+.sr .sh a{color:var(--mute)}
+.sr .st{font-size:.85rem;line-height:1.65;color:var(--nar);margin:0}
+.sr .st b{color:var(--acc);font-weight:600;margin-right:.4rem}
+mark{background:var(--sel);color:var(--fg);border-bottom:1px solid var(--acc);padding:0 .05em}
+.sechit{display:flex;gap:.5rem;align-items:baseline;padding:.4rem 0;border-bottom:1px dashed var(--line);
+font-size:.86rem}
+.sechit small{color:var(--mute);font-size:.72rem}
+:root{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+@media (prefers-color-scheme:dark){:root{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}}
+html[data-theme="light"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="sepia"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="green"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="dark"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+html[data-theme="ark"]{--bg:#0d0e10;--fg:#e7e4dd;--mute:#8b8880;--line:#2a2d31;--card:#15171a;--nar:#b8b3a9;--sel:#1d1a13;--acc:#e8a33d;--spk-s:55%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="ink"]{--bg:#f4f1e8;--fg:#1f1d19;--mute:#7d776a;--line:#ddd7c8;--card:#fbf8f0;--nar:#4d483f;--sel:#e9e3d1;--acc:#2f5d50;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="terminal"]{--bg:#07110b;--fg:#b8f0c8;--mute:#6f9c7f;--line:#1e3a28;--card:#0c1a12;--nar:#8fc7a2;--sel:#0f2418;--acc:#46d17f;--spk-s:60%;--spk-l:70%;--spk-l2:80%}
+html[data-theme="black"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+p.dlg[data-c="0"]{--spk-c:var(--c0)}
+p.dlg[data-c="1"]{--spk-c:var(--c1)}
+p.dlg[data-c="2"]{--spk-c:var(--c2)}
+p.dlg[data-c="3"]{--spk-c:var(--c3)}
+p.dlg[data-c="4"]{--spk-c:var(--c4)}
+p.dlg[data-c="5"]{--spk-c:var(--c5)}
+p.dlg[data-c="6"]{--spk-c:var(--c6)}
+p.dlg[data-c="7"]{--spk-c:var(--c7)}
+p.dlg[data-c="8"]{--spk-c:var(--c8)}
+p.dlg[data-c="9"]{--spk-c:var(--c9)}
+p.dlg[data-c="10"]{--spk-c:var(--c10)}
+p.dlg[data-c="11"]{--spk-c:var(--c11)}
+p.dlg[data-c="12"]{--spk-c:var(--c12)}
+p.dlg[data-c="13"]{--spk-c:var(--c13)}
+
+/* ---- 视觉收紧：更小的圆角、更薄的描边、更克制的强调 ---- */
+.card,.grp,.opt,.actcard,figure.scene,figure.cg,.cover,.chhead .portrait{border-radius:5px}
+.art{border-radius:4px}
+#q,.topbar button,.topbar a,.chipnav a,.stg,.kv,.sheet .panel{border-radius:6px}
+.sum,.sum.sm,p.note{border-radius:0 4px 4px 0}
+.sum{border-left-width:2px}
+p.note{border-left-width:2px;background:transparent;padding-left:.7rem}
+.fab{box-shadow:0 1px 6px rgba(0,0,0,.18)}
+h1,h2{letter-spacing:.01em}
+.meta,.sub,.fbnote,.cnt{letter-spacing:.01em}
+#sheet .th{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+#sheet .th button{height:2.2rem;border-radius:5px;font-size:.6rem;font-weight:600}
+#sheet .th button[data-th=""]{text-shadow:0 1px 2px rgba(0,0,0,.7)}
+/* ---- v2.9：图片放大 / 章节指示 / 全部页面 / 章节单 ---- */
+#lb{position:fixed;inset:0;z-index:120;display:none;background:rgba(2,3,4,.94)}
+#lb.on{display:block}
+#lbin{position:absolute;inset:0;overflow:auto;-webkit-overflow-scrolling:touch;
+display:flex;align-items:flex-start;justify-content:center;padding:2.6rem .4rem calc(2.4rem + var(--sab))}
+#lb img{display:block;max-width:100%;margin:auto;border-radius:4px}
+#lb.z img{max-width:none}
+#lb .lbx{position:fixed;top:calc(.55rem + var(--sat));right:calc(.55rem + var(--sar));width:2.3rem;height:2.3rem;
+border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(18,19,22,.72);color:#eee;
+font-size:1rem;cursor:pointer;z-index:2;line-height:1}
+#lb .lbt{position:fixed;left:0;right:0;bottom:calc(.7rem + var(--sab));text-align:center;color:#cfcac2;
+font-size:.72rem;opacity:.78;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.6);letter-spacing:.02em}
+.rdchip{position:fixed;left:calc(.75rem + var(--sal));bottom:calc(.8rem + var(--sab));z-index:44;
+display:flex;align-items:center;gap:.45rem;background:rgba(12,13,15,.82);border:1px solid rgba(255,255,255,.16);
+color:var(--fg);border-radius:999px;padding:.44rem .8rem;font-size:.78rem;cursor:pointer;
+box-shadow:0 3px 12px rgba(0,0,0,.3);max-width:min(60vw,17rem);backdrop-filter:blur(6px)}
+.rdchip b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.rdchip i{font-style:normal;color:var(--mute);flex:none;font-size:.72rem}
+.rdchip.hide{display:none}
+.rdchip:active{transform:scale(.97)}
+p.brief a{color:var(--fg);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--line)}
+p.brief a:hover{color:var(--acc);border-color:var(--acc)}
+.chipnav.chnum{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.2rem;margin-bottom:.2rem}
+.chipnav.chnum::-webkit-scrollbar{display:none}
+.chipnav.chnum a{flex:none;min-width:2rem;text-align:center}
+.chipnav.chnum a.on{color:var(--acc);border-color:var(--acc);font-weight:700}
+#nvsheet,#chs{position:fixed;inset:0;z-index:63;display:none}
+#nvsheet.on,#chs.on{display:block}
+#nvsheet .mask,#chs .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#nvsheet .panel,#chs .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:86vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(1rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+#nvsheet .grab,#chs .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#nvsheet .hd,#chs .hd{display:flex;align-items:center;gap:.5rem}
+#nvsheet .hd h3,#chs .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#nvsheet .hd .x,#chs .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#nvsheet .hd .x:hover,#chs .hd .x:hover{background:var(--sel);color:var(--fg)}
+#nvsheet .nv{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.6rem 0 .3rem}
+#nvsheet .nv a{display:flex;flex-direction:column;align-items:center;justify-content:center;
+padding:.9rem .3rem;border:1px solid var(--line);border-radius:12px;background:var(--card);
+color:var(--fg);font-size:.86rem;font-weight:600;text-decoration:none}
+#nvsheet .nv a:active{transform:scale(.97)}
+#nvsheet .nv a.on{border-color:var(--acc);color:var(--acc)}
+#chs .list{margin:.5rem 0 .3rem}
+#chs .list a{display:flex;gap:.6rem;align-items:baseline;padding:.52rem .55rem;border-radius:9px;
+color:var(--fg);text-decoration:none;border-bottom:1px dashed var(--line)}
+#chs .list a:last-child{border-bottom:0}
+#chs .list a i{font-style:normal;color:var(--mute);font-size:.74rem;flex:none;min-width:1.7rem}
+#chs .list a span{font-size:.87rem;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#chs .list a.on{background:var(--sel)}
+#chs .list a.on i,#chs .list a.on span{color:var(--acc);font-weight:600}
+/* ---- v2.9：剧情演出悬浮播放器 ---- */
+#pfwin{position:fixed;z-index:70;width:340px;height:280px;background:#000;border:1px solid var(--line);
+border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}
+#pfwin.dragging .pfspr{transition:none!important}
+#pfwin.dragging .pfbox{backdrop-filter:none}
+#pfwin.dragging .pfbg{transition:none}
+#pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:
+ radial-gradient(circle at 50% 30%,#141822 0%,#07090d 100%);cursor:grab;touch-action:none}
+#pfwin .pfstage.drag{cursor:grabbing}
+#pfwin .pfbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55;
+filter:brightness(.8);transition:background-image .3s,opacity .3s}
+#pfwin .pfbg.cg{opacity:1;filter:none;background-size:contain;background-repeat:no-repeat;
+background-position:center}
+#pfwin .pfspr{position:absolute;bottom:12%;height:72%;width:42%;background-size:contain;
+background-repeat:no-repeat;background-position:bottom center;transform:translateX(-50%);
+transition:left .28s,opacity .28s,filter .28s;will-change:left}
+#pfwin .pfspr.dim{opacity:.4;filter:brightness(.4) saturate(.85)}
+#pfwin .pfspr.lit{opacity:1;filter:brightness(1.06) drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+#pfwin .pfspr.none{opacity:0}
+#pfwin .pfspr.ghost{
+border-radius:16px 16px 0 0;display:flex;align-items:flex-end;justify-content:center;
+color:#8d97a8;font-size:.62rem;padding-bottom:6px;text-align:center;
+text-shadow:0 1px 4px rgba(0,0,0,.9)}
+#pfwin .pfbox{position:absolute;left:0;right:0;bottom:0;background:rgba(8,9,12,.8);
+padding:.4rem .6rem .5rem;backdrop-filter:blur(4px)}
+#pfwin .pfname{font-size:.72rem;font-weight:700;color:var(--acc);margin-bottom:.12rem}
+#pfwin .pftext{font-size:.8rem;line-height:1.55;color:var(--fg);min-height:2.4em;max-height:4.3em;overflow:hidden}
+#pfwin .pftext.pfnar{color:#b9c4d4}
+#pfwin .pfbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:.28rem;
+padding:.28rem .4rem;background:linear-gradient(rgba(0,0,0,.6),transparent);z-index:5}
+#pfwin .pfbar button{border:1px solid rgba(255,255,255,.25);background:rgba(15,16,20,.65);color:#eee;
+border-radius:7px;font-size:.72rem;padding:.18rem .45rem;cursor:pointer;font-family:inherit}
+#pfwin .pfbar button:hover{border-color:var(--acc);color:var(--acc)}
+#pfwin .pfbar .sp{flex:1}
+#pfwin .pfbar .minb,#pfwin .pfbar .xb{width:1.5rem;height:1.5rem;padding:0;text-align:center}
+#pfwin .pfprog{position:absolute;top:.34rem;left:.4rem;font-size:.66rem;color:#aeb6c2;z-index:5;
+text-shadow:0 1px 3px rgba(0,0,0,.7);pointer-events:none}
+#pfwin .pfrs{position:absolute;right:0;bottom:0;width:18px;height:18px;cursor:nwse-resize;z-index:6;
+background:linear-gradient(135deg,transparent 50%,rgba(255,255,255,.5) 50%)}
+#pfmin{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(7.6rem + var(--sab));z-index:69;
+border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;
+padding:.4rem .85rem;font-size:.78rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25);display:none}
+body.pfnovel .pfmark{background:var(--sel);border-radius:8px;box-shadow:0 0 0 2px var(--sel)}
+html.prehide body{visibility:hidden}
+html.prehide body{visibility:hidden}
+body.pfnovel #pfwin .pfbox{display:none}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><div class="navs"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html" class="on">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div><div class="acts"><button onclick="pfToggle()" title="剧情演出：悬浮播放器（可拖动 / 缩放 / 最小化）">▷</button><button onclick="openNav()" title="全部页面">☰</button><button onclick="openBM()" title="书签">☆</button><button onclick="openSheet()" title="阅读设置：字号 · 配色 · 说话人颜色">Aa</button></div></div></div>
+<div class="wrap">
+<nav class="crumb"><a href="../index.html">目录</a><span>›</span><a href="../密录/index.html">干员密录</a></nav>
+<header class="top chhead"><img class="portrait" src="../images/portrait/32fc1213c5.webp" alt=""><div><h1>微风 · 干员密录</h1><p class="sub">2 篇 · 1.3 万字 · <a href="../干员/微风.html">干员档案</a></p></div></header>
+<section class="ch" id="m1"><h2>密录 1<span class="meta"> · 6216 字</span></h2><p class="note dlg"><span class="nl">小结</span>暖阳般的声音说：随您吧。唉，不过等Scout先生现在的任务完成后，我就要调去他的小队了。有个维多利亚的本地人在你身边管您一段时间也好。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>格蕾丝、丽塔、莱塔尼亚难民</b><span class="sep">｜</span>涉及 <b>维多利亚、沃尔珀</b><span class="sep">｜</span><em>「维多利亚西北边境，森林的某处」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E5%BE%AE%E9%A3%8E/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/1" target="_blank" rel="noopener">PRTS 原文</a></p>
+<h3 class="sh">个人剧情 微风</h3>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">维多利亚西北边境，森林的某处</p>
+<figure class="scene"><img src="../images/bg/b9fc72d568.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>（总感觉有人一直在跟踪我。）</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>（哼哼，看我的！）</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>（嗯……）</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>啊！这个脚印是——！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>杂食性的野兽，牙齿不是特别好。但它的爪子尖锐，通常把猎物撕成肉碎再吞入口中。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>平时不会攻击人，可如果是冬季食物紧缺的情况……它们说不定会狩猎一些落单的人类……</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>啊啊啊！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>呜呜呜啊啊啊 ——！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>格蕾丝姐姐——！！！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>呜呜呜呜不要丢下我一个人啊！！！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>果然是丽塔啊，快过来。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>格蕾丝姐姐啊！！那边的树丛有动静啊！！一定是野兽！我们是不是要死在这了？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>哈哈哈，别怕，那是我随便想出来的啦。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我就好奇是谁在后面鬼鬼祟祟地跟着我，原来是你。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>呜！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>格蕾丝姐姐，不要吓我啊！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>虽然没有这样的野兽，但这样偷偷跟出来也是很危险的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>说吧，你为什么跟踪我？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>……</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>我、我饿了。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>因为饿了，所以跟在我后面找食物？可我看你挺精神的呀？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>爸爸妈妈，没有东西吃，他们把最后一点吃的给了我……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>采集队的食物呢？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>妈妈早就病了。自从爸爸打猎受伤后，采集队的人就说我们家都是不出力的，就不愿意分给我们……</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>采集队的人说，现在是冬天，根本找不到食物。营地里的储备也不够，除非突然暖和起来，不然食物只会越来越匮乏。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>（确实是这样。情况越来越不好了。）</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>（如果救援再不来的话，到时候……）</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>而且……就算我跟着采集队，我也没什么狩猎的贡献。他们根本就不把东西分给我。所以，这几天我就都没去……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>他们竟然这样做？！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>呜……爸爸妈妈都躺在病床上，又冷，又填不饱肚子，好难受。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>格蕾丝姐姐，可以告诉我有哪些是可以吃的吗？我想采一点回去……</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>就算是杂草也可以，很难吃也没关系，只要能填饱肚子就好！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>没问题，包在我身上！不过，光吃路上能采到的这些还不够，真正要吃饱，还要靠兽肉。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>在这里爬上爬下的，最后采到的食物，长期来看是不够补偿花费的力气的。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>可是我，我抓不到野兽。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>嗯……今天没办法，就先应应急。等明天我带你去北边，试试看能不能抓到一些小型的兽类！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>真的？谢谢格蕾丝姐姐！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>太好了，这样爸爸妈妈也能吃饱了！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>先别急着谢，作为交换，今天你要乖乖听话，不许乱跑，知道吗？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>知道了！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>哎，小心脚下！别摔倒了。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>嘿嘿……</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>我们现在就来找能吃的野菜吧？爸爸妈妈还在等我带吃的回去！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>啊，这个植物长得好像野菜，格蕾丝姐姐，这个可以吃吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>唔……这个虽然很像可食用的野菜，但其实是有毒性的啊。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>呃，那这边这个呢？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>这个也不行，嚼不动的，还会让口腔出血。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>那这个！这个果子！好鲜艳的，可以吃吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>这是瘤眼果，是一种长得很像瘤兽眼睛的浆果。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>但是它不能吃哦。看起来很美味，而且吃进去以后也是甜甜的。但是呢，之后就会让你开始拉肚子，只会越吃越乏力。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>维多利亚一些贵族会拿来当减肥药使用，最终吃得自己精疲力竭，免疫力降低然后患上各种疾病……总之不管饱，反而对人体有害。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>靠让别的物种拉肚子来播撒种子，真是有意思的进化方向。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>呜——那怎么办？！根本找不到能吃的嘛。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>别担心，虽然这果子不能吃，但它的叶子能吃。有点苦，但不会对人体造成什么伤害。水煮，可以去掉一点苦味。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>那我采一点点叶子好了。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>嗯哼，看来我们运气不错！看我手里，你还可以找点这个。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>这不是石头吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>看这石头上面，这是野生苔麦，上面的孢子就像麦穗一样，是可以吃的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>书上说乌萨斯北原上的一些农民会种这种作物，没想到这里也有。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>太好了！我也采一点这个！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>你可以多采一点。脱去外壳，然后洗一洗，可以煮成稀粥。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>可是如果把这里都采光了，之后不就没得吃了吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>苔麦收获期很短的，过了收获期，糖分被吸收，上方的孢子结构成型，作为“麦穗”的部分不再饱满，口味变苦，无法入口。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>那现在的苔麦是好苔麦吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>是的，丽塔运气真的很好！不过毕竟是野生的苔麦，数量不多，把这些全采完才够煮一锅的。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>那我努力一点！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔真了不起，我也会一起帮忙的。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>谢谢姐姐！嘿嘿，我要多采一些，然后偷偷藏起来，只给爸爸妈妈吃！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>等我把苔麦采了，就来帮格蕾丝姐姐一起采草药！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>好啊，那你就在这片平坦区域活动，不要走远了。我去西边的地方看看。有事喊我一嗓子！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>嗯！丽塔听姐姐的话！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>（下雨了……）</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>（好冷，裸露的石头变得好滑。）</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>（该回去看看丽塔了。）</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔————！！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>我——在——这——儿——</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>（丽塔的声音怎么这么远？）</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔？？你在哪儿？？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>我——在——下——面——</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>啊？！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>我——不——小——心——滑——下——来——啦——</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>！！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>你有没有受伤？！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>别乱动啊！我马上下来！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>姐——姐——小——</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>啊啊啊——</p>
+<figure class="scene"><img src="../images/bg/6a54457363.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>啊，丽塔刚刚想说那边很滑，让姐姐小心别也踩着石头滑到底下来。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>这个坑实在太滑了！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>哈哈哈，姐姐头上长出草了！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>噢？你也要来一点吗？嘿咻！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>啊！胡子！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>哈啾！哈——哈——哈啾！呜……格蕾丝姐姐甩过来的叶子，粘到鼻子上了，好痒。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>噗！你的鼻涕，鼻涕挂下来了！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>嗯……</p>
+<p class="dlg" data-c="11"><b class="nm">格蕾丝&amp;amp;丽塔</b>哈哈哈哈哈哈哈哈哈哈哈！！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>好了，不笑你了。不过，你在这下面干什么？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>上面找不到更多苔麦了，我看到下面还有，就想爬下来多采点。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>结果一不小心滑了一跤！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>受伤了没？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>只是屁股着地有点疼，其他地方都没问题。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>呼，那我就放心了。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>不是答应我说要听话的吗，我可没让你来这里啊？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>可是只够煮一锅也不太够呀。而且万一明天来采的时候已经过了收获期，可不就全浪费了吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>那也要注意自己的安全呀。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>嗯……我的篮子也放上边了，所以不用担心！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>刚才看到了，所以我也把篮子放那里了。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>挨着丽塔的篮子吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>是呀，挨着的。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>嘿嘿嘿，真好啊。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>下雨了，来，把这个戴上，别着凉了。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>好大的叶子！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>刚刚摘的，戴在头上，把你的角从这两个洞洞里钻过去，可以挡雨。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>耳朵凉凉的，感觉有点不舒服。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>不要摘下来，淋雨的话会感冒的。如果你也病倒了，谁来照顾你的爸爸妈妈呀？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>对，丽塔现在可是顶梁柱！我要好好地喂饱爸爸妈妈！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>嗯？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>姐姐不戴大叶子吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔先戴着好了。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>其实我很少淋雨，感觉还有点不一样呢。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>怎么可能，怎么可能以前从来没淋过雨呀？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>维多利亚难道是一个不怎么下雨的地方？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>在维多利亚，下雨是一件很常见的事情，但我真的很少淋雨。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>而如今，秋末的最后一场雨就这样毫无阻拦地落在我的头发上……</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>那我比格蕾丝姐姐强！我经常在下雨天帮家里收衣服，干农活。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>淋雨的感觉就和被村长训差不多。就像这样，丽塔噗噗，你怎么噗噗这样噗噗噗捣乱噗噗——！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>哈哈哈哈哈，那个村长，的确激动起来会乱喷口水。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>可是村长他现在喷不出来了……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>他只是太老，又太累了。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>我都看到了，那天我偷偷跟着，看到格蕾丝姐姐把村长背出去，很吃力地带到很远的地方，刚刚放下没多久，村长就……</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>就像是烧木头时飘起来的烟灰一样……</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>我的爸爸和妈妈会不会也变成那样？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>求援的队伍已经出发两周，按照我画的地图，应该已经找到附近的城镇了。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>再说，我今天采了那么多草药，丽塔也采了那么多吃的，你的爸爸妈妈一定不会有事的！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>对哦！丽塔这么努力，爸爸妈妈一定会好起来的！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>说起来，姐姐为什么不让其他人帮忙采草药呢？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>嗯……大家，其实也都像丽塔家一样。现在吃都吃不饱，保障食物大概是大家目前最重要的事情吧。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>所以没有人手来帮我啦。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>雨也好像越来越大了，你的爸爸妈妈会担心你的，你先回去好不好？我可以一个人把需要的草药采完的。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>嗯嗯！我要先把采到的这些带回去了，爸爸妈妈一定也饿了。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>你还认得回去的路吗？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>当然认得！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>那我托你上去，小心点。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>嘿咻！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>上来了！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>那姐姐抓住我的手，我把你拉上来！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>哈哈哈姐姐比你重太多啦，我可以自己爬上来的！姐姐这里你放心好了，快回去照顾爸爸妈妈吧！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>好~</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>别跑太快！小心一点啊！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>好——</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>嗯……接下来想想我自己的事吧。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>要用的草药，刚刚之前看到了，就在那边的山崖上。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>下雨了，这个坑对我来说倒不难爬，但那个山崖，我还上得去吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>好疼，刚才滑下来的时候脚踝的地方划破了，口子还挺大的，需要先止血。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>可那样包扎完后会变得不灵活，就更难爬上山崖了。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>嘶！脚好痛啊……头也有点晕晕的，是最近太累了吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔的妈妈，情况很糟糕。她的爸爸受的是外伤，虽然做了紧急处理，但之后伤口仍有感染的风险。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>那些贵族们不可能不知道有难民进入了领地啊，为什么无动于衷……就算是驱逐……为什么还不露面？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>难民携带的医疗用品早就用完了，现在全靠我采到的草药来进行简单的治疗，多采一点，就能多帮到一点忙！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>希望能撑到求援队伍带着人回来，希望能……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>啊，不能胡思乱想了。等会儿雨变大就更难爬上那山崖了！必须赶快采到，下来后再包扎！</p>
+<figure class="scene"><img src="../images/bg/2a5284fea9.webp" alt="" loading="lazy"></figure>
+<p class="nar">维多利亚西北边境，难民营地</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>汉斯家的退烧药，这个份量应该差不多……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>彼得的牙疼药，只能止疼……这点草药好像有点不够了。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>驱虫的药……啊，怎么少采了一种！一定是饿昏头了。等会再出去采采看吧……外面已经暗下来了，雨也不小……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>咦？我的营房门口怎么有个人？</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>格蕾丝小姐！</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>格蕾丝小姐！！！！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>来了！我在这里！</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>格蕾丝小姐，你才回来啊！有、有人好像突然生了很严重的病！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>什么？！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>(不会又是和村长一样的情况吧？)</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>在哪里，快带我去！</p>
+<figure class="scene"><img src="../images/bg/86e3ccfa81.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>到了，就是这。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>这里是……？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔家的营房？！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔？你还好吗？</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>没有回应……手掌烫伤得很严重，手臂上有淤青，后脑勺好肿。嗯……还有点发烧。明明之前还好好的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>你是什么时候发现她这样的？</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>就刚才，大概二十分钟前吧。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>你来丽塔家做什么？</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>呃……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>她父母都在治疗区内，这边只有她一个人在给自己父母准备晚饭。你来她这干什么？</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>我……我……因为她今天没跟着采集队出来，所以我就来看看怎么回事！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>撒谎！她说采集队不给她食物，这几天来她就没跟过采集队！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>如果你真的在意这个，早就应该来了，而不是现在才来！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>她今天采的食物呢？为什么不在这个营房内？你是不是闯进来抢走了她的食物？</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>……</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>我也只是为了让我家人活下去而已！根本就没多少食物了啊！</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>谁知道……她反抗得这么厉害……谁知道……她就这样了……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>维多利亚的贵族不会不管的。我们派出去求援的队伍应该也差不多到附近城镇了！</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>就算您说的是真的，在这之前我的孩子们就会受不了的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>那也不至于，去抢一个小女孩的食物！这是她自己努力采集来的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>她手掌上的烫伤，是因为怕你要抢，所以直接用手抱住滚烫的汤锅而导致的吧？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>她手臂上的淤青，也是你抓的吧？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>后脑勺，也是被你推开后撞到了吧？</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>我又……不是故意要让她受伤的……</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>她的父母已经不行了！就算她活下来又能怎样？到时候也就只是一个……孤儿！就算一切好起来，她也没法独自活下去的！</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>我的孩子们，我还算健康！我们能整个家庭活下来，要比她这样来得重要。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>是吗，在你的眼里，生命有轻重之分……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>那我呢，我的命，在你眼里有多重？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>你们似乎一直都在观察着我与我的悼词，小声地讨论着我的身份。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>请你告诉我，我的这条命，在你眼里有多重？</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>大、大人！您给我们治病，救了我们，有人猜您应该是维多利亚的贵族……您是我们这儿最尊贵的……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>那你是不是应该把你的食物交给我，好让我活下去？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我可是——很久没好好地吃一顿了！</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>……这……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>但你不愿意把食物给我，不是吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>你根本就不是在以什么逻辑，什么道理，什么正确性来行事。你只是自私。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我讨厌自私鬼，更不会帮助强盗。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>看在你至少还把这件事报告给我的份上，再给你一次机会——</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>把食物还回来，一点儿也不准少！如果吃了，就补上！不然我保证，救援队伍的车上不会有你的位置。</p>
+<p class="dlg" data-c="12"><b class="nm">莱塔尼亚难民</b>是……好的，大人。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>唉，原来我也能那么自然地说那种吓唬人的谎话。算了，有用就好。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>营养不良，发烧，外伤，炎症。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>这份已经配好的退烧药，先给丽塔用吧。如果不够，等会再去采一点给治疗区的病人送去。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>呜……不要抢走我爸爸妈妈的汤……！！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔！是我，格蕾丝。我只是借一下你的汤锅，熬药给你吃，不要害怕。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>等会服下这些汤剂，你就会感觉好一点的。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>爸爸妈妈的……食物……被……抢走了……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>放心，食物会回来的。你现在要相信姐姐，好好休息。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>嗯……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>来，我已经帮你吹凉了，丽塔，稍微把嘴张开一点。</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>……啊……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔很棒！嘴角有点流出来了，我帮你擦一擦。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>过会就会起效的，你先在这里睡一会。我去帮你拿点别的药来！</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>……</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>……</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>呼——呼——</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>已经睡着了吗，药效真快啊。乖乖等着我，我马上就回来。</p>
+<figure class="scene"><img src="../images/bg/4bcc8904fe.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>好大的雨啊……真暗……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>要快一点，再晚一点就什么也看不见了！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>腿好疼啊……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我记得我要找的草药就在这附近……箭形的叶片，上面有细密的锯齿。啊！是这个吗？</p>
+<figure class="scene"><img src="../images/bg/86e3ccfa81.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>好！洗完了，把这些磨成粉！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>嗯……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>怎么一用力就晕晕的……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>请再坚持一会儿！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>还有，这些草药的配比。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>啊，柴火不够了！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>温度……我需要再去拾点柴火。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>唔……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔，丽塔，不要害怕，我现在要喂你一些汤剂，可能稍微会有点……烫。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>啊，我好像忘记把草药的籽挑出来了……可能还会很苦。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>外敷的药已经给你贴上了。这是消炎的汤剂，喝下去，你会很快好起来的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我不会让你出事的……</p>
+<p class="dlg" data-c="7"><b class="nm">丽塔</b>（吃力地吞咽）</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>嘻嘻，丽塔真乖呀！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……好晕……不行了……我、稍微休息一下？……</p>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>丽塔……丽塔……一定要……</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>我们发现她的时候已经这样了，嘴里一直在念着这个名字。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>全身是泥巴，腿部有创伤，以及轻微的矿石病感染症状，是刚感染不久吗？</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>矿石病感染也是原因之一，但主要还是因为饥饿与极度疲惫才晕倒的。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>据说已经晕了有好几天了。一些难民们说是这小姑娘保护了他们。如果没有她的努力，不可能有这么多人活下来。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>难民因为康复后仍有劳动力，可以拜托莱塔尼亚的古尔克先生为他们提供治疗与住所。他需要人手来维护他那个奇怪的城堡。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>这些人的家乡受灾严重，现在归乡不太可能，所以大多数难民都接受了这个提议，准备先在古尔克那接受治疗，再看情况要不要回乡。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>也只有像让难民回自己国家这样的正当理由，相关的贵族才不会从中阻挠。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>那个叫丽塔的小女孩，她的母亲已经离世，幸好她残疾的父亲还能继续提供一点劳动力。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>听附近的天灾信使说罗德岛本舰上的地灵小姐与古尔克是旧识，我会写信让她帮忙求求情，好让这对父女能被纳入他的领地。</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>沃尔珀小姑娘的野路子令人印象深刻，但只是采点草药，懂点临床理论，是无法抑制她自己的矿石病的。</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>她把救助难民这件事看得太单纯。想得过于简单，迟早会要了她的命。</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>等会帮我联系一下附近的信使，我要寄两封信，一封给罗德岛，另一封送到多伦郡。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>我必须提醒您，维多利亚有贵族为了争夺领地，需要这些难民死在这里。为了保险起见，我们现在明面上不能代表罗德岛。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>尤其您还是从维多利亚的医学研讨会上溜出来的，行动必须低调，最好不要节外生枝。</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>原来我参加的是学术研讨会啊。这几天下来我还以为参加的是什么杜林族模仿爱好者举办的品酒会。</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>哼，对于一些贵族来说，人道主义的光辉是一种潮流，也仅仅是潮流而已。权衡利弊，他们早就做出意料之内的选择。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>她太虚弱了。不立刻治疗的话会更多病症会趁虚而入，矿石病的感染也会加速。</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>让她以我助手的身份在维多利亚接受最好的治疗。</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>当然我们的真实身份也会一直对她保密，这样不就行了？</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>助手？我看您是还想把她带在身边？</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>我可不是什么撑着伞从天而降的维多利亚保姆。</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>等她康复后，我会联系专业的地方让她进修医疗技艺，而我还有别的事要做。</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>她如果想继续她天真的事业，我也没有什么意见。</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>只是她作为医者得了矿石病，没得选，总不能继续当一个野路子。至少，她需要学会怎么保护自己。至于她未来会怎样是她自己的事。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>随您吧。唉，不过等Scout先生现在的任务完成后，我就要调去他的小队了。有个维多利亚的本地人在你身边管您一段时间也好。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>可怜的小沃尔珀……</p>
+<p class="dlg" data-c="6"><b class="nm">刀片般的声音</b>她在治疗病人的时候，可比你果决。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>嗯，而且她的药方在治疗非矿石病的病人时，也非常有效。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>我大概明白了。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>善良、坚强、正直，年纪轻轻却如此有水平。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>您想保护一种可能性。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>啊，我也……真想看看她以后的样子。可惜她醒来之前我应该就已经返程去罗德岛了。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>勇敢的小沃尔珀，你一定要早点好起来。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>还有更多的人在等着你——我也会等待着你的成长。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>不过现在的你应该听不到吧……哈哈……</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>我也想看到你的未来，小沃尔珀。</p>
+<p class="dlg" data-c="3"><b class="nm">暖阳般的声音</b>如果我们有缘，以后还会见面的，也许在罗德岛，也许在别的什么地方……</p>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">}}</p>
+</section>
+<section class="ch" id="m2"><h2>密录 2<span class="meta"> · 6370 字</span></h2><p class="note"><span class="nl">小结</span>一个瘦小的男人坐在桌前，低头咕哝着。那是来自其他国度的语言，偶尔夹杂着一些维多利亚语。 医生猛地抬起头回望声音传来的方向，阳光被朝东的窗塑造成一个又一个的梯形投影。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>格蕾丝、管家、<a href="../干员/医生.html">医生</a></b> 等 7 人<span class="sep">｜</span>涉及 <b>玛丽、沃尔珀</b><span class="sep">｜</span><em>「年轻的沃尔珀坐在梳妆台前，闷闷不乐地摆弄着手上的收信器，」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E5%BE%AE%E9%A3%8E/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/2" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/医生.html"><img src="../images/portrait/6d7c1afb07.webp" alt="医生" loading="lazy"><span>医生</span><em>近卫</em></a></div>
+<figure class="scene"><img src="../images/bg/e7845b7509.webp" alt="" loading="lazy"></figure>
+<p class="nar">07:22 A.M.</p>
+<p class="nar">多伦郡，岩溪镇北，亚利桑那宅邸</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>咳咳……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>小姐，有您的信件。</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>小姐正在更衣。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>老爷夫人不在这几天，她几乎每天都要偷偷跑出去，我们不该做点什么吗？</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>要不你把窗外那棵树砍了。如果要我在衣服上约束她，该尝试的我都尝试过了，放弃吧。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>我没有看到你在努力。</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>不用拐弯抹角地暗示我帮你找个眼科医生的，康塞尔先生。</p>
+<figure class="scene"><img src="../images/bg/a311487285.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>小姐，您的信。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>放桌上吧。</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>您不想读一读吗？</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>不用，我都能猜到里面的内容。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>首先是向我问好，接着询问老爹老妈的近况，最后再找一些理由，十分痛苦地拒绝我的请求……</p>
+<p class="nar">年轻的沃尔珀坐在梳妆台前，闷闷不乐地摆弄着手上的收信器，上面的指示灯正闪着红光。</p>
+<p class="nar">若是在昨天或者前天闪烁，她应当会欣喜若狂。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>唉……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我现在觉得，不该花那么多时间写信，也不该花那么多时间来看回信。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>对了，老爹老妈什么时候回来？我得提前下楼等着了。</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>啊！抱歉，我们楼下太忙，忘记告诉您了！</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>老爷昨天派人通知我们，他和夫人受邀出席一家书店的剪彩仪式，听说酬劳还挺丰厚的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>他就应该用他的笔名，那比亚利桑那男爵的身份更值钱。</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>老爷还用那个笔名时，有些愤世嫉俗。所以当他选择成为亨利·亚利桑那爵士后，他就不再用那个笔名写作。</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>这样会安全一点。老天爷，我想他也不知道他批评的那些事情，有多少贵族参与其中哩！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>他倒是可以给自己选一种身份，而我却要按他为我选的方式生活。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>等等，他们要晚多久回来？</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>一天。</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>小姐，您这样笑我会误以为您又要偷溜出去了。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>抱歉啦，我突然想到一件很紧急的事！</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>小姐——！</p>
+<figure class="scene"><img src="../images/bg/f33aa0581f.webp" alt="" loading="lazy"></figure>
+<p class="nar">07:51 A.M.</p>
+<p class="nar">多伦郡，岩溪镇外，临时安置点</p>
+<p class="nar">镇外森林，文明与荒蛮交织的地方，一群失魂落魄的人被丢弃、堆放在此，潦倒地沉默着。</p>
+<p class="nar">湿冷的晨雾渐渐消去，一道道阳光照入深灰色的树林。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>大伙儿！我回来了！</p>
+<p class="dlg" data-c="0"><b class="nm">聒噪的老人</b>天哪，又是你。你又要来折腾什么事了？好像这个地方还不够乱似的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>还记得我上次跟你们要的个人信息吗？</p>
+<p class="dlg" data-c="0"><b class="nm">聒噪的老人</b>具体地说是“四天前”，这期间我们都没再看到过你。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>不，我没有及时回复你们是因为——</p>
+<p class="dlg" data-c="0"><b class="nm">聒噪的老人</b>因为我们没能达成交易，不是吗？你想要玛丽安的情报，你觉得我们有所隐瞒，你吊着我们，现在来看看我们是否会松口。</p>
+<p class="dlg" data-c="1"><b class="nm">彬彬有礼的先生</b>冷静下来，朋友。她不是你的工头，看看她，只是一个小女孩，她没有这样的套路。</p>
+<p class="dlg" data-c="0"><b class="nm">聒噪的老人</b>表象总有迷惑性，谁知道她隐藏了什么身份。</p>
+<p class="dlg" data-c="1"><b class="nm">彬彬有礼的先生</b>小沃尔珀，你确实得给我们解释一下个人信息的事情。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>正如我之前所说的，我请求了很多医生，只有一位没当面拒绝我……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>他要求我先过来收集你们的个人信息，了解一下你们的身体状况，然后他就会来帮你们。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>抱歉，不知道为什么，之前拿着整理完的资料过去时，医生正好不在。这几天他一直都不在……</p>
+<p class="dlg" data-c="0"><b class="nm">聒噪的老人</b>这么巧啊！</p>
+<p class="dlg" data-c="1"><b class="nm">彬彬有礼的先生</b>让她说下去。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……这期间我也只能一边等着，一边寻找其他途径。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我在他诊所的门上装了发信器，只要他开门我就会收到信号！看这个红灯，从今天清晨就在闪了！</p>
+<p class="dlg" data-c="1"><b class="nm">彬彬有礼的先生</b>那你还不去找他，在这里做什么？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我想先更新一下身体状况信息。如果是四天前的报告，医生可能会产生误判……？我也不是很懂，我想这样更稳妥些。</p>
+<p class="dlg" data-c="0"><b class="nm">聒噪的老人</b>你当初来只是为了打听玛丽安的消息，并不是真的想来帮我们。我们为什么要相信你？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我——</p>
+<p class="dlg" data-c="1"><b class="nm">彬彬有礼的先生</b>你用不着跟他解释，他还总是幻想那些贵族会跑来救我们呢。</p>
+<p class="dlg" data-c="0"><b class="nm">聒噪的老人</b>呸！他们一定会的，只是现在还不知道我们的情况罢了。</p>
+<p class="dlg" data-c="1"><b class="nm">彬彬有礼的先生</b>小姑娘，玛丽安确实已经失踪很久了。你在我们身上投入再多精力，我们也不可能把她凭空给你变出来。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我知道，我对她还比较放心，专注当下的事情更重要。</p>
+<p class="dlg" data-c="1"><b class="nm">彬彬有礼的先生</b>她也只是个和你差不多大的小孩，森林里什么都说不好。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>还没搬来这里时我就认识她，我经常溜出去找她玩。她可喜欢植物了。森林里那么多植物，她至少不会饿肚子。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>而且她最早给我发的求援信，就是让我帮助你们所有人。我得把你们照顾好，这样我和她重逢的时候就不会被她念叨啦。</p>
+<p class="dlg" data-c="1"><b class="nm">彬彬有礼的先生</b>不论他们说什么，我会站在你这边。要是他们不愿意，我会陪你去说服他们。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>谢谢。</p>
+<p class="dlg" data-c="1"><b class="nm">彬彬有礼的先生</b>不如从我先开始登记？忙完这里的事后，我得去砍些更大的木头。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>你要用来干什么？</p>
+<p class="dlg" data-c="1"><b class="nm">彬彬有礼的先生</b>我们打算造一个大点的木屋，这样大家都能住进去。一切都会好起来的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>是的，一定都会好起来的。</p>
+<figure class="scene"><img src="../images/bg/d728290d50.webp" alt="" loading="lazy"></figure>
+<p class="nar">01:32 P.M.</p>
+<p class="nar">多伦郡，岩溪镇，邵家诊所</p>
+<p class="nar">被安置在整洁的街角外墙内的是一间老旧办公室。格蕾丝四天前来过这里。经过四天的时光，一些角落的灰尘更厚了。</p>
+<p class="nar">办公室的窗户被厚厚的污渍覆盖着。这间办公室原本面朝整个小镇，如今，工业的音符也一同汇流到了西边的这几扇窗上。</p>
+<p class="nar">一个瘦小的男人坐在桌前，低头咕哝着。那是来自其他国度的语言，偶尔夹杂着一些维多利亚语。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>咳咳——</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>今天预约满了。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>说好的东西，我拿来了。</p>
+<p class="nar">医生猛地抬起头回望声音传来的方向，阳光被朝东的窗塑造成一个又一个的梯形投影。</p>
+<p class="nar">一个金发的沃尔珀就站在他办公室的门口，她的发梢被阳光轻轻挽起，显得熠熠生辉。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>是你……？！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>给您，都整理好装订起来了。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>……你真的去做了。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>这些健康报告，你是怎么做到的？你还只是一个孩子。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我家里有一些医学方面的书，被禁足的时候，我就会翻着看看。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>应该有挺多错误的，仅供参考啦。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>……好，很好……你做得真的很好……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>现在该轮到您了。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>关于这个……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>我今天要去佩勒姆家一趟，可以等回来以后再给你回复吗？</p>
+<p class="nar">佩勒姆——这个名字像电击一般击中了格蕾丝。</p>
+<p class="nar">一个不详的信号。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>为什么？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>我的客户通常都是要求上门服务的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我是说，我不理解为什么非要去过她家后才能答复。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>所以……一切又回到她身上了？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>您不是她的私人医生，而她平时都住在移动城市，每年只有一个月会来这里亲自监督工厂运作，为什么人人都要看她的脸色？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>唉，事情没有那么简单……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>在我看来，您和其他人一样，都被她控制了。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>她没有控制我。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>但如果有她的支持，事情会变得容易一些不是吗？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>听着，小孩。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>他们把我当成奢侈品，一种潮流，一种生活方式，一种附加值。我的工作与家庭都建立在这个基础之上，如今我已经难以抽身……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>我的房租，我孩子的学费，我妻子治疗矿石病的钱……我不能丢了我现在的工作。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>这不是一个打败什么人就能让事情变好的童话故事。真正的敌人是无形的，它是“活着”的副产品，它是生活本身。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>可救助这些人怎么就触及贵族们的利益了？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>我没法站在佩勒姆夫人的位置，我看不到事情的全貌。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>他们只是一些人畜无害的可怜人啊。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>若他们不是那么无关宏旨，你觉得他们还会有这种待遇吗？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>至于其他贵族，我想没人会得罪一个嫁给佩勒姆家族的、开了多家工厂的，报社老板的女儿。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>邵先生，我的自由时间快耗尽了。今天还能够出来纯属意外，我是想抓住这次“意外”，以及您给我的希望，再最后努力一把……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>如果我做得还不够，您可以告诉我，我会继续去做。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>这段时间你在做什么呢？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我请求了各种各样的人。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>所以你基本上就是把自己的希望寄托在别人身上。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……您说得没错……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>我没资格去对你说什么，但是——</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>我很羡慕你，你有能力，你还纯真，你的动机简单，你稚气未脱、活力四射、满腔热血，生活还没有朝你扣动扳机。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>但你为什么不亲自去做？你在担忧什么？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……我……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我的家人可能会不满，或者佩勒姆家族会不满，或者镇子里的人会……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>等等等等，你只是一个普普通通的小孩，你不该被那么多复杂的东西束缚着，别这么思考问题。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>听着……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>与你约定的当晚，我就写信去找她说起过这件事。她暗示我，一件奢侈品的价值成分是复杂的……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>如果厂商决定把自己的奢侈品免费送给穷人，那奢侈品就将一文不值。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>她要我看清自己的“消费人群”。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>她在威胁您。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>这不是威胁，这是提醒。她没必要威胁我，就算我突然决定变成一个混账，也不会对她产生任何影响的。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>……我觉得我现在已经是了……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>我曾经给了你错误的希望，如今我还是要和你说清楚……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>孩子，很惭愧地告诉你。最初与你达成这样的约定，是因为我从来不认为像你这种小屁孩会真的去帮助他们。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>所以您从一开始就是想拒绝我的，只是不好意思直接开口？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>抱歉，让你产生了虚假的希望。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……我……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>您知道亚利桑那家吗？亚利桑那家的大小姐是我的朋友，如果我拜托她来求您帮忙，您会同意吗？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>你有一个贵族朋友，那你就更不该把贵族想得那么简单了。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>这件事，与亚利桑那没有直接的利益冲突，他们没必要主动站到佩勒姆的对面。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>可那些人在逐渐死去，他们总不会不管吧？那些荣耀呢？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>贵族之所以是贵族，主要依靠的是认同感。这种认同感不必来自庶民，但必须来自其他贵族。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>至于荣耀，那只是依附于权力与金钱之上的装饰罢了。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>万一亚利桑那家不是通常的贵族呢？我和他们家的大小姐玩得很好，我知道他们是不一样的！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>面对现实吧，他们是一样的。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>你知道亚利桑那夫人和男爵并不是真心相爱吗？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>他们就是那种最常见的，基于利益交换的婚姻。一方提供身份，一方则提供源石技艺的威慑力。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>我不认为他们与其他贵族有什么差别。非要说的话，他们还在挣扎，这反而会使他们更加保守。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>您说我的……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>您说那对亚利桑那夫妇是……</p>
+<p class="nar">她没法继续说下去。句子的结构与逻辑，伴随着她内心深处的一些东西开始逐渐崩裂……</p>
+<p class="nar">正如康塞尔为她造过的无数雪城堡，痛苦地迎来下一个季节。</p>
+<p class="nar">融化后的雪水在她眼眶里打转。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>时间不早了，我得赶紧去完成佩勒姆家的工作，然后去城里处理一下我儿子在学校里造成的破坏……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>如果有什么消息，我会写信告诉你的。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>再次向你致歉，虽然你还小……你是一个值得敬佩的人。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我……我再去找找别人……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/医生.html">医生</a></b>对不起。</p>
+<figure class="scene"><img src="../images/bg/87b7e686c7.webp" alt="" loading="lazy"></figure>
+<p class="nar">03:44 P.M.</p>
+<p class="nar">多伦郡，岩溪镇，小镇公园</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>唉……</p>
+<p class="dlg" data-c="9"><b class="nm">陌生的镇民</b>先生们女士们，我再跟大家说一遍，今天我发现这人正在砍我们的树！</p>
+<p class="dlg" data-c="9"><b class="nm">陌生的镇民</b>他在破坏我们的财产！</p>
+<p class="dlg" data-c="1"><b class="nm">彬彬有礼的先生</b>……</p>
+<p class="dlg" data-c="9"><b class="nm">陌生的镇民</b>今天他们砍了我们的树，明天他们就会抢走我们的食物，后天呢？他们抢走我们的工作，抢走我们的土地！</p>
+<p class="dlg" data-c="9"><b class="nm">陌生的镇民</b>我们得捍卫我们的财产！捍卫我们的工作！捍卫我们的小镇！</p>
+<p class="dlg" data-c="10"><b class="nm">聚集起来的镇民们</b>捍卫我们的财产！捍卫我们的工作！捍卫我们的小镇！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>等等，你们这是在干什么？！</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>小姐，别去！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>康塞尔？你怎么在这里？</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>那个讲话的是佩勒姆家的人，他会认出您来的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>可被绑起来的那位我也认识，我得把他救下来！</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>松手！</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>小姐……在场的人里有人认识您，那您现在就是亚利桑那家的千金，您的一举一动都代表着整个家族。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>以您的身份，不能插手这件事。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>如果我说我不在乎呢？</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>但宅子里的仆人们在乎，他们要养家，他们需要稳定的工作。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>看看这些人，他们从来没那么关心过树。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>佩勒姆夫人做得很成功，她让镇民打心底开始排斥那些人。她想做的事情，变成了大众想做的事情。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>如果您此刻执意要冲上去，亚利桑那家族就等同于站到了小镇居民的对立面。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>这很复杂，如果您真的要干涉这件事，最好等老爷和夫人回来。况且，相信我，他们不会把他绑太久的，那样太危险了。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>求您冷静下来，否则我没法向老爷交代……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我知道了。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>老爷夫人延期回家的消息没能通知到您的姑姑。她已经在来的路上了，按原计划来为老爷夫人接风洗尘。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>我们没法让她半路折返……仆人们都快忙疯了，只好精简一下菜单和用餐流程，这才勉强忙得过来……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>不过宅子里总归需要一位主人才合乎礼节。我就是来找您回去的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……看来亚利桑那的大小姐有更重要的事情。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>请跟我来，宅子需要您。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>可是……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<figure class="scene"><img src="../images/bg/a311487285.webp" alt="" loading="lazy"></figure>
+<p class="nar">04:12 P.M.</p>
+<p class="nar">多伦郡，岩溪镇北，亚利桑那宅邸</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>这件不行……这件也不行……</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>这件……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>就穿之前那套不行吗？</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>您最近有点过于忙碌，皮肤状态不是很好，我得帮您找一套比较提气色的。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>客人大概七分钟后就要到了，我们得去门口集合了。</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>别催，康塞尔先生！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>小姐，我找到了，就这条吧！</p>
+<p class="nar">“小姐”没有回应，她此刻正斜靠在椅子上望向窗外，仆人们已经开始准备列队欢迎宾客。</p>
+<p class="nar">她又将目光投向远方，小镇的工厂生机勃勃地向天空喷吐着黑烟。</p>
+<p class="nar">安静……</p>
+<p class="nar">盛夏与严冬都无法如约而至。</p>
+<p class="nar">最后，她的目光回到近处的梳妆台上。今天早上刚送来的信，依然静静地躺着。</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>这条裙子，下午我刚刚帮您修补过，看看这些新缝上去的小亮片！</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>小姐，您要读信了吗？我帮您拿拆信刀来。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>不用，我已经打开了……</p>
+<figure class="scene"><img src="../images/bg/b2c2779bef.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>康塞尔先生，快拦住大小姐！！</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>啊？</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>呼……呼……咳咳……咳咳……我跑不动了，快……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>叫新来的男仆帮我把这里的东西整理完。</p>
+<figure class="scene"><img src="../images/bg/25ecff3a53.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……让开！</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>小姐，晚宴马上就要开始了，为了亚利桑那，我不能让您乱跑。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>小姐，发生什么事了吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>让开！</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>到底发生了什么？您得告诉我，我才能选择是否要听从您。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>有信使在森林里发现了一些……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>其中有个女孩身上携带了很多的信，没写内容但是寄信人和收信人都已经填好。收信人是我，寄信人是……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>玛丽安……两周前就……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>小姐……请节哀……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>都是我的错……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>这不是您的错，您的努力我都看在眼里。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>是吗？我到底努力了什么……？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>最早的时候，我对他们的情况缺乏基本的认知。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我能感受到他们在受苦，却没法感受得那么深刻。我相信总有人会帮忙，他们总会好起来。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>前几个月，我不过是在扮演好亚利桑那大小姐之余抽空写了一些信而已，从结果来看，这一切都没有什么意义。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>但这几天我真正和他们接触下来，我才意识到我曾经自认为能共情的苦痛，不及现实的万分之一。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>康塞尔，他们需要帮助。他们没必要走上和玛丽安一样的路。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>那也不该是您去，您毕竟是亚利桑那家的大小姐。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>没有大小姐和平民，康塞尔。在此等苦难面前，只有人与人。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>小姐，老爷和夫人知道这些事吗？</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>不知道。我怕他们生气，那样我就更是什么也做不了了。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>也许等老爷和夫人回家后，您可以告诉他们。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……不。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我今天听到了一些关于老爹老妈的事……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我不认为他们与我之前花时间写信去求助的那些人有什么差别……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>贵族们的爱情是虚假的，贵族们的仁慈是虚假的……连邵先生都骗了我……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>不过也多亏了邵先生，他要我去那些人中间，帮他们检查一下健康状况，给他们一点基础的用药建议。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>今天去的时候，我发现一些人的健康状况有所好转。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我相信，这才是真正在做事……至少对我来说，这才是真正有意义的事业。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我为什么还要去“等”别人来做什么？我不能把别人活下去的希望交到那些人手上，我不能自我欺骗，一再拖延。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>小姐，我们应该等老爷和夫人——</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>你还要我等多久？！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我的朋友死了！当她挣扎于生死间的时候，我却在忙着社交，忙着思考我的措辞，忙着理清亚利桑那与其他贵族的人际关系！</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我需要一直待在家里，需要用愚蠢无用的体面方式求援，我甚至只能眼睁睁看着信任我的人遭受私刑……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>康塞尔……贵族的身份又何尝不是一种束缚。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>小姐，这些社交也好，礼仪也罢，都是为了让这个家族能重返荣耀。若能回到过去的状态，亚利桑那的光芒必然能照耀到更多的人。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>那些人等不到太阳升起，我也是。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>而且我听说他们是因为被剥夺了土地才不得不流浪的，康塞尔。他们每一个人，都会像玛丽安一样，在我享乐时慢慢死去……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>若生活还得看那些贵族的脸色，日升日落，最终又有什么意义？如果他们能恢复健康，他们便能在黑暗中举起火把，自己找到出路。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>小姐……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>抱歉，康塞尔。我不是在对着你生气……</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>你就当我想找点事情排解一下我的悲伤，就像有些人喝酒或打猎一样。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我真的得做点什么，而不是留在那个场合，一成不变地活着。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>至少让我在这几天里做个有用的人吧……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>我明白了，那您一定需要这些书。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>这是……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>书房里的，您应该记得吧？老爷翻译的，您之前已经翻阅过无数遍了。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>即使翻过无数遍，也会忘记其中的细节，您带着这些书，好歹有个参考。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>康塞尔……你……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>我很熟悉这种场景，我拦不住您的。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>我会说我没能追上您，您也别跟他们说是我故意让您走的就行。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……谢谢。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>等等，小姐。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>你该不会反悔了吧，康塞尔？</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>我去邵先生家里回收了您留在那的“玩具”。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>还有，邵先生跟我说，如果见到“亚利桑那小姐的沃尔珀朋友”，告诉她，诊所的窗户开着，翻进去后，药物和各种工具都可以自取。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>……嗯……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>小姐，您这样离开，就藏不住了。老爷回来后，您想过怎么办吗？我不认为吵架可以解决问题。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>我会认错的，还不是和他吵架的时候。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>请您注意安全，以及注意隐藏您的身份。</p>
+<p class="dlg" data-c="2"><b class="nm">格蕾丝</b>谢谢，康塞尔。</p>
+<figure class="scene"><img src="../images/bg/b2c2779bef.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="13"><b class="nm">管家</b>我们的大小姐还在书房里吗？</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>是的，她和以前真是天差地别。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>我也许做了一件坏事，要害你失业了。</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>失业？小姐现在这么乖，都不往外跑了，反而天天泡在书房里，我怎么可能失业？</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>千万次的离开都比不上一次有目的的远行。她已经不是以前那个小女孩了。</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>谢天谢地。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>你不会感到不安？</p>
+<p class="dlg" data-c="4"><b class="nm">女仆</b>既然已经这样了……如果小姐想这么做，那她就不该是独属于我的阳光。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>你……</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>阳光……</p>
+<p class="nar">康塞尔望向西方，夕阳辉煌的光芒斜射在亚利桑那宅邸的地板上。</p>
+<p class="nar">一些旧时的回忆涌上心头。</p>
+<p class="dlg" data-c="13"><b class="nm">管家</b>亨利，你女儿和你可真像啊……</p>
+<p class="nar">}}</p>
+</section>
+<script>window.PFD={"0":[[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"？？？"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],null,[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝&amp;丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"丽塔"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"莱塔尼亚难民"},"m"],[{"m":"莱塔尼亚难民"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"莱塔尼亚难民"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"m":"格蕾丝"},"m"],[{"r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"丽塔","r":"莱塔尼亚难民"},"l"],null,null,null,[{"l":"格蕾丝"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"l"],[{"l":"格蕾丝","r":"莱塔尼亚难民"},"r"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],"1":[[{"m":"管家"},"m"],[{"m":"管家"},"m"],[{"l":"女仆"},"l"],[{"l":"女仆","r":"管家"},"r"],[{"l":"女仆","r":"管家"},"l"],[{"l":"女仆","r":"管家"},"r"],[{"l":"女仆","r":"管家"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"l":"医生"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生"},"l"],[{"l":"医生"},"l"],[{"l":"医生"},"l"],[{"l":"医生","r":"格蕾丝"},"r"],[{"l":"医生","r":"格蕾丝"},"l"],null,null,null,null,null,null,null,null,null,[{"l":"格蕾丝"},"l"],[{"l":"管家"},"l"],[{"l":"格蕾丝"},"l"],[{"l":"管家"},"l"],[{"l":"格蕾丝"},"l"],[{"l":"管家"},"l"],[{"l":"管家"},"l"],[{"l":"格蕾丝"},"l"],[{"l":"管家"},"l"],[{"l":"格蕾丝"},"l"],[{"l":"格蕾丝"},"l"],[{"l":"管家"},"l"],[{"l":"管家"},"l"],[{"l":"管家"},"l"],[{"l":"格蕾丝"},"l"],[{"l":"管家"},"l"],[{"l":"格蕾丝"},"l"],[{"l":"格蕾丝"},"l"],[{"l":"管家"},"l"],[{"l":"管家"},"l"],[{"l":"管家"},"l"],[{"l":"格蕾丝"},"l"],[{"l":"管家"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],null,null,null,null,null,null,null,null,[{"l":"管家"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"l"],[{"l":"管家","r":"格蕾丝"},"r"],[{"l":"管家"},"l"],null,null,null,null,null,null,null,null,[{"l":"管家"},"l"],[{"l":"管家","r":"女仆"},"r"],[{"l":"管家","r":"女仆"},"l"],[{"l":"管家","r":"女仆"},"r"],[{"l":"管家","r":"女仆"},"l"],[{"l":"管家","r":"女仆"},"r"],[{"l":"管家","r":"女仆"},"l"],[{"l":"管家","r":"女仆"},"r"],[{"l":"管家","r":"女仆"},"l"],[{"l":"管家"},"l"],null]};window.PFS={"格蕾丝":"../images/npc2/avg_275_breeze_1.webp","丽塔":"../images/npc2/avg_npc_229_1-h5.webp","莱塔尼亚难民":"../images/npc2/avg_npc_068.webp","格蕾丝&amp;丽塔":"../images/npc2/char_empty.webp","管家":"../images/npc2/avg_npc_029.webp","医生":"../images/npc2/avg_4125_rdoc_1-h11-s1.webp","女仆":"../images/npc2/avg_npc_243.webp"};</script><footer><p>剧情文本与图片来自 <a href="https://prts.wiki/" target="_blank" rel="noopener">PRTS 明日方舟中文 Wiki</a>，感谢明日方舟 Wiki 的整理。仅供学习交流，不用于商业用途；剧情截至 7.5 周年。整理时间 2026-12-02 01:30 · v3.0。</p><p class="sig">by 旭旭只爱迷迭香</p></footer>
+</div>
+<button class="fab" onclick="scrollTo({top:0,behavior:'smooth'})" title="回到顶部">↑</button>
+<div id="sheet"><div class="mask" onclick="closeSheet()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>阅读设置</h3><button class="x" onclick="closeSheet()" title="关闭">✕</button></div><div class="pv"><div class="who">阿米娅</div><p>博士，今天的作战计划已经整理好了——先把故事读顺吧。</p></div><div class="sec"><div class="lbl"><span>字号</span><b id="vFs">16 px</b></div><div class="stp"><button onclick="fsDn()" title="减小字号">A−</button><input id="sFs" type="range" min="13" max="26" step="1"><button onclick="fsUp()" title="增大字号">A＋</button></div></div><div class="sec"><div class="lbl"><span>行距</span><b id="vLh">1.85</b></div><div class="seg" id="sLhSeg"><button data-v="150">1.5</button><button data-v="170">1.7</button><button data-v="185">1.85</button><button data-v="200">2.0</button><button data-v="220">2.2</button></div></div><div class="sec"><div class="lbl"><span>字重</span><b id="vFw">常规</b></div><div class="seg" id="sFwSeg"><button data-v="300">细</button><button data-v="400">常规</button><button data-v="500">中等</button><button data-v="600">中粗</button><button data-v="700">粗</button></div></div><div class="sec"><div class="lbl"><span>字体</span><b></b></div><div class="seg" id="sFfSeg"><button data-v="0" style="font-family:inherit">系统默认</button><button data-v="1" style="font-family:&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif">黑体</button><button data-v="2" style="font-family:&quot;Songti SC&quot;,SimSun,serif">宋体</button><button data-v="3" style="font-family:&quot;Yuanti SC&quot;,&quot;PingFang SC&quot;,sans-serif">圆体</button></div></div><div class="sec"><div class="lbl"><span>界面配色</span><b></b></div><div class="th" id="sTh"><button data-th="" style="background:linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%);color:#ffffff" title="自动">自动</button><button data-th="light" style="background:#faf8f4;color:#2b2823" title="纸白">纸白</button><button data-th="sepia" style="background:#f3e8d0;color:#3a3123" title="米黄">米黄</button><button data-th="ink" style="background:#f4f1e8;color:#1f1d19" title="墨">墨</button><button data-th="green" style="background:#e7efe1;color:#26301f" title="护眼">护眼</button><button data-th="dark" style="background:#1b1a18;color:#ddd8d0" title="深色">深色</button><button data-th="ark" style="background:#0d0e10;color:#e8a33d" title="方舟">方舟</button><button data-th="black" style="background:#000000;color:#cfcac2" title="纯黑">纯黑</button><button data-th="terminal" style="background:#07110b;color:#46d17f" title="终端">终端</button></div></div><div class="sec"><div class="lbl"><span>说话人配色</span><b></b></div><div class="seg" id="sSpkSeg"><button data-v="0">关闭</button><button data-v="1">名字</button><button data-v="2">整句</button></div></div><div class="sec"><div class="lbl"><span>强调色</span><b></b></div><div class="acc" id="acc"><i data-c="#b0472f" style="background:#b0472f" title="#b0472f"></i><i data-c="#c2410c" style="background:#c2410c" title="#c2410c"></i><i data-c="#a16207" style="background:#a16207" title="#a16207"></i><i data-c="#15803d" style="background:#15803d" title="#15803d"></i><i data-c="#0e7490" style="background:#0e7490" title="#0e7490"></i><i data-c="#1d4ed8" style="background:#1d4ed8" title="#1d4ed8"></i><i data-c="#7e22ce" style="background:#7e22ce" title="#7e22ce"></i><i data-c="#be123c" style="background:#be123c" title="#be123c"></i><input id="sAcc" type="color" value="#b0472f" title="自定义颜色"><button id="accOff">跟随主题</button></div></div><div class="sec"><div class="lbl"><span>云同步 · WebDAV</span><b id="syState">未设置</b></div><div class="sy"><input id="syUrl" placeholder="文件地址，如 https://dav.jianguoyun.com/dav/akni-sync.json" autocomplete="off"><input id="syUser" placeholder="账号（坚果云填登录邮箱）" autocomplete="off"><input id="syPass" type="password" placeholder="应用密码（不是登录密码）" autocomplete="off"></div><div class="syb"><button id="syTest">测试连接</button><button id="syNow">立即同步</button><button id="syAuto">自动同步：开</button></div><div class="syb"><button id="syExp">导出到文件</button><button id="syImp">从文件导入</button><input id="syFile" type="file" accept=".json,application/json" hidden></div><p class="syhint">只同步阅读进度和书签，数据存在你自己的网盘。坚果云：账号设置 → 安全选项 → 添加应用密码；地址填 <b>/dav/akni-sync.json</b>。网页版受浏览器跨域限制，同步请用 App。导出 / 导入在任何环境都能用。</p></div><div class="foot"><button id="rsReset">恢复默认</button><button class="pri" onclick="closeSheet()">完成</button></div></div></div>
+
+<div id="bmsheet"><div class="mask" onclick="closeBM()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>书签</h3><button class="x" onclick="closeBM()" title="关闭">✕</button></div><button class="bm-add" onclick="addBM()">☆ 收藏当前位置</button><div class="bm-list" id="bmList"></div></div></div>
+
+<div id="nvsheet"><div class="mask" onclick="closeNav()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>全部页面</h3><button class="x" onclick="closeNav()" title="关闭">✕</button></div><div class="nv"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div></div></div>
+
+
+<script>
+(function(){
+ var D={fs:16,lh:185,fw:400,ff:0,th:'',acc:'',spk:1};
+ var FF=[['系统默认','"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif'],
+         ['黑体','"PingFang SC","Microsoft YaHei","Heiti SC","Noto Sans CJK SC",sans-serif'],
+         ['宋体','"Songti SC","SimSun","Noto Serif CJK SC",serif'],
+         ['圆体','"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif']];
+ var K='rd_settings',S={};
+ try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){S={}}
+ for(var k in D){if(!(k in S))S[k]=D[k]}
+ var R=document.documentElement;
+ function $(id){return document.getElementById(id)}
+ function mark(sel, k){
+  var bs = document.querySelectorAll(sel + ' [data-v]');
+  for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', String(bs[i].dataset.v) === String(S[k]));
+ }
+ var FWN = {300:'细', 400:'常规', 500:'中等', 600:'中粗', 700:'粗'};
+ function sync(){
+  if($('sFs')) $('sFs').value = S.fs;
+  if($('vFs')) $('vFs').textContent = S.fs + ' px';
+  if($('vLh')) $('vLh').textContent = (S.lh / 100).toFixed(2);
+  if($('vFw')) $('vFw').textContent = FWN[S.fw] || S.fw;
+  mark('#sLhSeg', 'lh'); mark('#sFwSeg', 'fw'); mark('#sFfSeg', 'ff'); mark('#sSpkSeg', 'spk');
+  var tw = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < tw.length; i++) tw[i].classList.toggle('on', tw[i].dataset.th === S.th);
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].classList.toggle('on', (as[i].dataset.c || '').toLowerCase() === (S.acc || '').toLowerCase());
+  if($('sAcc') && S.acc) $('sAcc').value = S.acc;
+ }
+ function apply(){
+  R.style.setProperty('--fs',S.fs+'px');
+  R.style.setProperty('--lh',(S.lh/100).toFixed(2));
+  R.style.setProperty('--fw',S.fw);
+  R.style.setProperty('--ff',FF[S.ff][1]);
+  if(S.acc){R.style.setProperty('--acc',S.acc)}else{R.style.removeProperty('--acc')}
+  if(S.th){R.setAttribute('data-theme',S.th)}else{R.removeAttribute('data-theme')}
+  if(window.rdThemes){
+   var t = window.rdThemes[S.th || ''] || null;
+   var mc = document.querySelector('meta[name="theme-color"]');
+   if(t){ R.style.background = t; if(mc) mc.content = t; }
+   else { R.style.removeProperty('background'); if(mc) mc.content = '#faf8f4'; }
+  }
+  document.body.classList.toggle('spk1',+S.spk===1);
+  document.body.classList.toggle('spk2',+S.spk===2);
+  try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
+  sync();
+ }
+ window.rdApply=apply;
+ window.rdSet=function(k,v){S[k]=v;apply()};
+ window.rdReset=function(){S={};for(var k in D){S[k]=D[k]}apply()};
+ window.fsUp=function(){S.fs=Math.min(26,S.fs+1);apply()};
+ window.fsDn=function(){S.fs=Math.max(13,S.fs-1);apply()};
+ window.openSheet=function(){var s=$('sheet');if(s){s.classList.add('on')}};
+ window.closeSheet=function(){var s=$('sheet');if(s){s.classList.remove('on')}};
+ function seg(sel, k, cast){
+  var el = document.querySelector(sel);
+  if(!el) return;
+  el.onclick = function(e){
+   var b = e.target.closest('button');
+   if(!b || b.dataset.v === undefined) return;
+   S[k] = cast ? cast(b.dataset.v) : b.dataset.v;
+   apply();
+  };
+ }
+ function bind(){
+  if($('sFs')) $('sFs').oninput = function(){ S.fs = +this.value; apply(); };
+  seg('#sLhSeg', 'lh', Number); seg('#sFwSeg', 'fw', Number);
+  seg('#sFfSeg', 'ff', Number); seg('#sSpkSeg', 'spk', Number);
+  var th = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < th.length; i++) th[i].onclick = function(){ S.th = this.dataset.th; apply(); };
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].onclick = function(){ S.acc = this.dataset.c; apply(); };
+  if($('sAcc')) $('sAcc').oninput = function(){ S.acc = this.value; apply(); };
+  if($('accOff')) $('accOff').onclick = function(){ S.acc = ''; apply(); };
+  if($('rsReset')) $('rsReset').onclick = function(){ rdReset(); };
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeSheet(); });
+ }
+ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){bind();apply()})}
+ else{bind();apply()}
+})();
+function bindSearch(inputSel,itemSel,parentSel,cntSel){
+ var q=document.querySelector(inputSel);if(!q)return;
+ function run(){var v=q.value.trim().toLowerCase(),shown=0;
+  var items=document.querySelectorAll(itemSel);
+  for(var i=0;i<items.length;i++){var el=items[i];
+   var s=(el.dataset.s||el.textContent||'').toLowerCase();
+   var hit=!v||s.indexOf(v)>=0;
+   el.classList.toggle('hidden',!hit);if(hit)shown++;}
+  if(parentSel){document.querySelectorAll(parentSel).forEach(function(p){
+   var any=p.querySelectorAll(itemSel+':not(.hidden)').length>0;
+   p.classList.toggle('hidden',!any);});}
+  var c=document.querySelector(cntSel);if(c)c.textContent=v?shown+' 项匹配':'';}
+ q.addEventListener('input',run);run();
+}
+</script>
+
+
+<script>
+(function(){
+ var RK='rd_pos',LK='rd_last',BK='rd_marks',MAXB=120;
+ function $(id){return document.getElementById(id)}
+ function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v}catch(e){return d}}
+ function lss(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ function esc(x){return String(x).replace(/[&<>"]/g,function(c){
+  return c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':'&quot;'})}
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function pageName(){return (document.title||'').split(' · ')[0]||'未命名'}
+ function pkey(){return location.pathname}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function curSec(){var a=secs();if(!a.length)return null;var y=(window.pageYOffset||0)+100,b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function pos(){var s=curSec(),a=secs(),y=Math.round(window.pageYOffset||0);
+  if(!s)return {p:pkey(),t:pageName(),c:pageName(),a:'',i:0,n:0,off:y,y:y,ts:Date.now()};
+  var top=s.getBoundingClientRect().top+(window.pageYOffset||0);
+  return {p:pkey(),t:pageName(),c:secTitle(s),a:s.id||'',i:a.indexOf(s)+1,n:a.length,
+   off:Math.max(0,Math.round(y-top)),y:y,ts:Date.now()}}
+ function goTo(a,off){off=off||0;var el=a?document.getElementById(a):null;
+  if(el){el.scrollIntoView(true);window.setTimeout(function(){window.scrollBy(0,off)},170)}
+  else{window.scrollTo(0,off)}}
+ function save(){var r=pos(),all=ls(RK,{});all[r.p]=r;
+  var ks=Object.keys(all);
+  if(ks.length>80){ks.sort(function(x,y){return (all[x].ts||0)-(all[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete all[ks[i]]}
+  lss(RK,all);lss(LK,r)}
+ var tid=null,moved=false;
+ window.addEventListener('scroll',function(){moved=true;
+  if(tid)return;tid=setTimeout(function(){tid=null;if(moved)save()},1200)},{passive:true});
+ window.addEventListener('pagehide',function(){if(moved)save()});
+ document.addEventListener('visibilitychange',function(){if(document.hidden&&moved)save()});
+ var lastY=window.pageYOffset||0;
+ window.setInterval(function(){if(document.hidden)return;
+  var y=window.pageYOffset||0;
+  if(Math.abs(y-lastY)>40){moved=true;lastY=y}
+  if(moved)save()},5000);
+ function toast(m){var t=$('rdtoast');
+  if(!t){t=document.createElement('div');t.id='rdtoast';document.body.appendChild(t)}
+  t.textContent=m;t.className='on';clearTimeout(toast.t);
+  toast.t=setTimeout(function(){t.className=''},1900)}
+ function ago(ts){var d=(Date.now()-ts)/1000;
+  if(d<90)return '刚刚';if(d<3600)return Math.floor(d/60)+' 分钟前';
+  if(d<86400)return Math.floor(d/3600)+' 小时前';
+  if(d<1728000)return Math.floor(d/86400)+' 天前';
+  var t=new Date(ts);return (t.getMonth()+1)+' 月 '+t.getDate()+' 日'}
+ function renderBM(){var box=$('bmList');if(!box)return;
+  var all=ls(BK,[]).filter(function(x){return !x.del});box.innerHTML='';
+  if(!all.length){var p=document.createElement('p');p.className='bm-empty';
+   p.textContent='还没有书签。读到想记住的地方，点上面的「收藏当前位置」；以后在这里一点就能跳回来。';
+   box.appendChild(p);return}
+  all.forEach(function(x){
+   var row=document.createElement('div');row.className='bm-item';
+   var a=document.createElement('a');a.href=x.p+'#bm-'+x.id;
+   var b=document.createElement('b');b.textContent=x.c||x.t;a.appendChild(b);
+   var sm=document.createElement('small');
+   sm.textContent=x.t+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts);
+   a.appendChild(sm);
+   var del=document.createElement('button');del.className='del';del.textContent='✕';
+   del.title='删除这条书签';
+   del.onclick=function(ev){ev.preventDefault();ev.stopPropagation();delBM(x.id)};
+   row.appendChild(a);row.appendChild(del);box.appendChild(row)})}
+ function addBM(){var r=pos();
+  r.id='b'+Date.now().toString(36)+Math.floor(Math.random()*46656).toString(36);
+  var all=ls(BK,[]);all=all.filter(function(x){return !(x.p===r.p&&x.a===r.a)});
+  all.unshift(r);if(all.length>MAXB)all=all.slice(0,MAXB);
+  lss(BK,all);renderBM();toast('已收藏：'+(r.c||r.t))}
+ function delBM(id){var all=ls(BK,[]),hit=null;
+  all=all.filter(function(x){if(x.id===id){hit=x;return false}return true});
+  if(hit){hit.del=1;hit.ts=Date.now();all.push(hit)}
+  lss(BK,all);renderBM();toast('已删除书签')}
+ window.openBM=function(){renderBM();var s=$('bmsheet');if(s)s.classList.add('on')};
+ window.closeBM=function(){var s=$('bmsheet');if(s)s.classList.remove('on')};
+ window.addBM=addBM;
+ function pill(){if($('rdpill'))return;
+  var h=decodeURIComponent(location.hash||'');if(h)return;
+  var r=ls(RK,{})[pkey()];if(!r||!r.off||r.off<150)return;
+  var d=document.createElement('div');d.id='rdpill';d.className='resume';
+  var a=document.createElement('a');a.href='javascript:void(0)';
+  a.textContent='继续上次：'+(r.c||r.t)+(r.n?'（'+r.i+'/'+r.n+'）':'');
+  a.onclick=function(){goTo(r.a,r.off);if(d.parentNode)d.parentNode.removeChild(d)};
+  var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+  x.onclick=function(){if(d.parentNode)d.parentNode.removeChild(d)};
+  d.appendChild(a);d.appendChild(x);document.body.appendChild(d);
+  setTimeout(function(){d.classList.add('fade');
+   setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},650)},5000)}
+ function home(){var box=$('rdhome');if(!box)return;
+  var l=ls(LK,null),bm=ls(BK,[]).filter(function(x){return !x.del}),out='';
+  if(l){out+='<div class="card"><h3>继续阅读</h3><div class="rdk"><b>'+esc(l.c||l.t)+'</b>'
+   +'<span>'+(l.n?'第 '+l.i+'/'+l.n+' 篇 · ':'')+ago(l.ts)+'</span></div>'
+   +'<div class="chipnav"><a href="'+esc(l.p)+'#resume">接着上次读</a>'
+   +'<a href="'+esc(l.p)+'">这页开头</a></div></div>'}
+  if(bm.length){out+='<div class="card"><h3>书签</h3><p class="meta">'+bm.length+' 条 · 点标题直接跳转</p>';
+   bm.slice(0,6).forEach(function(x){
+    out+='<div class="bm-item"><a href="'+esc(x.p)+'#bm-'+esc(x.id)+'"><b>'+esc(x.c||x.t)+'</b>'
+     +'<small>'+esc(x.t)+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts)+'</small></a></div>'});
+   out+='<div class="chipnav"><a href="javascript:void(0)" onclick="openBM()">管理全部书签</a></div></div>'}
+  box.innerHTML=out}
+ function normMarks(a){var m={};(a||[]).forEach(function(x){
+   if(!x||!x.id)return;var o=m[x.id];if(!o||(x.ts||0)>(o.ts||0))m[x.id]=x});
+  var now=Date.now(),arr=[];
+  for(var k in m){var x=m[k];if(x.del&&now-(x.ts||0)>90*864e5)continue;arr.push(x)}
+  arr.sort(function(x,y){return (y.ts||0)-(x.ts||0)});
+  var live=arr.filter(function(x){return !x.del}),dead=arr.filter(function(x){return x.del});
+  return dead.concat(live).slice(0,200)}
+ function mergePos(a,b){var out={};[a||{},b||{}].forEach(function(o){for(var k in o){
+   var r=o[k];if(!r)continue;if(!out[k]||(r.ts||0)>(out[k].ts||0))out[k]=r}});
+  var ks=Object.keys(out);
+  if(ks.length>80){ks.sort(function(x,y){return (out[x].ts||0)-(out[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete out[ks[i]]}
+  return out}
+ function mergeLast(a,b){if(!a)return b||null;if(!b)return a;return (a.ts||0)>=(b.ts||0)?a:b}
+ function syCfg(){var c=ls('rd_sync',null)||{};return {url:c.url||'',user:c.user||'',pass:c.pass||'',
+  auto:c.auto===0?0:1,last:c.last||0}}
+ function dal(method,url,user,pass,body){
+  return new Promise(function(res,rej){
+   if(window.AndroidSync&&window.AndroidSync.request){
+    try{var raw=window.AndroidSync.request(method,url,user||'',pass||'',body||'');
+     var r=JSON.parse(raw);
+     if(r.err){rej(new Error(r.err));return}
+     res({status:r.status,text:r.text||''})}catch(e){rej(e)}
+    return}
+   var h={'Content-Type':'application/json'};
+   if(user||pass){try{h['Authorization']='Basic '+btoa(unescape(encodeURIComponent((user||'')+':'+(pass||''))))}catch(e){}}
+   fetch(url,{method:method,headers:h,body:(method==='PUT'?body:undefined),cache:'no-store',mode:'cors'})
+    .then(function(r){return r.text().then(function(t){res({status:r.status,text:t})})})
+    .catch(function(e){rej(e)})})}
+ function syState(t,cls){var e=$('syState');if(!e)return;e.textContent=t;
+  e.style.color=cls==='err'?'#c0392b':(cls==='ok'?'var(--acc)':'')}
+ function syFill(){var c=syCfg();
+  if($('syUrl'))$('syUrl').value=c.url;if($('syUser'))$('syUser').value=c.user;
+  if($('syPass'))$('syPass').value=c.pass;
+  if($('syAuto'))$('syAuto').textContent='自动同步：'+(c.auto?'开':'关');
+  if(c.url)syState(c.last?'上次 '+ago(c.last):'已设置')}
+ function sySave(){var c=syCfg();
+  c.url=($('syUrl')?$('syUrl').value.trim():'');c.user=($('syUser')?$('syUser').value.trim():'');
+  c.pass=($('syPass')?$('syPass').value:'');
+  lss('rd_sync',c);syState(c.url?'已设置':'未设置');return c}
+ function collect(){return {app:'akni',ver:1,updated:Date.now(),
+  pos:ls(RK,{}),last:ls(LK,null),marks:ls(BK,[])}}
+ function applyMerged(m){lss(RK,m.pos||{});if(m.last)lss(LK,m.last);lss(BK,m.marks||[]);
+  renderBM();home()}
+ function syUrlFix(u){u=(u||'').trim();if(u&&u.slice(-1)==='/')u+='akni-sync.json';return u}
+ function syncNow(silent){
+  var c=sySave();
+  if(!c.url){if(!silent)toast('先填 WebDAV 文件地址');return Promise.resolve(false)}
+  syState('同步中…');
+  return dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   var remote=null;
+   if(g.status===200&&g.text){try{remote=JSON.parse(g.text)}catch(e){remote=null}}
+   else if(g.status!==404&&g.status!==200){throw new Error('读取失败 HTTP '+g.status)}
+   var local=collect();
+   var merged={app:'akni',ver:1,updated:Date.now(),
+    pos:mergePos(local.pos,remote&&remote.pos),
+    last:mergeLast(local.last,remote&&remote.last),
+    marks:normMarks((local.marks||[]).concat((remote&&remote.marks)||[]))};
+   applyMerged(merged);
+   return dal('PUT',syUrlFix(c.url),c.user,c.pass,JSON.stringify(merged)).then(function(w){
+    if(w.status<200||w.status>=300)throw new Error('写入失败 HTTP '+w.status);
+    c.last=Date.now();lss('rd_sync',c);syState('已同步 '+(merged.marks.filter(function(x){return !x.del}).length)+' 书签','ok');
+    if(!silent)toast('同步完成');
+    return true})}).catch(function(e){
+    syState('失败：'+(e&&e.message?e.message:'网络错误'),'err');
+    if(!silent)toast('同步失败：'+(e&&e.message?e.message:'网络错误'));
+    return false})}
+ function syTest(){var c=sySave();
+  if(!c.url){toast('先填地址');return}
+  syState('测试中…');
+  dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   if(g.status===200)syState('连接成功','ok');
+   else if(g.status===404)syState('地址可达（还没有文件）','ok');
+   else if(g.status===401||g.status===403)syState('认证失败 401/403','err');
+   else syState('返回 HTTP '+g.status,'err')}).catch(function(e){
+   syState('连接失败','err')})}
+ window.rdSyncNow=syncNow;window.rdSyncTest=syTest;
+ function syExport(){var d=collect();
+  var blob=new Blob([JSON.stringify(d,null,1)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='akni-sync-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);
+   if(a.parentNode)a.parentNode.removeChild(a)},400);toast('已导出文件')}
+ function syImport(file){var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);
+   var local=collect();
+   applyMerged({pos:mergePos(local.pos,d.pos),last:mergeLast(local.last,d.last),
+    marks:normMarks((local.marks||[]).concat(d.marks||[]))});
+   toast('已导入并合并')}catch(e){toast('文件格式不对')}};
+  r.readAsText(file)}
+ function syBind(){
+  ['syUrl','syUser','syPass'].forEach(function(id){var e=$(id);if(e)e.onchange=function(){sySave()}});
+  if($('syNow'))$('syNow').onclick=function(){syncNow(false)};
+  if($('syTest'))$('syTest').onclick=syTest;
+  if($('syAuto'))$('syAuto').onclick=function(){var c=syCfg();c.auto=c.auto?0:1;lss('rd_sync',c);
+   this.textContent='自动同步：'+(c.auto?'开':'关')};
+  if($('syExp'))$('syExp').onclick=syExport;
+  if($('syImp')&&$('syFile')){$('syImp').onclick=function(){$('syFile').click()};
+   $('syFile').onchange=function(){if(this.files&&this.files[0])syImport(this.files[0]);this.value=''}}
+  syFill()}
+ function syAuto(){var c=syCfg();
+  if(!c.auto||!c.url)return;
+  if(Date.now()-(c.last||0)<3e5)return;
+  setTimeout(function(){syncNow(true)},2200)}
+ function handleHash(){var h=decodeURIComponent(location.hash||'');
+  if(h.indexOf('#bm-')===0){var id=h.slice(4);
+   var m=ls(BK,[]).filter(function(x){return x.id===id})[0];
+   if(m)setTimeout(function(){goTo(m.a,m.off)},220);return true}
+  if(h==='#resume'){var r=ls(RK,{})[pkey()];
+   if(r){setTimeout(function(){goTo(r.a,r.off)},220);return true}}
+  return false}
+ window.addEventListener('hashchange',function(){handleHash()});
+ function init(){syBind();var hit=handleHash();
+  if(hit)return;
+  if(secs().length)setTimeout(pill,700);
+  home();syAuto()}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+ else init();
+})();
+</script>
+
+<script>
+(function(){
+ function $(id){return document.getElementById(id)}
+
+ /* ---- 全部页面面板 ---- */
+ window.openNav=function(){var s=$('nvsheet');if(s)s.classList.add('on')};
+ window.closeNav=function(){var s=$('nvsheet');if(s)s.classList.remove('on')};
+
+ /* ---- 图片点击放大 ---- */
+ var lb=null,lbin=null,lbimg=null;
+ function buildLB(){
+  lb=document.createElement('div');lb.id='lb';
+  lbin=document.createElement('div');lbin.id='lbin';
+  lbimg=document.createElement('img');
+  lbin.appendChild(lbimg);lb.appendChild(lbin);
+  var x=document.createElement('button');x.className='lbx';x.textContent='✕';x.title='关闭';
+  x.onclick=function(e){e.stopPropagation();closeLB()};
+  var t=document.createElement('div');t.className='lbt';
+  t.textContent='点图片：原始大小 / 适应屏幕 · 点空白处关闭';
+  lb.appendChild(x);lb.appendChild(t);
+  lb.addEventListener('click',function(e){
+   if(e.target===lb||e.target===lbin)closeLB()});
+  lbimg.addEventListener('click',function(e){e.stopPropagation();
+   lb.classList.toggle('z');
+   if(lb.classList.contains('z')){
+    lbin.scrollLeft=(lbin.scrollWidth-lbin.clientWidth)/2;
+    lbin.scrollTop=(lbin.scrollHeight-lbin.clientHeight)/2}});
+  document.body.appendChild(lb)}
+ function openLB(src,txt){
+  if(!lb)buildLB();
+  lb.classList.remove('z');lbimg.src=src;lbimg.alt=txt||'';
+  lbin.scrollTop=0;lbin.scrollLeft=0;
+  lb.classList.add('on');document.documentElement.style.overflow='hidden'}
+ function closeLB(){if(!lb)return;
+  lb.classList.remove('on');lbimg.src='';
+  document.documentElement.style.overflow=''}
+ document.addEventListener('click',function(e){
+  var im=e.target&&e.target.closest?e.target.closest('figure.cg img,figure.scene img,.chhead .portrait'):null;
+  if(im){e.preventDefault();openLB(im.getAttribute('src'),im.alt)}},true);
+
+ /* ---- 当前章节指示条 ---- */
+ var chip=null,cur=0;
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function short(s,n){s=(s||'').trim();return s.length>n?s.slice(0,n-1)+'…':s}
+ function curSec(){var a=secs(),y=(window.pageYOffset||0)+Math.round(innerHeight*0.35),b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function buildChip(){
+  chip=document.createElement('button');chip.className='rdchip hide';chip.type='button';
+  chip.title='打开章节单';
+  var b=document.createElement('b');var i=document.createElement('i');
+  chip.appendChild(b);chip.appendChild(i);
+  chip.onclick=function(){openChs()};
+  document.body.appendChild(chip)}
+ function updChip(){
+  var a=secs();
+  if(a.length<2){if(chip)chip.classList.add('hide');return}
+  if(!chip)buildChip();
+  var s=curSec(),idx=a.indexOf(s)+1;
+  chip.firstChild.textContent=short(secTitle(s),12);
+  chip.lastChild.textContent=' '+idx+'/'+a.length;
+  chip.classList.remove('hide');
+  if(idx!==cur){cur=idx;
+   var ns=document.querySelectorAll('.chipnav.chnum a');
+   for(var k=0;k<ns.length;k++)ns[k].classList.toggle('on',k===idx-1)}}
+ var chipTid=null;
+ window.addEventListener('scroll',function(){
+  if(chipTid)return;chipTid=setTimeout(function(){chipTid=null;updChip()},260)},{passive:true});
+
+ /* ---- 章节单 ---- */
+ var chs=null;
+ function openChs(){
+  var a=secs();if(!a.length)return;
+  if(!chs){
+   chs=document.createElement('div');chs.id='chs';
+   var mask=document.createElement('div');mask.className='mask';
+   var panel=document.createElement('div');panel.className='panel';
+   var grab=document.createElement('div');grab.className='grab';
+   var hd=document.createElement('div');hd.className='hd';
+   hd.innerHTML='<h3>跳到章节</h3>';
+   var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+   x.onclick=closeChs;hd.appendChild(x);
+   var list=document.createElement('div');list.className='list';
+   for(var i=0;i<a.length;i++){
+    var row=document.createElement('a');row.href='#'+(a[i].id||'');
+    var num=document.createElement('i');num.textContent=(i+1);
+    var sp=document.createElement('span');sp.textContent=secTitle(a[i]);
+    row.appendChild(num);row.appendChild(sp);
+    row.onclick=function(){setTimeout(closeChs,150)};
+    list.appendChild(row)}
+   panel.appendChild(grab);panel.appendChild(hd);panel.appendChild(list);
+   chs.appendChild(mask);chs.appendChild(panel);
+   document.body.appendChild(chs);
+   mask.onclick=closeChs}
+  else{
+   var rows=chs.querySelectorAll('.list a');
+   for(var k=0;k<rows.length;k++)rows[k].classList.toggle('on',k===cur-1)}
+  chs.classList.add('on');
+  var on=chs.querySelector('.list a.on');
+  if(on&&on.scrollIntoView)on.scrollIntoView({block:'center'})}
+ function closeChs(){if(chs)chs.classList.remove('on')}
+
+ /* ---- Esc 关闭全部浮层 ---- */
+ document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape')return;
+  closeNav();closeLB();closeChs();
+  if(window.closeBM)window.closeBM()});
+
+
+ /* ---- 左右滑动切换章节（组页 / 密录页） ---- */
+ (function(){
+  var a = secs(); if (a.length < 2) return;
+  var sx = 0, sy = 0, st0 = 0, ok = false;
+  function cur(){ var y = (window.pageYOffset||0) + innerHeight*0.35, b = 0;
+   for (var i=0;i<a.length;i++){ var t = a[i].getBoundingClientRect().top + (window.pageYOffset||0);
+    if (t<=y) b=i; else break; } return b; }
+  document.addEventListener("touchstart", function(e){
+   if (e.touches.length !== 1) { ok = false; return; }
+   var t = e.target;
+   if (t.closest && t.closest('.topbar,#lb,.panel,#pfwin,#rgstar,.chnum,.rgtools2,.fab,#nvsheet,#chs,#sheet,#bmsheet')) { ok = false; return; }
+   sx = e.touches[0].clientX; sy = e.touches[0].clientY; st0 = Date.now(); ok = true;
+  }, {passive: true});
+  document.addEventListener("touchend", function(e){
+   if (!ok) return; ok = false;
+   var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+   if (Date.now() - st0 > 800 || Math.abs(dx) < 72 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+   var ci = cur(), ni = ci + (dx < 0 ? 1 : -1);
+   if (ni < 0 || ni >= a.length) return;
+   try { a[ni].scrollIntoView({behavior: 'smooth', block: 'start'}); } catch (err) { a[ni].scrollIntoView(true); }
+  }, {passive: true});
+ })();
+
+ /* ---- 启动 ---- */
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',updChip);
+ else updChip();
+})();
+</script>
+(
+<script>
+(function(){
+ var win = null, stage = null, bgEl = null, spBox = null, boxWrap = null, boxName = null,
+     boxText = null, playBtn = null, modeBtn = null, progEl = null, minBtn = null;
+ var secs = function(){ return [].slice.call(document.querySelectorAll('section.ch')); };
+ function secTitle(sec){ var h = sec.querySelector('h2'); if(!h) return '';
+  var c = h.cloneNode(true), m = c.querySelector('.meta'); if(m && m.parentNode) m.parentNode.removeChild(m);
+  return (c.textContent || '').trim(); }
+ var segs = [], curCh = 0, idx = 0, playing = true, mode = 'stage', timer = null;
+ var pool = {};
+ var pfx = 0, pfy = 0, pfRaf = 0, rsRaf = 0, rsTw = 0, rsTh = 0;
+ function place(){ if (win) win.style.transform = 'translate(' + pfx + 'px,' + pfy + 'px)'; }
+ var PF_SIL = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 480"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232936"/><stop offset="1" stop-color="#04050a"/></linearGradient></defs><ellipse cx="100" cy="58" rx="34" ry="38" fill="#232936"/><path fill="url(#g)" d="M100 96 C56 96 42 124 38 154 L16 474 L184 474 L162 154 C158 124 144 96 100 96 Z"/><path fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" d="M100 96 C56 96 42 124 38 154 L20 462"/></svg>') + '")';
+ try{ mode = localStorage.getItem('rd_pf_mode') === 'novel' ? 'novel' : 'stage'; }catch(e){}
+ var geo = null;
+ try{ geo = JSON.parse(localStorage.getItem('rd_pf') || 'null'); }catch(e){}
+
+ /* 当前章节的节拍：标题 / 章内小标题 / 对白（含站位数据）/ 旁白 / 场景 / CG / 选项 */
+ function buildCh(ch){
+  var sec = secs()[ch]; if(!sec) return [];
+  var out = [{t: 'h', el: sec.querySelector('h2'), text: secTitle(sec)}];
+  var body = sec.querySelector('.body');
+  if (!body) return out;
+  var els = body.querySelectorAll('h3.sh, p.dlg, p.nar, figure.scene img, figure.cg img, div.opt');
+  var di = 0;
+  var perf = (window.PFD && window.PFD[ch]) || null;
+  for (var i = 0; i < els.length; i++) {
+   var el = els[i];
+   if (el.tagName === 'H3') { out.push({t: 'h3', el: el, text: el.textContent.trim()}); continue; }
+   if (el.tagName === 'IMG') {
+    var fig = el.closest('figure');
+    out.push({t: fig && fig.classList.contains('cg') ? 'cg' : 'bg', el: fig, src: el.getAttribute('src')});
+    continue;
+   }
+   if (el.hasAttribute('style')) continue;
+   if (el.classList.contains('dlg')) {
+    var nm = el.querySelector('.nm');
+    var rest = el.cloneNode(true); var n2 = rest.querySelector('.nm');
+    if(n2 && n2.parentNode) n2.parentNode.removeChild(n2);
+    out.push({t: 'd', el: el, name: nm ? nm.textContent.trim() : '',
+              text: (rest.textContent || '').trim(),
+              pf: perf && perf[di] ? perf[di] : null});
+    di++;
+   } else if (el.classList.contains('opt')) {
+    out.push({t: 'opt', el: el, text: (el.textContent || '').trim()});
+   } else {
+    out.push({t: 'n', el: el, text: (el.textContent || '').trim()});
+   }
+  }
+  return out;
+ }
+ function curSecIdx(){
+  var a = secs(); if(!a.length) return 0;
+  var y = (window.pageYOffset || 0) + Math.round(innerHeight * 0.35), b = 0;
+  for(var i = 0; i < a.length; i++){
+   var t = a[i].getBoundingClientRect().top + (window.pageYOffset || 0);
+   if(t <= y) b = i; else break;
+  }
+  return b;
+ }
+ function mark(b){
+  var old = document.querySelectorAll('.pfmark');
+  for(var k = 0; k < old.length; k++) old[k].classList.remove('pfmark');
+  if(!b || !b.el || !b.el.classList) return;
+  b.el.classList.add('pfmark');
+  if(mode === 'novel'){ try{ b.el.scrollIntoView({block: 'center', behavior: 'smooth'}); }catch(e){} }
+ }
+ var seekPlay = true;
+ try{ seekPlay = localStorage.getItem('rd_pf_seekplay') !== '0'; }catch(e){}
+ function applyBgFor(i_){
+  var i2 = i_;
+  while (i2 >= 0) { if (segs[i2] && segs[i2].t === 'bg') break; i2--; }
+  if (i2 < 0) { i2 = i_ + 1; while (i2 < segs.length) { if (segs[i2] && segs[i2].t === 'bg') break; i2++; } }
+  if (i2 >= 0 && i2 < segs.length && segs[i2] && segs[i2].t === 'bg') {
+   bgEl.style.backgroundImage = 'url(' + segs[i2].src + ')';
+   bgEl.style.backgroundSize = 'cover';
+   bgEl.classList.remove('cg');
+  }
+ }
+ var SLOTX = {l: 26, m: 50, r: 74};
+ function renderStage(b){
+  var st = b.pf && b.pf[0], f = b.pf && b.pf[1];
+  if (b.t === 'cg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'contain'; bgEl.classList.add('cg'); for (var pn0 in pool) pool[pn0].className = 'pfspr none'; return; }
+  if (b.t === 'bg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'cover'; bgEl.classList.remove('cg'); return; }
+  var want = {};
+  if (st) { for (var sl in st) { var nm2 = st[sl];
+    if (nm2) want[nm2] = SLOTX[sl] || 50; } }
+  if (!Object.keys(want).length && b.name) want[b.name] = 50;
+  for (var nm in pool) if (!(nm in want)) pool[nm].className = 'pfspr none';
+  for (var nm3 in want) {
+   var el = pool[nm3];
+   if (!el) {
+    el = document.createElement('div');
+    var url = window.PFS[nm3] || PF_SIL;
+    el.style.backgroundImage = (url === PF_SIL) ? url : 'url("' + url + '")';
+    var ghost = url === PF_SIL;
+    el.className = 'pfspr none' + (ghost ? ' ghost' : '');
+    el.setAttribute('data-nm', nm3);
+    if (ghost) el.textContent = nm3;
+    spBox.appendChild(el); pool[nm3] = el;
+   }
+   el.style.left = want[nm3] + '%';
+   var lit = f ? (st && st[f] === nm3) : (nm3 === b.name);
+   el.className = 'pfspr ' + (lit ? 'lit' : 'dim');
+  }
+ }
+ function renderBox(b){
+  if (mode === 'novel' || b.t === 'bg' || b.t === 'cg') { boxWrap.style.display = 'none'; return; }
+  boxWrap.style.display = 'block';
+  if (b.t === 'd') {
+   boxName.textContent = b.name || ''; boxName.style.display = b.name ? 'block' : 'none';
+   boxText.textContent = b.text || '……'; boxText.className = 'pftext';
+  } else if (b.t === 'n') {
+   boxName.style.display = 'none'; boxText.textContent = b.text || '……';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'h' || b.t === 'h3') {
+   boxName.style.display = 'none'; boxText.textContent = '—— ' + b.text + ' ——';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'opt') {
+   boxName.style.display = 'none'; boxText.textContent = '『选择』' + b.text;
+   boxText.className = 'pftext pfnar';
+  }
+ }
+ function render(i_){
+  var b = segs[i_]; if(!b) return;
+  mark(b); renderStage(b); renderBox(b);
+  if (progEl) progEl.textContent = '第 ' + (curCh + 1) + '/' + secs().length + ' 章 · ' +
+   (i_ + 1) + '/' + segs.length;
+ }
+ function arm(){ clearTimeout(timer); if (!playing) return;
+  var b = segs[idx]; if (!b) return;
+  var ms = 800 + Math.min(4600, (b.text || '').length * 40) + (b.t === 'bg' || b.t === 'cg' ? 700 : 0);
+  timer = setTimeout(function(){ if (!playing) return; advance(); }, ms); }
+ function advance(){
+  idx++;
+  if (idx >= segs.length) {
+   if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; applyBgFor(0); }
+   else { playing = false; updateBtn();
+    boxWrap.style.display = 'block'; boxName.style.display = 'none';
+    boxText.textContent = '—— 本页演出结束 ——'; return; }
+  }
+  render(idx); arm(); }
+ function updateBtn(){ if (playBtn) playBtn.textContent = playing ? '⏸' : '▶'; }
+ function play(){ playing = true; updateBtn(); arm(); }
+ function pause(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function halt(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function clamp(v, a, b2){ return Math.max(a, Math.min(b2, v)); }
+ function saveGeo(){
+  try{ localStorage.setItem('rd_pf', JSON.stringify({
+   x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight, mode: mode})); }catch(e){} }
+ function applyMode(){
+  document.body.classList.toggle('pfnovel', mode === 'novel');
+  if (modeBtn) modeBtn.textContent = mode === 'stage' ? '小说模式' : '演出模式';
+  if (segs.length) render(idx);
+  try{ localStorage.setItem('rd_pf_mode', mode); }catch(e){}
+ }
+ function build(){
+  win = document.createElement('div'); win.id = 'pfwin';
+   win.style.left = '0px'; win.style.top = '0px';
+  stage = document.createElement('div'); stage.className = 'pfstage';
+  bgEl = document.createElement('div'); bgEl.className = 'pfbg';
+  spBox = document.createElement('div');
+  boxWrap = document.createElement('div'); boxWrap.className = 'pfbox';
+  boxName = document.createElement('div'); boxName.className = 'pfname';
+  boxText = document.createElement('div'); boxText.className = 'pftext';
+  boxWrap.appendChild(boxName); boxWrap.appendChild(boxText);
+  var barEl = document.createElement('div'); barEl.className = 'pfbar';
+  progEl = document.createElement('div'); progEl.className = 'pfprog';
+  function btn(label, title, fn){
+   var b = document.createElement('button'); b.textContent = label; b.title = title;
+   b.onclick = function(ev){ ev.stopPropagation(); fn(); };
+   barEl.appendChild(b); return b; }
+  btn('⏮', '上一章', function(){ if (curCh > 0) { curCh--; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  playBtn = btn('⏸', '自动播放 / 手动点按', function(){ playing ? pause() : play(); });
+  btn('⏭', '下一章', function(){ if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  modeBtn = btn('', '切换：演出对话框 / 小说阅读', function(){
+   mode = mode === 'stage' ? 'novel' : 'stage'; applyMode(); });
+  var seekBtn = btn(seekPlay ? '联动▶' : '联动⏸', '开关：点正文后是否自动播放（▶=自动播放 / ⏸=仅跳转暂停）', function(){
+   seekPlay = !seekPlay;
+   try{ localStorage.setItem('rd_pf_seekplay', seekPlay ? '1' : '0'); }catch(e){}
+   seekBtn.textContent = seekPlay ? '联动▶' : '联动⏸';
+  });
+  var sp = document.createElement('span'); sp.className = 'sp'; barEl.appendChild(sp);
+  var mb = btn('─', '最小化到角落', function(){ minimize(); }); mb.className = 'minb';
+  var xb = btn('✕', '关闭演出', function(){ pfToggle(); }); xb.className = 'xb';
+  barEl.appendChild(progEl);
+  stage.appendChild(bgEl); stage.appendChild(spBox);
+  stage.appendChild(boxWrap); stage.appendChild(barEl);
+  var rs = document.createElement('div'); rs.className = 'pfrs'; rs.title = '拖拽调整大小';
+  win.appendChild(stage); win.appendChild(rs);
+  document.body.appendChild(win);
+  minBtn = document.createElement('button'); minBtn.id = 'pfmin'; minBtn.textContent = '▷ 演出中 · 点击恢复';
+  minBtn.onclick = function(){ restore(); };
+  document.body.appendChild(minBtn);
+  /* 拖动 / 点按推进 */
+  var dst = null;
+  stage.addEventListener('pointerdown', function(e){
+   if (e.target.closest('.pfbar') || e.target.closest('.pfrs')) return;
+   dst = {x: e.clientX, y: e.clientY, gx: pfx, gy: pfy, moved: false, id: e.pointerId};
+   try{ stage.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  stage.addEventListener('pointermove', function(e){
+   if (!dst || e.pointerId !== dst.id) return;
+   var dx = e.clientX - dst.x, dy = e.clientY - dst.y;
+   if (!dst.moved && Math.abs(dx) + Math.abs(dy) < 9) return;
+   dst.moved = true; stage.classList.add('drag');
+   win.classList.add('dragging');
+   pfx = clamp(dst.gx + dx, 4, innerWidth - 64); pfy = clamp(dst.gy + dy, 4, innerHeight - 64);
+   if (!pfRaf) { pfRaf = requestAnimationFrame(function(){ pfRaf = 0; place(); }); }
+  });
+  stage.addEventListener('pointerup', function(e){
+   stage.classList.remove('drag');
+   if (dst && !dst.moved && e.pointerId === dst.id) advance();
+   dst = null; win.classList.remove('dragging'); place(); saveGeo();
+  });
+  stage.addEventListener('pointercancel', function(){ stage.classList.remove('drag'); dst = null; });
+  /* 缩放 */
+  var rs2 = rs;
+  rs2.addEventListener('pointerdown', function(e){
+   e.stopPropagation();
+   var rs0 = {x: e.clientX, y: e.clientY, w: win.offsetWidth, h: win.offsetHeight, id: e.pointerId};
+   function mv(ev){
+    if (ev.pointerId !== rs0.id) return;
+    rsTw = clamp(rs0.w + (ev.clientX - rs0.x), 240, innerWidth - 16);
+    rsTh = clamp(rs0.h + (ev.clientY - rs0.y), 200, innerHeight - 16);
+    if (!rsRaf) { rsRaf = requestAnimationFrame(function(){ rsRaf = 0; win.style.width = rsTw + 'px'; win.style.height = rsTh + 'px'; }); } }
+   function up(){ window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); saveGeo(); }
+   window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up);
+  });
+ }
+ function minimize(){ if (win) win.style.display = 'none'; if (minBtn) minBtn.style.display = 'block'; }
+ function restore(){ if (win) win.style.display = 'block'; if (minBtn) minBtn.style.display = 'none'; }
+ window.pfToggle = function(){
+  var a = secs();
+  if (!win) build();
+  if (win.style.display === 'block') { halt(); win.style.display = 'none';
+   if (minBtn) minBtn.style.display = 'none'; saveGeo(); return; }
+  if (!a.length) { boxText.textContent = '本页没有可演出的剧情'; boxWrap.style.display = 'block';
+   win.style.display = 'block'; return; }
+  var vw = innerWidth, vh = innerHeight;
+  var w = geo && geo.w ? geo.w : Math.min(360, vw - 24);
+  var h = geo && geo.h ? geo.h : Math.min(300, vh - 130);
+  var x = geo && geo.x !== undefined ? geo.x : vw - w - 12;
+  var y = geo && geo.y !== undefined ? geo.y : vh - h - 96;
+  win.style.width = w + 'px'; win.style.height = h + 'px';
+  pfx = clamp(x, 4, vw - 60); pfy = clamp(y, 4, vh - 60); place();
+  win.style.display = 'block'; restore();
+  applyMode();
+  curCh = curSecIdx(); segs = buildCh(curCh); idx = 0;
+  render(idx); playing = true; updateBtn(); arm();
+ };
+ document.addEventListener('click', function(e){
+  if (!win || win.style.display !== 'block') return;
+  if (e.target.closest && (e.target.closest('a') || e.target.closest('#pfwin'))) return;
+  var el = e.target.closest ? e.target.closest('p.dlg, p.nar') : null;
+  if (!el) return;
+  var sec = el.closest('section.ch'); if (!sec) return;
+  var a = secs(), ch = a.indexOf(sec); if (ch < 0) return;
+  var bs = (ch === curCh) ? segs : buildCh(ch);
+  var k = -1; for (var i = 0; i < bs.length; i++) if (bs[i].el === el) { k = i; break; }
+  if (k < 0) return;
+  curCh = ch; segs = bs; idx = k;
+  if (bs[k] && bs[k].t !== 'bg' && bs[k].t !== 'cg') applyBgFor(k);
+  render(idx);
+  if (seekPlay) { if (!playing) { playing = true; updateBtn(); } arm(); }
+  else { clearTimeout(timer); playing = false; updateBtn(); }
+ });
+ window.addEventListener('pagehide', function(){ halt(); });
+})();
+</script>
+)
+
+</body>
+</html>

@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4">
+<title>故事集与特殊剧情 · 明日方舟剧情全集</title>
+<script>window.__TM={"": ["linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%)"], "light": ["#faf8f4"], "sepia": ["#f3e8d0"], "ink": ["#f4f1e8"], "green": ["#e7efe1"], "dark": ["#1b1a18"], "ark": ["#0d0e10"], "black": ["#000000"], "terminal": ["#07110b"]};window.__FF=["inherit", "\"PingFang SC\",\"Microsoft YaHei\",sans-serif", "\"Songti SC\",SimSun,serif", "\"Yuanti SC\",\"PingFang SC\",sans-serif"];</script>
+<script>(function(){
+var r=document.documentElement;
+function show(){
+  var c=String(r.className||"").replace(/ ?prehide/g,"");
+  if(c!==r.className)r.className=c;
+}
+function scrollToHash(){
+  var h=decodeURIComponent(location.hash||"").slice(1);
+  if(!h)return;
+  var el=document.getElementById(h);
+  if(el){try{el.scrollIntoView(true)}catch(e){}}
+}
+function restorePos(){
+  var p=null;
+  try{p=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  if(!p||!p.a)return;
+  var el=document.getElementById(p.a);
+  if(el){try{el.scrollIntoView(true)}catch(e){}window.scrollBy(0,p.off||0)}
+}
+try{
+  var s=JSON.parse(localStorage.getItem("rd_settings")||"{}")||{};
+  if(s.fs)r.style.setProperty("--fs",s.fs+"px");
+  if(s.lh)r.style.setProperty("--lh",(s.lh/100).toFixed(2));
+  if(s.fw)r.style.setProperty("--fw",s.fw);
+  if(s.ff!==undefined&&window.__FF[s.ff])r.style.setProperty("--ff",window.__FF[s.ff]);
+  if(s.acc)r.style.setProperty("--acc",s.acc);
+  var th=(s.th||"");
+  if(th&&window.__TM[th]){
+    r.setAttribute("data-theme",th);
+    r.style.background=window.__TM[th][0];
+    var m=document.querySelector("meta[name=theme-color]");
+    if(m)m.content=window.__TM[th][0];
+  }
+}catch(e){}
+try{
+  if("scrollRestoration" in history)history.scrollRestoration="manual";
+  var hasHash=!!location.hash;
+  var last=null;
+  try{last=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  var wantPos=!hasHash&&!!last&&!!last.a&&(last.y||0)>200;
+  if(hasHash||wantPos){
+    r.className=(r.className?r.className+" ":"")+"prehide";
+    var done=false;
+    var settle=function(){
+      if(done)return;
+      done=true;
+      try{if(hasHash)scrollToHash();else restorePos()}catch(e){}
+      setTimeout(show,60);
+    };
+    window.addEventListener("load",settle);
+    setTimeout(settle,900);
+  }
+}catch(e){show()}
+setTimeout(show,1500);
+})();</script>
+<style>
+:root{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--acc:#b0472f;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--fs:16px;--lh:1.85;--fw:400;--rad:12px;
+--ff:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;
+--acc:#e2705a;--card:#232220;--nar:#a8a29a;--sel:#2e2721;
+--spk-s:58%;--spk-l:72%;--spk-l2:80%}}
+html[data-theme="light"]{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+html[data-theme="sepia"]{--bg:#f3e8d0;--fg:#3a3123;--mute:#8b7f6a;--line:#e2d3b4;--card:#fbf3df;--acc:#9a5320;
+--nar:#5c523f;--sel:#f6e6c4;--spk-s:48%;--spk-l:34%;--spk-l2:44%}
+html[data-theme="green"]{--bg:#e7efe1;--fg:#26301f;--mute:#75836b;--line:#cfdcc4;--card:#f2f7ed;--acc:#3d6b31;
+--nar:#4b5943;--sel:#dcebd0;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="dark"]{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;--card:#232220;--acc:#e2705a;
+--nar:#a8a29a;--sel:#2e2721;--spk-s:58%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="black"]{--bg:#000;--fg:#cfcac2;--mute:#7e7870;--line:#2a2825;--card:#0e0e0d;--acc:#e2705a;
+--nar:#9d968c;--sel:#1c1b19;--spk-s:58%;--spk-l:74%;--spk-l2:82%}
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box}
+html{font-size:var(--fs);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-size:var(--fs);line-height:var(--lh);
+font-weight:var(--fw);font-family:var(--ff);
+-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:0 .95rem 4.5rem;
+padding-left:calc(.95rem + var(--sal));padding-right:calc(.95rem + var(--sar));
+padding-bottom:calc(4.5rem + var(--sab))}
+.topbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);
+padding-top:var(--sat)}
+.topbar .in{max-width:44rem;margin:0 auto;display:flex;align-items:center;gap:.15rem;
+padding:.4rem .6rem;overflow:hidden;padding-left:calc(.6rem + var(--sal));
+padding-right:calc(.6rem + var(--sar))}
+.topbar .navs{flex:1;min-width:0;display:flex;align-items:center;gap:.15rem;overflow-x:auto;
+scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent);
+mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent)}
+.topbar .navs::-webkit-scrollbar{display:none}
+.topbar .acts{flex:none;display:flex;align-items:center;gap:.3rem}
+.topbar a{color:var(--mute);font-size:.85rem;padding:.32rem .5rem;border-radius:8px;white-space:nowrap}
+.topbar a:hover{color:var(--fg);background:var(--card);text-decoration:none}
+.topbar a.on{color:var(--acc);font-weight:700}
+.topbar .home{color:var(--fg);font-weight:700}
+.topbar .sp{flex:1}
+.topbar button{background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:8px;
+font-size:.8rem;padding:.28rem .45rem;cursor:pointer}
+header.top{padding:1.6rem 0 .9rem;border-bottom:1px solid var(--line);margin-bottom:1.1rem}
+h1{font-size:1.55rem;margin:0 0 .3rem;line-height:1.35;letter-spacing:.02em}
+h2{font-size:1.2rem;margin:0 0 .2rem;line-height:1.45}
+h3{font-size:1rem}
+.sub,.meta{color:var(--mute);font-size:.85rem;margin:.15rem 0}
+.sub{font-size:.92rem}
+.sum{background:var(--sel);border-left:3px solid var(--acc);border-radius:0 9px 9px 0;
+padding:.5rem .75rem;margin:.55rem 0 .15rem;font-size:.9rem;line-height:1.75;color:var(--nar)}
+.sum b{color:var(--acc);font-size:.72rem;letter-spacing:.12em;margin-right:.45rem;font-weight:700}
+.sum.sm{font-size:.83rem;line-height:1.65;padding:.42rem .62rem;margin:.4rem 0 .1rem;border-left-width:2px}
+p.brief{margin:.1rem 0 .25rem;font-size:.83rem;line-height:1.72;color:var(--mute)}
+p.brief .bl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+padding:0 .28rem;border:1px solid var(--acc);border-radius:4px;opacity:.85}
+p.brief b{color:var(--fg);font-weight:600}
+p.brief .sep{margin:0 .4rem;color:var(--line)}
+p.brief em{font-style:normal;color:var(--nar)}
+p.note{margin:.5rem 0 .35rem;font-size:.9rem;line-height:1.78;color:var(--nar);
+padding:.34rem 0 .34rem .62rem;border-left:2px solid var(--acc);background:var(--sel);
+border-radius:0 8px 8px 0}
+p.note .nl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+vertical-align:.06em}
+p.note .nd{color:var(--mute);font-size:.74rem;margin-left:.45rem;white-space:nowrap}
+p.note.dlg{color:var(--fg);background:transparent;border-left-style:dashed}
+p.note.dlg .nl{color:var(--mute)}
+.fbnote{font-size:.74rem;color:var(--mute);margin:-.35rem 0 .85rem}
+figure.scene.fbscene{margin:.35rem 0 .4rem}
+nav.crumb{font-size:.82rem;color:var(--mute);padding:.7rem 0;display:flex;gap:.35rem;flex-wrap:wrap;
+align-items:center}
+nav.crumb a{color:var(--mute)}nav.crumb a:hover{color:var(--acc)}
+.tag{display:inline-block;font-size:.72rem;color:var(--mute);border:1px solid var(--line);
+border-radius:6px;padding:0 .35rem;margin-right:.3rem;line-height:1.6}
+.chhead{display:flex;gap:1rem;align-items:flex-end}
+.chhead .portrait{width:104px;height:104px;object-fit:cover;object-position:center 12%;
+border-radius:var(--rad);border:1px solid var(--line);flex:none;background:var(--card)}
+.cover{width:100%;aspect-ratio:12/5;object-fit:cover;object-position:center 25%;
+border-radius:var(--rad);border:1px solid var(--line);margin:.9rem 0;display:block;background:var(--card)}
+.cast{margin:.5rem 0 1.2rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:.55rem;margin:.7rem 0 1.2rem}
+.art{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-align:center;
+display:block;color:var(--fg)}
+.art:hover{text-decoration:none;border-color:var(--acc)}
+.art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 10%;display:block;
+background:linear-gradient(180deg,var(--sel),var(--card))}
+.art span{display:block;font-size:.72rem;line-height:1.35;padding:.25rem .1rem .35rem;color:var(--fg);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.art em{display:block;font-size:.66rem;color:var(--mute);font-style:normal;margin-top:-.2rem}
+section.ch{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:2.2rem;
+content-visibility:auto;contain-intrinsic-size:auto 800px}
+section.ch:first-of-type{border-top:0;margin-top:1rem}
+h3.sh{font-size:.95rem;color:var(--mute);font-weight:600;margin:1.8rem 0 .7rem;
+letter-spacing:.08em;border-left:3px solid var(--acc);padding-left:.6rem}
+p{margin:.5rem 0}
+p.nar{color:var(--nar)}
+p.dlg{display:block;margin:.6rem 0}
+p.dlg .nm{color:var(--acc);font-weight:600;margin-right:.5rem}
+figure.scene{margin:1.3rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+figure.scene img{width:100%;max-height:38vh;object-fit:cover;display:block}
+figure.cg{margin:1.4rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#0d0d0d}
+figure.cg img{width:100%;height:auto;display:block}
+.opt{border:1px dashed var(--line);background:var(--sel);border-radius:10px;padding:.6rem .8rem;
+margin:1rem 0;font-size:.9rem}
+.opt b{color:var(--acc);font-weight:600;margin-right:.4rem}
+.opt span{display:inline-block;margin:.12rem .8rem .12rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:1.6rem 0 0;font-size:.9rem}
+.pager a{max-width:48%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:.9rem 1rem;
+margin:.8rem 0}
+.card h3{margin:0 0 .2rem}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1rem 1.05rem;
+margin:.9rem 0}
+.grp h3{margin:0;font-size:1.06rem}
+.grp .gh{display:flex;gap:.85rem;align-items:center}
+.grp .gh img{width:56px;height:56px;border-radius:10px;object-fit:cover;object-position:center 12%;
+border:1px solid var(--line);flex:none;background:var(--sel)}
+.grp .gn{color:var(--mute);font-size:.8rem;margin:.15rem 0 0}
+ol.chs{margin:.7rem 0 0;padding-left:1.35rem;font-size:.92rem}
+ol.chs li{margin:.15rem 0;color:var(--mute)}
+ol.chs li a{color:var(--fg)}
+ol.chs li .wc{font-size:.74rem;color:var(--mute);margin-left:.3rem}
+ol.chs li .nl2{display:block;font-size:.78rem;color:var(--mute);line-height:1.55;
+margin:.1rem 0 .28rem;padding-left:.1rem;border-left:2px solid var(--line);padding-left:.45rem}
+ol.chs li .nl2::before{content:"小结";font-size:.66rem;letter-spacing:.08em;color:var(--acc);
+margin-right:.35rem;opacity:.75}
+.bar{position:sticky;top:2.55rem;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);
+padding:.5rem 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+#q{flex:1;min-width:9rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.92rem}
+#q:focus{outline:2px solid var(--acc);outline-offset:1px}
+select{padding:.42rem .5rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.85rem;max-width:45vw}
+.cnt{color:var(--mute);font-size:.78rem}
+.hidden{display:none!important}
+table.tb{width:100%;border-collapse:collapse;font-size:.86rem;margin:.4rem 0}
+table.tb th,table.tb td{border-bottom:1px solid var(--line);padding:.3rem .35rem;text-align:left;
+vertical-align:top}
+table.tb th{color:var(--mute);font-weight:600;white-space:nowrap}
+.kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .5rem;font-size:.88rem;margin:.5rem 0}
+.kv dt{color:var(--mute)}
+.kv dd{margin:0}
+.opcard{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.opcard img{width:46px;height:46px;border-radius:50%;flex:none;border:1px solid var(--line)}
+.opcard .st{width:8rem;flex:none}
+.opcard .st b{display:block;font-size:.94rem}
+.opcard .st small{color:var(--mute);font-size:.74rem}
+.opcard .ls{font-size:.83rem;line-height:1.7;color:var(--nar)}
+.ecard{display:grid;grid-template-columns:64px 1fr;gap:.7rem;padding:.7rem 0;border-bottom:1px solid var(--line);
+content-visibility:auto;contain-intrinsic-size:auto 120px}
+.ecard img{width:64px;height:64px;object-fit:contain;background:var(--sel);border-radius:10px;
+border:1px solid var(--line)}
+.ecard b{font-size:.94rem}
+.ecard .stats{color:var(--mute);font-size:.76rem;margin-top:.15rem}
+.ecard details{font-size:.82rem;color:var(--nar);margin-top:.25rem}
+.ecard summary{cursor:pointer;color:var(--mute);font-size:.78rem}
+.stg{display:flex;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid var(--line);
+font-size:.9rem;flex-wrap:wrap}
+.stg .cd{font-weight:700;color:var(--acc);min-width:4.2rem}
+.stg .m{color:var(--mute);font-size:.78rem}
+.actcard{display:grid;grid-template-columns:1fr;gap:.5rem;background:var(--card);border:1px solid var(--line);
+border-radius:var(--rad);padding:.7rem;margin:.8rem 0;content-visibility:auto;contain-intrinsic-size:auto 220px}
+.actcard img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:8px;background:var(--sel)}
+.actcard h3{margin:.1rem 0;font-size:1rem}
+.chipnav{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}
+.chipnav a{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;
+color:var(--mute);background:var(--card)}
+.chipnav a:hover{color:var(--fg);border-color:var(--acc);text-decoration:none}
+.tocbar{position:sticky;top:calc(2.55rem + var(--sat));z-index:19;background:var(--bg);padding:.4rem 0;
+border-bottom:1px solid var(--line);display:flex;gap:.5rem;align-items:center}
+.tocbar select{flex:1;max-width:none}
+.fab{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(.9rem + var(--sab));z-index:40;
+width:2.6rem;height:2.6rem;border-radius:50%;
+border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1rem;display:flex;
+align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+footer{margin-top:2.6rem;padding-top:.9rem;border-top:1px solid var(--line);color:var(--mute);font-size:.76rem}
+footer p{margin:0}footer p+p{margin-top:.55rem}
+footer .sig{font-size:.66rem;opacity:.7;letter-spacing:.05em}
+@media(max-width:600px){
+ .wrap{padding:0 .8rem 4rem;padding-left:calc(.8rem + var(--sal));
+ padding-right:calc(.8rem + var(--sar));padding-bottom:calc(4rem + var(--sab))}
+ h1{font-size:1.3rem}
+ h2{font-size:1.08rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:.45rem}
+ .art span{font-size:.66rem}
+ .chhead .portrait{width:76px;height:76px}
+ .opcard .st{width:6rem}
+ .cover{aspect-ratio:4/3}
+ figure.scene img{max-height:30vh}
+ .stg{font-size:.86rem}
+}
+/* ---- 平板 / 大屏：放宽正文宽度，放大图与立绘 ---- */
+@media(min-width:760px){
+ .wrap,.topbar .in{max-width:min(92vw,46rem)}
+ header.top{padding:1.9rem 0 1rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:.68rem}
+ .chhead .portrait{width:120px;height:120px}
+ figure.scene img{max-height:46vh}
+ .card{padding:1.05rem 1.2rem}
+}
+@media(min-width:1000px){
+ .wrap,.topbar .in{max-width:min(90vw,54rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+ figure.scene img{max-height:50vh}
+ figure.cg img{max-height:70vh;object-fit:contain}
+ .chhead .portrait{width:132px;height:132px}
+ h1{font-size:1.7rem}
+ h2{font-size:1.28rem}
+}
+@media(min-width:1400px){
+ .wrap,.topbar .in{max-width:min(84vw,64rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}
+ figure.scene img{max-height:56vh}
+}
+/* 横屏手机 / 矮屏：压缩纵向留白 */
+@media(orientation:landscape) and (max-height:560px){
+ header.top{padding:1rem 0 .7rem}
+ figure.scene img{max-height:52vh}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
+}
+/* ---- 说话人配色 ---- */
+body.spk1 p.dlg .nm,body.spk1 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+body.spk2 p.dlg{color:var(--spk-c,var(--fg))}
+body.spk2 p.dlg .nm,body.spk2 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+/* ---- 阅读设置面板 ---- */
+.fab.set{bottom:calc(4rem + var(--sab));font-size:1.05rem}
+.fab:active{transform:scale(.94)}
+#sheet{position:fixed;inset:0;z-index:60;display:none}
+#sheet.on{display:block}
+#sheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#sheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:88vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(.9rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateX(-50%) translateY(26px);opacity:.4}
+to{transform:translateX(-50%) translateY(0);opacity:1}}
+#sheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#sheet .hd{display:flex;align-items:center;gap:.5rem}
+#sheet .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#sheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#sheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+#sheet .pv{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.6rem .75rem;
+margin:.6rem 0 .1rem}
+#sheet .pv .who{font-size:.76rem;font-weight:600;color:var(--acc);margin-bottom:.2rem;letter-spacing:.03em}
+#sheet .pv p{margin:0;color:var(--nar);font-size:calc(var(--fs) * .95);line-height:var(--lh)}
+#sheet .sec{padding:.6rem 0;border-bottom:1px dashed var(--line)}
+#sheet .sec:last-of-type{border-bottom:0}
+#sheet .lbl{display:flex;align-items:baseline;justify-content:space-between;font-size:.76rem;
+color:var(--mute);margin-bottom:.42rem;letter-spacing:.04em}
+#sheet .lbl b{color:var(--fg);font-size:.82rem;font-weight:600;letter-spacing:0}
+#sheet .stp{display:grid;grid-template-columns:2.3rem 1fr 2.3rem;gap:.5rem;align-items:center}
+#sheet .stp button{height:1.9rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.82rem;cursor:pointer}
+#sheet .stp button:hover{border-color:var(--acc);color:var(--acc)}
+#sheet .stp input{width:100%;accent-color:var(--acc);height:1.3rem}
+#sheet .seg{display:flex;gap:.35rem;flex-wrap:wrap}
+#sheet .seg button{flex:1;min-width:3.2rem;padding:.42rem .3rem;border:1px solid var(--line);
+border-radius:9px;background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer;
+transition:.12s;white-space:nowrap}
+#sheet .seg button:hover{border-color:var(--acc)}
+#sheet .seg button.on{background:var(--acc);color:#fff;border-color:transparent;
+box-shadow:0 2px 9px rgba(0,0,0,.14)}
+#sheet .th{display:flex;gap:.4rem}
+#sheet .th button{flex:1;height:2.85rem;border-radius:11px;border:1px solid var(--line);cursor:pointer;
+font-size:.66rem;display:flex;align-items:flex-end;justify-content:center;padding:0 0 .22rem;
+color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5);transition:.12s;letter-spacing:.03em}
+#sheet .th button:hover{transform:translateY(-1px)}
+#sheet .th button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+#sheet .acc{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+#sheet .acc i{width:1.45rem;height:1.45rem;border-radius:50%;cursor:pointer;
+border:1px solid rgba(0,0,0,.14);display:inline-block;transition:.12s}
+#sheet .acc i:hover{transform:scale(1.12)}
+#sheet .acc i.on{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--acc)}
+#sheet .acc input[type=color]{width:2rem;height:1.85rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);padding:0;cursor:pointer}
+#sheet .acc button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:9px;
+padding:.38rem .55rem;font-size:.76rem;cursor:pointer}
+#sheet .acc button:hover{border-color:var(--acc)}
+#sheet .foot{display:flex;gap:.55rem;margin-top:.8rem}
+#sheet .foot button{flex:1;padding:.6rem;border-radius:11px;border:1px solid var(--line);
+background:var(--card);color:var(--fg);font-size:.86rem;cursor:pointer}
+#sheet .foot button.pri{background:var(--acc);color:#fff;border-color:transparent;font-weight:600}
+.sy{display:flex;flex-direction:column;gap:.42rem;margin-top:.15rem}
+.sy input{width:100%;padding:.45rem .6rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.82rem}
+.sy input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.syb{display:flex;gap:.4rem;margin-top:.45rem;flex-wrap:wrap}
+.syb button{flex:1;min-width:5.2rem;padding:.42rem .4rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer}
+.syb button:hover{border-color:var(--acc);color:var(--acc)}
+.syhint{color:var(--mute);font-size:.72rem;line-height:1.65;margin:.5rem 0 0}
+@media(max-width:600px){
+ #sheet .panel{max-width:none;border-radius:16px 16px 0 0;padding-left:.9rem;padding-right:.9rem}
+ #sheet .seg button{min-width:2.7rem;font-size:.74rem;padding:.4rem .2rem}
+ #sheet .th button{height:2.45rem;font-size:.6rem}
+ #sheet .pv p{font-size:calc(var(--fs) * .92)}
+}
+/* ---- 书签 / 阅读进度 ---- */
+#rdtoast{position:fixed;left:50%;bottom:5rem;transform:translate(-50%,10px);z-index:80;
+background:rgba(28,26,24,.93);color:#fff;font-size:.8rem;padding:.5rem .95rem;border-radius:999px;
+opacity:0;pointer-events:none;transition:.22s;max-width:86vw;text-align:center}
+#rdtoast.on{opacity:1;transform:translate(-50%,0)}
+.resume{position:fixed;left:calc(.8rem + var(--sal));bottom:calc(3.7rem + var(--sab));z-index:45;
+display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+border-radius:999px;padding:.4rem .35rem .4rem .8rem;font-size:.78rem;
+box-shadow:0 4px 18px rgba(0,0,0,.16);max-width:calc(100vw - 5.6rem);
+transition:opacity .55s,transform .55s}
+.resume.fade{opacity:0;transform:translateY(8px);pointer-events:none}
+.resume a{color:var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:15rem}
+.resume .x{border:0;background:transparent;color:var(--mute);font-size:.82rem;cursor:pointer;padding:.1rem .25rem}
+#bmsheet{position:fixed;inset:0;z-index:62;display:none}
+#bmsheet.on{display:block}
+#bmsheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#bmsheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:82vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.6rem 1rem calc(1rem + var(--sab));
+box-shadow:0 -10px 40px rgba(0,0,0,.22);animation:up .2s ease-out}
+#bmsheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#bmsheet .hd{display:flex;align-items:center;gap:.5rem}
+#bmsheet .hd h3{margin:0;font-size:1rem}
+#bmsheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.9rem;height:1.9rem;border-radius:9px}
+#bmsheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+.bm-add{width:100%;margin:.55rem 0 .2rem;padding:.6rem;border-radius:11px;border:1px dashed var(--line);
+background:var(--card);color:var(--fg);font-size:.88rem;cursor:pointer}
+.bm-add:hover{border-color:var(--acc);color:var(--acc)}
+.bm-list{display:flex;flex-direction:column}
+.bm-item{display:flex;gap:.5rem;align-items:flex-start;padding:.62rem 0;border-bottom:1px solid var(--line)}
+.bm-item:last-child{border-bottom:0}
+.bm-item a{flex:1;min-width:0;color:var(--fg);font-size:.9rem;line-height:1.45}
+.bm-item a:hover{color:var(--acc);text-decoration:none}
+.bm-item a b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bm-item a small{display:block;color:var(--mute);font-size:.72rem;margin-top:.12rem}
+.bm-item .del{border:0;background:transparent;color:var(--mute);font-size:.8rem;cursor:pointer;
+padding:.25rem .35rem;border-radius:8px}
+.bm-item .del:hover{background:var(--sel);color:var(--acc)}
+.bm-empty{color:var(--mute);font-size:.84rem;line-height:1.75;padding:.9rem 0}
+#rdhome .rdk{display:flex;align-items:center;gap:.7rem}
+#rdhome .rdk b{font-size:.92rem;font-weight:600}
+#rdhome .rdk span{color:var(--mute);font-size:.78rem}
+.sr{padding:.62rem 0;border-bottom:1px solid var(--line)}
+.sr .sh{display:flex;gap:.5rem;align-items:baseline;font-size:.76rem;color:var(--mute);margin-bottom:.18rem}
+.sr .sh a{color:var(--mute)}
+.sr .st{font-size:.85rem;line-height:1.65;color:var(--nar);margin:0}
+.sr .st b{color:var(--acc);font-weight:600;margin-right:.4rem}
+mark{background:var(--sel);color:var(--fg);border-bottom:1px solid var(--acc);padding:0 .05em}
+.sechit{display:flex;gap:.5rem;align-items:baseline;padding:.4rem 0;border-bottom:1px dashed var(--line);
+font-size:.86rem}
+.sechit small{color:var(--mute);font-size:.72rem}
+:root{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+@media (prefers-color-scheme:dark){:root{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}}
+html[data-theme="light"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="sepia"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="green"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="dark"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+html[data-theme="ark"]{--bg:#0d0e10;--fg:#e7e4dd;--mute:#8b8880;--line:#2a2d31;--card:#15171a;--nar:#b8b3a9;--sel:#1d1a13;--acc:#e8a33d;--spk-s:55%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="ink"]{--bg:#f4f1e8;--fg:#1f1d19;--mute:#7d776a;--line:#ddd7c8;--card:#fbf8f0;--nar:#4d483f;--sel:#e9e3d1;--acc:#2f5d50;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="terminal"]{--bg:#07110b;--fg:#b8f0c8;--mute:#6f9c7f;--line:#1e3a28;--card:#0c1a12;--nar:#8fc7a2;--sel:#0f2418;--acc:#46d17f;--spk-s:60%;--spk-l:70%;--spk-l2:80%}
+html[data-theme="black"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+p.dlg[data-c="0"]{--spk-c:var(--c0)}
+p.dlg[data-c="1"]{--spk-c:var(--c1)}
+p.dlg[data-c="2"]{--spk-c:var(--c2)}
+p.dlg[data-c="3"]{--spk-c:var(--c3)}
+p.dlg[data-c="4"]{--spk-c:var(--c4)}
+p.dlg[data-c="5"]{--spk-c:var(--c5)}
+p.dlg[data-c="6"]{--spk-c:var(--c6)}
+p.dlg[data-c="7"]{--spk-c:var(--c7)}
+p.dlg[data-c="8"]{--spk-c:var(--c8)}
+p.dlg[data-c="9"]{--spk-c:var(--c9)}
+p.dlg[data-c="10"]{--spk-c:var(--c10)}
+p.dlg[data-c="11"]{--spk-c:var(--c11)}
+p.dlg[data-c="12"]{--spk-c:var(--c12)}
+p.dlg[data-c="13"]{--spk-c:var(--c13)}
+
+/* ---- 视觉收紧：更小的圆角、更薄的描边、更克制的强调 ---- */
+.card,.grp,.opt,.actcard,figure.scene,figure.cg,.cover,.chhead .portrait{border-radius:5px}
+.art{border-radius:4px}
+#q,.topbar button,.topbar a,.chipnav a,.stg,.kv,.sheet .panel{border-radius:6px}
+.sum,.sum.sm,p.note{border-radius:0 4px 4px 0}
+.sum{border-left-width:2px}
+p.note{border-left-width:2px;background:transparent;padding-left:.7rem}
+.fab{box-shadow:0 1px 6px rgba(0,0,0,.18)}
+h1,h2{letter-spacing:.01em}
+.meta,.sub,.fbnote,.cnt{letter-spacing:.01em}
+#sheet .th{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+#sheet .th button{height:2.2rem;border-radius:5px;font-size:.6rem;font-weight:600}
+#sheet .th button[data-th=""]{text-shadow:0 1px 2px rgba(0,0,0,.7)}
+/* ---- v2.9：图片放大 / 章节指示 / 全部页面 / 章节单 ---- */
+#lb{position:fixed;inset:0;z-index:120;display:none;background:rgba(2,3,4,.94)}
+#lb.on{display:block}
+#lbin{position:absolute;inset:0;overflow:auto;-webkit-overflow-scrolling:touch;
+display:flex;align-items:flex-start;justify-content:center;padding:2.6rem .4rem calc(2.4rem + var(--sab))}
+#lb img{display:block;max-width:100%;margin:auto;border-radius:4px}
+#lb.z img{max-width:none}
+#lb .lbx{position:fixed;top:calc(.55rem + var(--sat));right:calc(.55rem + var(--sar));width:2.3rem;height:2.3rem;
+border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(18,19,22,.72);color:#eee;
+font-size:1rem;cursor:pointer;z-index:2;line-height:1}
+#lb .lbt{position:fixed;left:0;right:0;bottom:calc(.7rem + var(--sab));text-align:center;color:#cfcac2;
+font-size:.72rem;opacity:.78;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.6);letter-spacing:.02em}
+.rdchip{position:fixed;left:calc(.75rem + var(--sal));bottom:calc(.8rem + var(--sab));z-index:44;
+display:flex;align-items:center;gap:.45rem;background:rgba(12,13,15,.82);border:1px solid rgba(255,255,255,.16);
+color:var(--fg);border-radius:999px;padding:.44rem .8rem;font-size:.78rem;cursor:pointer;
+box-shadow:0 3px 12px rgba(0,0,0,.3);max-width:min(60vw,17rem);backdrop-filter:blur(6px)}
+.rdchip b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.rdchip i{font-style:normal;color:var(--mute);flex:none;font-size:.72rem}
+.rdchip.hide{display:none}
+.rdchip:active{transform:scale(.97)}
+p.brief a{color:var(--fg);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--line)}
+p.brief a:hover{color:var(--acc);border-color:var(--acc)}
+.chipnav.chnum{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.2rem;margin-bottom:.2rem}
+.chipnav.chnum::-webkit-scrollbar{display:none}
+.chipnav.chnum a{flex:none;min-width:2rem;text-align:center}
+.chipnav.chnum a.on{color:var(--acc);border-color:var(--acc);font-weight:700}
+#nvsheet,#chs{position:fixed;inset:0;z-index:63;display:none}
+#nvsheet.on,#chs.on{display:block}
+#nvsheet .mask,#chs .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#nvsheet .panel,#chs .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:86vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(1rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+#nvsheet .grab,#chs .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#nvsheet .hd,#chs .hd{display:flex;align-items:center;gap:.5rem}
+#nvsheet .hd h3,#chs .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#nvsheet .hd .x,#chs .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#nvsheet .hd .x:hover,#chs .hd .x:hover{background:var(--sel);color:var(--fg)}
+#nvsheet .nv{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.6rem 0 .3rem}
+#nvsheet .nv a{display:flex;flex-direction:column;align-items:center;justify-content:center;
+padding:.9rem .3rem;border:1px solid var(--line);border-radius:12px;background:var(--card);
+color:var(--fg);font-size:.86rem;font-weight:600;text-decoration:none}
+#nvsheet .nv a:active{transform:scale(.97)}
+#nvsheet .nv a.on{border-color:var(--acc);color:var(--acc)}
+#chs .list{margin:.5rem 0 .3rem}
+#chs .list a{display:flex;gap:.6rem;align-items:baseline;padding:.52rem .55rem;border-radius:9px;
+color:var(--fg);text-decoration:none;border-bottom:1px dashed var(--line)}
+#chs .list a:last-child{border-bottom:0}
+#chs .list a i{font-style:normal;color:var(--mute);font-size:.74rem;flex:none;min-width:1.7rem}
+#chs .list a span{font-size:.87rem;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#chs .list a.on{background:var(--sel)}
+#chs .list a.on i,#chs .list a.on span{color:var(--acc);font-weight:600}
+/* ---- v2.9：剧情演出悬浮播放器 ---- */
+#pfwin{position:fixed;z-index:70;width:340px;height:280px;background:#000;border:1px solid var(--line);
+border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}
+#pfwin.dragging .pfspr{transition:none!important}
+#pfwin.dragging .pfbox{backdrop-filter:none}
+#pfwin.dragging .pfbg{transition:none}
+#pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:
+ radial-gradient(circle at 50% 30%,#141822 0%,#07090d 100%);cursor:grab;touch-action:none}
+#pfwin .pfstage.drag{cursor:grabbing}
+#pfwin .pfbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55;
+filter:brightness(.8);transition:background-image .3s,opacity .3s}
+#pfwin .pfbg.cg{opacity:1;filter:none;background-size:contain;background-repeat:no-repeat;
+background-position:center}
+#pfwin .pfspr{position:absolute;bottom:12%;height:72%;width:42%;background-size:contain;
+background-repeat:no-repeat;background-position:bottom center;transform:translateX(-50%);
+transition:left .28s,opacity .28s,filter .28s;will-change:left}
+#pfwin .pfspr.dim{opacity:.4;filter:brightness(.4) saturate(.85)}
+#pfwin .pfspr.lit{opacity:1;filter:brightness(1.06) drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+#pfwin .pfspr.none{opacity:0}
+#pfwin .pfspr.ghost{
+border-radius:16px 16px 0 0;display:flex;align-items:flex-end;justify-content:center;
+color:#8d97a8;font-size:.62rem;padding-bottom:6px;text-align:center;
+text-shadow:0 1px 4px rgba(0,0,0,.9)}
+#pfwin .pfbox{position:absolute;left:0;right:0;bottom:0;background:rgba(8,9,12,.8);
+padding:.4rem .6rem .5rem;backdrop-filter:blur(4px)}
+#pfwin .pfname{font-size:.72rem;font-weight:700;color:var(--acc);margin-bottom:.12rem}
+#pfwin .pftext{font-size:.8rem;line-height:1.55;color:var(--fg);min-height:2.4em;max-height:4.3em;overflow:hidden}
+#pfwin .pftext.pfnar{color:#b9c4d4}
+#pfwin .pfbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:.28rem;
+padding:.28rem .4rem;background:linear-gradient(rgba(0,0,0,.6),transparent);z-index:5}
+#pfwin .pfbar button{border:1px solid rgba(255,255,255,.25);background:rgba(15,16,20,.65);color:#eee;
+border-radius:7px;font-size:.72rem;padding:.18rem .45rem;cursor:pointer;font-family:inherit}
+#pfwin .pfbar button:hover{border-color:var(--acc);color:var(--acc)}
+#pfwin .pfbar .sp{flex:1}
+#pfwin .pfbar .minb,#pfwin .pfbar .xb{width:1.5rem;height:1.5rem;padding:0;text-align:center}
+#pfwin .pfprog{position:absolute;top:.34rem;left:.4rem;font-size:.66rem;color:#aeb6c2;z-index:5;
+text-shadow:0 1px 3px rgba(0,0,0,.7);pointer-events:none}
+#pfwin .pfrs{position:absolute;right:0;bottom:0;width:18px;height:18px;cursor:nwse-resize;z-index:6;
+background:linear-gradient(135deg,transparent 50%,rgba(255,255,255,.5) 50%)}
+#pfmin{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(7.6rem + var(--sab));z-index:69;
+border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;
+padding:.4rem .85rem;font-size:.78rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25);display:none}
+body.pfnovel .pfmark{background:var(--sel);border-radius:8px;box-shadow:0 0 0 2px var(--sel)}
+html.prehide body{visibility:hidden}
+html.prehide body{visibility:hidden}
+body.pfnovel #pfwin .pfbox{display:none}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><div class="navs"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html" class="on">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div><div class="acts"><button onclick="pfToggle()" title="剧情演出：悬浮播放器（可拖动 / 缩放 / 最小化）">▷</button><button onclick="openNav()" title="全部页面">☰</button><button onclick="openBM()" title="书签">☆</button><button onclick="openSheet()" title="阅读设置：字号 · 配色 · 说话人颜色">Aa</button></div></div></div>
+<div class="wrap">
+<nav class="crumb"><a href="../index.html">目录</a></nav>
+<header class="top"><h1>故事集与特殊剧情</h1><p class="sub">39 组 · 212 篇 · 88.7 万字</p></header>
+<div class="bar"><input id="q" placeholder="搜索章节名 / 干员名"><span class="cnt" id="cnt"></span></div>
+<section class="grp" data-s="战地秘闻 七篇战场短篇，伊芙利特、赫拉格、w 等人在战火缝隙中留下各自的秘密。 无名氏的战争 破局者 射击训练 存续公正 课后作业 北极星 和光同尘"><div class="gh"><img src="../images/hero/5e3e84644b.webp" alt="" loading="lazy"><div><h3><a href="../剧情/01_战地秘闻.html">战地秘闻</a></h3><p class="sum sm">七篇战场短篇，伊芙利特、赫拉格、W 等人在战火缝隙中留下各自的秘密。</p><p class="gn">7 篇 · 2.7 万字</p></div></div><ol class="chs"><li data-s="无名氏的战争 sw-st1 无名氏的战争/nbt 爱国者 赫拉格 scout 近卫干员 整合运动成员 ？？？ 整合运动成员a 整合运动成员b"><a href="../剧情/01_战地秘闻.html#c1">无名氏的战争</a><span class="wc">6693 字</span><span class="nl2">Scout 救下 Guard，Guard 听取爱国者建议暂时留在整合运动 赫拉格与爱国者再会，随后前往罗德岛</span></li><li data-s="破局者 sw-st2 破局者/nbt w 炎客 整合运动术师 整合运动刀兵 杜宾 ？？？"><a href="../剧情/01_战地秘闻.html#c2">破局者</a><span class="wc">3375 字</span><span class="nl2">下午 01:13，炎客和 W 相遇</span></li><li data-s="射击训练 sw-st3 射击训练/nbt 雷蛇 芙兰卡 杰西卡"><a href="../剧情/01_战地秘闻.html#c3">射击训练</a><span class="wc">2401 字</span><span class="nl2">晚上 5:32，杰西卡在做 14 号设施探索前训练</span></li><li data-s="存续公正 sw-st4 存续公正/nbt 红云 送葬人 老猎人 ？？？"><a href="../剧情/01_战地秘闻.html#c4">存续公正</a><span class="wc">3020 字</span><span class="nl2">叙拉古天灾低发区，荒野，某林中小屋 在叙拉古的森林之中，我遇到了一位独臂的沃尔珀少女。</span></li><li data-s="课后作业 sw-st5 课后作业/nbt 伊芙利特 霜叶 红 医疗干员 ？？？"><a href="../剧情/01_战地秘闻.html#c5">课后作业</a><span class="wc">4165 字</span><span class="nl2">深入了解伊芙利特的内心之后，博士承诺带她去海边</span></li><li data-s="北极星 sw-st6 北极星/nbt 麦哲伦 西蒙娜 ？？？ 装置"><a href="../剧情/01_战地秘闻.html#c6">北极星</a><span class="wc">5042 字</span><span class="nl2">麦哲伦在极北之地遇到了寒檀西蒙娜，麦哲伦准备返航</span></li><li data-s="和光同尘 sw-st7 和光同尘/nbt 可露希尔 凯尔希 暴雨"><a href="../剧情/01_战地秘闻.html#c7">和光同尘</a><span class="wc">2754 字</span><span class="nl2">凯尔希说：华法琳已经够糟了，再增加博士对血魔的误会，卡兹戴尔的事情会被迫继续延后。无限期。</span></li></ol></section>
+<section class="grp" data-s="洪炉示岁 炎国新春短篇，年与罗德岛众人热热闹闹地办了一场洪炉宴。 洪炉示岁·迎春 洪炉示岁·贺岁 洪炉示岁·拜年"><div class="gh"><img src="../images/hero/465260fe80.webp" alt="" loading="lazy"><div><h3><a href="../剧情/02_洪炉示岁.html">洪炉示岁</a></h3><p class="sum sm">炎国新春短篇，年与罗德岛众人热热闹闹地办了一场洪炉宴。</p><p class="gn">3 篇 · 2.3 万字</p></div></div><ol class="chs"><li data-s="洪炉示岁·迎春 af-st1 洪炉示岁·迎春/nbt 陈 雪雉 富家女 鬼姐 高材生 轻浮的近卫局成员 认真的近卫局成员 ？？？ 魏文月 阿米娅 小弟 退休老人 普通市民魏先生 实验室用室温校对系统 近卫局成员 众人"><a href="../剧情/02_洪炉示岁.html#c1">洪炉示岁·迎春</a><span class="wc">6139 字</span><span class="nl2">年和炎熔的罗德岛超级贺岁大电影《洪炉示岁》上映</span></li><li data-s="洪炉示岁·贺岁 af-st2 洪炉示岁·贺岁/nbt 年 炎熔 近卫局成员 魏文月 地下怪医 陈 近卫局成员a 雪雉 兵俑 鬼姐 ？？？ 行侠仗义第一人 事务所全职保安 小孩子 近卫局成员b 轻浮的近卫局成员 认真的近卫局成员 退休老人 普通市民魏先生 龙门市民a 近卫局成员？ 西瓜味的近卫局成员 无声的整合运动 阿米娅 龙门市民b"><a href="../剧情/02_洪炉示岁.html#c2">洪炉示岁·贺岁</a><span class="wc">8049 字</span><span class="nl2">年和炎熔的罗德岛超级贺岁大电影《洪炉示岁》上映</span></li><li data-s="洪炉示岁·拜年 af-st3 洪炉示岁·拜年/nbt 年 炎熔 陈 阿米娅 可露希尔 雪雉 ？？？ 近卫局成员 魏文月 罗德岛干员 兵俑 认真的近卫局成员 轻浮的近卫局成员"><a href="../剧情/02_洪炉示岁.html#c3">洪炉示岁·拜年</a><span class="wc">9255 字</span><span class="nl2">年和炎熔的罗德岛超级贺岁大电影《洪炉示岁》上映</span></li></ol></section>
+<section class="grp" data-s="午间逸话 罗德岛午间日常：联欢会、厨房、日记本与流浪者的归宿，小事里见众人。 来办联欢会吧 日记本 今日厨房 流浪者的归宿 自讨苦吃 向前走"><div class="gh"><img src="../images/hero/f2c1f06841.webp" alt="" loading="lazy"><div><h3><a href="../剧情/03_午间逸话.html">午间逸话</a></h3><p class="sum sm">罗德岛午间日常：联欢会、厨房、日记本与流浪者的归宿，小事里见众人。</p><p class="gn">6 篇 · 3.6 万字</p></div></div><ol class="chs"><li data-s="来办联欢会吧 sa-st1 来办联欢会吧/nbt 香草 史都华德 煌 玫兰莎 朵拉 ？？？"><a href="../剧情/03_午间逸话.html#c1">来办联欢会吧</a><span class="wc">7361 字</span><span class="nl2">香草说：不好……博士你的这个眼神，不、不行哦，不能吃，圆圆小刺大黑还有坚强都不能吃！我知道您有瞒着凯尔希医生吃一些奇怪的零食！</span></li><li data-s="日记本 sa-st2 日记本/nbt 白面鸮 日记 赫默 伊芙利特 近卫干员 安赛尔 阿 活泼的医疗干员 ？？？ 店主 华法琳 爱聊天的医疗干员 八卦的医疗干员 冷静的医疗干员 医疗干员们"><a href="../剧情/03_午间逸话.html#c2">日记本</a><span class="wc">5495 字</span><span class="nl2">日记说：根据侦查干员的情报，在周边的山区里似乎发现了源石矿脉，凯尔希医生已经派人去勘查了。</span></li><li data-s="今日厨房 sa-st3 今日厨房/nbt 角峰 伊桑 古米 ？？？ 火神 路过的采购员b 银灰 路过的采购员a 讯使"><a href="../剧情/03_午间逸话.html#c3">今日厨房</a><span class="wc">4385 字</span><span class="nl2">讯使说：这次只是谢拉格那边的事情临时要找博士，所以来得很匆忙，事出突然，就没来得及告诉角峰大哥。</span></li><li data-s="流浪者的归宿 sa-st4 流浪者的归宿/nbt 火神 芙蓉 刻俄柏 炎熔 人事专员 ？？？ 后勤部干员 炎熔&amp;amp;芙蓉 米格鲁"><a href="../剧情/03_午间逸话.html#c4">流浪者的归宿</a><span class="wc">5965 字</span><span class="nl2">米格鲁说：芙蓉，炎熔！给佩洛小姐做的检查还没好吗！再不走杜宾老师的训练要赶不上了！我先去啦！</span></li><li data-s="自讨苦吃 sa-st5 自讨苦吃/nbt 月见夜 梓兰 泡普卡 斑点 空爆 后勤干员 后勤干员a ？？？ 空 后勤干员b"><a href="../剧情/03_午间逸话.html#c5">自讨苦吃</a><span class="wc">7278 字</span><span class="nl2">泡普卡说：有一天，安赛尔医生和凯尔希医生路过那里，看到泡普卡，就陪泡普卡玩了半天。</span></li><li data-s="向前走 sa-st6 向前走/nbt 杜宾 米格鲁 芬 格瑞斯教官 克洛丝 ？？？ 所有人 芬&amp;amp;米格鲁"><a href="../剧情/03_午间逸话.html#c6">向前走</a><span class="wc">5665 字</span><span class="nl2">杜宾说：其他人……克洛丝、米格鲁、芙蓉没有通过，炎熔通过了吗。</span></li></ol></section>
+<section class="grp" data-s="乌萨斯的孩子们 凛冬、真理、古米等乌萨斯学生自治团的过去，在冻原与废墟中彼此搀扶。 习惯 被选择的 在梦中相遇 表里不一 胡言秘语 一切照常 在春天之前"><div class="gh"><img src="../images/hero/fec369bd18.webp" alt="" loading="lazy"><div><h3><a href="../剧情/04_乌萨斯的孩子们.html">乌萨斯的孩子们</a></h3><p class="sum sm">凛冬、真理、古米等乌萨斯学生自治团的过去，在冻原与废墟中彼此搀扶。</p><p class="gn">7 篇 · 4.6 万字</p></div></div><ol class="chs"><li data-s="习惯 sv-st1 习惯/nbt 古米 坚雷 凛冬 刻俄柏 真理 讯使 烈夏 远山 ？？？ 斑点 重装干员们"><a href="../剧情/04_乌萨斯的孩子们.html#c1">习惯</a><span class="wc">4431 字</span><span class="nl2">罗德岛宿舍区 凛冬、真理与古米的宿舍</span></li><li data-s="被选择的 sv-st2 被选择的/nbt 真理 梅 娜塔莉娅 ？？？ 真理&amp;amp;梅"><a href="../剧情/04_乌萨斯的孩子们.html#c2">被选择的</a><span class="wc">7812 字</span><span class="nl2">身子微微扬起，风吹过长发，干净得同周围格格不入，干净得让我觉得，好像这段时间所发生的一切，都只是一场梦。</span></li><li data-s="在梦中相遇 sv-st3 在梦中相遇/nbt 索尼娅 安娜 索尼娅？ 父亲 ？？？ 凛冬 学生b 受欺凌的学生 母亲 学生a 学生c 近卫干员 门外传来的声音 罗莎琳 娜塔莉娅 所有人 拉达 真理 古米 早露"><a href="../剧情/04_乌萨斯的孩子们.html#c3">在梦中相遇</a><span class="wc">7082 字</span><span class="nl2">我见过许多其他社团的瓦解就是因为这样的小事，这也是我不愿意加入社团的理由，比起处理麻烦的人际关系，我更喜欢用拳头讲道理。 她对这件事感到…</span></li><li data-s="表里不一 sv-st4 表里不一/nbt 娜塔莉娅 凛冬 干员塞伦 圆规 近卫干员 帕维尔 后勤干员 尼古拉 塔吉扬娜 安东 ？？？ 维克多 安德烈 早露"><a href="../剧情/04_乌萨斯的孩子们.html#c4">表里不一</a><span class="wc">8037 字</span><span class="nl2">“咚”！白发的女孩被扑倒在地，脸上结结实实挨了几拳，她的嘴角缓缓淌下鲜红的血液，而她却露出笑容。</span></li><li data-s="胡言秘语 sv-st5 胡言秘语/nbt 烈夏 罗莎琳 猎蜂 学生a 凛冬 索尼娅 整合运动成员 学生 学生b 拉达 ？？？ 安娜 慕斯 贵族学生 提示音 猎蜂/烈夏 安德烈"><a href="../剧情/04_乌萨斯的孩子们.html#c5">胡言秘语</a><span class="wc">5527 字</span><span class="nl2">我到底是怎么会想到去见整合运动头子的？</span></li><li data-s="一切照常 sv-st6 一切照常/nbt 阿米娅 杜宾 临光 真理 调香师 古米 娜塔莉娅 凛冬 烈夏 格瑞斯教官 角峰 近卫干员 后勤干员"><a href="../剧情/04_乌萨斯的孩子们.html#c6">一切照常</a><span class="wc">4640 字</span><span class="nl2">阿米娅说：她是我们从切尔诺伯格营救出来的难民之一，也是凛冬的乌萨斯自治团中的成员。</span></li><li data-s="在春天之前 sv-st7 在春天之前/nbt ？？？ 瓦列里 整合运动术师 整合运动士兵 整合运动士兵队长 男性 女性 乌萨斯平民 苦艾 乌萨斯警察 乌萨斯孩童 后勤工作人员 古米 烈夏 凛冬 乌萨斯女性 早露 真理"><a href="../剧情/04_乌萨斯的孩子们.html#c7">在春天之前</a><span class="wc">8031 字</span><span class="nl2">而拿着武器的人高声欢呼，在墙上、地面上刻下他们的标志，我听到他们的名字，听到凶手骄傲地说出他们的名字。 房屋被毁坏，道路被封堵，窗户都像…</span></li></ol></section>
+<section class="grp" data-s="踏寻往昔之风 铃兰、泥岩、傀影等人在旅途与回忆中寻找归处。 归处 域外同族 不知返 回首 四月的歌 交错光影 天空的故事"><div class="gh"><img src="../images/hero/8acce3364a.webp" alt="" loading="lazy"><div><h3><a href="../剧情/05_踏寻往昔之风.html">踏寻往昔之风</a></h3><p class="sum sm">铃兰、泥岩、傀影等人在旅途与回忆中寻找归处。</p><p class="gn">7 篇 · 3.6 万字</p></div></div><ol class="chs"><li data-s="归处 fa-st1 归处/nbt 陨星 史尔特尔 村长 凯尔希 瘦弱的小孩 顽皮的小孩"><a href="../剧情/05_踏寻往昔之风.html#c1">归处</a><span class="wc">3713 字</span><span class="nl2">好像对她来说，脑中有大量记忆同时存在。因为数量过多，导致史尔特尔完全无法分辨哪些是真实的哪些是虚假的。 史尔特尔，档案中提到了这个孩子。</span></li><li data-s="域外同族 fa-st2 域外同族/nbt 芳汀 安德切尔 安比尔 ？？？"><a href="../剧情/05_踏寻往昔之风.html#c2">域外同族</a><span class="wc">5142 字</span><span class="nl2">芳汀说：唉，看来就算原本想拿这个交差，也还是会被识破啊。罗德岛的博士果然很敏锐，安德切尔那家伙倒是没说错。</span></li><li data-s="不知返 fa-st3 不知返/nbt 极境 清流 棘刺 苦艾 ？？？"><a href="../剧情/05_踏寻往昔之风.html#c3">不知返</a><span class="wc">4416 字</span><span class="nl2">刺疼人的烈日，难忍的高温，还有繁华留在皮肤上的印记和空旷城市中凝滞的气流。</span></li><li data-s="回首 fa-st4 回首/nbt 泥岩 萨卡兹战士 莱塔尼亚感染者 罗德岛近卫干员 年轻的萨卡兹战士"><a href="../剧情/05_踏寻往昔之风.html#c4">回首</a><span class="wc">4856 字</span><span class="nl2">但也无需悲伤，他们是为了保护无辜的感染者而战，作为萨卡兹雇佣兵，他们绝没想过自己可以死得如此高尚。 现在我们并不在卡兹戴尔。出于某些原因…</span></li><li data-s="四月的歌 fa-st5 四月的歌/nbt 四月 安赛尔 罗德岛信使"><a href="../剧情/05_踏寻往昔之风.html#c5">四月的歌</a><span class="wc">4983 字</span><span class="nl2">安赛尔说：我不了解博士的过去，但阿米娅和凯尔希医生都知道他，很多人都知道他。</span></li><li data-s="交错光影 fa-st6 交错光影/nbt 傀影 人事干员 薄绿 罗德岛干员 演员a 演员b ms.christine 演员c"><a href="../剧情/05_踏寻往昔之风.html#c6">交错光影</a><span class="wc">5978 字</span><span class="nl2">这盛大的剧目您绝不会在其他地方见到，独占、专属，正是只存在于此的至福享受！ 女士们，先生们，欢迎各位今夜到来，下面让我们观赏本剧团的最新…</span></li><li data-s="天空的故事 fa-st7 天空的故事/nbt 铃兰 巫恋 泡普卡 慕斯 莫提 猫猫 ？？？ 梓兰"><a href="../剧情/05_踏寻往昔之风.html#c7">天空的故事</a><span class="wc">6876 字</span><span class="nl2">慕斯说：多年以后，王子与公主长大成人，但贤明的国王得了重病，卧床不起，医生们说这是一种不治之症，只有神圣的源石才能救活国王。</span></li></ol></section>
+<section class="grp" data-s="此地之外 星熊、爱丽丝、贾维等人在荒野、童话与旅途中寻找“此地之外”的答案。 无续集 荒野路漫漫 童话永存 信仰号街车 盲盒旅途 剑与天秤 为更好的自己"><div class="gh"><img src="../images/hero/d80ada9e6c.webp" alt="" loading="lazy"><div><h3><a href="../剧情/06_此地之外.html">此地之外</a></h3><p class="sum sm">星熊、爱丽丝、贾维等人在荒野、童话与旅途中寻找“此地之外”的答案。</p><p class="gn">7 篇 · 4.0 万字</p></div></div><ol class="chs"><li data-s="无续集 bh-st1 无续集/nbt 星熊 诗怀雅 白雪 疲惫的近卫局成员 近卫局成员 文月 ？？？"><a href="../剧情/06_此地之外.html#c1">无续集</a><span class="wc">4398 字</span><span class="nl2">她很久没像这样在过于苛烈的风中疾驰，身下的爱车每每发出吼叫，年少时的狂妄血液似乎也总在这样不为达到终点的飞驰中复苏。</span></li><li data-s="荒野路漫漫 bh-st2 荒野路漫漫/nbt 贾维 奥斯塔 布洛卡 强盗头领 孑 商人 强盗a 强盗b 强盗c 强盗们 罗德岛干员"><a href="../剧情/06_此地之外.html#c2">荒野路漫漫</a><span class="wc">5481 字</span><span class="nl2">一路上都十分沉默的布洛卡闻言走过去，将贾维直接抱起并放进了车的后座，而后回到原本的位置继续推车。 虽然带着满不在乎的表情，不过贾维还是走…</span></li><li data-s="童话永存 bh-st3 童话永存/nbt 爱丽丝 小女孩 外勤干员 ？？？ 普通办事员 工人 女人的声音 男人的声音 女人 男人"><a href="../剧情/06_此地之外.html#c3">童话永存</a><span class="wc">6636 字</span><span class="nl2">爱丽丝想起，她的抚养人曾经说过，维护一个乐园，一个脆弱的梦，从来都不简单。 只是为了践行一种承诺，为了让梦想乡永存于孩子们小小的心中。他…</span></li><li data-s="信仰号街车 bh-st4 信仰号街车/nbt 席德佳 欧厄尔 雪雉 拜松 大帝 龙门男性 龙门女性 空 可颂 德克萨斯 ？？？"><a href="../剧情/06_此地之外.html#c4">信仰号街车</a><span class="wc">6377 字</span><span class="nl2">席德佳代表兰登修道院与峯驰物流达成商务合作</span></li><li data-s="盲盒旅途 bh-st5 盲盒旅途/nbt 莱恩哈特 断崖 格雷伊"><a href="../剧情/06_此地之外.html#c5">盲盒旅途</a><span class="wc">6246 字</span><span class="nl2">时而能见到正在结队奔走迁徙中的零星野兽，对天灾更为敏感的它们或许又重新放大了小佩洛心中的些许不安。 车窗外本就荒芜的景色，在经深色玻璃滤…</span></li><li data-s="剑与天秤 bh-st6 剑与天秤/nbt 陈 感染者 办事员 阿米娅 迷迭香 蒙着脸的罗德岛干员"><a href="../剧情/06_此地之外.html#c6">剑与天秤</a><span class="wc">4574 字</span><span class="nl2">陈说：阿米娅，听说哥伦比亚是个法制十分健全的地方，那里有法官，有关押感染者的监狱，我想去亲眼看一看。</span></li><li data-s="为更好的自己 bh-st7 为更好的自己/nbt 教士 末药 宴 安东尼奥 何塞 豆苗 ？？？ 伊比利亚主教 顽皮的孩童 村妇 瘦小的孩童"><a href="../剧情/06_此地之外.html#c7">为更好的自己</a><span class="wc">5943 字</span><span class="nl2">教士说：虔心，友善，爱人。“为有需要的人提供帮助，对他们好，就像对我们的手足那样”，安东尼奥，你为何塞而犯错，何塞你呢，也因袒护伙伴吐露…</span></li></ol></section>
+<section class="grp" data-s="灯火序曲 六篇灯火下的短篇，卡涅利安、蓝毒、帕拉斯等人各自点亮一段序曲。 粉碎大地 烁烁星火 真假怪谈 遗落灯塔 异类 信"><div class="gh"><img src="../images/hero/aece7838fa.webp" alt="" loading="lazy"><div><h3><a href="../剧情/07_灯火序曲.html">灯火序曲</a></h3><p class="sum sm">六篇灯火下的短篇，卡涅利安、蓝毒、帕拉斯等人各自点亮一段序曲。</p><p class="gn">6 篇 · 3.8 万字</p></div></div><ol class="chs"><li data-s="粉碎大地 pl-st1 粉碎大地/nbt 加勒斯 依拉 锈锤成员 锈锤战士 乌萨斯士兵 锈锤成员布恩 锈锤战士们"><a href="../剧情/07_灯火序曲.html#c1">粉碎大地</a><span class="wc">6296 字</span><span class="nl2">在锈锤大汉狂野的笑声中，一个身形佝偻的男人从山岩后走出，他身上的源石结晶丑陋可怖，男人凌厉的目光透过松散的蓬发，打量着眼前的人。 一把锈…</span></li><li data-s="烁烁星火 pl-st2 烁烁星火/nbt 帕拉斯 萨卡兹佣兵 暴雨 萨卡兹杀手 ？？？ 米诺斯士兵"><a href="../剧情/07_灯火序曲.html#c2">烁烁星火</a><span class="wc">7852 字</span><span class="nl2">杀手正欲将大刀砍向米诺斯祭司。此时，萨卡兹佣兵挡在祭司身前，纹丝不动。 毫无预兆地，黑夜中窜出的身影狡诈地直冲米诺斯祭司而去。</span></li><li data-s="真假怪谈 pl-st3 真假怪谈/nbt 贝娜 绮良 老奶奶 安妮 ？？？ 贫民窟居民"><a href="../剧情/07_灯火序曲.html#c3">真假怪谈</a><span class="wc">5359 字</span><span class="nl2">贫民窟居民说：呵，维多利亚语都说不清楚还敢坐这儿？滚回你的莱塔尼亚去。</span></li><li data-s="遗落灯塔 pl-st4 遗落灯塔/nbt 蓝毒 格劳克斯 艾莉亚 ？？？ 极境"><a href="../剧情/07_灯火序曲.html#c4">遗落灯塔</a><span class="wc">6655 字</span><span class="nl2">蓝毒让格劳克斯留在原地，自己继续前进，在距离尸体一米外蹲下，仔细观察。 现在蓝毒确定了那不是她们的灯留下的重影。是幻觉，还是真实的？哪种…</span></li><li data-s="异类 pl-st5 异类/nbt 卡涅利安 少女 贵族侍从 莱塔尼亚术师 罗德岛干员 卫兵a ？？？ 卫兵b"><a href="../剧情/07_灯火序曲.html#c5">异类</a><span class="wc">6567 字</span><span class="nl2">萨尔贡人的生命被孕育他们的沙土磨砺出各异的形状，站在这里的这一个没有那样狂妄，但也离谦逊相去甚远。 如果不被修剪规整，就无法融入异乡，那…</span></li><li data-s="信 pl-st6 信/nbt 崖心 讯使 近卫干员 可露希尔 角峰 医疗干员 ？？？"><a href="../剧情/07_灯火序曲.html#c6">信</a><span class="wc">5551 字</span><span class="nl2">在迅使同意与帮助下，恩希亚与恩雅取得信件联系</span></li></ol></section>
+<section class="grp" data-s="如我所见 博士与凯尔希的六段记忆碎片，回望罗德岛的起点与“我”所见的道路。 我不曾怀揣希望 我不会全部遗忘 我不知是否值得 我所思不止于此 我无惧前路何往 我与最后的赌注"><div class="gh"><img src="../images/hero/88d8605ef1.webp" alt="" loading="lazy"><div><h3><a href="../剧情/08_如我所见.html">如我所见</a></h3><p class="sum sm">博士与凯尔希的六段记忆碎片，回望罗德岛的起点与“我”所见的道路。</p><p class="gn">6 篇 · 3.8 万字</p></div></div><ol class="chs"><li data-s="我不曾怀揣希望 vi-st1 我不曾怀揣希望/nbt 坎诺特 阿米娅 煌 ？？？ 企业工作人员 迪伦 广播新闻 医疗干员 企业负责人 感染者戴夫 恶魔帮成员 小阿米娅 博士 感染者 哥伦比亚警察 锈锤成员"><a href="../剧情/08_如我所见.html#c1">我不曾怀揣希望</a><span class="wc">1.0 万字</span><span class="nl2">大骑士领四城组装完成之前，博士于哥伦比亚提卡伦多附近首次与坎诺特相遇 为从约翰老妈手中回收试验药，博士向哥伦比亚烟酒施术单元以及源石制品…</span></li><li data-s="我不会全部遗忘 vi-st2 我不会全部遗忘/nbt 凯尔希 阿米娅 中控人员 艾雅法拉 地灵 领航员b 领航员a ？？？"><a href="../剧情/08_如我所见.html#c2">我不会全部遗忘</a><span class="wc">6873 字</span><span class="nl2">凯尔希对博士的大脑先后进行了七次扫描，接受了对方失忆的事实 罗德岛在荒地上遇到天灾。在博士指挥下，罗德岛平安驶过天灾区 博士特别批准新干…</span></li><li data-s="我不知是否值得 vi-st3 我不知是否值得/nbt 萨卡兹锅炉工 米格鲁 阿米娅 w 可露希尔 scout ace 黑角 博士 ？？？ 凯尔希 克洛丝 芬 夜刀"><a href="../剧情/08_如我所见.html#c3">我不知是否值得</a><span class="wc">5982 字</span><span class="nl2">这些全部是凯尔希医生的嘱咐，根据她的说法，过去，这些事情你自己比她更清楚，但现在，只有她可以确保你的健康。 罗德岛，一个让你感到熟悉又陌…</span></li><li data-s="我所思不止于此 vi-st4 我所思不止于此/nbt 特蕾西娅 博士 萨卡兹谋反者 凯尔希 scout mon3tr"><a href="../剧情/08_如我所见.html#c4">我所思不止于此</a><span class="wc">5141 字</span><span class="nl2">卡兹戴尔边境，巴别塔驻扎营地，“Dr.博士营所”</span></li><li data-s="我无惧前路何往 vi-st5 我无惧前路何往/nbt 凯尔希 博士 可露希尔 scout 特蕾西娅 医疗干员 阿米娅 普通感染者a ？？？ 普通感染者b 后勤干员 娇小的卡特斯"><a href="../剧情/08_如我所见.html#c5">我无惧前路何往</a><span class="wc">4097 字</span><span class="nl2">博士缓缓起身，伸手拍了拍Scout的肩膀。这是凯尔希没有预料到的。 特蕾西娅疲惫的脸上展露出一丝欣慰的笑，这份笑容在她看向门外时变得更加…</span></li><li data-s="我与最后的赌注 vi-st6 我与最后的赌注/nbt 可露希尔 prts ？？？"><a href="../剧情/08_如我所见.html#c6">我与最后的赌注</a><span class="wc">5664 字</span><span class="nl2">可露希尔说：你说，我们会怎么样？阿米娅和凯尔希可能会决定绕开乌萨斯，我们碰不上那群整合运动，情况是不是会比现在更好？</span></li></ol></section>
+<section class="grp" data-s="红松林 卡西米尔红松林，玛恩纳、白金与守林人追查骑士竞技背后的旧案。 红松 落灰 我也要大干一场 只影孤身 骑士之道 大人物 随风飘荡"><div class="gh"><img src="../images/hero/36bb28eca1.webp" alt="" loading="lazy"><div><h3><a href="../剧情/09_红松林.html">红松林</a></h3><p class="sum sm">卡西米尔红松林，玛恩纳、白金与守林人追查骑士竞技背后的旧案。</p><p class="gn">7 篇 · 3.5 万字</p></div></div><ol class="chs"><li data-s="红松 ps-st1 红松/nbt 索娜 格蕾纳蒂 艾沃娜 冷漠的骑士 感染者骑士 无胄盟成员 查丝汀娜 狂野的骑士 白金 竞技解说 观赛的骑士a 观赛的骑士 表情冰冷的骑士 观赛的骑士b"><a href="../剧情/09_红松林.html#c1">红松</a><span class="wc">4987 字</span><span class="nl2">被冠以“焰尾”之名的札拉克，默默看着眼前这座城。 不知为何，索娜的脑海中迅速闪过了一个想法。</span></li><li data-s="落灰 ps-st2 落灰/nbt 索娜 大嘴莫布 格蕾纳蒂 艾沃娜 威严的祖母 锈铜骑士 年幼的女孩 女孩的父亲 成长的女孩 ？？？ 查丝汀娜 激动的粉丝"><a href="../剧情/09_红松林.html#c2">落灰</a><span class="wc">4915 字</span><span class="nl2">索娜说：我能相信格蕾纳蒂不会为了自己的利益牺牲其他感染者。</span></li><li data-s="我也要大干一场 ps-st3 我也要大干一场/nbt 艾沃娜 索娜 格蕾纳蒂 红松骑士团成员 感染者工程师骑士 新闻记者 感染者孩童 电视里的声音 ？？？ 猎人"><a href="../剧情/09_红松林.html#c3">我也要大干一场</a><span class="wc">6450 字</span><span class="nl2">电视里的声音说：从地下竞技场杀出重围，预选赛两轮晋级……又一个有着不凡身手的挑战者，感染者骑士，“野鬃”骑士艾沃娜·克鲁科夫斯卡……</span></li><li data-s="只影孤身 ps-st4 只影孤身/nbt 查丝汀娜 焰尾骑士 塑料骑士 灰毫骑士 无胄盟杀手 ？？？ 奇怪的路人？ 无胄盟领队"><a href="../剧情/09_红松林.html#c4">只影孤身</a><span class="wc">3631 字</span><span class="nl2">查丝汀娜到达大骑士领，但在路上感染矿石病。</span></li><li data-s="骑士之道 ps-st5 骑士之道/nbt 玛嘉烈 佐菲娅 玛莉娅 玛恩纳 闪灵 发言人马克维茨 白金 无胄盟成员 夜莺 解说 梅菲斯特 守林人 萨卡兹劫匪 赏金猎人 阿米娅"><a href="../剧情/09_红松林.html#c5">骑士之道</a><span class="wc">5305 字</span><span class="nl2">尽管本尊就在身边——正因为本尊就在身边，马克维茨突然产生了一种奇妙的预感。 其实我明白，我明白在如今的骑士之国所得到的，大都与荣耀相去甚…</span></li><li data-s="大人物 ps-st6 大人物/nbt 马克维茨 工作人员 企业员工 豪迈的女声 浑厚的男声"><a href="../剧情/09_红松林.html#c6">大人物</a><span class="wc">3667 字</span><span class="nl2">马克维茨说：可是就在前两天，我还为接下来是否还能顺利支付房租而担忧。因为我劝说玛莉娅·临光骑士失败，很有可能会被减薪。</span></li><li data-s="随风飘荡 ps-st7 随风飘荡/nbt ？？？ 欣特莱雅 “青金” 白金 发言人 经纪人 无胄盟成员 骑探"><a href="../剧情/09_红松林.html#c7">随风飘荡</a><span class="wc">6035 字</span><span class="nl2">前任白金因情叛离无胄盟，被无胄盟清除。欣特莱雅成为新任白金</span></li></ol></section>
+<section class="grp" data-s="阴云火花 维多利亚阴云下，天火、夜烟与格拉尼追查源石技艺事故与骑警旧案。 或许有时 我如浮萍 终将同行 孤行骑警 必有所偿 叮咚作响"><div class="gh"><img src="../images/hero/785b3ab22f.webp" alt="" loading="lazy"><div><h3><a href="../剧情/10_阴云火花.html">阴云火花</a></h3><p class="sum sm">维多利亚阴云下，天火、夜烟与格拉尼追查源石技艺事故与骑警旧案。</p><p class="gn">6 篇 · 4.4 万字</p></div></div><ol class="chs"><li data-s="或许有时 tb-st1 或许有时/nbt 苏茜 感染者阿石 夏栎 感染者毕恩 工人吉姆斯 雷德 苦根 大嗓门男人 天火 格拉尼 警备队成员 消防人员 示威者 疲惫的女人 市民"><a href="../剧情/10_阴云火花.html#c1">或许有时</a><span class="wc">9387 字</span><span class="nl2">卡拉顿城议会效仿哥伦比亚模式，出台“感染者新政策”，在城内设立感染者聚居区并为感染者提供就业机会</span></li><li data-s="我如浮萍 tb-st2 我如浮萍/nbt 夜烟 苏茜 魁梧的黑衣人 鬼祟的黑衣人 感染者少女 ？？？ 年迈的贵族 保安a 保安队长 仆人 保安b 雷德"><a href="../剧情/10_阴云火花.html#c2">我如浮萍</a><span class="wc">5491 字</span><span class="nl2">晚上 10:14，夜烟误入废弃仓库，得知了丹顿兄弟意欲刺杀昂斯特议员的阴谋</span></li><li data-s="终将同行 tb-st3 终将同行/nbt 天火 记录员凯特 感染者工人 粗鄙的暴徒 丑陋的暴徒 感染者市民 感染者暴徒 苦根 暴徒雇佣兵 苏茜 感染者员工们 雷德"><a href="../剧情/10_阴云火花.html#c3">终将同行</a><span class="wc">6323 字</span><span class="nl2">上午 9:20，天火代替昂斯特议员参加征询感染者意见的活动，活动中被暴徒绑架</span></li><li data-s="孤行骑警 tb-st4 孤行骑警/nbt 格拉尼 鬼祟的黑衣人 魁梧的黑衣人 警备队长 大嗓门男人 消防队成员 感染者市民 苏茜 夏栎 感染者毕恩 酒保 “女巫”小敏"><a href="../剧情/10_阴云火花.html#c4">孤行骑警</a><span class="wc">5833 字</span><span class="nl2">早上 7:44，格拉尼在感染者毕恩帮助下，发现卡拉顿城废弃出入口被重新打开</span></li><li data-s="必有所偿 tb-st5 必有所偿/nbt 夏栎 苏茜 苦根 贝希曼 昂斯特议员 夜烟 警备队长 天火 冷静的荒地人 雷德 记录员凯特 暴徒雇佣兵 消沉的荒地人 沸区打手 格拉尼 ？？？ 警备人员"><a href="../剧情/10_阴云火花.html#c5">必有所偿</a><span class="wc">9220 字</span><span class="nl2">因为拒绝和大公爵妥协，巫女林被维多利亚军队摧毁</span></li><li data-s="叮咚作响 tb-st6 叮咚作响/nbt 坎诺特 guard 雷德 整合运动战士 加勒斯 艾尔瓦 九 工程术师安德烈 整合运动成员 幻影弩手 信使小队成员 锈锤战士"><a href="../剧情/10_阴云火花.html#c6">叮咚作响</a><span class="wc">7365 字</span><span class="nl2">一位萨米雪祀于此年警示哥伦比亚“终末之日已然来临”</span></li></ol></section>
+<section class="grp" data-s="未尽篇章 拉普兰德、老鲤、拜松等人的六篇未尽故事，补完正传之外的边角。 布朗陶 后会有期 狼与狼群 再见罗伊 和而不同 真实故事"><div class="gh"><img src="../images/hero/6107a80084.webp" alt="" loading="lazy"><div><h3><a href="../剧情/11_未尽篇章.html">未尽篇章</a></h3><p class="sum sm">拉普兰德、老鲤、拜松等人的六篇未尽故事，补完正传之外的边角。</p><p class="gn">6 篇 · 3.2 万字</p></div></div><ol class="chs"><li data-s="布朗陶 tc-st1 布朗陶/nbt 休露丝 尤卡坦 维多利亚富商 菈塔托丝 贵族男性 不友好的男性 富有的女性"><a href="../剧情/11_未尽篇章.html#c1">布朗陶</a><span class="wc">5439 字</span><span class="nl2">尤卡坦与休露丝代表布朗陶家首次与维多利亚人交易</span></li><li data-s="后会有期 tc-st2 后会有期/nbt 宁小姐 梁洵 杜小姐 左乐 郑掌柜 惊蛰 老船夫 老鲤 太傅 挑山人 太合 ？？？"><a href="../剧情/11_未尽篇章.html#c2">后会有期</a><span class="wc">3817 字</span><span class="nl2">欧厄尔与赫尔曼达成合作，在峯驰物流帮助下，准备将汐斯塔转型为中立的商务活动枢纽。</span></li><li data-s="狼与狼群 tc-st3 狼与狼群/nbt 卡彭 甘比诺 拉普兰德 鼠王 卡代杜 黑帮a 近卫局成员a 手下 黑帮b 近卫局成员b 托马索 甘比诺&amp;amp;卡彭 黑衣人 ？？？ 甘比诺&amp;amp;黑衣人 模糊不清的声音"><a href="../剧情/11_未尽篇章.html#c3">狼与狼群</a><span class="wc">6134 字</span><span class="nl2">欧厄尔与赫尔曼达成合作，在峯驰物流帮助下，准备将汐斯塔转型为中立的商务活动枢纽。</span></li><li data-s="再见罗伊 tc-st4 再见罗伊/nbt 罗伊 企业员工 感染者骑士 约尔 唐娜 莫妮克 血骑士 电视 医生 无胄盟杀手"><a href="../剧情/11_未尽篇章.html#c4">再见罗伊</a><span class="wc">5588 字</span><span class="nl2">青金与血骑士合作假死。青金二人整容改名。</span></li><li data-s="和而不同 tc-st5 和而不同/nbt 赫尔曼 欧厄尔 工作人员a 秘书 工作人员b 拜松 店主a 店主b 服务生"><a href="../剧情/11_未尽篇章.html#c5">和而不同</a><span class="wc">5172 字</span><span class="nl2">欧厄尔与赫尔曼达成合作，在峯驰物流帮助下，准备将汐斯塔转型为中立的商务活动枢纽。</span></li><li data-s="真实故事 tc-st6 真实故事/nbt 杰斯顿 狱警a 瑞克 a区囚犯a a区囚犯c b区囚犯c b区囚犯b 路人b 狱警b 路人a a区囚犯b b区囚犯a 电视里的声音 a区囚犯 b区囚犯们 a区囚犯们 囚犯们 路人a&amp;amp;路人b"><a href="../剧情/11_未尽篇章.html#c6">真实故事</a><span class="wc">5720 字</span><span class="nl2">欧厄尔与赫尔曼达成合作，在峯驰物流帮助下，准备将汐斯塔转型为中立的商务活动枢纽。</span></li></ol></section>
+<section class="grp" data-s="日暮寻路 玛恩纳与焰尾在卡西米尔的日暮中追查骑士与商会的黑幕。 荒舍 只见星辰 我曾凝望 不得安宁 日落已久 空盔甲 告别词"><div class="gh"><img src="../images/hero/0e96015ef1.webp" alt="" loading="lazy"><div><h3><a href="../剧情/12_日暮寻路.html">日暮寻路</a></h3><p class="sum sm">玛恩纳与焰尾在卡西米尔的日暮中追查骑士与商会的黑幕。</p><p class="gn">7 篇 · 4.2 万字</p></div></div><ol class="chs"><li data-s="荒舍 aw-st1 荒舍/nbt 切斯柏 托兰 年老的村民 玛恩纳 热情的村民 国民院代表 赏金猎人 染病的流民 贵族的私兵 大骑士长"><a href="../剧情/12_日暮寻路.html#c1">荒舍</a><span class="wc">5309 字</span><span class="nl2">下午 3:20，玛恩纳抵达茨沃涅克郊野</span></li><li data-s="只见星辰 aw-st2 只见星辰/nbt 黛丝特 哈姆 玛恩纳 开朗的女声 村庄信使 年轻的酒吧店员 不太开朗的女声 西装革履的男人"><a href="../剧情/12_日暮寻路.html#c2">只见星辰</a><span class="wc">7391 字</span><span class="nl2">下午 5:00，但书和哈姆商谈并签署合同，与玛恩纳会面</span></li><li data-s="我曾凝望 aw-st3 我曾凝望/nbt 焰尾 泽诺 灰毫 玛恩纳 衣着华丽的贵族 电视广播声 热情的感染者 围观的路人 卡西米尔市民？ 电话那头的声音 ？？？"><a href="../剧情/12_日暮寻路.html#c3">我曾凝望</a><span class="wc">6428 字</span><span class="nl2">下午 2:00，卡西米尔感染者泽诺在红松骑士团的跟随下逃脱</span></li><li data-s="不得安宁 aw-st4 不得安宁/nbt 莱塔尼亚贵族 瑟奇亚克 玛恩纳 阴沉的难民 贵族侍卫 茨沃涅克代表 电视新闻 粗犷的偷渡者 屋里的女性声音 泽诺 切斯柏 受伤的感染者骑士 认真的企业员工 大嗓门的男孩 紧张的孩子 独立骑士瑟奇亚克 焦急的孩子 征战骑士 带着哭腔的孩子 惊慌的难民 通讯设备 兴奋的记者 疲倦的企业员工 ？？？ 模糊的呼救声"><a href="../剧情/12_日暮寻路.html#c4">不得安宁</a><span class="wc">6997 字</span><span class="nl2">晚上 8:00，准备参与商业街剪彩仪式的莱塔尼亚贵族遇袭，玛恩纳救下瑟奇亚克等人</span></li><li data-s="日落已久 aw-st5 日落已久/nbt 托兰 切斯柏 征战骑士 玛恩纳 泽诺 赏金猎人"><a href="../剧情/12_日暮寻路.html#c5">日落已久</a><span class="wc">5209 字</span><span class="nl2">晚上 11:20，玛恩纳和托兰商议阻止切斯柏的战争阴谋</span></li><li data-s="空盔甲 aw-st6 空盔甲/nbt 切斯柏 玛恩纳 托兰 莱塔尼亚贵族 征战骑士 贵族侍卫 职员模样的男人 ？？？"><a href="../剧情/12_日暮寻路.html#c6">空盔甲</a><span class="wc">6016 字</span><span class="nl2">临光的父母接受秘密任务离开大骑士领，在数年后彻底下落不明</span></li><li data-s="告别词 aw-st7 告别词/nbt 托兰 玛嘉烈 玛恩纳 老骑士 老工匠 光头马丁 开车的青年男性 殷勤的酒吧店员 小女孩的声音"><a href="../剧情/12_日暮寻路.html#c7">告别词</a><span class="wc">4982 字</span><span class="nl2">临光的父母接受秘密任务离开大骑士领，在数年后彻底下落不明</span></li></ol></section>
+<section class="grp" data-s="好久不见 罗德岛日常重逢：老鲤、槐琥、铃兰与小车们在走廊里续上旧话。 向左向右 隔墙有你 扬尼与我 告别时刻 一次重逢 别太紧张"><div class="gh"><img src="../images/hero/b5c591742d.webp" alt="" loading="lazy"><div><h3><a href="../剧情/13_好久不见.html">好久不见</a></h3><p class="sum sm">罗德岛日常重逢：老鲤、槐琥、铃兰与小车们在走廊里续上旧话。</p><p class="gn">6 篇 · 3.6 万字</p></div></div><ol class="chs"><li data-s="向左向右 bw-st1 向左向右/nbt 小黑 阿根 洛洛 小白 老鲤 吽 铃兰 乌云兽 ？？？ 小沅 摊贩d 摊贩a 槐琥 维多利亚商人 病患 摊贩c 阿 玻利瓦尔游客 办事处干员 楼下广告 楼下邻居 楼下电视 广播 比丢 后勤干员"><a href="../剧情/13_好久不见.html#c1">向左向右</a><span class="wc">6295 字</span><span class="nl2">被拎起后颈的乌云兽不适地乱动起来，张牙舞爪试图逃开小黑的控制，但同时也让自己嶙峋的肋骨暴露在小黑的眼前。 他躺回箱中，头顶是浓云密布的夜…</span></li><li data-s="隔墙有你 bw-st2 隔墙有你/nbt 小黑 大帝 可颂 空 医生 酒保 妻 ？？？ 夫 乌云兽 德克萨斯 黑咻"><a href="../剧情/13_好久不见.html#c2">隔墙有你</a><span class="wc">6536 字</span><span class="nl2">小黑抬手指向通风管的入口，金属球便争先恐后地涌入管道，在其中不断弹跳碰撞，发出刺耳的声音将里面的生物驱赶至另一处通风口。 子弹上膛的声音…</span></li><li data-s="扬尼与我 bw-st3 扬尼与我/nbt 阿根 老板 循兽训练员 ？？？ 洛洛 洛克二十七 扬尼 邻居 近卫局成员 老板&amp;amp;循兽训练员"><a href="../剧情/13_好久不见.html#c3">扬尼与我</a><span class="wc">7463 字</span><span class="nl2">女人阖上门后，阿根并没有急着离开，反而靠向门板，用手指轻轻搭上门锁，瞬间锁眼处被填进一道冰凌，捣鼓几下后发出一声轻响。 阿根把门向内推出…</span></li><li data-s="告别时刻 bw-st4 告别时刻/nbt 小白 礼仪社员工 小沅 铃兰 洛洛 阿根 医疗干员 身着黑衣的员工方阵 ？？？ 传呼频道 后勤干员"><a href="../剧情/13_好久不见.html#c4">告别时刻</a><span class="wc">6340 字</span><span class="nl2">小白想起昨天去过的公园，干净平整的草地上摆放着蜡烛与鲜花，参加葬礼的人形形色色，表情肃穆，神色哀伤。 感染者离开时能带走的，唯有生命本身…</span></li><li data-s="一次重逢 bw-st5 一次重逢/nbt 小黑 小白 小沅 洛洛 阿根 大帝 老板 鼷兽 铃兰 吽 乌云兽 槐琥 循兽训练员 医生 扬尼 六十七 阿"><a href="../剧情/13_好久不见.html#c5">一次重逢</a><span class="wc">3618 字</span><span class="nl2">傍晚的余烬落在它脸上，就好像，有一只从过去伸来的手，拨开时间的沉雾，扫落光阴的尘埃，轻轻触上它的额头。 抚平了所有它经历过的坎坷和不安…</span></li><li data-s="别太紧张 bw-st6 别太紧张/nbt castle-3 lancet-2 比丢 thermal-ex 小白 洛洛 阿根 小黑 工程部干员 贾维 食堂阿姨 伊桑 路过的干员 好奇的干员 逃课的孩子 冷静的孩子 古米 玩耍的孩子 黑咻"><a href="../剧情/13_好久不见.html#c6">别太紧张</a><span class="wc">5457 字</span><span class="nl2">可露希尔的机器人监测终端上闪过一条数据。 比丢在树枝、灌木、岩石之间欢快地跳来跳去，跑向不远处山丘的最高点。</span></li></ol></section>
+<section class="grp" data-s="春分 炎国春分时节，仇白、嵯峨与桑葚在乡野与城镇间处理一桩旧案。 近乡情怯 中庭旅谷 不问鬼神 出入平安 无名之辈 独见寒山"><div class="gh"><img src="../images/hero/4fd08a5ecb.webp" alt="" loading="lazy"><div><h3><a href="../剧情/14_春分.html">春分</a></h3><p class="sum sm">炎国春分时节，仇白、嵯峨与桑葚在乡野与城镇间处理一桩旧案。</p><p class="gn">6 篇 · 4.0 万字</p></div></div><ol class="chs"><li data-s="近乡情怯 dc-st1 近乡情怯/nbt 方小石 仇白 慌张的少年 伙计 惊慌的山海众成员 耕作的村民 警卫 激动的村民"><a href="../剧情/14_春分.html#c1">近乡情怯</a><span class="wc">6366 字</span><span class="nl2">仇白知道，在视野之外，那座受了伤的移动城市，此刻的确正匍匐在荒野深处，紧张地舔舐伤口。 “驰道”，炎国为了避灾、资源运输、偏远人口救济而…</span></li><li data-s="中庭旅谷 dc-st2 中庭旅谷/nbt 方小石 老族长 仇白 猎户 愤怒的村民 震惊的村民 ？？？ 和蔼的老人 围观的村民 紧张的村民"><a href="../剧情/14_春分.html#c2">中庭旅谷</a><span class="wc">5435 字</span><span class="nl2">谋善村村民将移山庙迁到方家的三亩三田地上，方小石深感不平，带着土炸药炸坏了庙宇，尔后离家出走</span></li><li data-s="不问鬼神 dc-st3 不问鬼神/nbt 老族长 送饭的村民 仇白 猎户 方小石 愁苦的村民 ？？？ 报信的村民 年长的村民 挖山人 霸道的小孩 围观的村民 嵯峨 着急的小孩"><a href="../剧情/14_春分.html#c3">不问鬼神</a><span class="wc">6317 字</span><span class="nl2">仇白认出那是昨天猎户背回家的木头，对半剖开，已经隐约削出了方正的形状。 靠北边的围墙被冲塌了一个口子，土渍斑驳，像是缺了门牙的老人，大概…</span></li><li data-s="出入平安 dc-st4 出入平安/nbt 桑葚 老族长 村民 信使 猎户 嵯峨 仇白 慌乱的村民 路过的村民a 路过的村民b 年迈的老人 气势汹汹的村民 ？？？ 方小石 惶恐的村民"><a href="../剧情/14_春分.html#c4">出入平安</a><span class="wc">7208 字</span><span class="nl2">桑葚靠近山崖的边缘，想也没想就蹲了下去，土石脏黑，污了她的裙子。 猎户愣了愣，迈开脚步奋力追了上去。</span></li><li data-s="无名之辈 dc-st5 无名之辈/nbt 嵯峨 老族长 猎户 方小石 仇白 霸道的小孩 着急的小孩 紧张的村民 着急的村民 ？？？ 桑葚 紧张的村民&amp;amp;着急的村民"><a href="../剧情/14_春分.html#c5">无名之辈</a><span class="wc">8490 字</span><span class="nl2">猎户低下了头，少年看起来像是冷静了下来，还想再说什么，但终究没有再开口。 供桌前的青石砖碎了两块，早前来的时候，他顺手把碎砖块带了出去…</span></li><li data-s="独见寒山 dc-st6 独见寒山/nbt 信使 铎铃 桑葚 开朗的小孩 邮局员工 犹豫的小孩 卡达 意气风发的少年 喧闹的人群 好奇的少年 ？？？ 不悦的少年"><a href="../剧情/14_春分.html#c6">独见寒山</a><span class="wc">5892 字</span><span class="nl2">一滴露水落在她的脸颊上，她抬起头，这才发现，村口的那株老槐竟然也稀疏地开了几朵花。随着初夏的暖风摇摇晃晃，对着行人摆首。 虽然是农闲时节…</span></li></ol></section>
+<section class="grp" data-s="眠于树影之中 萨米冰原，麦哲伦、提丰与寒檀追查树影下的自然异变与故乡记忆。 沉于冰寒 冰原的女儿 树影幢幢 自然的启示 归乡 终有一日 未见之景"><div class="gh"><img src="../images/hero/5568c74e27.webp" alt="" loading="lazy"><div><h3><a href="../剧情/15_眠于树影之中.html">眠于树影之中</a></h3><p class="sum sm">萨米冰原，麦哲伦、提丰与寒檀追查树影下的自然异变与故乡记忆。</p><p class="gn">7 篇 · 4.7 万字</p></div></div><ol class="chs"><li data-s="沉于冰寒 fd-st1 沉于冰寒/nbt 麦哲伦 伊万 寒檀 萨米战士 “长官” 乌萨斯军官 ？？？ “士兵” '寒檀' 科考科成员 '麦哲伦' 装置 萨米萨满 “斥候”"><a href="../剧情/15_眠于树影之中.html#c1">沉于冰寒</a><span class="wc">6830 字</span><span class="nl2">哥伦比亚特里蒙市，莱茵生命总部，科学考察科 乌萨斯，冰原入口，莱特-科钦斯基科考补给站</span></li><li data-s="冰原的女儿 fd-st2 冰原的女儿/nbt 麦哲伦 提丰 寒檀 萨米山地斥候 严肃的萨米山地战士 ？？？ 萨米林地居民 坚忍的萨米山地战士 陌生的少女 断断续续的通讯音 科考科主任？"><a href="../剧情/15_眠于树影之中.html#c2">冰原的女儿</a><span class="wc">6285 字</span><span class="nl2">短暂的停顿只持续了两秒，她很快依照提丰的安排，将泥团送进嘴里，就好像没有任何异常的事情发生过。 他们维持着手按在武器上的姿势，一言不发…</span></li><li data-s="树影幢幢 fd-st3 树影幢幢/nbt 提丰 麦哲伦 寒檀 林地萨满 ？？？"><a href="../剧情/15_眠于树影之中.html#c3">树影幢幢</a><span class="wc">7458 字</span><span class="nl2">提丰把手心贴在麦哲伦的手背上，轻轻推动着。 当感受到手上传来的抗拒时，她就不继续用力，而是绕过麦哲伦的手，直直向前。</span></li><li data-s="自然的启示 fd-st4 自然的启示/nbt 橡杯 麦哲伦 提丰 寒檀 ？？？ 岩角兽 小岩角兽"><a href="../剧情/15_眠于树影之中.html#c4">自然的启示</a><span class="wc">6438 字</span><span class="nl2">橡杯用手引着幼兽走到麦哲伦跟前，而后急忙向着受伤的岩角兽走去。 麦哲伦伸出手，幼兽似乎很开心，把头贴在麦哲伦手心不停磨蹭。</span></li><li data-s="归乡 fd-st5 归乡/nbt 麦哲伦 提丰 远山 寒檀 悲愁的萨满学徒 温和的萨满 严厉的萨满 萨米泽地萨满 萨米泽地居民 乌萨斯商队成员 ？？？"><a href="../剧情/15_眠于树影之中.html#c5">归乡</a><span class="wc">6617 字</span><span class="nl2">麦哲伦下意识地松开手。随着“扑通”一声，她猛地回过神来，睁大眼睛盯着水潭上荡开的涟漪。</span></li><li data-s="终有一日 fd-st6 终有一日/nbt 提丰 麦哲伦 寒檀 远山 主持仪式的萨满 埃克提尔尼尔 乌萨斯商队成员 乌萨斯商队护卫 萨米泽地居民 树痕部族战士"><a href="../剧情/15_眠于树影之中.html#c6">终有一日</a><span class="wc">7447 字</span><span class="nl2">源石技艺的能量仿佛倒进无底深渊，寒檀尝试修补冰层，但自然没有给予她任何反馈。 无法解释缘由，但麦哲伦克制不住地想要回过头去。</span></li><li data-s="未见之景 fd-st7 未见之景/nbt 麦哲伦 提丰 莱茵生命研究员 寒檀 可疑的黎博利 艾尔启 莱茵生命特遣信使 哥伦比亚游客 沙滩伞外派人员 陌生的研究员"><a href="../剧情/15_眠于树影之中.html#c7">未见之景</a><span class="wc">5745 字</span><span class="nl2">哥伦比亚的研究员们来不及做出任何反应，没有意识到自己正和整个实验室一同被浸染，也没有听见打破死寂的巨响。 她还没来得及和自己的同事们一样…</span></li></ol></section>
+<section class="grp" data-s="去咧嘴谷 哥伦比亚矿业小镇“咧嘴谷”，阿兰娜、莱伊与石棉调查矿难与公司黑幕。 盖不住的锅盖 不回头的车辙 狂奔的瓶树 落定的锤子 咧嘴的矿井 被踩住的影子"><div class="gh"><img src="../images/hero/6e915319ea.webp" alt="" loading="lazy"><div><h3><a href="../剧情/16_去咧嘴谷.html">去咧嘴谷</a></h3><p class="sum sm">哥伦比亚矿业小镇“咧嘴谷”，阿兰娜、莱伊与石棉调查矿难与公司黑幕。</p><p class="gn">6 篇 · 4.1 万字</p></div></div><ol class="chs"><li data-s="盖不住的锅盖 tg-st1 盖不住的锅盖/nbt 小锅盖 阿兰娜 百货店老板 小查理 雷厉风行的女性 畏畏缩缩的乘客 沉默寡言的顾客 工人“制动器” 运载车全域广播 工人“发动机” 熟悉的叔叔 办事处广播"><a href="../剧情/16_去咧嘴谷.html#c1">盖不住的锅盖</a><span class="wc">7810 字</span><span class="nl2">小锅盖一条胳膊平放在桌台，另一只手则托着下巴，就这样眯着眼，笑着看阿兰娜。 阿兰娜伸手摸了摸小锅盖的头。作为回应，小锅盖动了动耳朵。</span></li><li data-s="不回头的车辙 tg-st2 不回头的车辙/nbt 阿兰娜 劫车人 检验官a 小锅盖 畏畏缩缩的乘客 疲惫的驾驶员 小查理 莱伊 ？？？ 检验官b 倒在地上的安保人员 杰里 安保人员"><a href="../剧情/16_去咧嘴谷.html#c2">不回头的车辙</a><span class="wc">6002 字</span><span class="nl2">小锅盖从未在阿兰娜脸上看见过这样的表情。 在她们相处的时间里，阿兰娜一直都是勇敢的，无所畏惧的，甚至可以说是无法无天的。</span></li><li data-s="狂奔的瓶树 tg-st3 狂奔的瓶树/nbt 杰里 阿兰娜 陌生的女性 莱伊 石棉 阿米娅 小锅盖 暴行 车外的声音 穿制服的工作人员 有点熟悉的女性 ？？？"><a href="../剧情/16_去咧嘴谷.html#c3">狂奔的瓶树</a><span class="wc">8892 字</span><span class="nl2">阿米娅说：比如说我们刚刚在这个自治州接触到的感染者管理法，看起来是模仿了莱塔尼亚的法律逻辑和维多利亚的专业术语……</span></li><li data-s="落定的锤子 tg-st4 落定的锤子/nbt 暴行 阿兰娜 莱伊 阿米娅 小锅盖 博士 ？？？"><a href="../剧情/16_去咧嘴谷.html#c4">落定的锤子</a><span class="wc">8306 字</span><span class="nl2">罗德岛前身“巴别塔”向雷姆必拓定制了这一开采模块，其于初次运输过程中遭到了袭击。 巴别塔派遣的佣兵队伍未能成功抵抗，运输工程队死亡人数众…</span></li><li data-s="咧嘴的矿井 tg-st5 咧嘴的矿井/nbt 莱伊 矿队队长 “巨兽” 阿米娅 阿兰娜 ？？？ 小锅盖 沙地兽 活体动物商贩 沧桑的猎人 “沙地兽”的声音 暴行 众人 一只沙地兽 又一只沙地兽 好多好多只沙地兽"><a href="../剧情/16_去咧嘴谷.html#c5">咧嘴的矿井</a><span class="wc">5319 字</span><span class="nl2">莱伊的眼前一片昏黑，甚至无法分辨自己是如何再一次被这些沙地兽驮起来的。 莱伊感到自己的心脏从未如此有力地跳动着，在胸腔里震颤着。</span></li><li data-s="被踩住的影子 tg-st6 被踩住的影子/nbt 阿米娅 阿兰娜 莱伊 杰里 小锅盖 暴行 采购干员 广播喇叭 沙地兽"><a href="../剧情/16_去咧嘴谷.html#c6">被踩住的影子</a><span class="wc">4862 字</span><span class="nl2">你很快意识到，莱伊在看着的并不是阿米娅。不完全是。 你看见莱伊蓦地抬起头，定定地注视着阿米娅。</span></li></ol></section>
+<section class="grp" data-s="熔炉“还魂”记 妮芙、莫斯提马与泥岩在维多利亚小镇处理“还魂”传说与熔炉事故。 如烟花般坠地 归来时的街道 披床单的怪物 未完成的态度 女巫与下午茶 罐头里有什么"><div class="gh"><img src="../images/hero/52811e3faa.webp" alt="" loading="lazy"><div><h3><a href="../剧情/17_熔炉“还魂”记.html">熔炉“还魂”记</a></h3><p class="sum sm">妮芙、莫斯提马与泥岩在维多利亚小镇处理“还魂”传说与熔炉事故。</p><p class="gn">6 篇 · 4.4 万字</p></div></div><ol class="chs"><li data-s="如烟花般坠地 kr-st1 如烟花般坠地/nbt 妮芙 埃芒加德 弗莱蒙特 修整武器的雇佣兵 弹吉他的歌手 维什戴尔 精明的商人 曼弗雷德 “炉渣”的阴影 军事委员会卫士 死魂灵长者 温驯的驮兽 焦头烂额的女孩 ？？？ 烤火的驮兽 遥远而模糊的呼喊"><a href="../剧情/17_熔炉“还魂”记.html#c1">如烟花般坠地</a><span class="wc">6974 字</span><span class="nl2">广场上的人纷纷回头瞪着妮芙。铁大头正在奋力地把他的驮兽战友拽到安全区域，而胖钱袋正在用与年龄不相称的惊人速度收拾着摊位。 妮芙睁大眼睛观…</span></li><li data-s="归来时的街道 kr-st2 归来时的街道/nbt 妮芙 珀耳 归乡雇佣兵 断角帮老大 严肃的雇佣兵 沉稳的女性 干瘦的萨卡兹男性 悠闲的路人 贫民窟的穷小子 断角帮新人 埃芒加德 独居的老人 顽皮的孩童 凶悍的雇佣兵 奇怪的路人 ？？？ 悠闲的声音 探测装置"><a href="../剧情/17_熔炉“还魂”记.html#c2">归来时的街道</a><span class="wc">8765 字</span><span class="nl2">妮芙身侧的手提箱缓缓开启，将那灰暗的碎片吸入。在手提箱关闭的咔哒声中，屋内的所有人都不由自主地看向窗户。 珀耳疑惑地看向妮芙，接着点了点…</span></li><li data-s="披床单的怪物 kr-st3 披床单的怪物/nbt 妮芙 珀耳 豆芽菜 泥岩 受伤的感染者 小樱桃 节点炉看守人 门外的感染者 失控的巨像 归乡雇佣兵 干瘦的萨卡兹男性 ？？？ 冷漠的声音 奇怪的路人 披着床单的怪物 炉边的孩童"><a href="../剧情/17_熔炉“还魂”记.html#c3">披床单的怪物</a><span class="wc">7784 字</span><span class="nl2">妮芙在泥岩对面的矮凳上坐下。门外的感染者纷纷挤进棚屋，但留下了两个人，他们手里拽着一截延伸至小巷的绳子。 妮芙拿出探测装置，慢慢向那具失…</span></li><li data-s="未完成的态度 kr-st4 未完成的态度/nbt 妮芙 克伦妮 莫斯提马 街边摊贩 埃芒加德 珀耳 ？？？ 菲亚梅塔"><a href="../剧情/17_熔炉“还魂”记.html#c4">未完成的态度</a><span class="wc">6922 字</span><span class="nl2">妮芙一眼就瞥见了那个萨卡兹。当然，她并不是故意的。 妮芙紧盯着对方的眼睛，垂在身侧的手指以特殊的频率轻轻晃动着，在空气中画出一个个复杂的…</span></li><li data-s="女巫与下午茶 kr-st5 女巫与下午茶/nbt 妮芙 卡莱莎 食腐者之王 珀耳 濒死的食腐者 “北风女巫” 埃芒加德 奇怪的路人 ？？？ 熟悉的声音 温柔的女性 萨卡兹工匠 朦胧的回音 空旷的回音 温柔的声音 暗中的存在"><a href="../剧情/17_熔炉“还魂”记.html#c5">女巫与下午茶</a><span class="wc">7477 字</span><span class="nl2">念出这个古老的萨卡兹词语后，妮芙突然感到一刹那的心悸，像雪花飘落在掌心时的一个寒战。 发丝与枯枝纠缠，荆棘扎进手心里。妮芙默数着，缓慢而…</span></li><li data-s="罐头里有什么 kr-st6 罐头里有什么/nbt 埃芒加德 妮芙 锡人 珀耳 奇怪的路人 克伦妮 卡莱莎 泥岩 小樱桃 沉静的声音"><a href="../剧情/17_熔炉“还魂”记.html#c6">罐头里有什么</a><span class="wc">6048 字</span><span class="nl2">灰雾如云弥散，亦如投石于一潭死水，属于死魂灵的印痕波动席卷而出，整座卡兹戴尔似乎都在一瞬间陷入寂静。 这些……是死魂灵的碎片。我想起来了…</span></li></ol></section>
+<section class="grp" data-s="我们明日见 维多利亚战后，诺威尔、维什戴尔与塔露拉在河畔与废墟间寻找“明日”的答案。 寻灯续昼 到乌萨斯去 错身 河畔航船 腐败终息 未明启示"><div class="gh"><img src="../images/hero/792caf79dc.webp" alt="" loading="lazy"><div><h3><a href="../剧情/18_我们明日见.html">我们明日见</a></h3><p class="sum sm">维多利亚战后，诺威尔、维什戴尔与塔露拉在河畔与废墟间寻找“明日”的答案。</p><p class="gn">6 篇 · 4.1 万字</p></div></div><ol class="chs"><li data-s="寻灯续昼 se-st1 寻灯续昼/nbt 苇草 威灵顿公爵 高级军官 被抛弃的伤兵 莫兰 萨卡兹斥候队长 爱布拉娜 失去土地的农民 孽茨雷 逃离城市的手艺人 萨卡兹斥候 “校官” 维多利亚军官 垂死的塔拉人 维多利亚伤兵 维多利亚士兵 通讯音 沉默的人群"><a href="../剧情/18_我们明日见.html#c1">寻灯续昼</a><span class="wc">4991 字</span><span class="nl2">银石崖一战过后，诸王庭的军队收缩至伦蒂尼姆城墙下方，而维多利亚的大公爵们维持着对伦蒂尼姆的包围态势，并不急于攻城。 脱队的士兵抬头望向伦…</span></li><li data-s="到乌萨斯去 se-st2 到乌萨斯去/nbt 九 塔露拉 陈 疲惫的萨卡兹 悠闲的贵族 冷漠的联军士兵 当地村民 报社记者 匿名电台 主编 侍者 行刑的士兵 恐惧的青年 萨卡兹平民 气愤的联军士兵 雷德 助理 整合运动战士 联军士兵"><a href="../剧情/18_我们明日见.html#c2">到乌萨斯去</a><span class="wc">8107 字</span><span class="nl2">被救下的萨卡兹，跟随九一起行动的整合运动成员，他们害怕，他们不知所措。 整合运动的领袖，科西切的养女，切尔诺伯格灾难的幕后操手。</span></li><li data-s="错身 se-st3 错身/nbt 诺威尔 紧张的男性 慌乱的女性 “独角兽” ？？？ 受伤的工人 寡言的孩子 克洛维希娅 匆忙的男性 模糊的声音 激动的工人 恐惧的女性 小孩"><a href="../剧情/18_我们明日见.html#c3">错身</a><span class="wc">6749 字</span><span class="nl2">诺威尔甚至没来得及上前确认克洛维希娅是否仍有呼吸。 余震似乎停下了。诺威尔单手抱着奥利，用另一只手慢慢支撑自己，强行抬高压在背后的重量…</span></li><li data-s="河畔航船 se-st4 河畔航船/nbt 隐德来希 凯尔希 弥尔顿 无线电中的声音 年轻的萨卡兹 神秘的血魔 萨卡兹雇佣兵 ？？？"><a href="../剧情/18_我们明日见.html#c4">河畔航船</a><span class="wc">6479 字</span><span class="nl2">年轻的萨卡兹突然地挥动了手中的刀，但隐德来希的镰刀却并没有如预期般拦下他的攻击。 一枚晶莹的血红色宝石缓缓落在了弥尔顿的面前，而隐德来希…</span></li><li data-s="腐败终息 se-st5 腐败终息/nbt 孽茨雷 维什戴尔 赫德雷 戴菲恩 可露希尔 伊内丝 “大扳手” logos “拖把头” 明椒 “灰礼帽” 凯尔希 阿米娅 玛嘉烈 特蕾西娅 典范军士兵 闪灵 维娜 风笛 夜莺 食腐者战士 威灵顿公爵 爱布拉娜 达格达 号角"><a href="../剧情/18_我们明日见.html#c5">腐败终息</a><span class="wc">8249 字</span><span class="nl2">典范军在伦蒂尼姆中各方势力帮助下在圣王会西部大堂前与食腐者之王决战，食腐者之王归于死亡，“最后的蒸汽骑士”查尔斯·林奇在战斗中牺牲。 维…</span></li><li data-s="未明启示 se-st6 未明启示/nbt 维什戴尔 misery 帕尤卡卡 哥伦比亚军官 叙拉古家族成员 通讯那头的声音 曼弗雷德 阿米娅 伊内丝 logos 赫德雷 雇佣兵斥候 神秘的男人 伊万杰利斯塔十一世 莱塔尼亚贵族 卡西米尔报业主编 ？？？ 死魂灵的声音 教宗骑士 卡西米尔职员 拉特兰特勤队成员 恭敬的侍者 萨卡兹战士"><a href="../剧情/18_我们明日见.html#c6">未明启示</a><span class="wc">5958 字</span><span class="nl2">萨卡兹军队撤离，维什戴尔借“阿喃那”用天灾威慑核心圈诸国。 阿米娅首次以魔王身份出现台前，调停纷争。 拉特兰主机因内化宇宙之事发出警示…</span></li></ol></section>
+<section class="grp" data-s="镜中集 炎国镜中世界，老鲤、左乐与槐琥在真假难辨的小镇里破一桩奇案。 胡君 蒲先生 石头记 白锦 失剑客 凌绝顶 小镇志"><div class="gh"><img src="../images/hero/0e316ec5cb.webp" alt="" loading="lazy"><div><h3><a href="../剧情/19_镜中集.html">镜中集</a></h3><p class="sum sm">炎国镜中世界，老鲤、左乐与槐琥在真假难辨的小镇里破一桩奇案。</p><p class="gn">7 篇 · 4.1 万字</p></div></div><ol class="chs"><li data-s="胡君 fm-st1 胡君/nbt 麟青砚 胡君 陆大 打伞的少女 伶俐的少女 云青萍 茶馆跑堂 凶悍的男人 笑盈盈的路人 陆二 ？？？ 冷酷的剑客 粗鲁的男人 文弱的少年 微弱的呼喊声"><a href="../剧情/19_镜中集.html#c1">胡君</a><span class="wc">5287 字</span><span class="nl2">一位埋头走路的少女一头撞上了路过的麟青砚，就这样直挺挺地栽倒在了地上，怀里的东西掉了一地。 麟青砚连忙去看她的情况，再抬头去寻时，那位送…</span></li><li data-s="蒲先生 fm-st2 蒲先生/nbt 蒲先生 麟青砚 私塾先生 慌张的学生 冷酷的剑客 瓦片 礼貌的先生 云青萍 笤帚 扁担 ？？？"><a href="../剧情/19_镜中集.html#c2">蒲先生</a><span class="wc">4782 字</span><span class="nl2">已是夜深人静，麟青砚走在无人的街上。此时街上若是有人的话，便能看到一幅诡异的奇景。 不知什么缘故，桌上的烛台突然翻倒，滚烫的蜡油差点溅到…</span></li><li data-s="石头记 fm-st3 石头记/nbt 温厚的男人 麟青砚 管家 病床上的老人 失落的中年人 张扬的孩童 迷茫的孩童 骄横的男人 意气风发的青年 顽皮的小孩 温雅的女子 热情的农人 矜持的男人 疲惫的农人 得意的小孩 万家的子女 石头"><a href="../剧情/19_镜中集.html#c3">石头记</a><span class="wc">7043 字</span><span class="nl2">麟青砚轻轻推了一下高大的柜子，一个匣子从柜子顶部跌落，正好砸在了二少爷的头上，又摔落在地。 匣子被摔开，里面滚出了一枚晶莹圆润的石头。麟…</span></li><li data-s="白锦 fm-st4 白锦/nbt 云青萍 兰可 老洛 白锦 顽童 彷徨的姑娘 ？？？ 梁 “白锦” 寡言的棋士 礼貌的先生 洛勤 左乐 小洛 重岳 伶俐的少女"><a href="../剧情/19_镜中集.html#c4">白锦</a><span class="wc">4805 字</span><span class="nl2">云青萍拈起一颗白子，没有顾及棋盘上那百目对杀，轻描淡写地落在了另一侧。 云青萍环顾四周，哪里还有半分女子的身影。</span></li><li data-s="失剑客 fm-st5 失剑客/nbt 带剑的女子 剑客 麟青砚 掌柜 独自饮酒的剑客 垂眉的女子 慌张的堂倌 着急的堂倌 槐天裴 ？？？"><a href="../剧情/19_镜中集.html#c5">失剑客</a><span class="wc">6485 字</span><span class="nl2">“渡魂剑”郑愁在邙山镇丢失佩剑，就此退隐江湖</span></li><li data-s="凌绝顶 fm-st6 凌绝顶/nbt 莫佚 云青萍 老鲤 麟青砚 槐琥 路边医馆的伙计 伶俐的少女 槐天裴 左乐 玉门守军 左宣辽 蒲先生 梁 ？？？ 玉门尉官 槐琥&amp;amp;老鲤 巨大的影子 巨大的幻象"><a href="../剧情/19_镜中集.html#c6">凌绝顶</a><span class="wc">7413 字</span><span class="nl2">莫佚从口袋中掏出了那本秘籍交给了云青萍。 这是云青萍来到小镇后第二次见到这本书，在那座茶馆中他见到这本书被那位跑堂的抢走，此时却不知为何…</span></li><li data-s="小镇志 fm-st7 小镇志/nbt 梁 返乡的路人 莫佚 瓶状的生物 “老天师” 司岁台访客 左乐 易 麟青砚 神秘的生物 书简状的生物 古怪的生物 云青萍 ？？？ 器伥们 剑状的生物 神秘的生物&amp;amp;古怪的生物"><a href="../剧情/19_镜中集.html#c7">小镇志</a><span class="wc">5395 字</span><span class="nl2">棋盘与书本在梁的手中无限延展，撑起了一方天地。只一眨眼的功夫，山巅的景色变成平坦的田地。众人穿过这片异样的空间—— 剑状的生物挡在了瓶状…</span></li></ol></section>
+<section class="grp" data-s="十字路口 六段发生在泰拉十字路口的相遇：谋杀、生意、见证、撞车与新生，陌生人的命运在此交错。 红酒谋杀案 生意经 见证 撞车 未至之音 新秩序"><div class="gh"><img src="../images/portrait/5fe14ea966.webp" alt="" loading="lazy"><div><h3><a href="../剧情/20_十字路口.html">十字路口</a></h3><p class="sum sm">六段发生在泰拉十字路口的相遇：谋杀、生意、见证、撞车与新生，陌生人的命运在此交错。</p><p class="gn">6 篇 · 4.5 万字</p></div></div><ol class="chs"><li data-s="红酒谋杀案 cg-st1 红酒谋杀案/nbt 沙雷 德米特里 卡彭 甘比诺 莱昂图索 葆拉 来自宾客的声音"><a href="../剧情/20_十字路口.html#c1">红酒谋杀案</a><span class="wc">7031 字</span><span class="nl2">他还没想明白，德米特里便被卡彭和甘比诺一左一右架着走向剧场的出口，与自己擦肩而过，目光在极短的一瞬中相交，然后错开了。 莱昂图索本能地别…</span></li><li data-s="生意经 cg-st2 生意经/nbt 托希娅 小贝蒂 沙雷 风尘仆仆的男子 路过的少女 异国青年 餐馆店主 侍者 衣着得体的女性 面包 秘书"><a href="../剧情/20_十字路口.html#c2">生意经</a><span class="wc">6273 字</span><span class="nl2">“银枪天马贪腐案”，卡西米尔商业联合会大幅冲击监正会</span></li><li data-s="见证 cg-st3 见证/nbt 露彼娜 尼科洛 会计 德米特里 埃里奥 达维德 ？？？"><a href="../剧情/20_十字路口.html#c3">见证</a><span class="wc">4737 字</span><span class="nl2">夹着公文包的卡西米尔人走出酒庄，看了一眼略显冷清的葡萄园，便坐上了一辆在外等候已久的黑车。 她常坐的鼓椅上，放着一个包装精致的礼盒，她放…</span></li><li data-s="撞车 cg-st4 撞车/nbt 伊雷妮 山姆 鲁杰罗 卡西米尔代表 山德罗 吉安"><a href="../剧情/20_十字路口.html#c4">撞车</a><span class="wc">7637 字</span><span class="nl2">这个下午，伊雷妮从营地里把卡车开出来的那一小段路，听到司机们或兴奋或疑心地讨论着卡西米尔商会代表带来的宣传手册。 伊雷妮驾驶着她的卡车…</span></li><li data-s="未至之音 cg-st5 未至之音/nbt 莉泽尔 定音鼓 沙雷 低音管 长号 葆拉 大腹便便的商人 冷静的家族成员 警察 工头 无奈的家族成员 小莉泽尔 ？？？ 茫然无措的商人"><a href="../剧情/20_十字路口.html#c5">未至之音</a><span class="wc">8639 字</span><span class="nl2">自己曾经打趣地问过葆拉，是不是要把叙拉古境内所有从莱塔尼亚来的人都收到乐团里，葆拉当时笑着说，那当然好啦。 莉泽尔的手指突然停住，某个模…</span></li><li data-s="新秩序 cg-st6 新秩序/nbt 莱昂图索 德米特里 拉维妮娅 埃里奥 沙雷 莉泽尔 托马索 莱蒂齐亚 警卫 ？？？ 暴躁的陪审团成员 多疑的陪审团成员"><a href="../剧情/20_十字路口.html#c6">新秩序</a><span class="wc">1.1 万字</span><span class="nl2">旁听席上，不仅有新沃尔西尼本地的叙拉古人，有商人沙雷的卡西米尔合作对象，还有莱塔尼亚乐团的成员，甚至哥伦比亚的商人。 莱昂图索知道，拉维…</span></li></ol></section>
+<section class="grp" data-s="丛林症结 米格鲁、佩德洛深入雨林调查怪病，殖民遗留与生态危机结成难解的“症结”。 土壤病 退行性猎犬病 香蕉出血热 专性寄生 热病与城 大流行 漫游症"><div class="gh"><img src="../images/hero/490e8f542d.webp" alt="" loading="lazy"><div><h3><a href="../剧情/21_丛林症结.html">丛林症结</a></h3><p class="sum sm">米格鲁、佩德洛深入雨林调查怪病，殖民遗留与生态危机结成难解的“症结”。</p><p class="gn">7 篇 · 4.6 万字</p></div></div><ol class="chs"><li data-s="土壤病 bd-st1 土壤病/nbt 洛伦茨 吉莉安 联合政府军官 ？？？ 真正玻利瓦尔人游击队新兵 胡安 真正玻利瓦尔人游击队员a 真正玻利瓦尔人游击队员b 种植园工人 米格鲁"><a href="../剧情/21_丛林症结.html#c1">土壤病</a><span class="wc">5718 字</span><span class="nl2">在进行思考之前，某种本能般的反应已经驱使吉莉安支起盾牌来替代承重结构，用全身的力量阻止被爆炸破坏过的建筑进一步崩塌。</span></li><li data-s="退行性猎犬病 bd-st2 退行性猎犬病/nbt 亚娜 卡梅洛 洛伦茨 佩德洛 眼神迷离的病人 缥缈的声音 伊拉里奥 表情平淡的病人 ？？？"><a href="../剧情/21_丛林症结.html#c2">退行性猎犬病</a><span class="wc">4830 字</span><span class="nl2">洛伦茨医生拿起治疗盘上放置的一小瓶液体，熟练地将药液抽进注射器。亚娜伸出胳膊，看着透明的液体随着芯杆的推进缓缓流进身体。 亚娜小心地拆开…</span></li><li data-s="香蕉出血热 bd-st3 香蕉出血热/nbt 巴列罗 皮乌拉 马特奥 木然的军人 惊恐的声音 ？？？ 洛伦茨 虚弱的乘客 工作人员 佩德洛 虚弱的声音 米格鲁 坏香蕉 惊恐的乘客 懈怠的军人"><a href="../剧情/21_丛林症结.html#c3">香蕉出血热</a><span class="wc">6201 字</span><span class="nl2">那次马特奥正在吹嘘自己在多索雷斯有多么意气风发，忽然有个不长脑子的新兵问了一句“那您是怎么到这儿来的”。 军人思忖着特科马究竟有什么见不…</span></li><li data-s="专性寄生 bd-st4 专性寄生/nbt 杜宾 汉科 塞拉 佩德洛 联合政府代表 洛伦茨 中尉 焦躁的士兵 懒散的士兵 哥伦比亚商人 ？？？ 哥伦比亚商人a 何塞 疑惑的士兵 哥伦比亚商人b 迷茫的士兵 绝望的士兵 激动的士兵 摇摆的军阀 犹疑的雇佣兵 士兵们 愤怒的士兵 激动的种植园主"><a href="../剧情/21_丛林症结.html#c4">专性寄生</a><span class="wc">6140 字</span><span class="nl2">杜宾知道那处凹痕意味着什么。在两年前的一场战役中，正是这枚奖章，在心脏的位置，替将军挡下了一场致命的刺杀。 眼前的女人是个名副其实的哥伦…</span></li><li data-s="热病与城 bd-st5 热病与城/nbt 阿尔瓦 埃内斯托 坎黛拉 电话那头的声音 曼努埃尔 潘乔 卢西娅 艾什莉 塔吉克 全城广播 ？？？ 烦躁的士兵 收音机 沉稳的女声 愤怒的士兵 拉菲艾拉 冷酷的士官 恐惧的平民 冷静的士兵 男性平民 女性平民 走失的孩子 塔吉克&amp;amp;巴罗 惊慌的平民 绝望的平民"><a href="../剧情/21_丛林症结.html#c5">热病与城</a><span class="wc">9266 字</span><span class="nl2">灯具的造型是莱塔尼亚最受欢迎的设计，墙纸是哥伦比亚的复古款式。 士兵们紧张地望向声响传来的方向，那里坐落着一座颇具多索雷斯风情的旅店——…</span></li><li data-s="大流行 bd-st6 大流行/nbt 米格鲁 马丁 杜宾 真正玻利瓦尔人士兵a ？？？ 麻木的男人 克洛丝 市民a 市民b 国防部调查员 洛伦茨 佩德洛 通讯声 联合政府士兵 执勤的士兵 稚嫩的声音 真正玻利瓦尔人士兵b 嘈杂的喧闹声 坚定的声音 细微的声音 年老的声音 真正玻利瓦尔人士兵 收音机"><a href="../剧情/21_丛林症结.html#c6">大流行</a><span class="wc">8266 字</span><span class="nl2">米格鲁协助玻利瓦尔人迁徙。在对特科马的突袭中留下断后，被猎犬黑流吞噬</span></li><li data-s="漫游症 bd-st7 漫游症/nbt 佩德洛 米格鲁 洛伦茨 洛伦茨？ 哥伦比亚商贩 独立探险家？ 真正玻利瓦尔人 ？？？"><a href="../剧情/21_丛林症结.html#c7">漫游症</a><span class="wc">5510 字</span><span class="nl2">走在前面的佩德洛回过头去，难以置信地目睹了米格鲁仿佛被魔术师凭空消除一般消失不见的过程。 米格鲁无言地摆弄着手指，像是要一件件地数清过往…</span></li></ol></section>
+<section class="grp" data-s="特殊剧情 · 隐藏段落与序曲 各章序曲、采购中心、隐藏剧情与多维合作等零散段落的合集。 ac01 序曲 sl01 序曲 ep10 序曲 ep11 序曲 ep12 序曲 采购中心 剧情 隐藏剧情 剧情 多维合作 剧情"><div class="gh"><img src="../images/portrait/8e777f2c6f.webp" alt="" loading="lazy"><div><h3><a href="../剧情/22_特殊剧情 · 隐藏段落与序曲.html">特殊剧情 · 隐藏段落与序曲</a></h3><p class="sum sm">各章序曲、采购中心、隐藏剧情与多维合作等零散段落的合集。</p><p class="gn">8 篇 · 4707 字</p></div></div><ol class="chs"><li data-s="ac01 序曲 ac01/entry 凯尔希 阿米娅 可露希尔"><a href="../剧情/22_特殊剧情 · 隐藏段落与序曲.html#c1">AC01 序曲</a><span class="wc">1196 字</span><span class="nl2">阿米娅说：详细情况资料上也写得很清楚了，博士。如果还有疑问的话，我想凯尔希医生会很乐意为您解答的。</span></li><li data-s="sl01 序曲 sl01/entry 杜宾 阿米娅 莱恩哈特 锡兰"><a href="../剧情/22_特殊剧情 · 隐藏段落与序曲.html#c2">SL01 序曲</a><span class="wc">1441 字</span><span class="nl2">杜宾说：除锡兰他们此次考察的已经确定合作意向的企业外，我们仍在陆续收到相关申请，不仅来自雷姆必拓和维多利亚，也不仅是矿业公司。</span></li><li data-s="ep10 序曲 ep10/entry "><a href="../剧情/22_特殊剧情 · 隐藏段落与序曲.html#c3">EP10 序曲</a><span class="wc">0 字</span></li><li data-s="ep11 序曲 ep11/entry "><a href="../剧情/22_特殊剧情 · 隐藏段落与序曲.html#c4">EP11 序曲</a><span class="wc">0 字</span></li><li data-s="ep12 序曲 ep12/entry "><a href="../剧情/22_特殊剧情 · 隐藏段落与序曲.html#c5">EP12 序曲</a><span class="wc">0 字</span></li><li data-s="采购中心 剧情 采购中心/剧情 ？？？"><a href="../剧情/22_特殊剧情 · 隐藏段落与序曲.html#c6">采购中心 剧情</a><span class="wc">240 字</span><span class="nl2">？？？说：啊啊————！这里实在太暗了，这可不是增进感情的好地方。来吧博士，换个地方，我准备了一些新东西给你瞧瞧。</span></li><li data-s="隐藏剧情 剧情 隐藏剧情/剧情 阿米娅 ？？？"><a href="../剧情/22_特殊剧情 · 隐藏段落与序曲.html#c7">隐藏剧情 剧情</a><span class="wc">81 字</span><span class="nl2">阿米娅说：刚才发生了什么？博士一句话没说，仿佛整个时间都停止了......</span></li><li data-s="多维合作 剧情 多维合作/剧情 可露希尔 雪雉 杰西卡"><a href="../剧情/22_特殊剧情 · 隐藏段落与序曲.html#c8">多维合作 剧情</a><span class="wc">1749 字</span><span class="nl2">可露希尔说：杰西卡小姐负责扮演抵御入侵的干员，而雪雉妹妹操作辅助防御设备协助杰西卡小姐抵抗入侵者。</span></li></ol></section>
+<section class="grp" data-s="断罪者的挑战状 愚人节短篇：断罪者向罗德岛发起一场荒唐的挑战。 apf-2020"><div class="gh"><img src="../images/portrait/c44f451074.webp" alt="" loading="lazy"><div><h3><a href="../剧情/23_断罪者的挑战状.html">断罪者的挑战状</a></h3><p class="sum sm">愚人节短篇：断罪者向罗德岛发起一场荒唐的挑战。</p><p class="gn">1 篇 · 563 字</p></div></div><ol class="chs"><li data-s="apf-2020 apf-2020/nbt prts"><a href="../剧情/23_断罪者的挑战状.html#c1">APF-2020</a><span class="wc">563 字</span><span class="nl2">第二季度文献调查，在靠近米诺斯数个城邦移动轨迹出土了一本讲述古国“阿加门”的历史故事的书籍</span></li></ol></section>
+<section class="grp" data-s="泰拉 说唱之夜！ 愚人节说唱大赛，泰拉各路角色登台 freestyle。 apf-2021 lttb extraordinary rap battle! 行动后"><div class="gh"><img src="../images/portrait/9efedb7ac7.webp" alt="" loading="lazy"><div><h3><a href="../剧情/24_泰拉 说唱之夜！.html">泰拉 说唱之夜！</a></h3><p class="sum sm">愚人节说唱大赛，泰拉各路角色登台 Freestyle。</p><p class="gn">2 篇 · 2224 字</p></div></div><ol class="chs"><li data-s="apf-2021 apf-2021/nbt 大帝 主持人 激动的歌迷 歌迷？ 老牌音乐人 “沙炫风” 热情的歌迷 有潜力的说唱新星 ？？？"><a href="../剧情/24_泰拉 说唱之夜！.html#c1">APF-2021</a><span class="wc">1743 字</span><span class="nl2">欢迎来到玛尔特服饰冠名——freestyle星期四，《Loyal to the beats！》说唱之夜！ 欢迎本期擂主岸湾霸王流行巨头…</span></li><li data-s="lttb extraordinary rap battle! 行动后 lttb extraordinary rap battle!/end 大帝 主持人 激动的歌迷 老牌音乐人 “沙炫风” 热情的歌迷 歌迷？"><a href="../剧情/24_泰拉 说唱之夜！.html#c2">LTTB Extraordinary rap battle! 行动后</a><span class="wc">481 字</span><span class="nl2">大帝说：算了，别给我，给那边的几个小朋友吧。他们节拍打得不错，和大帝同台这种机会可不常有，是该好好纪念一下。</span></li></ol></section>
+<section class="grp" data-s="狂弹要塞！罗德大兵集结 愚人节躲避球大战，断罪者、可露希尔与伊芙利特组队闯关。 apf-2022 bf-3 没想到还有一关 行动后"><div class="gh"><img src="../images/hero/c44f451074.webp" alt="" loading="lazy"><div><h3><a href="../剧情/25_狂弹要塞！罗德大兵集结.html">狂弹要塞！罗德大兵集结</a></h3><p class="sum sm">愚人节躲避球大战，断罪者、可露希尔与伊芙利特组队闯关。</p><p class="gn">2 篇 · 2284 字</p></div></div><ol class="chs"><li data-s="apf-2022 apf-2022/nbt 断罪者 可露希尔 ？？？"><a href="../剧情/25_狂弹要塞！罗德大兵集结.html#c1">APF-2022</a><span class="wc">1624 字</span><span class="nl2">可露希尔说：博士，欢迎来作为第五十二个测试者试玩由可露希尔与断罪者联合研发的全新游戏——《狂弹要塞！罗德大兵集结》！</span></li><li data-s="bf-3 没想到还有一关 行动后 bf-3 没想到还有一关/end 断罪者 可露希尔 伊芙利特 屋内可露希尔的声音 屋内断罪者的声音"><a href="../剧情/25_狂弹要塞！罗德大兵集结.html#c2">BF-3 没想到还有一关 行动后</a><span class="wc">660 字</span><span class="nl2">可露希尔说：博士，《狂弹要塞！罗德大兵集结》目前只是测试版本，我们计划本轮试玩结束后，进行进一步的优化。</span></li></ol></section>
+<section class="grp" data-s="主播u：全能系美少女 卡达的直播企划，从美食到探险，全方位展示“主播 u”的日常。 apf-2023 uo-end-1 uo-end-2 uo-end-3 uo-end-4 uo-end-5 uo-end-6 uo-end-7"><div class="gh"><img src="../images/hero/d6c2daa7bb.webp" alt="" loading="lazy"><div><h3><a href="../剧情/26_主播U：全能系美少女.html">主播U：全能系美少女</a></h3><p class="sum sm">卡达的直播企划，从美食到探险，全方位展示“主播 U”的日常。</p><p class="gn">8 篇 · 1.3 万字</p></div></div><ol class="chs"><li data-s="apf-2023 apf-2023/nbt 尤里卡 卡达 顽皮的小孩？ 严肃的长胡子小孩？ 路人"><a href="../剧情/26_主播U：全能系美少女.html#c1">APF-2023</a><span class="wc">1241 字</span><span class="nl2">尤里卡说：自从在多索雷斯被人解雇，又在阿卡胡拉被人抢了摄像机，我一路走到现在这座移动城市，从来没人对我这么好！</span></li><li data-s="uo-end-1 uo-end-1/nbt 主播u 工作人员 成千上万条弹幕"><a href="../剧情/26_主播U：全能系美少女.html#c2">UO-END-1</a><span class="wc">1683 字</span><span class="nl2">没过多久，她甚至被邀请主持了种种社会活动，最终到了连移动城市新地块的动工仪式都要请她主持的地步。 在某年某月某地某城，有一位主播，她的名…</span></li><li data-s="uo-end-2 uo-end-2/nbt 主播u 可疑的东国人"><a href="../剧情/26_主播U：全能系美少女.html#c3">UO-END-2</a><span class="wc">1012 字</span><span class="nl2">在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。 平台的人和她聊了几次，虽然公事公办，但也是为了双方共同的利…</span></li><li data-s="uo-end-3 uo-end-3/nbt 主播u"><a href="../剧情/26_主播U：全能系美少女.html#c4">UO-END-3</a><span class="wc">1743 字</span><span class="nl2">在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。 仿佛大多数的观众都是匆匆看一眼就走，留下的人数量稀少，更别…</span></li><li data-s="uo-end-4 uo-end-4/nbt 主播u 尤里卡 主播v 主播x 主播y 很像主播u的声音 比较像主播u的声音 有点像主播u的声音 和主播u一模一样的声音 四个声音 工作人员 粉丝代表"><a href="../剧情/26_主播U：全能系美少女.html#c5">UO-END-4</a><span class="wc">1909 字</span><span class="nl2">在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。 她渐渐收获了相当数量的粉丝，也和平台的对接人员打好了关系…</span></li><li data-s="uo-end-5 uo-end-5/nbt 主播u 奄奄一息的陌生人 快递员 陌生人"><a href="../剧情/26_主播U：全能系美少女.html#c6">UO-END-5</a><span class="wc">1499 字</span><span class="nl2">她所求的不多，不过是在卡达归来，或是从罗德岛发来消息之前维持住直播间的热度，让贷款不至于越滚越大就好了。 既然卡达已经承认自己有在直播界…</span></li><li data-s="uo-end-6 uo-end-6/nbt 主播u u-gigamax ？？？ 工作人员"><a href="../剧情/26_主播U：全能系美少女.html#c7">UO-END-6</a><span class="wc">1673 字</span><span class="nl2">在某年某月某地某城，有一位主播，她的名字是U-Official，通称主播U。 虽然从粉丝那里收到的打赏金额和大主播没得比，但主播U能从一…</span></li><li data-s="uo-end-7 uo-end-7/nbt ？？？ 主播u 尤里卡 medic"><a href="../剧情/26_主播U：全能系美少女.html#c8">UO-END-7</a><span class="wc">1947 字</span><span class="nl2">就像她当时向卡达保证的那样，她确实没有误入歧途，但她同样也错过了那些能让她在城际网络成为焦点的机会。 在某年某月某地某城，有一位主播，她…</span></li></ol></section>
+<section class="grp" data-s="好得不能再好了！泰拉投资大师课 愚人节投资讲座，教你如何在泰拉“稳赚不赔”。 apf-2024 im-1 水中捞月 行动后"><div class="gh"><img src="../images/npc/b5f5fec9cb.webp" alt="" loading="lazy"><div><h3><a href="../剧情/27_好得不能再好了！泰拉投资大师课.html">好得不能再好了！泰拉投资大师课</a></h3><p class="sum sm">愚人节投资讲座，教你如何在泰拉“稳赚不赔”。</p><p class="gn">2 篇 · 906 字</p></div></div><ol class="chs"><li data-s="apf-2024 apf-2024/nbt 坎诺特"><a href="../剧情/27_好得不能再好了！泰拉投资大师课.html#c1">APF-2024</a><span class="wc">604 字</span><span class="nl2">坎诺特擦掉了标牌上的灰尘，这回你看清楚了—— 这些东西每个都标价1000源石锭。</span></li><li data-s="im-1 水中捞月 行动后 im-1 水中捞月/end 坎诺特"><a href="../剧情/27_好得不能再好了！泰拉投资大师课.html#c2">IM-1 水中捞月 行动后</a><span class="wc">302 字</span><span class="nl2">坎诺特说：不愧是你，博士。普通人上完初级课程至少要八个月。</span></li></ol></section>
+<section class="grp" data-s="arknonights 小车乐队 arknonights 的愚人节音乐短篇。 apf-2025"><div class="gh"><img src="../images/hero/b5c591742d.webp" alt="" loading="lazy"><div><h3><a href="../剧情/28_ARKnoNIGHTS.html">ARKnoNIGHTS</a></h3><p class="sum sm">小车乐队 ARKnoNIGHTS 的愚人节音乐短篇。</p><p class="gn">1 篇 · 1357 字</p></div></div><ol class="chs"><li data-s="apf-2025 apf-2025/nbt 凯文 ？？？ 电子音 模糊的声音 雪怪小队成员 整合运动战士 thermal-ex castle-3 lancet-2"><a href="../剧情/28_ARKnoNIGHTS.html#c1">APF-2025</a><span class="wc">1357 字</span><span class="nl2">凯文说：我们的两位领袖，塔露拉和阿丽娜，她们一定会欢迎你这样有学问的人。</span></li></ol></section>
+<section class="grp" data-s="rhodes island epic 黑色博士坠落 愚人节横版动作短篇，博士与干员们大闹一场。 apf-2026 re-1 活动手指 行动后 re-2 正式开打 行动后 re-3 狂轰乱炸 行动后 re-4 兵力压制 行动后 re-5 渐入佳境 行动后 re-6 最终考核 行动后"><div class="gh"><img src="../images/hero/8d11ef8191.webp" alt="" loading="lazy"><div><h3><a href="../剧情/29_Rhodes Island Epic 黑色博士坠落.html">Rhodes Island Epic 黑色博士坠落</a></h3><p class="sum sm">愚人节横版动作短篇，博士与干员们大闹一场。</p><p class="gn">7 篇 · 1188 字</p></div></div><ol class="chs"><li data-s="apf-2026 apf-2026/nbt 博士？ ？？？ 干员们 可露希尔 阿米娅？ 银灰？ 维什戴尔？"><a href="../剧情/29_Rhodes Island Epic 黑色博士坠落.html#c1">APF-2026</a><span class="wc">273 字</span><span class="nl2">阿米娅？说：博士，这样不会给博士惹麻烦吗？博士和博士都同样是博士，阿米娅希望博士能不置身于危险之中……</span></li><li data-s="re-1 活动手指 行动后 re-1 活动手指/end 博士？ 能天使？ 德克萨斯？ 阿米娅？"><a href="../剧情/29_Rhodes Island Epic 黑色博士坠落.html#c2">RE-1 活动手指 行动后</a><span class="wc">221 字</span><span class="nl2">博士？说：在此之后，就是Miss.Christine摸摸券和金酒之杯！哈哈！</span></li><li data-s="re-2 正式开打 行动后 re-2 正式开打/end 博士？ 能天使？ 维什戴尔？ 德克萨斯？"><a href="../剧情/29_Rhodes Island Epic 黑色博士坠落.html#c3">RE-2 正式开打 行动后</a><span class="wc">146 字</span><span class="nl2">博士？说：阿米娅这么可爱，一切努力都值了啊。</span></li><li data-s="re-3 狂轰乱炸 行动后 re-3 狂轰乱炸/end 维什戴尔 维什戴尔？ 阿米娅？ 能天使？ 德克萨斯？"><a href="../剧情/29_Rhodes Island Epic 黑色博士坠落.html#c4">RE-3 狂轰乱炸 行动后</a><span class="wc">146 字</span><span class="nl2">一份粉色的小礼物放在桌子上，旁边的卡片上写着：“这是我准备了很久的礼物，请你收下♥……”</span></li><li data-s="re-4 兵力压制 行动后 re-4 兵力压制/end 博士？ 能天使？ 德克萨斯？"><a href="../剧情/29_Rhodes Island Epic 黑色博士坠落.html#c5">RE-4 兵力压制 行动后</a><span class="wc">56 字</span><span class="nl2">能天使？说：真好，看来凯尔希和阿米娅的关系在哪里都一样。</span></li><li data-s="re-5 渐入佳境 行动后 re-5 渐入佳境/end 银灰？ 银灰 初雪 银灰&amp;amp;银灰？ 博士？ 德克萨斯？"><a href="../剧情/29_Rhodes Island Epic 黑色博士坠落.html#c6">RE-5 渐入佳境 行动后</a><span class="wc">48 字</span><span class="nl2">本章围绕 银灰？、银灰、初雪 展开。</span></li><li data-s="re-6 最终考核 行动后 re-6 最终考核/end 博士？ 阿米娅 能天使？ 德克萨斯？ 阿米娅？ 凯尔希？ 银灰？ 维什戴尔？ 维什戴尔 维什戴尔&amp;amp;维什戴尔？"><a href="../剧情/29_Rhodes Island Epic 黑色博士坠落.html#c7">RE-6 最终考核 行动后</a><span class="wc">298 字</span><span class="nl2">阿米娅？说：因为活动产能就这点了，只能做这么多了，博士我们还是好好回去吧。</span></li></ol></section>
+<section class="grp" data-s="荷谟伊智境 危机合约联机测试剧情，罗德岛在模拟战场中检验协作。 cr-beg cr-st1 cr-st2"><div class="gh"><img src="../images/hero/b93cff673f.webp" alt="" loading="lazy"><div><h3><a href="../剧情/30_荷谟伊智境.html">荷谟伊智境</a></h3><p class="sum sm">危机合约联机测试剧情，罗德岛在模拟战场中检验协作。</p><p class="gn">3 篇 · 3721 字</p></div></div><ol class="chs"><li data-s="cr-beg cr-beg/nbt 杜宾 阿米娅 凯尔希 ？？？"><a href="../剧情/30_荷谟伊智境.html#c1">CR-BEG</a><span class="wc">1404 字</span><span class="nl2">阿米娅说：请放心，博士，特别甄选代表是我、凯尔希和杜宾教官一起考核并选任的干员，一定会在作战中拥有大展身手的机会！</span></li><li data-s="cr-st1 cr-st1/nbt 帕拉斯 铸铁 凯尔希"><a href="../剧情/30_荷谟伊智境.html#c2">CR-ST1</a><span class="wc">1519 字</span><span class="nl2">凯尔希说：情况就是这样，Dr.博士。详细的事情会由本次竞赛活动特别甄选代表——帕拉斯，和你慢慢详说。我还有别的事情要处理。</span></li><li data-s="cr-st2 cr-st2/nbt 铸铁 帕拉斯"><a href="../剧情/30_荷谟伊智境.html#c3">CR-ST2</a><span class="wc">798 字</span><span class="nl2">帕拉斯的手蜷紧了些。迟疑之后，她叹了口气，点头承认。</span></li></ol></section>
+<section class="grp" data-s="沙洲遗闻 生息演算第二期，萨尔贡沙洲的开拓与遗闻。 ra1-end-1 ra1-end-2 ra1-end-3 ra1-st1 ra1 序曲"><div class="gh"><img src="../images/hero/d8c515949f.webp" alt="" loading="lazy"><div><h3><a href="../剧情/31_沙洲遗闻.html">沙洲遗闻</a></h3><p class="sum sm">生息演算第二期，萨尔贡沙洲的开拓与遗闻。</p><p class="gn">5 篇 · 4133 字</p></div></div><ol class="chs"><li data-s="ra1-end-1 ra1-end-1/nbt 森蚺 图耶 年老的族长 狮蝎 异客"><a href="../剧情/31_沙洲遗闻.html#c1">RA1-END-1</a><span class="wc">535 字</span><span class="nl2">森蚺说：虽然成功抵御了这次袭击，但我想王酋军不会善罢甘休，营地里的人手并不够，我们需要更多的援助。</span></li><li data-s="ra1-end-2 ra1-end-2/nbt 图耶 森蚺 年老的族长 异客 狮蝎"><a href="../剧情/31_沙洲遗闻.html#c2">RA1-END-2</a><span class="wc">596 字</span><span class="nl2">图耶说：我们还是先和那位佩佩小姐联系吧，她是目前最接近真相的人。</span></li><li data-s="ra1-end-3 ra1-end-3/nbt 森蚺 异客 图耶 狮蝎 年老的族长 大祭司"><a href="../剧情/31_沙洲遗闻.html#c3">RA1-END-3</a><span class="wc">1244 字</span><span class="nl2">透过镜头，你看见所有人的脸上都是疑惑的表情，只有异客的嘴角轻微提起，露出笑容。 经过彻夜的鏖战，你们看到敌人如潮水般退去，远处光秃秃的沙…</span></li><li data-s="ra1-st1 ra1-st1/nbt 佩佩 光影中的声音"><a href="../剧情/31_沙洲遗闻.html#c4">RA1-ST1</a><span class="wc">679 字</span><span class="nl2">在沉寂多年后，这座见证所被重新赋予活力，清水渐渐盈满水池，道道光芒在晶石中流窜，而你们脚下的颤动也越来越明显。 女孩轻轻将两半厚重的圆盘…</span></li><li data-s="ra1 序曲 ra1/entry 年老的族长 森蚺 图耶 受伤的旅人"><a href="../剧情/31_沙洲遗闻.html#c5">RA1 序曲</a><span class="wc">1079 字</span><span class="nl2">在风沙中，你们隐约看见数只狂暴的针蚤正攻向一个步履蹒跚的家伙。</span></li></ol></section>
+<section class="grp" data-s="重启锚点 生息演算第三期，在废土上重启锚点、重建营地。 ra2-end-1 ra2-end-2 ra2-end-3 ra2-end-4 ra2-sp-1 ra2-sp-2 ra2 序曲"><div class="gh"><img src="../images/hero/3c45af0715.webp" alt="" loading="lazy"><div><h3><a href="../剧情/32_重启锚点.html">重启锚点</a></h3><p class="sum sm">生息演算第三期，在废土上重启锚点、重建营地。</p><p class="gn">7 篇 · 5982 字</p></div></div><ol class="chs"><li data-s="ra2-end-1 ra2-end-1/nbt 温米 高兴的荒地人 伤愈的荒地人 raidian 工程部干员 可露希尔 医疗干员 泡普卡 疗伤的荒地人 logos mechanist 后勤部干员 休息的荒地人 梓兰 忙碌的干员 满头大汗的干员"><a href="../剧情/32_重启锚点.html#c1">RA2-END-1</a><span class="wc">1068 字</span><span class="nl2">温米说：现在食材没有那么多，我想给大家做顿丰盛一点的饭。这是我刚学会的浓汤，博士尝了说很好吃，Raidian姐姐要不要也来尝一尝？</span></li><li data-s="ra2-end-2 ra2-end-2/nbt 拜松 可露希尔 清流 克洛丝 外勤干员 工程部干员 开心的干员 好奇的干员 炎熔 高兴的干员 快乐的干员 擦汗的干员 悠闲的干员"><a href="../剧情/32_重启锚点.html#c2">RA2-END-2</a><span class="wc">878 字</span><span class="nl2">拜松说：抱歉，我前不久才听说罗德岛的事情……峯联贸易在维多利亚也有物流线，车上都是物资，希望能够帮到大家。</span></li><li data-s="ra2-end-3 ra2-end-3/nbt 医疗干员 摩根 安静的病人 维娜 因陀罗 华法琳 达格达 劳累的病人 开心的病人 可露希尔 mechanist 工程干员a 阿兰娜 贾维 “小嘟嘟” 掠风 工程干员b"><a href="../剧情/32_重启锚点.html#c3">RA2-END-3</a><span class="wc">1015 字</span><span class="nl2">医疗干员说：我还要给博士和阿米娅送去，可露希尔小姐，我就先不打扰你啦。</span></li><li data-s="ra2-end-4 ra2-end-4/nbt 阿米娅 泡普卡 可露希尔 阿兰娜 病人 末药 宴 thermal-ex mon3tr 艾丝黛尔 “小嘟嘟” 搬花的人事部干员 掠风 松果 忙碌的工程部干员 辛苦的工程部干员 开心的后勤部干员 惊讶的后勤部干员 阿罗玛 浇水的人事部干员"><a href="../剧情/32_重启锚点.html#c4">RA2-END-4</a><span class="wc">1692 字</span><span class="nl2">泡普卡靠在Thermal-EX的身上，抬手擦了擦汗。</span></li><li data-s="ra2-sp-1 ra2-sp-1/nbt stormeye sharp"><a href="../剧情/32_重启锚点.html#c5">RA2-SP-1</a><span class="wc">165 字</span><span class="nl2">Stormeye说：第一次的时候他还只觉得我是“箭法还可以”，后面才真的发现我们真能解决那头猛兽。</span></li><li data-s="ra2-sp-2 ra2-sp-2/nbt ？？？ 感激的病人 开心的病人 小病人 阿米娅 mon3tr"><a href="../剧情/32_重启锚点.html#c6">RA2-SP-2</a><span class="wc">360 字</span><span class="nl2">阿米娅离开了一小会，又急匆匆地跑了回来，怀中抱着自己许久不曾演奏过的小提琴。</span></li><li data-s="ra2 序曲 ra2/entry 可露希尔 凯尔希 阿米娅 mon3tr"><a href="../剧情/32_重启锚点.html#c7">RA2 序曲</a><span class="wc">804 字</span><span class="nl2">会议室中莫名的安静令你突然感到了心慌，你回头，凯尔希的座位不知何时变得空荡荡的。</span></li></ol></section>
+<section class="grp" data-s="刻俄柏的灰蕈迷境 集成战略第一期：刻俄柏误食毒蘑菇，坠入层层梦境。 ro-beg ro-end-1 ro-end-2 ro-end-3"><div class="gh"><img src="../images/portrait/511e2b8ab1.webp" alt="" loading="lazy"><div><h3><a href="../剧情/33_刻俄柏的灰蕈迷境.html">刻俄柏的灰蕈迷境</a></h3><p class="sum sm">集成战略第一期：刻俄柏误食毒蘑菇，坠入层层梦境。</p><p class="gn">4 篇 · 1668 字</p></div></div><ol class="chs"><li data-s="ro-beg ro-beg/nbt "><a href="../剧情/33_刻俄柏的灰蕈迷境.html#c1">RO-BEG</a><span class="wc">136 字</span><span class="nl2">刻俄柏的脸上传来温热的触感，似乎有什么东西在舔舐着她。 而后，一块，两块，三块，由蜜饼铺成的道路开始向着某个方向延伸。</span></li><li data-s="ro-end-1 ro-end-1/nbt "><a href="../剧情/33_刻俄柏的灰蕈迷境.html#c2">RO-END-1</a><span class="wc">506 字</span><span class="nl2">刻俄柏睁开了眼睛，看到了熟悉的人，自己的同伴们正在一脸疑惑的看着自己。 光芒逐渐化为扭动的人形，上蹿下跳的飘荡在一片混沌的空间里。就像是…</span></li><li data-s="ro-end-2 ro-end-2/nbt "><a href="../剧情/33_刻俄柏的灰蕈迷境.html#c3">RO-END-2</a><span class="wc">537 字</span><span class="nl2">刻俄柏睁开了眼睛，看到了熟悉的人，自己的同伴们正在一脸疑惑的看着自己。 一瞬间，天空开始融化，如同流体一般喷涌而下，地面开始变得柔软，缓…</span></li><li data-s="ro-end-3 ro-end-3/nbt "><a href="../剧情/33_刻俄柏的灰蕈迷境.html#c4">RO-END-3</a><span class="wc">489 字</span><span class="nl2">野兽慈爱地注视着她，仿佛在回应着自己的后代。刻俄柏突然闻到了血脉相连的气息。她忽然产生了一丝明悟——她回家了。 野兽，巨大的野兽，倘若它…</span></li></ol></section>
+<section class="grp" data-s="水月与深蓝之树 集成战略第二期：水月在海嗣梦境中攀爬深蓝之树。 ro2-beg ro2-end-1 ro2-end-2 ro2-end-3 ro2-end-4"><div class="gh"><img src="../images/hero/599f261154.webp" alt="" loading="lazy"><div><h3><a href="../剧情/34_水月与深蓝之树.html">水月与深蓝之树</a></h3><p class="sum sm">集成战略第二期：水月在海嗣梦境中攀爬深蓝之树。</p><p class="gn">5 篇 · 3272 字</p></div></div><ol class="chs"><li data-s="ro2-beg ro2-beg/nbt "><a href="../剧情/34_水月与深蓝之树.html#c1">RO2-BEG</a><span class="wc">160 字</span><span class="nl2">随着年岁渐长，生活为水月提供了一些观点与视角，他已确信自己有资格回答这个问题。 曾经有人向水月抛出了这样一个问题：</span></li><li data-s="ro2-end-1 ro2-end-1/nbt 水月 西塞罗 海沫 ？？？"><a href="../剧情/34_水月与深蓝之树.html#c2">RO2-END-1</a><span class="wc">1271 字</span><span class="nl2">西塞罗说：当他们吞下使者的馈赠后，意识就被大群的本能征服，成为恐鱼，或是某种不完全的海嗣，迫不及待地游入海洋。</span></li><li data-s="ro2-end-2 ro2-end-2/nbt 最后的骑士 罗辛南特 水月"><a href="../剧情/34_水月与深蓝之树.html#c3">RO2-END-2</a><span class="wc">568 字</span><span class="nl2">海嗣本能不断抗拒着这种无意义的同族相残， 但骑士丝毫不在意这些生理反应背后的残酷现实，他坚定地认为，那是心中抑制不住的狂喜，</span></li><li data-s="ro2-end-3 ro2-end-3/nbt "><a href="../剧情/34_水月与深蓝之树.html#c4">RO2-END-3</a><span class="wc">734 字</span><span class="nl2">两位“初生”一旦融合，便会引发灭世级别的大静谧。如此一来，深海主教们期盼已久的阿戈尔覆灭与海嗣时代便指日可待。 深海主教们的诡计昭然若揭…</span></li><li data-s="ro2-end-4 ro2-end-4/nbt 水月"><a href="../剧情/34_水月与深蓝之树.html#c5">RO2-END-4</a><span class="wc">539 字</span><span class="nl2">不一会儿，庞大的“初生”便消失在了天幕中，然而地海之上仍有无数海嗣加入这浩浩荡荡的行列，走上“初生”行过的道路。 泰拉的每一个角落都有海…</span></li></ol></section>
+<section class="grp" data-s="探索者的银凇止境 集成战略第三期：麦哲伦一行深入萨米冰原，探索银凇与未知。 ro3-beg ro3-end-1 ro3-end-2 ro3-end-3 ro3-end-4"><div class="gh"><img src="../images/hero/5568c74e27.webp" alt="" loading="lazy"><div><h3><a href="../剧情/35_探索者的银凇止境.html">探索者的银凇止境</a></h3><p class="sum sm">集成战略第三期：麦哲伦一行深入萨米冰原，探索银凇与未知。</p><p class="gn">5 篇 · 4359 字</p></div></div><ol class="chs"><li data-s="ro3-beg ro3-beg/nbt 麦哲伦 提丰"><a href="../剧情/35_探索者的银凇止境.html#c1">RO3-BEG</a><span class="wc">390 字</span><span class="nl2">能够看见厄运的萨卡兹独眼巨人，正等着为他们引路。 记录数据的沙沙声，维生装置散发的热量，登山杖留下的痕迹，无人机升空的嗡鸣。</span></li><li data-s="ro3-end-1 ro3-end-1/nbt 麦哲伦 提丰 寒檀"><a href="../剧情/35_探索者的银凇止境.html#c2">RO3-END-1</a><span class="wc">985 字</span><span class="nl2">麦哲伦警惕地四下张望，捂住耳朵。</span></li><li data-s="ro3-end-2 ro3-end-2/nbt 寒檀"><a href="../剧情/35_探索者的银凇止境.html#c3">RO3-END-2</a><span class="wc">724 字</span><span class="nl2">但寒檀知道，意志的星火仍对抗着冰原的寒风，尚有一丝意识支撑着他们等待。 山地的战士比任何人都清楚，邪魔的侵蚀不可逆转，自己的意志与生命…</span></li><li data-s="ro3-end-3 ro3-end-3/nbt 提丰 艾尔启"><a href="../剧情/35_探索者的银凇止境.html#c4">RO3-END-3</a><span class="wc">1449 字</span><span class="nl2">那一瞬间，提丰就知道了她接下来要说什么，因为几乎永远神色悲哀的独眼巨人，此刻却面带微笑。 刹那的预言没有告知她，她的力量能将灾异拦住多久…</span></li><li data-s="ro3-end-4 ro3-end-4/nbt "><a href="../剧情/35_探索者的银凇止境.html#c5">RO3-END-4</a><span class="wc">811 字</span><span class="nl2">唯有号角声与猛兽的咆哮，唯有两支庞大、永不停歇地向彼此冲锋的军队清晰地存在于此，远至模糊的地平线，近至眼前。 这或许是一场因探索者的观测…</span></li></ol></section>
+<section class="grp" data-s="萨卡兹的无终奇语 集成战略第四期：萨卡兹历史的碎片与无终的寓言。 ro4-beg ro4-end-1 ro4-end-2 ro4-end-3 ro4-end-4 ro4-end-5"><div class="gh"><img src="../images/hero/ff920ec9b3.webp" alt="" loading="lazy"><div><h3><a href="../剧情/36_萨卡兹的无终奇语.html">萨卡兹的无终奇语</a></h3><p class="sum sm">集成战略第四期：萨卡兹历史的碎片与无终的寓言。</p><p class="gn">6 篇 · 4172 字</p></div></div><ol class="chs"><li data-s="ro4-beg ro4-beg/nbt 锡人 妮芙"><a href="../剧情/36_萨卡兹的无终奇语.html#c1">RO4-BEG</a><span class="wc">301 字</span><span class="nl2">但妮芙感觉得到，死魂灵们正聚在一起，注视着，议论着，争吵着。</span></li><li data-s="ro4-end-1 ro4-end-1/nbt 弗莱蒙特 锡人 埃芒加德 妮芙"><a href="../剧情/36_萨卡兹的无终奇语.html#c2">RO4-END-1</a><span class="wc">1563 字</span><span class="nl2">锡人拿出了一个哥伦比亚随处可见的快餐店纸袋，郑重地把汽水、汉堡、薯条等食品摆在一旁。 于是萨卡兹们跟着埃芒加德离开了熔炉核心，对于他们的…</span></li><li data-s="ro4-end-2 ro4-end-2/nbt ？？？ 阿米娅"><a href="../剧情/36_萨卡兹的无终奇语.html#c3">RO4-END-2</a><span class="wc">28 字</span><span class="nl2">阿米娅说：好好休息吧，妮芙小姐，别担心，很快就会好起来的。</span></li><li data-s="ro4-end-3 ro4-end-3/nbt ？？？ 博卓卡斯替 妮芙 凯尔希"><a href="../剧情/36_萨卡兹的无终奇语.html#c4">RO4-END-3</a><span class="wc">100 字</span><span class="nl2">博卓卡斯替说：随我走吧，我将带你们回到卡兹戴尔，启迪在即，你们将不再苦于晦暗。</span></li><li data-s="ro4-end-4 ro4-end-4/nbt "><a href="../剧情/36_萨卡兹的无终奇语.html#c5">RO4-END-4</a><span class="wc">933 字</span><span class="nl2">辩论就像是场争斗，从大炎的垂柳湖畔到卡兹戴尔郊外的原野，一直都没有结论。 在选择与奎隆同行的萨卡兹中，泥岩是最早醒觉为阿纳萨的。</span></li><li data-s="ro4-end-5 ro4-end-5/nbt 妮芙"><a href="../剧情/36_萨卡兹的无终奇语.html#c6">RO4-END-5</a><span class="wc">1247 字</span><span class="nl2">带着妮芙的创想与关切，钥匙没入“阿米娅”的身躯，如源石般的黑暗包裹着她，消失在了空无之中。 本应打开心锁的无终之钥此刻重新出现在了半空中…</span></li></ol></section>
+<section class="grp" data-s="岁的界园志异 集成战略第五期：炎国界园中的岁兽异闻。 ro5-beg ro5-end-1 ro5-end-2 ro5-end-3 ro5-end-4 ro5-end-5"><div class="gh"><img src="../images/hero/f24e7d9fc9.webp" alt="" loading="lazy"><div><h3><a href="../剧情/37_岁的界园志异.html">岁的界园志异</a></h3><p class="sum sm">集成战略第五期：炎国界园中的岁兽异闻。</p><p class="gn">6 篇 · 5798 字</p></div></div><ol class="chs"><li data-s="ro5-beg ro5-beg/nbt 梁 左乐 麟青砚 云青萍"><a href="../剧情/37_岁的界园志异.html#c1">RO5-BEG</a><span class="wc">555 字</span><span class="nl2">前文明将巨兽与人类细胞结合，创造了被称作“精灵”的物种</span></li><li data-s="ro5-end-1 ro5-end-1/nbt 易 麟青砚 梁 左乐 云青萍"><a href="../剧情/37_岁的界园志异.html#c2">RO5-END-1</a><span class="wc">1399 字</span><span class="nl2">梁露出破绽的一瞬，左乐挥剑向前，无需过多言语，麟青砚早已准备好杀招。 麟青砚犹疑地收剑回鞘，放眼望去，却也正如界园主人所说，弥漫山川天际…</span></li><li data-s="ro5-end-2 ro5-end-2/nbt 左乐 梁 易"><a href="../剧情/37_岁的界园志异.html#c3">RO5-END-2</a><span class="wc">818 字</span><span class="nl2">前文明将巨兽与人类细胞结合，创造了被称作“精灵”的物种</span></li><li data-s="ro5-end-3 ro5-end-3/nbt 易 望"><a href="../剧情/37_岁的界园志异.html#c4">RO5-END-3</a><span class="wc">882 字</span><span class="nl2">前文明将巨兽与人类细胞结合，创造了被称作“精灵”的物种</span></li><li data-s="ro5-end-4 ro5-end-4/nbt "><a href="../剧情/37_岁的界园志异.html#c5">RO5-END-4</a><span class="wc">1189 字</span><span class="nl2">不多时，真龙在禁军的陪同下走出营寨，向着岁兽头颅而去。云青萍则来到前线，找到了麟青砚和左乐。 麟青砚和左乐都冲到了最前线，只留下云青萍一…</span></li><li data-s="ro5-end-5 ro5-end-5/nbt 惊蛰 望"><a href="../剧情/37_岁的界园志异.html#c6">RO5-END-5</a><span class="wc">955 字</span><span class="nl2">前文明将巨兽与人类细胞结合，创造了被称作“精灵”的物种</span></li></ol></section>
+<section class="grp" data-s="沉沦者的黑流树海 集成战略第六期：米格鲁、佩德洛深入黑流树海，调查沉沦者。 ro6-beg ro6-end-1 ro6-end-2 ro6-end-3 ro6-end-4"><div class="gh"><img src="../images/hero/490e8f542d.webp" alt="" loading="lazy"><div><h3><a href="../剧情/38_沉沦者的黑流树海.html">沉沦者的黑流树海</a></h3><p class="sum sm">集成战略第六期：米格鲁、佩德洛深入黑流树海，调查沉沦者。</p><p class="gn">5 篇 · 6864 字</p></div></div><ol class="chs"><li data-s="ro6-beg ro6-beg/nbt 总统 独立探险家？ 梅兰德特工 好事的市民 焦虑的市民 ？？？"><a href="../剧情/38_沉沦者的黑流树海.html#c1">RO6-BEG</a><span class="wc">1128 字</span><span class="nl2">总统说：我们善良正直的哥伦比亚公民不会因此而为难任何一名遵纪守法的玻利瓦尔人，但也绝不会放过任何一名恐怖分子。</span></li><li data-s="ro6-end-1 ro6-end-1/nbt 米格鲁 急躁的联合政府军人 冷静的联合政府军人 联合政府军官 ？？？"><a href="../剧情/38_沉沦者的黑流树海.html#c2">RO6-END-1</a><span class="wc">896 字</span><span class="nl2">米格鲁抚摸着不知何时出现在怀中的小生物，它似乎和米格鲁一样有些不安，但很快就因为米格鲁的抚摸而平静下来了。 巨大的生物没有回答，只是看着…</span></li><li data-s="ro6-end-2 ro6-end-2/nbt 洛伦茨 急躁的梅兰德特工 米格鲁 冷静的梅兰德特工"><a href="../剧情/38_沉沦者的黑流树海.html#c3">RO6-END-2</a><span class="wc">1944 字</span><span class="nl2">他们在闯入这里的过程中已经触发了许多感应式机关，并疲于应对那些自动反击装置，恐怕继续躲藏也已经没有意义了。 他们料到国防部和联合政府正在…</span></li><li data-s="ro6-end-3 ro6-end-3/nbt 洛伦茨 佩德洛 奇妙的造物 卡德霍"><a href="../剧情/38_沉沦者的黑流树海.html#c4">RO6-END-3</a><span class="wc">1179 字</span><span class="nl2">洛伦茨总觉得自己似乎忘记了什么重要的事情，却无论如何也无法回想起来。 她痴痴地望着眼前的景色。这样一片漫无边际的黄金旷野，是她未曾有机会…</span></li><li data-s="ro6-end-4 ro6-end-4/nbt 洛伦茨 帕尤卡卡 卡萨斯 探险队成员a 探险队成员b 卡萨斯的同学b 卡萨斯的同学a"><a href="../剧情/38_沉沦者的黑流树海.html#c5">RO6-END-4</a><span class="wc">1717 字</span><span class="nl2">洛伦茨望向已经不再发出光芒，碎裂了的石板和圆盘叹了口气，这些东西恐怕已经无法解析了，但或许还有些别的利用价值。 即便洛伦茨既不了解也不关…</span></li></ol></section>
+<section class="grp" data-s="危机合约 危机合约模式剧情：罗德岛在一次次极限作战中测试战术与信念。 危机合约 剧情 荒芜行动 剧情1 荒芜行动 剧情2"><div class="gh"><img src="../images/hero/8375f0bbcb.webp" alt="" loading="lazy"><div><h3><a href="../剧情/39_危机合约.html">危机合约</a></h3><p class="sum sm">危机合约模式剧情：罗德岛在一次次极限作战中测试战术与信念。</p><p class="gn">3 篇 · 3704 字</p></div></div><ol class="chs"><li data-s="危机合约 剧情 危机合约/剧情 杜宾 阿米娅 普罗旺斯 安洁莉娜"><a href="../剧情/39_危机合约.html#c1">危机合约 剧情</a><span class="wc">2245 字</span><span class="nl2">人们躲藏在前人的智慧之中，用混凝土与金属建起躲避天灾的巢穴，称之为移动城邦。 但天灾依旧无情地捕猎着地面上的一切生灵，创造着远远胜灾难本…</span></li><li data-s="荒芜行动 剧情1 荒芜行动/剧情1 "><a href="../剧情/39_危机合约.html#c2">荒芜行动 剧情1</a><span class="wc">553 字</span><span class="nl2">天灾信使们从各方搜集情报和资源，为需要帮助的人带去宝贵的支援，为提供帮助的人准备应有的报酬。 危机合约独立于任何所知的政治实体，由众多天…</span></li><li data-s="荒芜行动 剧情2 荒芜行动/剧情2 普罗旺斯 杜宾 阿米娅"><a href="../剧情/39_危机合约.html#c3">荒芜行动 剧情2</a><span class="wc">906 字</span><span class="nl2">普罗旺斯说：然后是各项合约细节内容，和以前一样，需要阿米娅和博士来进行确认和安排。</span></li></ol></section>
+<footer><p>剧情文本与图片来自 <a href="https://prts.wiki/" target="_blank" rel="noopener">PRTS 明日方舟中文 Wiki</a>，感谢明日方舟 Wiki 的整理。仅供学习交流，不用于商业用途；剧情截至 7.5 周年。整理时间 2026-12-02 01:30 · v3.0。</p><p class="sig">by 旭旭只爱迷迭香</p></footer>
+</div>
+<button class="fab" onclick="scrollTo({top:0,behavior:'smooth'})" title="回到顶部">↑</button>
+<div id="sheet"><div class="mask" onclick="closeSheet()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>阅读设置</h3><button class="x" onclick="closeSheet()" title="关闭">✕</button></div><div class="pv"><div class="who">阿米娅</div><p>博士，今天的作战计划已经整理好了——先把故事读顺吧。</p></div><div class="sec"><div class="lbl"><span>字号</span><b id="vFs">16 px</b></div><div class="stp"><button onclick="fsDn()" title="减小字号">A−</button><input id="sFs" type="range" min="13" max="26" step="1"><button onclick="fsUp()" title="增大字号">A＋</button></div></div><div class="sec"><div class="lbl"><span>行距</span><b id="vLh">1.85</b></div><div class="seg" id="sLhSeg"><button data-v="150">1.5</button><button data-v="170">1.7</button><button data-v="185">1.85</button><button data-v="200">2.0</button><button data-v="220">2.2</button></div></div><div class="sec"><div class="lbl"><span>字重</span><b id="vFw">常规</b></div><div class="seg" id="sFwSeg"><button data-v="300">细</button><button data-v="400">常规</button><button data-v="500">中等</button><button data-v="600">中粗</button><button data-v="700">粗</button></div></div><div class="sec"><div class="lbl"><span>字体</span><b></b></div><div class="seg" id="sFfSeg"><button data-v="0" style="font-family:inherit">系统默认</button><button data-v="1" style="font-family:&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif">黑体</button><button data-v="2" style="font-family:&quot;Songti SC&quot;,SimSun,serif">宋体</button><button data-v="3" style="font-family:&quot;Yuanti SC&quot;,&quot;PingFang SC&quot;,sans-serif">圆体</button></div></div><div class="sec"><div class="lbl"><span>界面配色</span><b></b></div><div class="th" id="sTh"><button data-th="" style="background:linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%);color:#ffffff" title="自动">自动</button><button data-th="light" style="background:#faf8f4;color:#2b2823" title="纸白">纸白</button><button data-th="sepia" style="background:#f3e8d0;color:#3a3123" title="米黄">米黄</button><button data-th="ink" style="background:#f4f1e8;color:#1f1d19" title="墨">墨</button><button data-th="green" style="background:#e7efe1;color:#26301f" title="护眼">护眼</button><button data-th="dark" style="background:#1b1a18;color:#ddd8d0" title="深色">深色</button><button data-th="ark" style="background:#0d0e10;color:#e8a33d" title="方舟">方舟</button><button data-th="black" style="background:#000000;color:#cfcac2" title="纯黑">纯黑</button><button data-th="terminal" style="background:#07110b;color:#46d17f" title="终端">终端</button></div></div><div class="sec"><div class="lbl"><span>说话人配色</span><b></b></div><div class="seg" id="sSpkSeg"><button data-v="0">关闭</button><button data-v="1">名字</button><button data-v="2">整句</button></div></div><div class="sec"><div class="lbl"><span>强调色</span><b></b></div><div class="acc" id="acc"><i data-c="#b0472f" style="background:#b0472f" title="#b0472f"></i><i data-c="#c2410c" style="background:#c2410c" title="#c2410c"></i><i data-c="#a16207" style="background:#a16207" title="#a16207"></i><i data-c="#15803d" style="background:#15803d" title="#15803d"></i><i data-c="#0e7490" style="background:#0e7490" title="#0e7490"></i><i data-c="#1d4ed8" style="background:#1d4ed8" title="#1d4ed8"></i><i data-c="#7e22ce" style="background:#7e22ce" title="#7e22ce"></i><i data-c="#be123c" style="background:#be123c" title="#be123c"></i><input id="sAcc" type="color" value="#b0472f" title="自定义颜色"><button id="accOff">跟随主题</button></div></div><div class="sec"><div class="lbl"><span>云同步 · WebDAV</span><b id="syState">未设置</b></div><div class="sy"><input id="syUrl" placeholder="文件地址，如 https://dav.jianguoyun.com/dav/akni-sync.json" autocomplete="off"><input id="syUser" placeholder="账号（坚果云填登录邮箱）" autocomplete="off"><input id="syPass" type="password" placeholder="应用密码（不是登录密码）" autocomplete="off"></div><div class="syb"><button id="syTest">测试连接</button><button id="syNow">立即同步</button><button id="syAuto">自动同步：开</button></div><div class="syb"><button id="syExp">导出到文件</button><button id="syImp">从文件导入</button><input id="syFile" type="file" accept=".json,application/json" hidden></div><p class="syhint">只同步阅读进度和书签，数据存在你自己的网盘。坚果云：账号设置 → 安全选项 → 添加应用密码；地址填 <b>/dav/akni-sync.json</b>。网页版受浏览器跨域限制，同步请用 App。导出 / 导入在任何环境都能用。</p></div><div class="foot"><button id="rsReset">恢复默认</button><button class="pri" onclick="closeSheet()">完成</button></div></div></div>
+
+<div id="bmsheet"><div class="mask" onclick="closeBM()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>书签</h3><button class="x" onclick="closeBM()" title="关闭">✕</button></div><button class="bm-add" onclick="addBM()">☆ 收藏当前位置</button><div class="bm-list" id="bmList"></div></div></div>
+
+<div id="nvsheet"><div class="mask" onclick="closeNav()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>全部页面</h3><button class="x" onclick="closeNav()" title="关闭">✕</button></div><div class="nv"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div></div></div>
+
+
+<script>
+(function(){
+ var D={fs:16,lh:185,fw:400,ff:0,th:'',acc:'',spk:1};
+ var FF=[['系统默认','"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif'],
+         ['黑体','"PingFang SC","Microsoft YaHei","Heiti SC","Noto Sans CJK SC",sans-serif'],
+         ['宋体','"Songti SC","SimSun","Noto Serif CJK SC",serif'],
+         ['圆体','"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif']];
+ var K='rd_settings',S={};
+ try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){S={}}
+ for(var k in D){if(!(k in S))S[k]=D[k]}
+ var R=document.documentElement;
+ function $(id){return document.getElementById(id)}
+ function mark(sel, k){
+  var bs = document.querySelectorAll(sel + ' [data-v]');
+  for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', String(bs[i].dataset.v) === String(S[k]));
+ }
+ var FWN = {300:'细', 400:'常规', 500:'中等', 600:'中粗', 700:'粗'};
+ function sync(){
+  if($('sFs')) $('sFs').value = S.fs;
+  if($('vFs')) $('vFs').textContent = S.fs + ' px';
+  if($('vLh')) $('vLh').textContent = (S.lh / 100).toFixed(2);
+  if($('vFw')) $('vFw').textContent = FWN[S.fw] || S.fw;
+  mark('#sLhSeg', 'lh'); mark('#sFwSeg', 'fw'); mark('#sFfSeg', 'ff'); mark('#sSpkSeg', 'spk');
+  var tw = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < tw.length; i++) tw[i].classList.toggle('on', tw[i].dataset.th === S.th);
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].classList.toggle('on', (as[i].dataset.c || '').toLowerCase() === (S.acc || '').toLowerCase());
+  if($('sAcc') && S.acc) $('sAcc').value = S.acc;
+ }
+ function apply(){
+  R.style.setProperty('--fs',S.fs+'px');
+  R.style.setProperty('--lh',(S.lh/100).toFixed(2));
+  R.style.setProperty('--fw',S.fw);
+  R.style.setProperty('--ff',FF[S.ff][1]);
+  if(S.acc){R.style.setProperty('--acc',S.acc)}else{R.style.removeProperty('--acc')}
+  if(S.th){R.setAttribute('data-theme',S.th)}else{R.removeAttribute('data-theme')}
+  if(window.rdThemes){
+   var t = window.rdThemes[S.th || ''] || null;
+   var mc = document.querySelector('meta[name="theme-color"]');
+   if(t){ R.style.background = t; if(mc) mc.content = t; }
+   else { R.style.removeProperty('background'); if(mc) mc.content = '#faf8f4'; }
+  }
+  document.body.classList.toggle('spk1',+S.spk===1);
+  document.body.classList.toggle('spk2',+S.spk===2);
+  try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
+  sync();
+ }
+ window.rdApply=apply;
+ window.rdSet=function(k,v){S[k]=v;apply()};
+ window.rdReset=function(){S={};for(var k in D){S[k]=D[k]}apply()};
+ window.fsUp=function(){S.fs=Math.min(26,S.fs+1);apply()};
+ window.fsDn=function(){S.fs=Math.max(13,S.fs-1);apply()};
+ window.openSheet=function(){var s=$('sheet');if(s){s.classList.add('on')}};
+ window.closeSheet=function(){var s=$('sheet');if(s){s.classList.remove('on')}};
+ function seg(sel, k, cast){
+  var el = document.querySelector(sel);
+  if(!el) return;
+  el.onclick = function(e){
+   var b = e.target.closest('button');
+   if(!b || b.dataset.v === undefined) return;
+   S[k] = cast ? cast(b.dataset.v) : b.dataset.v;
+   apply();
+  };
+ }
+ function bind(){
+  if($('sFs')) $('sFs').oninput = function(){ S.fs = +this.value; apply(); };
+  seg('#sLhSeg', 'lh', Number); seg('#sFwSeg', 'fw', Number);
+  seg('#sFfSeg', 'ff', Number); seg('#sSpkSeg', 'spk', Number);
+  var th = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < th.length; i++) th[i].onclick = function(){ S.th = this.dataset.th; apply(); };
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].onclick = function(){ S.acc = this.dataset.c; apply(); };
+  if($('sAcc')) $('sAcc').oninput = function(){ S.acc = this.value; apply(); };
+  if($('accOff')) $('accOff').onclick = function(){ S.acc = ''; apply(); };
+  if($('rsReset')) $('rsReset').onclick = function(){ rdReset(); };
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeSheet(); });
+ }
+ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){bind();apply()})}
+ else{bind();apply()}
+})();
+function bindSearch(inputSel,itemSel,parentSel,cntSel){
+ var q=document.querySelector(inputSel);if(!q)return;
+ function run(){var v=q.value.trim().toLowerCase(),shown=0;
+  var items=document.querySelectorAll(itemSel);
+  for(var i=0;i<items.length;i++){var el=items[i];
+   var s=(el.dataset.s||el.textContent||'').toLowerCase();
+   var hit=!v||s.indexOf(v)>=0;
+   el.classList.toggle('hidden',!hit);if(hit)shown++;}
+  if(parentSel){document.querySelectorAll(parentSel).forEach(function(p){
+   var any=p.querySelectorAll(itemSel+':not(.hidden)').length>0;
+   p.classList.toggle('hidden',!any);});}
+  var c=document.querySelector(cntSel);if(c)c.textContent=v?shown+' 项匹配':'';}
+ q.addEventListener('input',run);run();
+}
+</script>
+
+
+<script>
+(function(){
+ var RK='rd_pos',LK='rd_last',BK='rd_marks',MAXB=120;
+ function $(id){return document.getElementById(id)}
+ function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v}catch(e){return d}}
+ function lss(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ function esc(x){return String(x).replace(/[&<>"]/g,function(c){
+  return c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':'&quot;'})}
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function pageName(){return (document.title||'').split(' · ')[0]||'未命名'}
+ function pkey(){return location.pathname}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function curSec(){var a=secs();if(!a.length)return null;var y=(window.pageYOffset||0)+100,b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function pos(){var s=curSec(),a=secs(),y=Math.round(window.pageYOffset||0);
+  if(!s)return {p:pkey(),t:pageName(),c:pageName(),a:'',i:0,n:0,off:y,y:y,ts:Date.now()};
+  var top=s.getBoundingClientRect().top+(window.pageYOffset||0);
+  return {p:pkey(),t:pageName(),c:secTitle(s),a:s.id||'',i:a.indexOf(s)+1,n:a.length,
+   off:Math.max(0,Math.round(y-top)),y:y,ts:Date.now()}}
+ function goTo(a,off){off=off||0;var el=a?document.getElementById(a):null;
+  if(el){el.scrollIntoView(true);window.setTimeout(function(){window.scrollBy(0,off)},170)}
+  else{window.scrollTo(0,off)}}
+ function save(){var r=pos(),all=ls(RK,{});all[r.p]=r;
+  var ks=Object.keys(all);
+  if(ks.length>80){ks.sort(function(x,y){return (all[x].ts||0)-(all[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete all[ks[i]]}
+  lss(RK,all);lss(LK,r)}
+ var tid=null,moved=false;
+ window.addEventListener('scroll',function(){moved=true;
+  if(tid)return;tid=setTimeout(function(){tid=null;if(moved)save()},1200)},{passive:true});
+ window.addEventListener('pagehide',function(){if(moved)save()});
+ document.addEventListener('visibilitychange',function(){if(document.hidden&&moved)save()});
+ var lastY=window.pageYOffset||0;
+ window.setInterval(function(){if(document.hidden)return;
+  var y=window.pageYOffset||0;
+  if(Math.abs(y-lastY)>40){moved=true;lastY=y}
+  if(moved)save()},5000);
+ function toast(m){var t=$('rdtoast');
+  if(!t){t=document.createElement('div');t.id='rdtoast';document.body.appendChild(t)}
+  t.textContent=m;t.className='on';clearTimeout(toast.t);
+  toast.t=setTimeout(function(){t.className=''},1900)}
+ function ago(ts){var d=(Date.now()-ts)/1000;
+  if(d<90)return '刚刚';if(d<3600)return Math.floor(d/60)+' 分钟前';
+  if(d<86400)return Math.floor(d/3600)+' 小时前';
+  if(d<1728000)return Math.floor(d/86400)+' 天前';
+  var t=new Date(ts);return (t.getMonth()+1)+' 月 '+t.getDate()+' 日'}
+ function renderBM(){var box=$('bmList');if(!box)return;
+  var all=ls(BK,[]).filter(function(x){return !x.del});box.innerHTML='';
+  if(!all.length){var p=document.createElement('p');p.className='bm-empty';
+   p.textContent='还没有书签。读到想记住的地方，点上面的「收藏当前位置」；以后在这里一点就能跳回来。';
+   box.appendChild(p);return}
+  all.forEach(function(x){
+   var row=document.createElement('div');row.className='bm-item';
+   var a=document.createElement('a');a.href=x.p+'#bm-'+x.id;
+   var b=document.createElement('b');b.textContent=x.c||x.t;a.appendChild(b);
+   var sm=document.createElement('small');
+   sm.textContent=x.t+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts);
+   a.appendChild(sm);
+   var del=document.createElement('button');del.className='del';del.textContent='✕';
+   del.title='删除这条书签';
+   del.onclick=function(ev){ev.preventDefault();ev.stopPropagation();delBM(x.id)};
+   row.appendChild(a);row.appendChild(del);box.appendChild(row)})}
+ function addBM(){var r=pos();
+  r.id='b'+Date.now().toString(36)+Math.floor(Math.random()*46656).toString(36);
+  var all=ls(BK,[]);all=all.filter(function(x){return !(x.p===r.p&&x.a===r.a)});
+  all.unshift(r);if(all.length>MAXB)all=all.slice(0,MAXB);
+  lss(BK,all);renderBM();toast('已收藏：'+(r.c||r.t))}
+ function delBM(id){var all=ls(BK,[]),hit=null;
+  all=all.filter(function(x){if(x.id===id){hit=x;return false}return true});
+  if(hit){hit.del=1;hit.ts=Date.now();all.push(hit)}
+  lss(BK,all);renderBM();toast('已删除书签')}
+ window.openBM=function(){renderBM();var s=$('bmsheet');if(s)s.classList.add('on')};
+ window.closeBM=function(){var s=$('bmsheet');if(s)s.classList.remove('on')};
+ window.addBM=addBM;
+ function pill(){if($('rdpill'))return;
+  var h=decodeURIComponent(location.hash||'');if(h)return;
+  var r=ls(RK,{})[pkey()];if(!r||!r.off||r.off<150)return;
+  var d=document.createElement('div');d.id='rdpill';d.className='resume';
+  var a=document.createElement('a');a.href='javascript:void(0)';
+  a.textContent='继续上次：'+(r.c||r.t)+(r.n?'（'+r.i+'/'+r.n+'）':'');
+  a.onclick=function(){goTo(r.a,r.off);if(d.parentNode)d.parentNode.removeChild(d)};
+  var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+  x.onclick=function(){if(d.parentNode)d.parentNode.removeChild(d)};
+  d.appendChild(a);d.appendChild(x);document.body.appendChild(d);
+  setTimeout(function(){d.classList.add('fade');
+   setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},650)},5000)}
+ function home(){var box=$('rdhome');if(!box)return;
+  var l=ls(LK,null),bm=ls(BK,[]).filter(function(x){return !x.del}),out='';
+  if(l){out+='<div class="card"><h3>继续阅读</h3><div class="rdk"><b>'+esc(l.c||l.t)+'</b>'
+   +'<span>'+(l.n?'第 '+l.i+'/'+l.n+' 篇 · ':'')+ago(l.ts)+'</span></div>'
+   +'<div class="chipnav"><a href="'+esc(l.p)+'#resume">接着上次读</a>'
+   +'<a href="'+esc(l.p)+'">这页开头</a></div></div>'}
+  if(bm.length){out+='<div class="card"><h3>书签</h3><p class="meta">'+bm.length+' 条 · 点标题直接跳转</p>';
+   bm.slice(0,6).forEach(function(x){
+    out+='<div class="bm-item"><a href="'+esc(x.p)+'#bm-'+esc(x.id)+'"><b>'+esc(x.c||x.t)+'</b>'
+     +'<small>'+esc(x.t)+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts)+'</small></a></div>'});
+   out+='<div class="chipnav"><a href="javascript:void(0)" onclick="openBM()">管理全部书签</a></div></div>'}
+  box.innerHTML=out}
+ function normMarks(a){var m={};(a||[]).forEach(function(x){
+   if(!x||!x.id)return;var o=m[x.id];if(!o||(x.ts||0)>(o.ts||0))m[x.id]=x});
+  var now=Date.now(),arr=[];
+  for(var k in m){var x=m[k];if(x.del&&now-(x.ts||0)>90*864e5)continue;arr.push(x)}
+  arr.sort(function(x,y){return (y.ts||0)-(x.ts||0)});
+  var live=arr.filter(function(x){return !x.del}),dead=arr.filter(function(x){return x.del});
+  return dead.concat(live).slice(0,200)}
+ function mergePos(a,b){var out={};[a||{},b||{}].forEach(function(o){for(var k in o){
+   var r=o[k];if(!r)continue;if(!out[k]||(r.ts||0)>(out[k].ts||0))out[k]=r}});
+  var ks=Object.keys(out);
+  if(ks.length>80){ks.sort(function(x,y){return (out[x].ts||0)-(out[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete out[ks[i]]}
+  return out}
+ function mergeLast(a,b){if(!a)return b||null;if(!b)return a;return (a.ts||0)>=(b.ts||0)?a:b}
+ function syCfg(){var c=ls('rd_sync',null)||{};return {url:c.url||'',user:c.user||'',pass:c.pass||'',
+  auto:c.auto===0?0:1,last:c.last||0}}
+ function dal(method,url,user,pass,body){
+  return new Promise(function(res,rej){
+   if(window.AndroidSync&&window.AndroidSync.request){
+    try{var raw=window.AndroidSync.request(method,url,user||'',pass||'',body||'');
+     var r=JSON.parse(raw);
+     if(r.err){rej(new Error(r.err));return}
+     res({status:r.status,text:r.text||''})}catch(e){rej(e)}
+    return}
+   var h={'Content-Type':'application/json'};
+   if(user||pass){try{h['Authorization']='Basic '+btoa(unescape(encodeURIComponent((user||'')+':'+(pass||''))))}catch(e){}}
+   fetch(url,{method:method,headers:h,body:(method==='PUT'?body:undefined),cache:'no-store',mode:'cors'})
+    .then(function(r){return r.text().then(function(t){res({status:r.status,text:t})})})
+    .catch(function(e){rej(e)})})}
+ function syState(t,cls){var e=$('syState');if(!e)return;e.textContent=t;
+  e.style.color=cls==='err'?'#c0392b':(cls==='ok'?'var(--acc)':'')}
+ function syFill(){var c=syCfg();
+  if($('syUrl'))$('syUrl').value=c.url;if($('syUser'))$('syUser').value=c.user;
+  if($('syPass'))$('syPass').value=c.pass;
+  if($('syAuto'))$('syAuto').textContent='自动同步：'+(c.auto?'开':'关');
+  if(c.url)syState(c.last?'上次 '+ago(c.last):'已设置')}
+ function sySave(){var c=syCfg();
+  c.url=($('syUrl')?$('syUrl').value.trim():'');c.user=($('syUser')?$('syUser').value.trim():'');
+  c.pass=($('syPass')?$('syPass').value:'');
+  lss('rd_sync',c);syState(c.url?'已设置':'未设置');return c}
+ function collect(){return {app:'akni',ver:1,updated:Date.now(),
+  pos:ls(RK,{}),last:ls(LK,null),marks:ls(BK,[])}}
+ function applyMerged(m){lss(RK,m.pos||{});if(m.last)lss(LK,m.last);lss(BK,m.marks||[]);
+  renderBM();home()}
+ function syUrlFix(u){u=(u||'').trim();if(u&&u.slice(-1)==='/')u+='akni-sync.json';return u}
+ function syncNow(silent){
+  var c=sySave();
+  if(!c.url){if(!silent)toast('先填 WebDAV 文件地址');return Promise.resolve(false)}
+  syState('同步中…');
+  return dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   var remote=null;
+   if(g.status===200&&g.text){try{remote=JSON.parse(g.text)}catch(e){remote=null}}
+   else if(g.status!==404&&g.status!==200){throw new Error('读取失败 HTTP '+g.status)}
+   var local=collect();
+   var merged={app:'akni',ver:1,updated:Date.now(),
+    pos:mergePos(local.pos,remote&&remote.pos),
+    last:mergeLast(local.last,remote&&remote.last),
+    marks:normMarks((local.marks||[]).concat((remote&&remote.marks)||[]))};
+   applyMerged(merged);
+   return dal('PUT',syUrlFix(c.url),c.user,c.pass,JSON.stringify(merged)).then(function(w){
+    if(w.status<200||w.status>=300)throw new Error('写入失败 HTTP '+w.status);
+    c.last=Date.now();lss('rd_sync',c);syState('已同步 '+(merged.marks.filter(function(x){return !x.del}).length)+' 书签','ok');
+    if(!silent)toast('同步完成');
+    return true})}).catch(function(e){
+    syState('失败：'+(e&&e.message?e.message:'网络错误'),'err');
+    if(!silent)toast('同步失败：'+(e&&e.message?e.message:'网络错误'));
+    return false})}
+ function syTest(){var c=sySave();
+  if(!c.url){toast('先填地址');return}
+  syState('测试中…');
+  dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   if(g.status===200)syState('连接成功','ok');
+   else if(g.status===404)syState('地址可达（还没有文件）','ok');
+   else if(g.status===401||g.status===403)syState('认证失败 401/403','err');
+   else syState('返回 HTTP '+g.status,'err')}).catch(function(e){
+   syState('连接失败','err')})}
+ window.rdSyncNow=syncNow;window.rdSyncTest=syTest;
+ function syExport(){var d=collect();
+  var blob=new Blob([JSON.stringify(d,null,1)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='akni-sync-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);
+   if(a.parentNode)a.parentNode.removeChild(a)},400);toast('已导出文件')}
+ function syImport(file){var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);
+   var local=collect();
+   applyMerged({pos:mergePos(local.pos,d.pos),last:mergeLast(local.last,d.last),
+    marks:normMarks((local.marks||[]).concat(d.marks||[]))});
+   toast('已导入并合并')}catch(e){toast('文件格式不对')}};
+  r.readAsText(file)}
+ function syBind(){
+  ['syUrl','syUser','syPass'].forEach(function(id){var e=$(id);if(e)e.onchange=function(){sySave()}});
+  if($('syNow'))$('syNow').onclick=function(){syncNow(false)};
+  if($('syTest'))$('syTest').onclick=syTest;
+  if($('syAuto'))$('syAuto').onclick=function(){var c=syCfg();c.auto=c.auto?0:1;lss('rd_sync',c);
+   this.textContent='自动同步：'+(c.auto?'开':'关')};
+  if($('syExp'))$('syExp').onclick=syExport;
+  if($('syImp')&&$('syFile')){$('syImp').onclick=function(){$('syFile').click()};
+   $('syFile').onchange=function(){if(this.files&&this.files[0])syImport(this.files[0]);this.value=''}}
+  syFill()}
+ function syAuto(){var c=syCfg();
+  if(!c.auto||!c.url)return;
+  if(Date.now()-(c.last||0)<3e5)return;
+  setTimeout(function(){syncNow(true)},2200)}
+ function handleHash(){var h=decodeURIComponent(location.hash||'');
+  if(h.indexOf('#bm-')===0){var id=h.slice(4);
+   var m=ls(BK,[]).filter(function(x){return x.id===id})[0];
+   if(m)setTimeout(function(){goTo(m.a,m.off)},220);return true}
+  if(h==='#resume'){var r=ls(RK,{})[pkey()];
+   if(r){setTimeout(function(){goTo(r.a,r.off)},220);return true}}
+  return false}
+ window.addEventListener('hashchange',function(){handleHash()});
+ function init(){syBind();var hit=handleHash();
+  if(hit)return;
+  if(secs().length)setTimeout(pill,700);
+  home();syAuto()}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+ else init();
+})();
+</script>
+
+<script>
+(function(){
+ function $(id){return document.getElementById(id)}
+
+ /* ---- 全部页面面板 ---- */
+ window.openNav=function(){var s=$('nvsheet');if(s)s.classList.add('on')};
+ window.closeNav=function(){var s=$('nvsheet');if(s)s.classList.remove('on')};
+
+ /* ---- 图片点击放大 ---- */
+ var lb=null,lbin=null,lbimg=null;
+ function buildLB(){
+  lb=document.createElement('div');lb.id='lb';
+  lbin=document.createElement('div');lbin.id='lbin';
+  lbimg=document.createElement('img');
+  lbin.appendChild(lbimg);lb.appendChild(lbin);
+  var x=document.createElement('button');x.className='lbx';x.textContent='✕';x.title='关闭';
+  x.onclick=function(e){e.stopPropagation();closeLB()};
+  var t=document.createElement('div');t.className='lbt';
+  t.textContent='点图片：原始大小 / 适应屏幕 · 点空白处关闭';
+  lb.appendChild(x);lb.appendChild(t);
+  lb.addEventListener('click',function(e){
+   if(e.target===lb||e.target===lbin)closeLB()});
+  lbimg.addEventListener('click',function(e){e.stopPropagation();
+   lb.classList.toggle('z');
+   if(lb.classList.contains('z')){
+    lbin.scrollLeft=(lbin.scrollWidth-lbin.clientWidth)/2;
+    lbin.scrollTop=(lbin.scrollHeight-lbin.clientHeight)/2}});
+  document.body.appendChild(lb)}
+ function openLB(src,txt){
+  if(!lb)buildLB();
+  lb.classList.remove('z');lbimg.src=src;lbimg.alt=txt||'';
+  lbin.scrollTop=0;lbin.scrollLeft=0;
+  lb.classList.add('on');document.documentElement.style.overflow='hidden'}
+ function closeLB(){if(!lb)return;
+  lb.classList.remove('on');lbimg.src='';
+  document.documentElement.style.overflow=''}
+ document.addEventListener('click',function(e){
+  var im=e.target&&e.target.closest?e.target.closest('figure.cg img,figure.scene img,.chhead .portrait'):null;
+  if(im){e.preventDefault();openLB(im.getAttribute('src'),im.alt)}},true);
+
+ /* ---- 当前章节指示条 ---- */
+ var chip=null,cur=0;
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function short(s,n){s=(s||'').trim();return s.length>n?s.slice(0,n-1)+'…':s}
+ function curSec(){var a=secs(),y=(window.pageYOffset||0)+Math.round(innerHeight*0.35),b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function buildChip(){
+  chip=document.createElement('button');chip.className='rdchip hide';chip.type='button';
+  chip.title='打开章节单';
+  var b=document.createElement('b');var i=document.createElement('i');
+  chip.appendChild(b);chip.appendChild(i);
+  chip.onclick=function(){openChs()};
+  document.body.appendChild(chip)}
+ function updChip(){
+  var a=secs();
+  if(a.length<2){if(chip)chip.classList.add('hide');return}
+  if(!chip)buildChip();
+  var s=curSec(),idx=a.indexOf(s)+1;
+  chip.firstChild.textContent=short(secTitle(s),12);
+  chip.lastChild.textContent=' '+idx+'/'+a.length;
+  chip.classList.remove('hide');
+  if(idx!==cur){cur=idx;
+   var ns=document.querySelectorAll('.chipnav.chnum a');
+   for(var k=0;k<ns.length;k++)ns[k].classList.toggle('on',k===idx-1)}}
+ var chipTid=null;
+ window.addEventListener('scroll',function(){
+  if(chipTid)return;chipTid=setTimeout(function(){chipTid=null;updChip()},260)},{passive:true});
+
+ /* ---- 章节单 ---- */
+ var chs=null;
+ function openChs(){
+  var a=secs();if(!a.length)return;
+  if(!chs){
+   chs=document.createElement('div');chs.id='chs';
+   var mask=document.createElement('div');mask.className='mask';
+   var panel=document.createElement('div');panel.className='panel';
+   var grab=document.createElement('div');grab.className='grab';
+   var hd=document.createElement('div');hd.className='hd';
+   hd.innerHTML='<h3>跳到章节</h3>';
+   var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+   x.onclick=closeChs;hd.appendChild(x);
+   var list=document.createElement('div');list.className='list';
+   for(var i=0;i<a.length;i++){
+    var row=document.createElement('a');row.href='#'+(a[i].id||'');
+    var num=document.createElement('i');num.textContent=(i+1);
+    var sp=document.createElement('span');sp.textContent=secTitle(a[i]);
+    row.appendChild(num);row.appendChild(sp);
+    row.onclick=function(){setTimeout(closeChs,150)};
+    list.appendChild(row)}
+   panel.appendChild(grab);panel.appendChild(hd);panel.appendChild(list);
+   chs.appendChild(mask);chs.appendChild(panel);
+   document.body.appendChild(chs);
+   mask.onclick=closeChs}
+  else{
+   var rows=chs.querySelectorAll('.list a');
+   for(var k=0;k<rows.length;k++)rows[k].classList.toggle('on',k===cur-1)}
+  chs.classList.add('on');
+  var on=chs.querySelector('.list a.on');
+  if(on&&on.scrollIntoView)on.scrollIntoView({block:'center'})}
+ function closeChs(){if(chs)chs.classList.remove('on')}
+
+ /* ---- Esc 关闭全部浮层 ---- */
+ document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape')return;
+  closeNav();closeLB();closeChs();
+  if(window.closeBM)window.closeBM()});
+
+
+ /* ---- 左右滑动切换章节（组页 / 密录页） ---- */
+ (function(){
+  var a = secs(); if (a.length < 2) return;
+  var sx = 0, sy = 0, st0 = 0, ok = false;
+  function cur(){ var y = (window.pageYOffset||0) + innerHeight*0.35, b = 0;
+   for (var i=0;i<a.length;i++){ var t = a[i].getBoundingClientRect().top + (window.pageYOffset||0);
+    if (t<=y) b=i; else break; } return b; }
+  document.addEventListener("touchstart", function(e){
+   if (e.touches.length !== 1) { ok = false; return; }
+   var t = e.target;
+   if (t.closest && t.closest('.topbar,#lb,.panel,#pfwin,#rgstar,.chnum,.rgtools2,.fab,#nvsheet,#chs,#sheet,#bmsheet')) { ok = false; return; }
+   sx = e.touches[0].clientX; sy = e.touches[0].clientY; st0 = Date.now(); ok = true;
+  }, {passive: true});
+  document.addEventListener("touchend", function(e){
+   if (!ok) return; ok = false;
+   var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+   if (Date.now() - st0 > 800 || Math.abs(dx) < 72 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+   var ci = cur(), ni = ci + (dx < 0 ? 1 : -1);
+   if (ni < 0 || ni >= a.length) return;
+   try { a[ni].scrollIntoView({behavior: 'smooth', block: 'start'}); } catch (err) { a[ni].scrollIntoView(true); }
+  }, {passive: true});
+ })();
+
+ /* ---- 启动 ---- */
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',updChip);
+ else updChip();
+})();
+</script>
+(
+<script>
+(function(){
+ var win = null, stage = null, bgEl = null, spBox = null, boxWrap = null, boxName = null,
+     boxText = null, playBtn = null, modeBtn = null, progEl = null, minBtn = null;
+ var secs = function(){ return [].slice.call(document.querySelectorAll('section.ch')); };
+ function secTitle(sec){ var h = sec.querySelector('h2'); if(!h) return '';
+  var c = h.cloneNode(true), m = c.querySelector('.meta'); if(m && m.parentNode) m.parentNode.removeChild(m);
+  return (c.textContent || '').trim(); }
+ var segs = [], curCh = 0, idx = 0, playing = true, mode = 'stage', timer = null;
+ var pool = {};
+ var pfx = 0, pfy = 0, pfRaf = 0, rsRaf = 0, rsTw = 0, rsTh = 0;
+ function place(){ if (win) win.style.transform = 'translate(' + pfx + 'px,' + pfy + 'px)'; }
+ var PF_SIL = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 480"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232936"/><stop offset="1" stop-color="#04050a"/></linearGradient></defs><ellipse cx="100" cy="58" rx="34" ry="38" fill="#232936"/><path fill="url(#g)" d="M100 96 C56 96 42 124 38 154 L16 474 L184 474 L162 154 C158 124 144 96 100 96 Z"/><path fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" d="M100 96 C56 96 42 124 38 154 L20 462"/></svg>') + '")';
+ try{ mode = localStorage.getItem('rd_pf_mode') === 'novel' ? 'novel' : 'stage'; }catch(e){}
+ var geo = null;
+ try{ geo = JSON.parse(localStorage.getItem('rd_pf') || 'null'); }catch(e){}
+
+ /* 当前章节的节拍：标题 / 章内小标题 / 对白（含站位数据）/ 旁白 / 场景 / CG / 选项 */
+ function buildCh(ch){
+  var sec = secs()[ch]; if(!sec) return [];
+  var out = [{t: 'h', el: sec.querySelector('h2'), text: secTitle(sec)}];
+  var body = sec.querySelector('.body');
+  if (!body) return out;
+  var els = body.querySelectorAll('h3.sh, p.dlg, p.nar, figure.scene img, figure.cg img, div.opt');
+  var di = 0;
+  var perf = (window.PFD && window.PFD[ch]) || null;
+  for (var i = 0; i < els.length; i++) {
+   var el = els[i];
+   if (el.tagName === 'H3') { out.push({t: 'h3', el: el, text: el.textContent.trim()}); continue; }
+   if (el.tagName === 'IMG') {
+    var fig = el.closest('figure');
+    out.push({t: fig && fig.classList.contains('cg') ? 'cg' : 'bg', el: fig, src: el.getAttribute('src')});
+    continue;
+   }
+   if (el.hasAttribute('style')) continue;
+   if (el.classList.contains('dlg')) {
+    var nm = el.querySelector('.nm');
+    var rest = el.cloneNode(true); var n2 = rest.querySelector('.nm');
+    if(n2 && n2.parentNode) n2.parentNode.removeChild(n2);
+    out.push({t: 'd', el: el, name: nm ? nm.textContent.trim() : '',
+              text: (rest.textContent || '').trim(),
+              pf: perf && perf[di] ? perf[di] : null});
+    di++;
+   } else if (el.classList.contains('opt')) {
+    out.push({t: 'opt', el: el, text: (el.textContent || '').trim()});
+   } else {
+    out.push({t: 'n', el: el, text: (el.textContent || '').trim()});
+   }
+  }
+  return out;
+ }
+ function curSecIdx(){
+  var a = secs(); if(!a.length) return 0;
+  var y = (window.pageYOffset || 0) + Math.round(innerHeight * 0.35), b = 0;
+  for(var i = 0; i < a.length; i++){
+   var t = a[i].getBoundingClientRect().top + (window.pageYOffset || 0);
+   if(t <= y) b = i; else break;
+  }
+  return b;
+ }
+ function mark(b){
+  var old = document.querySelectorAll('.pfmark');
+  for(var k = 0; k < old.length; k++) old[k].classList.remove('pfmark');
+  if(!b || !b.el || !b.el.classList) return;
+  b.el.classList.add('pfmark');
+  if(mode === 'novel'){ try{ b.el.scrollIntoView({block: 'center', behavior: 'smooth'}); }catch(e){} }
+ }
+ var seekPlay = true;
+ try{ seekPlay = localStorage.getItem('rd_pf_seekplay') !== '0'; }catch(e){}
+ function applyBgFor(i_){
+  var i2 = i_;
+  while (i2 >= 0) { if (segs[i2] && segs[i2].t === 'bg') break; i2--; }
+  if (i2 < 0) { i2 = i_ + 1; while (i2 < segs.length) { if (segs[i2] && segs[i2].t === 'bg') break; i2++; } }
+  if (i2 >= 0 && i2 < segs.length && segs[i2] && segs[i2].t === 'bg') {
+   bgEl.style.backgroundImage = 'url(' + segs[i2].src + ')';
+   bgEl.style.backgroundSize = 'cover';
+   bgEl.classList.remove('cg');
+  }
+ }
+ var SLOTX = {l: 26, m: 50, r: 74};
+ function renderStage(b){
+  var st = b.pf && b.pf[0], f = b.pf && b.pf[1];
+  if (b.t === 'cg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'contain'; bgEl.classList.add('cg'); for (var pn0 in pool) pool[pn0].className = 'pfspr none'; return; }
+  if (b.t === 'bg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'cover'; bgEl.classList.remove('cg'); return; }
+  var want = {};
+  if (st) { for (var sl in st) { var nm2 = st[sl];
+    if (nm2) want[nm2] = SLOTX[sl] || 50; } }
+  if (!Object.keys(want).length && b.name) want[b.name] = 50;
+  for (var nm in pool) if (!(nm in want)) pool[nm].className = 'pfspr none';
+  for (var nm3 in want) {
+   var el = pool[nm3];
+   if (!el) {
+    el = document.createElement('div');
+    var url = window.PFS[nm3] || PF_SIL;
+    el.style.backgroundImage = (url === PF_SIL) ? url : 'url("' + url + '")';
+    var ghost = url === PF_SIL;
+    el.className = 'pfspr none' + (ghost ? ' ghost' : '');
+    el.setAttribute('data-nm', nm3);
+    if (ghost) el.textContent = nm3;
+    spBox.appendChild(el); pool[nm3] = el;
+   }
+   el.style.left = want[nm3] + '%';
+   var lit = f ? (st && st[f] === nm3) : (nm3 === b.name);
+   el.className = 'pfspr ' + (lit ? 'lit' : 'dim');
+  }
+ }
+ function renderBox(b){
+  if (mode === 'novel' || b.t === 'bg' || b.t === 'cg') { boxWrap.style.display = 'none'; return; }
+  boxWrap.style.display = 'block';
+  if (b.t === 'd') {
+   boxName.textContent = b.name || ''; boxName.style.display = b.name ? 'block' : 'none';
+   boxText.textContent = b.text || '……'; boxText.className = 'pftext';
+  } else if (b.t === 'n') {
+   boxName.style.display = 'none'; boxText.textContent = b.text || '……';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'h' || b.t === 'h3') {
+   boxName.style.display = 'none'; boxText.textContent = '—— ' + b.text + ' ——';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'opt') {
+   boxName.style.display = 'none'; boxText.textContent = '『选择』' + b.text;
+   boxText.className = 'pftext pfnar';
+  }
+ }
+ function render(i_){
+  var b = segs[i_]; if(!b) return;
+  mark(b); renderStage(b); renderBox(b);
+  if (progEl) progEl.textContent = '第 ' + (curCh + 1) + '/' + secs().length + ' 章 · ' +
+   (i_ + 1) + '/' + segs.length;
+ }
+ function arm(){ clearTimeout(timer); if (!playing) return;
+  var b = segs[idx]; if (!b) return;
+  var ms = 800 + Math.min(4600, (b.text || '').length * 40) + (b.t === 'bg' || b.t === 'cg' ? 700 : 0);
+  timer = setTimeout(function(){ if (!playing) return; advance(); }, ms); }
+ function advance(){
+  idx++;
+  if (idx >= segs.length) {
+   if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; applyBgFor(0); }
+   else { playing = false; updateBtn();
+    boxWrap.style.display = 'block'; boxName.style.display = 'none';
+    boxText.textContent = '—— 本页演出结束 ——'; return; }
+  }
+  render(idx); arm(); }
+ function updateBtn(){ if (playBtn) playBtn.textContent = playing ? '⏸' : '▶'; }
+ function play(){ playing = true; updateBtn(); arm(); }
+ function pause(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function halt(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function clamp(v, a, b2){ return Math.max(a, Math.min(b2, v)); }
+ function saveGeo(){
+  try{ localStorage.setItem('rd_pf', JSON.stringify({
+   x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight, mode: mode})); }catch(e){} }
+ function applyMode(){
+  document.body.classList.toggle('pfnovel', mode === 'novel');
+  if (modeBtn) modeBtn.textContent = mode === 'stage' ? '小说模式' : '演出模式';
+  if (segs.length) render(idx);
+  try{ localStorage.setItem('rd_pf_mode', mode); }catch(e){}
+ }
+ function build(){
+  win = document.createElement('div'); win.id = 'pfwin';
+   win.style.left = '0px'; win.style.top = '0px';
+  stage = document.createElement('div'); stage.className = 'pfstage';
+  bgEl = document.createElement('div'); bgEl.className = 'pfbg';
+  spBox = document.createElement('div');
+  boxWrap = document.createElement('div'); boxWrap.className = 'pfbox';
+  boxName = document.createElement('div'); boxName.className = 'pfname';
+  boxText = document.createElement('div'); boxText.className = 'pftext';
+  boxWrap.appendChild(boxName); boxWrap.appendChild(boxText);
+  var barEl = document.createElement('div'); barEl.className = 'pfbar';
+  progEl = document.createElement('div'); progEl.className = 'pfprog';
+  function btn(label, title, fn){
+   var b = document.createElement('button'); b.textContent = label; b.title = title;
+   b.onclick = function(ev){ ev.stopPropagation(); fn(); };
+   barEl.appendChild(b); return b; }
+  btn('⏮', '上一章', function(){ if (curCh > 0) { curCh--; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  playBtn = btn('⏸', '自动播放 / 手动点按', function(){ playing ? pause() : play(); });
+  btn('⏭', '下一章', function(){ if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  modeBtn = btn('', '切换：演出对话框 / 小说阅读', function(){
+   mode = mode === 'stage' ? 'novel' : 'stage'; applyMode(); });
+  var seekBtn = btn(seekPlay ? '联动▶' : '联动⏸', '开关：点正文后是否自动播放（▶=自动播放 / ⏸=仅跳转暂停）', function(){
+   seekPlay = !seekPlay;
+   try{ localStorage.setItem('rd_pf_seekplay', seekPlay ? '1' : '0'); }catch(e){}
+   seekBtn.textContent = seekPlay ? '联动▶' : '联动⏸';
+  });
+  var sp = document.createElement('span'); sp.className = 'sp'; barEl.appendChild(sp);
+  var mb = btn('─', '最小化到角落', function(){ minimize(); }); mb.className = 'minb';
+  var xb = btn('✕', '关闭演出', function(){ pfToggle(); }); xb.className = 'xb';
+  barEl.appendChild(progEl);
+  stage.appendChild(bgEl); stage.appendChild(spBox);
+  stage.appendChild(boxWrap); stage.appendChild(barEl);
+  var rs = document.createElement('div'); rs.className = 'pfrs'; rs.title = '拖拽调整大小';
+  win.appendChild(stage); win.appendChild(rs);
+  document.body.appendChild(win);
+  minBtn = document.createElement('button'); minBtn.id = 'pfmin'; minBtn.textContent = '▷ 演出中 · 点击恢复';
+  minBtn.onclick = function(){ restore(); };
+  document.body.appendChild(minBtn);
+  /* 拖动 / 点按推进 */
+  var dst = null;
+  stage.addEventListener('pointerdown', function(e){
+   if (e.target.closest('.pfbar') || e.target.closest('.pfrs')) return;
+   dst = {x: e.clientX, y: e.clientY, gx: pfx, gy: pfy, moved: false, id: e.pointerId};
+   try{ stage.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  stage.addEventListener('pointermove', function(e){
+   if (!dst || e.pointerId !== dst.id) return;
+   var dx = e.clientX - dst.x, dy = e.clientY - dst.y;
+   if (!dst.moved && Math.abs(dx) + Math.abs(dy) < 9) return;
+   dst.moved = true; stage.classList.add('drag');
+   win.classList.add('dragging');
+   pfx = clamp(dst.gx + dx, 4, innerWidth - 64); pfy = clamp(dst.gy + dy, 4, innerHeight - 64);
+   if (!pfRaf) { pfRaf = requestAnimationFrame(function(){ pfRaf = 0; place(); }); }
+  });
+  stage.addEventListener('pointerup', function(e){
+   stage.classList.remove('drag');
+   if (dst && !dst.moved && e.pointerId === dst.id) advance();
+   dst = null; win.classList.remove('dragging'); place(); saveGeo();
+  });
+  stage.addEventListener('pointercancel', function(){ stage.classList.remove('drag'); dst = null; });
+  /* 缩放 */
+  var rs2 = rs;
+  rs2.addEventListener('pointerdown', function(e){
+   e.stopPropagation();
+   var rs0 = {x: e.clientX, y: e.clientY, w: win.offsetWidth, h: win.offsetHeight, id: e.pointerId};
+   function mv(ev){
+    if (ev.pointerId !== rs0.id) return;
+    rsTw = clamp(rs0.w + (ev.clientX - rs0.x), 240, innerWidth - 16);
+    rsTh = clamp(rs0.h + (ev.clientY - rs0.y), 200, innerHeight - 16);
+    if (!rsRaf) { rsRaf = requestAnimationFrame(function(){ rsRaf = 0; win.style.width = rsTw + 'px'; win.style.height = rsTh + 'px'; }); } }
+   function up(){ window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); saveGeo(); }
+   window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up);
+  });
+ }
+ function minimize(){ if (win) win.style.display = 'none'; if (minBtn) minBtn.style.display = 'block'; }
+ function restore(){ if (win) win.style.display = 'block'; if (minBtn) minBtn.style.display = 'none'; }
+ window.pfToggle = function(){
+  var a = secs();
+  if (!win) build();
+  if (win.style.display === 'block') { halt(); win.style.display = 'none';
+   if (minBtn) minBtn.style.display = 'none'; saveGeo(); return; }
+  if (!a.length) { boxText.textContent = '本页没有可演出的剧情'; boxWrap.style.display = 'block';
+   win.style.display = 'block'; return; }
+  var vw = innerWidth, vh = innerHeight;
+  var w = geo && geo.w ? geo.w : Math.min(360, vw - 24);
+  var h = geo && geo.h ? geo.h : Math.min(300, vh - 130);
+  var x = geo && geo.x !== undefined ? geo.x : vw - w - 12;
+  var y = geo && geo.y !== undefined ? geo.y : vh - h - 96;
+  win.style.width = w + 'px'; win.style.height = h + 'px';
+  pfx = clamp(x, 4, vw - 60); pfy = clamp(y, 4, vh - 60); place();
+  win.style.display = 'block'; restore();
+  applyMode();
+  curCh = curSecIdx(); segs = buildCh(curCh); idx = 0;
+  render(idx); playing = true; updateBtn(); arm();
+ };
+ document.addEventListener('click', function(e){
+  if (!win || win.style.display !== 'block') return;
+  if (e.target.closest && (e.target.closest('a') || e.target.closest('#pfwin'))) return;
+  var el = e.target.closest ? e.target.closest('p.dlg, p.nar') : null;
+  if (!el) return;
+  var sec = el.closest('section.ch'); if (!sec) return;
+  var a = secs(), ch = a.indexOf(sec); if (ch < 0) return;
+  var bs = (ch === curCh) ? segs : buildCh(ch);
+  var k = -1; for (var i = 0; i < bs.length; i++) if (bs[i].el === el) { k = i; break; }
+  if (k < 0) return;
+  curCh = ch; segs = bs; idx = k;
+  if (bs[k] && bs[k].t !== 'bg' && bs[k].t !== 'cg') applyBgFor(k);
+  render(idx);
+  if (seekPlay) { if (!playing) { playing = true; updateBtn(); } arm(); }
+  else { clearTimeout(timer); playing = false; updateBtn(); }
+ });
+ window.addEventListener('pagehide', function(){ halt(); });
+})();
+</script>
+)
+
+</body>
+</html>
+<script>bindSearch("#q",".chs li",".grp","#cnt")</script>

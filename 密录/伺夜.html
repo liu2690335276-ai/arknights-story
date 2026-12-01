@@ -1,0 +1,1887 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4">
+<title>伺夜 · 干员密录 · 明日方舟剧情全集</title>
+<script>window.__TM={"": ["linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%)"], "light": ["#faf8f4"], "sepia": ["#f3e8d0"], "ink": ["#f4f1e8"], "green": ["#e7efe1"], "dark": ["#1b1a18"], "ark": ["#0d0e10"], "black": ["#000000"], "terminal": ["#07110b"]};window.__FF=["inherit", "\"PingFang SC\",\"Microsoft YaHei\",sans-serif", "\"Songti SC\",SimSun,serif", "\"Yuanti SC\",\"PingFang SC\",sans-serif"];</script>
+<script>(function(){
+var r=document.documentElement;
+function show(){
+  var c=String(r.className||"").replace(/ ?prehide/g,"");
+  if(c!==r.className)r.className=c;
+}
+function scrollToHash(){
+  var h=decodeURIComponent(location.hash||"").slice(1);
+  if(!h)return;
+  var el=document.getElementById(h);
+  if(el){try{el.scrollIntoView(true)}catch(e){}}
+}
+function restorePos(){
+  var p=null;
+  try{p=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  if(!p||!p.a)return;
+  var el=document.getElementById(p.a);
+  if(el){try{el.scrollIntoView(true)}catch(e){}window.scrollBy(0,p.off||0)}
+}
+try{
+  var s=JSON.parse(localStorage.getItem("rd_settings")||"{}")||{};
+  if(s.fs)r.style.setProperty("--fs",s.fs+"px");
+  if(s.lh)r.style.setProperty("--lh",(s.lh/100).toFixed(2));
+  if(s.fw)r.style.setProperty("--fw",s.fw);
+  if(s.ff!==undefined&&window.__FF[s.ff])r.style.setProperty("--ff",window.__FF[s.ff]);
+  if(s.acc)r.style.setProperty("--acc",s.acc);
+  var th=(s.th||"");
+  if(th&&window.__TM[th]){
+    r.setAttribute("data-theme",th);
+    r.style.background=window.__TM[th][0];
+    var m=document.querySelector("meta[name=theme-color]");
+    if(m)m.content=window.__TM[th][0];
+  }
+}catch(e){}
+try{
+  if("scrollRestoration" in history)history.scrollRestoration="manual";
+  var hasHash=!!location.hash;
+  var last=null;
+  try{last=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  var wantPos=!hasHash&&!!last&&!!last.a&&(last.y||0)>200;
+  if(hasHash||wantPos){
+    r.className=(r.className?r.className+" ":"")+"prehide";
+    var done=false;
+    var settle=function(){
+      if(done)return;
+      done=true;
+      try{if(hasHash)scrollToHash();else restorePos()}catch(e){}
+      setTimeout(show,60);
+    };
+    window.addEventListener("load",settle);
+    setTimeout(settle,900);
+  }
+}catch(e){show()}
+setTimeout(show,1500);
+})();</script>
+<style>
+:root{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--acc:#b0472f;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--fs:16px;--lh:1.85;--fw:400;--rad:12px;
+--ff:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;
+--acc:#e2705a;--card:#232220;--nar:#a8a29a;--sel:#2e2721;
+--spk-s:58%;--spk-l:72%;--spk-l2:80%}}
+html[data-theme="light"]{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+html[data-theme="sepia"]{--bg:#f3e8d0;--fg:#3a3123;--mute:#8b7f6a;--line:#e2d3b4;--card:#fbf3df;--acc:#9a5320;
+--nar:#5c523f;--sel:#f6e6c4;--spk-s:48%;--spk-l:34%;--spk-l2:44%}
+html[data-theme="green"]{--bg:#e7efe1;--fg:#26301f;--mute:#75836b;--line:#cfdcc4;--card:#f2f7ed;--acc:#3d6b31;
+--nar:#4b5943;--sel:#dcebd0;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="dark"]{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;--card:#232220;--acc:#e2705a;
+--nar:#a8a29a;--sel:#2e2721;--spk-s:58%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="black"]{--bg:#000;--fg:#cfcac2;--mute:#7e7870;--line:#2a2825;--card:#0e0e0d;--acc:#e2705a;
+--nar:#9d968c;--sel:#1c1b19;--spk-s:58%;--spk-l:74%;--spk-l2:82%}
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box}
+html{font-size:var(--fs);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-size:var(--fs);line-height:var(--lh);
+font-weight:var(--fw);font-family:var(--ff);
+-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:0 .95rem 4.5rem;
+padding-left:calc(.95rem + var(--sal));padding-right:calc(.95rem + var(--sar));
+padding-bottom:calc(4.5rem + var(--sab))}
+.topbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);
+padding-top:var(--sat)}
+.topbar .in{max-width:44rem;margin:0 auto;display:flex;align-items:center;gap:.15rem;
+padding:.4rem .6rem;overflow:hidden;padding-left:calc(.6rem + var(--sal));
+padding-right:calc(.6rem + var(--sar))}
+.topbar .navs{flex:1;min-width:0;display:flex;align-items:center;gap:.15rem;overflow-x:auto;
+scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent);
+mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent)}
+.topbar .navs::-webkit-scrollbar{display:none}
+.topbar .acts{flex:none;display:flex;align-items:center;gap:.3rem}
+.topbar a{color:var(--mute);font-size:.85rem;padding:.32rem .5rem;border-radius:8px;white-space:nowrap}
+.topbar a:hover{color:var(--fg);background:var(--card);text-decoration:none}
+.topbar a.on{color:var(--acc);font-weight:700}
+.topbar .home{color:var(--fg);font-weight:700}
+.topbar .sp{flex:1}
+.topbar button{background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:8px;
+font-size:.8rem;padding:.28rem .45rem;cursor:pointer}
+header.top{padding:1.6rem 0 .9rem;border-bottom:1px solid var(--line);margin-bottom:1.1rem}
+h1{font-size:1.55rem;margin:0 0 .3rem;line-height:1.35;letter-spacing:.02em}
+h2{font-size:1.2rem;margin:0 0 .2rem;line-height:1.45}
+h3{font-size:1rem}
+.sub,.meta{color:var(--mute);font-size:.85rem;margin:.15rem 0}
+.sub{font-size:.92rem}
+.sum{background:var(--sel);border-left:3px solid var(--acc);border-radius:0 9px 9px 0;
+padding:.5rem .75rem;margin:.55rem 0 .15rem;font-size:.9rem;line-height:1.75;color:var(--nar)}
+.sum b{color:var(--acc);font-size:.72rem;letter-spacing:.12em;margin-right:.45rem;font-weight:700}
+.sum.sm{font-size:.83rem;line-height:1.65;padding:.42rem .62rem;margin:.4rem 0 .1rem;border-left-width:2px}
+p.brief{margin:.1rem 0 .25rem;font-size:.83rem;line-height:1.72;color:var(--mute)}
+p.brief .bl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+padding:0 .28rem;border:1px solid var(--acc);border-radius:4px;opacity:.85}
+p.brief b{color:var(--fg);font-weight:600}
+p.brief .sep{margin:0 .4rem;color:var(--line)}
+p.brief em{font-style:normal;color:var(--nar)}
+p.note{margin:.5rem 0 .35rem;font-size:.9rem;line-height:1.78;color:var(--nar);
+padding:.34rem 0 .34rem .62rem;border-left:2px solid var(--acc);background:var(--sel);
+border-radius:0 8px 8px 0}
+p.note .nl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+vertical-align:.06em}
+p.note .nd{color:var(--mute);font-size:.74rem;margin-left:.45rem;white-space:nowrap}
+p.note.dlg{color:var(--fg);background:transparent;border-left-style:dashed}
+p.note.dlg .nl{color:var(--mute)}
+.fbnote{font-size:.74rem;color:var(--mute);margin:-.35rem 0 .85rem}
+figure.scene.fbscene{margin:.35rem 0 .4rem}
+nav.crumb{font-size:.82rem;color:var(--mute);padding:.7rem 0;display:flex;gap:.35rem;flex-wrap:wrap;
+align-items:center}
+nav.crumb a{color:var(--mute)}nav.crumb a:hover{color:var(--acc)}
+.tag{display:inline-block;font-size:.72rem;color:var(--mute);border:1px solid var(--line);
+border-radius:6px;padding:0 .35rem;margin-right:.3rem;line-height:1.6}
+.chhead{display:flex;gap:1rem;align-items:flex-end}
+.chhead .portrait{width:104px;height:104px;object-fit:cover;object-position:center 12%;
+border-radius:var(--rad);border:1px solid var(--line);flex:none;background:var(--card)}
+.cover{width:100%;aspect-ratio:12/5;object-fit:cover;object-position:center 25%;
+border-radius:var(--rad);border:1px solid var(--line);margin:.9rem 0;display:block;background:var(--card)}
+.cast{margin:.5rem 0 1.2rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:.55rem;margin:.7rem 0 1.2rem}
+.art{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-align:center;
+display:block;color:var(--fg)}
+.art:hover{text-decoration:none;border-color:var(--acc)}
+.art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 10%;display:block;
+background:linear-gradient(180deg,var(--sel),var(--card))}
+.art span{display:block;font-size:.72rem;line-height:1.35;padding:.25rem .1rem .35rem;color:var(--fg);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.art em{display:block;font-size:.66rem;color:var(--mute);font-style:normal;margin-top:-.2rem}
+section.ch{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:2.2rem;
+content-visibility:auto;contain-intrinsic-size:auto 800px}
+section.ch:first-of-type{border-top:0;margin-top:1rem}
+h3.sh{font-size:.95rem;color:var(--mute);font-weight:600;margin:1.8rem 0 .7rem;
+letter-spacing:.08em;border-left:3px solid var(--acc);padding-left:.6rem}
+p{margin:.5rem 0}
+p.nar{color:var(--nar)}
+p.dlg{display:block;margin:.6rem 0}
+p.dlg .nm{color:var(--acc);font-weight:600;margin-right:.5rem}
+figure.scene{margin:1.3rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+figure.scene img{width:100%;max-height:38vh;object-fit:cover;display:block}
+figure.cg{margin:1.4rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#0d0d0d}
+figure.cg img{width:100%;height:auto;display:block}
+.opt{border:1px dashed var(--line);background:var(--sel);border-radius:10px;padding:.6rem .8rem;
+margin:1rem 0;font-size:.9rem}
+.opt b{color:var(--acc);font-weight:600;margin-right:.4rem}
+.opt span{display:inline-block;margin:.12rem .8rem .12rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:1.6rem 0 0;font-size:.9rem}
+.pager a{max-width:48%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:.9rem 1rem;
+margin:.8rem 0}
+.card h3{margin:0 0 .2rem}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1rem 1.05rem;
+margin:.9rem 0}
+.grp h3{margin:0;font-size:1.06rem}
+.grp .gh{display:flex;gap:.85rem;align-items:center}
+.grp .gh img{width:56px;height:56px;border-radius:10px;object-fit:cover;object-position:center 12%;
+border:1px solid var(--line);flex:none;background:var(--sel)}
+.grp .gn{color:var(--mute);font-size:.8rem;margin:.15rem 0 0}
+ol.chs{margin:.7rem 0 0;padding-left:1.35rem;font-size:.92rem}
+ol.chs li{margin:.15rem 0;color:var(--mute)}
+ol.chs li a{color:var(--fg)}
+ol.chs li .wc{font-size:.74rem;color:var(--mute);margin-left:.3rem}
+ol.chs li .nl2{display:block;font-size:.78rem;color:var(--mute);line-height:1.55;
+margin:.1rem 0 .28rem;padding-left:.1rem;border-left:2px solid var(--line);padding-left:.45rem}
+ol.chs li .nl2::before{content:"小结";font-size:.66rem;letter-spacing:.08em;color:var(--acc);
+margin-right:.35rem;opacity:.75}
+.bar{position:sticky;top:2.55rem;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);
+padding:.5rem 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+#q{flex:1;min-width:9rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.92rem}
+#q:focus{outline:2px solid var(--acc);outline-offset:1px}
+select{padding:.42rem .5rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.85rem;max-width:45vw}
+.cnt{color:var(--mute);font-size:.78rem}
+.hidden{display:none!important}
+table.tb{width:100%;border-collapse:collapse;font-size:.86rem;margin:.4rem 0}
+table.tb th,table.tb td{border-bottom:1px solid var(--line);padding:.3rem .35rem;text-align:left;
+vertical-align:top}
+table.tb th{color:var(--mute);font-weight:600;white-space:nowrap}
+.kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .5rem;font-size:.88rem;margin:.5rem 0}
+.kv dt{color:var(--mute)}
+.kv dd{margin:0}
+.opcard{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.opcard img{width:46px;height:46px;border-radius:50%;flex:none;border:1px solid var(--line)}
+.opcard .st{width:8rem;flex:none}
+.opcard .st b{display:block;font-size:.94rem}
+.opcard .st small{color:var(--mute);font-size:.74rem}
+.opcard .ls{font-size:.83rem;line-height:1.7;color:var(--nar)}
+.ecard{display:grid;grid-template-columns:64px 1fr;gap:.7rem;padding:.7rem 0;border-bottom:1px solid var(--line);
+content-visibility:auto;contain-intrinsic-size:auto 120px}
+.ecard img{width:64px;height:64px;object-fit:contain;background:var(--sel);border-radius:10px;
+border:1px solid var(--line)}
+.ecard b{font-size:.94rem}
+.ecard .stats{color:var(--mute);font-size:.76rem;margin-top:.15rem}
+.ecard details{font-size:.82rem;color:var(--nar);margin-top:.25rem}
+.ecard summary{cursor:pointer;color:var(--mute);font-size:.78rem}
+.stg{display:flex;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid var(--line);
+font-size:.9rem;flex-wrap:wrap}
+.stg .cd{font-weight:700;color:var(--acc);min-width:4.2rem}
+.stg .m{color:var(--mute);font-size:.78rem}
+.actcard{display:grid;grid-template-columns:1fr;gap:.5rem;background:var(--card);border:1px solid var(--line);
+border-radius:var(--rad);padding:.7rem;margin:.8rem 0;content-visibility:auto;contain-intrinsic-size:auto 220px}
+.actcard img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:8px;background:var(--sel)}
+.actcard h3{margin:.1rem 0;font-size:1rem}
+.chipnav{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}
+.chipnav a{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;
+color:var(--mute);background:var(--card)}
+.chipnav a:hover{color:var(--fg);border-color:var(--acc);text-decoration:none}
+.tocbar{position:sticky;top:calc(2.55rem + var(--sat));z-index:19;background:var(--bg);padding:.4rem 0;
+border-bottom:1px solid var(--line);display:flex;gap:.5rem;align-items:center}
+.tocbar select{flex:1;max-width:none}
+.fab{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(.9rem + var(--sab));z-index:40;
+width:2.6rem;height:2.6rem;border-radius:50%;
+border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1rem;display:flex;
+align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+footer{margin-top:2.6rem;padding-top:.9rem;border-top:1px solid var(--line);color:var(--mute);font-size:.76rem}
+footer p{margin:0}footer p+p{margin-top:.55rem}
+footer .sig{font-size:.66rem;opacity:.7;letter-spacing:.05em}
+@media(max-width:600px){
+ .wrap{padding:0 .8rem 4rem;padding-left:calc(.8rem + var(--sal));
+ padding-right:calc(.8rem + var(--sar));padding-bottom:calc(4rem + var(--sab))}
+ h1{font-size:1.3rem}
+ h2{font-size:1.08rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:.45rem}
+ .art span{font-size:.66rem}
+ .chhead .portrait{width:76px;height:76px}
+ .opcard .st{width:6rem}
+ .cover{aspect-ratio:4/3}
+ figure.scene img{max-height:30vh}
+ .stg{font-size:.86rem}
+}
+/* ---- 平板 / 大屏：放宽正文宽度，放大图与立绘 ---- */
+@media(min-width:760px){
+ .wrap,.topbar .in{max-width:min(92vw,46rem)}
+ header.top{padding:1.9rem 0 1rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:.68rem}
+ .chhead .portrait{width:120px;height:120px}
+ figure.scene img{max-height:46vh}
+ .card{padding:1.05rem 1.2rem}
+}
+@media(min-width:1000px){
+ .wrap,.topbar .in{max-width:min(90vw,54rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+ figure.scene img{max-height:50vh}
+ figure.cg img{max-height:70vh;object-fit:contain}
+ .chhead .portrait{width:132px;height:132px}
+ h1{font-size:1.7rem}
+ h2{font-size:1.28rem}
+}
+@media(min-width:1400px){
+ .wrap,.topbar .in{max-width:min(84vw,64rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}
+ figure.scene img{max-height:56vh}
+}
+/* 横屏手机 / 矮屏：压缩纵向留白 */
+@media(orientation:landscape) and (max-height:560px){
+ header.top{padding:1rem 0 .7rem}
+ figure.scene img{max-height:52vh}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
+}
+/* ---- 说话人配色 ---- */
+body.spk1 p.dlg .nm,body.spk1 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+body.spk2 p.dlg{color:var(--spk-c,var(--fg))}
+body.spk2 p.dlg .nm,body.spk2 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+/* ---- 阅读设置面板 ---- */
+.fab.set{bottom:calc(4rem + var(--sab));font-size:1.05rem}
+.fab:active{transform:scale(.94)}
+#sheet{position:fixed;inset:0;z-index:60;display:none}
+#sheet.on{display:block}
+#sheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#sheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:88vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(.9rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateX(-50%) translateY(26px);opacity:.4}
+to{transform:translateX(-50%) translateY(0);opacity:1}}
+#sheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#sheet .hd{display:flex;align-items:center;gap:.5rem}
+#sheet .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#sheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#sheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+#sheet .pv{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.6rem .75rem;
+margin:.6rem 0 .1rem}
+#sheet .pv .who{font-size:.76rem;font-weight:600;color:var(--acc);margin-bottom:.2rem;letter-spacing:.03em}
+#sheet .pv p{margin:0;color:var(--nar);font-size:calc(var(--fs) * .95);line-height:var(--lh)}
+#sheet .sec{padding:.6rem 0;border-bottom:1px dashed var(--line)}
+#sheet .sec:last-of-type{border-bottom:0}
+#sheet .lbl{display:flex;align-items:baseline;justify-content:space-between;font-size:.76rem;
+color:var(--mute);margin-bottom:.42rem;letter-spacing:.04em}
+#sheet .lbl b{color:var(--fg);font-size:.82rem;font-weight:600;letter-spacing:0}
+#sheet .stp{display:grid;grid-template-columns:2.3rem 1fr 2.3rem;gap:.5rem;align-items:center}
+#sheet .stp button{height:1.9rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.82rem;cursor:pointer}
+#sheet .stp button:hover{border-color:var(--acc);color:var(--acc)}
+#sheet .stp input{width:100%;accent-color:var(--acc);height:1.3rem}
+#sheet .seg{display:flex;gap:.35rem;flex-wrap:wrap}
+#sheet .seg button{flex:1;min-width:3.2rem;padding:.42rem .3rem;border:1px solid var(--line);
+border-radius:9px;background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer;
+transition:.12s;white-space:nowrap}
+#sheet .seg button:hover{border-color:var(--acc)}
+#sheet .seg button.on{background:var(--acc);color:#fff;border-color:transparent;
+box-shadow:0 2px 9px rgba(0,0,0,.14)}
+#sheet .th{display:flex;gap:.4rem}
+#sheet .th button{flex:1;height:2.85rem;border-radius:11px;border:1px solid var(--line);cursor:pointer;
+font-size:.66rem;display:flex;align-items:flex-end;justify-content:center;padding:0 0 .22rem;
+color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5);transition:.12s;letter-spacing:.03em}
+#sheet .th button:hover{transform:translateY(-1px)}
+#sheet .th button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+#sheet .acc{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+#sheet .acc i{width:1.45rem;height:1.45rem;border-radius:50%;cursor:pointer;
+border:1px solid rgba(0,0,0,.14);display:inline-block;transition:.12s}
+#sheet .acc i:hover{transform:scale(1.12)}
+#sheet .acc i.on{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--acc)}
+#sheet .acc input[type=color]{width:2rem;height:1.85rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);padding:0;cursor:pointer}
+#sheet .acc button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:9px;
+padding:.38rem .55rem;font-size:.76rem;cursor:pointer}
+#sheet .acc button:hover{border-color:var(--acc)}
+#sheet .foot{display:flex;gap:.55rem;margin-top:.8rem}
+#sheet .foot button{flex:1;padding:.6rem;border-radius:11px;border:1px solid var(--line);
+background:var(--card);color:var(--fg);font-size:.86rem;cursor:pointer}
+#sheet .foot button.pri{background:var(--acc);color:#fff;border-color:transparent;font-weight:600}
+.sy{display:flex;flex-direction:column;gap:.42rem;margin-top:.15rem}
+.sy input{width:100%;padding:.45rem .6rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.82rem}
+.sy input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.syb{display:flex;gap:.4rem;margin-top:.45rem;flex-wrap:wrap}
+.syb button{flex:1;min-width:5.2rem;padding:.42rem .4rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer}
+.syb button:hover{border-color:var(--acc);color:var(--acc)}
+.syhint{color:var(--mute);font-size:.72rem;line-height:1.65;margin:.5rem 0 0}
+@media(max-width:600px){
+ #sheet .panel{max-width:none;border-radius:16px 16px 0 0;padding-left:.9rem;padding-right:.9rem}
+ #sheet .seg button{min-width:2.7rem;font-size:.74rem;padding:.4rem .2rem}
+ #sheet .th button{height:2.45rem;font-size:.6rem}
+ #sheet .pv p{font-size:calc(var(--fs) * .92)}
+}
+/* ---- 书签 / 阅读进度 ---- */
+#rdtoast{position:fixed;left:50%;bottom:5rem;transform:translate(-50%,10px);z-index:80;
+background:rgba(28,26,24,.93);color:#fff;font-size:.8rem;padding:.5rem .95rem;border-radius:999px;
+opacity:0;pointer-events:none;transition:.22s;max-width:86vw;text-align:center}
+#rdtoast.on{opacity:1;transform:translate(-50%,0)}
+.resume{position:fixed;left:calc(.8rem + var(--sal));bottom:calc(3.7rem + var(--sab));z-index:45;
+display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+border-radius:999px;padding:.4rem .35rem .4rem .8rem;font-size:.78rem;
+box-shadow:0 4px 18px rgba(0,0,0,.16);max-width:calc(100vw - 5.6rem);
+transition:opacity .55s,transform .55s}
+.resume.fade{opacity:0;transform:translateY(8px);pointer-events:none}
+.resume a{color:var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:15rem}
+.resume .x{border:0;background:transparent;color:var(--mute);font-size:.82rem;cursor:pointer;padding:.1rem .25rem}
+#bmsheet{position:fixed;inset:0;z-index:62;display:none}
+#bmsheet.on{display:block}
+#bmsheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#bmsheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:82vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.6rem 1rem calc(1rem + var(--sab));
+box-shadow:0 -10px 40px rgba(0,0,0,.22);animation:up .2s ease-out}
+#bmsheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#bmsheet .hd{display:flex;align-items:center;gap:.5rem}
+#bmsheet .hd h3{margin:0;font-size:1rem}
+#bmsheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.9rem;height:1.9rem;border-radius:9px}
+#bmsheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+.bm-add{width:100%;margin:.55rem 0 .2rem;padding:.6rem;border-radius:11px;border:1px dashed var(--line);
+background:var(--card);color:var(--fg);font-size:.88rem;cursor:pointer}
+.bm-add:hover{border-color:var(--acc);color:var(--acc)}
+.bm-list{display:flex;flex-direction:column}
+.bm-item{display:flex;gap:.5rem;align-items:flex-start;padding:.62rem 0;border-bottom:1px solid var(--line)}
+.bm-item:last-child{border-bottom:0}
+.bm-item a{flex:1;min-width:0;color:var(--fg);font-size:.9rem;line-height:1.45}
+.bm-item a:hover{color:var(--acc);text-decoration:none}
+.bm-item a b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bm-item a small{display:block;color:var(--mute);font-size:.72rem;margin-top:.12rem}
+.bm-item .del{border:0;background:transparent;color:var(--mute);font-size:.8rem;cursor:pointer;
+padding:.25rem .35rem;border-radius:8px}
+.bm-item .del:hover{background:var(--sel);color:var(--acc)}
+.bm-empty{color:var(--mute);font-size:.84rem;line-height:1.75;padding:.9rem 0}
+#rdhome .rdk{display:flex;align-items:center;gap:.7rem}
+#rdhome .rdk b{font-size:.92rem;font-weight:600}
+#rdhome .rdk span{color:var(--mute);font-size:.78rem}
+.sr{padding:.62rem 0;border-bottom:1px solid var(--line)}
+.sr .sh{display:flex;gap:.5rem;align-items:baseline;font-size:.76rem;color:var(--mute);margin-bottom:.18rem}
+.sr .sh a{color:var(--mute)}
+.sr .st{font-size:.85rem;line-height:1.65;color:var(--nar);margin:0}
+.sr .st b{color:var(--acc);font-weight:600;margin-right:.4rem}
+mark{background:var(--sel);color:var(--fg);border-bottom:1px solid var(--acc);padding:0 .05em}
+.sechit{display:flex;gap:.5rem;align-items:baseline;padding:.4rem 0;border-bottom:1px dashed var(--line);
+font-size:.86rem}
+.sechit small{color:var(--mute);font-size:.72rem}
+:root{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+@media (prefers-color-scheme:dark){:root{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}}
+html[data-theme="light"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="sepia"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="green"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="dark"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+html[data-theme="ark"]{--bg:#0d0e10;--fg:#e7e4dd;--mute:#8b8880;--line:#2a2d31;--card:#15171a;--nar:#b8b3a9;--sel:#1d1a13;--acc:#e8a33d;--spk-s:55%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="ink"]{--bg:#f4f1e8;--fg:#1f1d19;--mute:#7d776a;--line:#ddd7c8;--card:#fbf8f0;--nar:#4d483f;--sel:#e9e3d1;--acc:#2f5d50;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="terminal"]{--bg:#07110b;--fg:#b8f0c8;--mute:#6f9c7f;--line:#1e3a28;--card:#0c1a12;--nar:#8fc7a2;--sel:#0f2418;--acc:#46d17f;--spk-s:60%;--spk-l:70%;--spk-l2:80%}
+html[data-theme="black"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+p.dlg[data-c="0"]{--spk-c:var(--c0)}
+p.dlg[data-c="1"]{--spk-c:var(--c1)}
+p.dlg[data-c="2"]{--spk-c:var(--c2)}
+p.dlg[data-c="3"]{--spk-c:var(--c3)}
+p.dlg[data-c="4"]{--spk-c:var(--c4)}
+p.dlg[data-c="5"]{--spk-c:var(--c5)}
+p.dlg[data-c="6"]{--spk-c:var(--c6)}
+p.dlg[data-c="7"]{--spk-c:var(--c7)}
+p.dlg[data-c="8"]{--spk-c:var(--c8)}
+p.dlg[data-c="9"]{--spk-c:var(--c9)}
+p.dlg[data-c="10"]{--spk-c:var(--c10)}
+p.dlg[data-c="11"]{--spk-c:var(--c11)}
+p.dlg[data-c="12"]{--spk-c:var(--c12)}
+p.dlg[data-c="13"]{--spk-c:var(--c13)}
+
+/* ---- 视觉收紧：更小的圆角、更薄的描边、更克制的强调 ---- */
+.card,.grp,.opt,.actcard,figure.scene,figure.cg,.cover,.chhead .portrait{border-radius:5px}
+.art{border-radius:4px}
+#q,.topbar button,.topbar a,.chipnav a,.stg,.kv,.sheet .panel{border-radius:6px}
+.sum,.sum.sm,p.note{border-radius:0 4px 4px 0}
+.sum{border-left-width:2px}
+p.note{border-left-width:2px;background:transparent;padding-left:.7rem}
+.fab{box-shadow:0 1px 6px rgba(0,0,0,.18)}
+h1,h2{letter-spacing:.01em}
+.meta,.sub,.fbnote,.cnt{letter-spacing:.01em}
+#sheet .th{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+#sheet .th button{height:2.2rem;border-radius:5px;font-size:.6rem;font-weight:600}
+#sheet .th button[data-th=""]{text-shadow:0 1px 2px rgba(0,0,0,.7)}
+/* ---- v2.9：图片放大 / 章节指示 / 全部页面 / 章节单 ---- */
+#lb{position:fixed;inset:0;z-index:120;display:none;background:rgba(2,3,4,.94)}
+#lb.on{display:block}
+#lbin{position:absolute;inset:0;overflow:auto;-webkit-overflow-scrolling:touch;
+display:flex;align-items:flex-start;justify-content:center;padding:2.6rem .4rem calc(2.4rem + var(--sab))}
+#lb img{display:block;max-width:100%;margin:auto;border-radius:4px}
+#lb.z img{max-width:none}
+#lb .lbx{position:fixed;top:calc(.55rem + var(--sat));right:calc(.55rem + var(--sar));width:2.3rem;height:2.3rem;
+border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(18,19,22,.72);color:#eee;
+font-size:1rem;cursor:pointer;z-index:2;line-height:1}
+#lb .lbt{position:fixed;left:0;right:0;bottom:calc(.7rem + var(--sab));text-align:center;color:#cfcac2;
+font-size:.72rem;opacity:.78;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.6);letter-spacing:.02em}
+.rdchip{position:fixed;left:calc(.75rem + var(--sal));bottom:calc(.8rem + var(--sab));z-index:44;
+display:flex;align-items:center;gap:.45rem;background:rgba(12,13,15,.82);border:1px solid rgba(255,255,255,.16);
+color:var(--fg);border-radius:999px;padding:.44rem .8rem;font-size:.78rem;cursor:pointer;
+box-shadow:0 3px 12px rgba(0,0,0,.3);max-width:min(60vw,17rem);backdrop-filter:blur(6px)}
+.rdchip b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.rdchip i{font-style:normal;color:var(--mute);flex:none;font-size:.72rem}
+.rdchip.hide{display:none}
+.rdchip:active{transform:scale(.97)}
+p.brief a{color:var(--fg);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--line)}
+p.brief a:hover{color:var(--acc);border-color:var(--acc)}
+.chipnav.chnum{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.2rem;margin-bottom:.2rem}
+.chipnav.chnum::-webkit-scrollbar{display:none}
+.chipnav.chnum a{flex:none;min-width:2rem;text-align:center}
+.chipnav.chnum a.on{color:var(--acc);border-color:var(--acc);font-weight:700}
+#nvsheet,#chs{position:fixed;inset:0;z-index:63;display:none}
+#nvsheet.on,#chs.on{display:block}
+#nvsheet .mask,#chs .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#nvsheet .panel,#chs .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:86vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(1rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+#nvsheet .grab,#chs .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#nvsheet .hd,#chs .hd{display:flex;align-items:center;gap:.5rem}
+#nvsheet .hd h3,#chs .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#nvsheet .hd .x,#chs .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#nvsheet .hd .x:hover,#chs .hd .x:hover{background:var(--sel);color:var(--fg)}
+#nvsheet .nv{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.6rem 0 .3rem}
+#nvsheet .nv a{display:flex;flex-direction:column;align-items:center;justify-content:center;
+padding:.9rem .3rem;border:1px solid var(--line);border-radius:12px;background:var(--card);
+color:var(--fg);font-size:.86rem;font-weight:600;text-decoration:none}
+#nvsheet .nv a:active{transform:scale(.97)}
+#nvsheet .nv a.on{border-color:var(--acc);color:var(--acc)}
+#chs .list{margin:.5rem 0 .3rem}
+#chs .list a{display:flex;gap:.6rem;align-items:baseline;padding:.52rem .55rem;border-radius:9px;
+color:var(--fg);text-decoration:none;border-bottom:1px dashed var(--line)}
+#chs .list a:last-child{border-bottom:0}
+#chs .list a i{font-style:normal;color:var(--mute);font-size:.74rem;flex:none;min-width:1.7rem}
+#chs .list a span{font-size:.87rem;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#chs .list a.on{background:var(--sel)}
+#chs .list a.on i,#chs .list a.on span{color:var(--acc);font-weight:600}
+/* ---- v2.9：剧情演出悬浮播放器 ---- */
+#pfwin{position:fixed;z-index:70;width:340px;height:280px;background:#000;border:1px solid var(--line);
+border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}
+#pfwin.dragging .pfspr{transition:none!important}
+#pfwin.dragging .pfbox{backdrop-filter:none}
+#pfwin.dragging .pfbg{transition:none}
+#pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:
+ radial-gradient(circle at 50% 30%,#141822 0%,#07090d 100%);cursor:grab;touch-action:none}
+#pfwin .pfstage.drag{cursor:grabbing}
+#pfwin .pfbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55;
+filter:brightness(.8);transition:background-image .3s,opacity .3s}
+#pfwin .pfbg.cg{opacity:1;filter:none;background-size:contain;background-repeat:no-repeat;
+background-position:center}
+#pfwin .pfspr{position:absolute;bottom:12%;height:72%;width:42%;background-size:contain;
+background-repeat:no-repeat;background-position:bottom center;transform:translateX(-50%);
+transition:left .28s,opacity .28s,filter .28s;will-change:left}
+#pfwin .pfspr.dim{opacity:.4;filter:brightness(.4) saturate(.85)}
+#pfwin .pfspr.lit{opacity:1;filter:brightness(1.06) drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+#pfwin .pfspr.none{opacity:0}
+#pfwin .pfspr.ghost{
+border-radius:16px 16px 0 0;display:flex;align-items:flex-end;justify-content:center;
+color:#8d97a8;font-size:.62rem;padding-bottom:6px;text-align:center;
+text-shadow:0 1px 4px rgba(0,0,0,.9)}
+#pfwin .pfbox{position:absolute;left:0;right:0;bottom:0;background:rgba(8,9,12,.8);
+padding:.4rem .6rem .5rem;backdrop-filter:blur(4px)}
+#pfwin .pfname{font-size:.72rem;font-weight:700;color:var(--acc);margin-bottom:.12rem}
+#pfwin .pftext{font-size:.8rem;line-height:1.55;color:var(--fg);min-height:2.4em;max-height:4.3em;overflow:hidden}
+#pfwin .pftext.pfnar{color:#b9c4d4}
+#pfwin .pfbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:.28rem;
+padding:.28rem .4rem;background:linear-gradient(rgba(0,0,0,.6),transparent);z-index:5}
+#pfwin .pfbar button{border:1px solid rgba(255,255,255,.25);background:rgba(15,16,20,.65);color:#eee;
+border-radius:7px;font-size:.72rem;padding:.18rem .45rem;cursor:pointer;font-family:inherit}
+#pfwin .pfbar button:hover{border-color:var(--acc);color:var(--acc)}
+#pfwin .pfbar .sp{flex:1}
+#pfwin .pfbar .minb,#pfwin .pfbar .xb{width:1.5rem;height:1.5rem;padding:0;text-align:center}
+#pfwin .pfprog{position:absolute;top:.34rem;left:.4rem;font-size:.66rem;color:#aeb6c2;z-index:5;
+text-shadow:0 1px 3px rgba(0,0,0,.7);pointer-events:none}
+#pfwin .pfrs{position:absolute;right:0;bottom:0;width:18px;height:18px;cursor:nwse-resize;z-index:6;
+background:linear-gradient(135deg,transparent 50%,rgba(255,255,255,.5) 50%)}
+#pfmin{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(7.6rem + var(--sab));z-index:69;
+border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;
+padding:.4rem .85rem;font-size:.78rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25);display:none}
+body.pfnovel .pfmark{background:var(--sel);border-radius:8px;box-shadow:0 0 0 2px var(--sel)}
+html.prehide body{visibility:hidden}
+html.prehide body{visibility:hidden}
+body.pfnovel #pfwin .pfbox{display:none}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><div class="navs"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html" class="on">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div><div class="acts"><button onclick="pfToggle()" title="剧情演出：悬浮播放器（可拖动 / 缩放 / 最小化）">▷</button><button onclick="openNav()" title="全部页面">☰</button><button onclick="openBM()" title="书签">☆</button><button onclick="openSheet()" title="阅读设置：字号 · 配色 · 说话人颜色">Aa</button></div></div></div>
+<div class="wrap">
+<nav class="crumb"><a href="../index.html">目录</a><span>›</span><a href="../密录/index.html">干员密录</a></nav>
+<header class="top chhead"><img class="portrait" src="../images/portrait/310351bff7.webp" alt=""><div><h1>伺夜 · 干员密录</h1><p class="sub">2 篇 · 1.0 万字 · <a href="../干员/伺夜.html">干员档案</a></p></div></header>
+<section class="ch" id="m1"><h2>密录 1<span class="meta"> · 5079 字</span></h2><p class="note"><span class="nl">小结</span>莱昂图索看向一个方向，那里，站着一名萨科塔神父。 一个又一个的问题不断地抛向莱昂图索，对他的质疑声和谩骂声充斥着整个法庭。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>莱昂图索、拉维妮娅、沉着的家族陪审员</b> 等 7 人<span class="sep">｜</span>涉及 <b>叙拉古、贝洛内</b><span class="sep">｜</span><em>「倒不如说，她现在主动站出来审判莱昂图索，就是急着想要和贝洛内撇清关系吧。」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E4%BC%BA%E5%A4%9C/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/1" target="_blank" rel="noopener">PRTS 原文</a></p>
+<figure class="scene"><img src="../images/bg/3d861f151b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm">敏锐的家族陪审员</b>啧啧，今天的法庭可真热闹。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>今天的审判对一般市民开放，还会同步现场直播，凑热闹的人可太多了。</p>
+<p class="dlg" data-c="6"><b class="nm">敏锐的家族陪审员</b>呵，我还是头一次看到那些代表不同家族的陪审员到得如此整齐。这与其说是一场审判，不如说是一场新闻发布会。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>毕竟，今天站上法庭的，可是莱昂图索·贝洛内。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>西西里夫人下达了“家族不得介入新城市”的命令，却没有说她打算怎么办，所有人正摸不着头脑呢。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>如今，代表西西里夫人的法院终于有所动作了，当然万众瞩目。</p>
+<p class="dlg" data-c="6"><b class="nm">敏锐的家族陪审员</b>不过，审判他的可是那个拉维妮娅，她和贝洛内的关系可是众所周知的。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>贝洛内都已经被除名了，她还能和贝洛内有什么关系。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>倒不如说，她现在主动站出来审判莱昂图索，就是急着想要和贝洛内撇清关系吧。</p>
+<p class="dlg" data-c="6"><b class="nm">敏锐的家族陪审员</b>加上西西里夫人明确出现在了这座城市，她这样也是给自己名义上的主子作个秀。</p>
+<p class="dlg" data-c="6"><b class="nm">敏锐的家族陪审员</b>倒是打得好算盘。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>谁知道呢。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>无论如何，既然贝纳尔多是那场混乱的主谋，他的儿子当然脱不了干系，今天的审判，应当会给我们一个答案。</p>
+<p class="dlg" data-c="6"><b class="nm">敏锐的家族陪审员</b>说得也是。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>看，法官来了。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>安静。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>想必有许多人对今天的审判感到不解。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>这也是理所当然的事情，因为许多人只知道今天要审判的人，却不知道今天要审理的案件内容。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>请各位少安毋躁。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>……</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>想必没有人会忘记，一周前的那一天。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>那一天发生了太多的事情，食品安全部部长卢比奥的广播，以及随之而来的，席卷全城的混乱。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>有许多人在那场混乱中丧命，也有许多人对那场混乱感到恐慌。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>所幸，这场混乱最后得到了平息。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>现在，许多人已经知道，引起这场混乱的，正是同样在这场混乱中殒命的贝纳尔多·贝洛内本人。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>然而，他的目的，他的动机，却始终是一个谜。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>而在那次事件中，有另外一个人也扮演了重要的角色。那个人，正是贝纳尔多·贝洛内之子，莱昂图索·贝洛内。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>把人带上来。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>安静。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>在场的各位，有的可能第一次见到我，有的可能早就知道我了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>还是做一个自我介绍吧，我叫莱昂图索·贝洛内，现在只是一个普通人。</p>
+<p class="dlg" data-c="1"><b class="nm">陪审员</b>普通人？你不是贝洛内家族的少爷吗？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我曾经是，而现在，我已经不再属于任何家族。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我知道你们有很多疑问，我会一一解释，不过，首先应当让各位了解，父亲到底做了什么，事情又为何会走到今天这一步。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>这一切，恐怕要从建设部部长卡拉奇之死说起……</p>
+<p class="nar">站在法庭中央，众目睽睽之下，莱昂图索却没有丝毫紧张。</p>
+<p class="nar">他有条不紊地从那场刺杀开始叙述，将这次事情的全貌向所有人展现。</p>
+<figure class="scene"><img src="../images/bg/dc58f5d6c2.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>关于新城市的归属，各个家族那边，看起来已经收到了消息。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我知道。“新的移动城市不允许任何家族介入。”</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>她愿意压制住其他家族，足以证明，在那场对话中，她并没有欺骗我们。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>但是，从我了解的情况来看，她既没有说新的移动城市将交给谁管理，也没有说明理由。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>灰厅的运转向来如此。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>西西里夫人不需要解释一切，她的命令总是绝对的。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>但我们需要。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>现在，关于新城市的一切正闹得满城风雨，我们必须给所有人一个交代。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>是啊，这也是我们眼前的第一个难题。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>这一切来得太突然了，难道我要做个演讲，告诉他们，“我们将要打造一座没有家族的城市”？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>那样只会把所有人都吓跑。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>新的城市中，如果只有你，我，切利尼娜，还有那些相信卢比奥的官员们存在，那我们在第一步就失败了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我猜，西西里夫人也想看看，我们会怎么解决这个问题吧。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>……你看起来已经有想法了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>对。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我想请你逮捕我，拉维妮娅。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>你说什么？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>父亲的所作所为，无论其中蕴含着他怎样的思绪，终究是引起了如此大的混乱。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>需要有人给所有人一个交代。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>但是……</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>而且，我的所作所为也是一样的，不是吗？</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>……</p>
+<figure class="scene"><img src="../images/bg/3d861f151b.webp" alt="" loading="lazy"></figure>
+<p class="nar">刺杀卡拉奇的自导自演，与萨卢佐的联手，对罗塞蒂领袖的刺杀，以及最后启动次级核心区的分离程序。</p>
+<p class="nar">每一件事都不是秘密，但是，当人们得知这背后的推手竟是贝纳尔多时，还是引得法庭内部惊呼连连。</p>
+<p class="nar">莱昂图索尽可能客观地，以他所掌握的信息，将父亲的计划和盘托出。</p>
+<p class="nar">最后，在经过了长达一个小时的叙述后，故事终于抵达了尾声。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我知道你们之中有不少人代表各个家族而来，我猜，你们也已经听到了一些风声。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>那个传言是对的。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>这一切都是我父亲的手笔，而他之所以要这么做，为的正是——</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>“一个没有家族的叙拉古”。</p>
+<p class="dlg" data-c="2"><b class="nm">疑惑的旁听官员</b>一个家族的领袖，却是那个想要毁灭所有家族的人，这怎么可能！</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>是啊，就算是我这个做儿子的，在了解到这一切的时候，也是震惊的。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>这个想法，在父亲的心中扎根了数十年，直到现在，终于开花结果。</p>
+<p class="dlg" data-c="6"><b class="nm">敏锐的家族陪审员</b>莱昂图索，别装了。你的父亲已经死了，而你还活着，所以你才想用这种鬼话来为自己脱罪吧。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>毕竟，新城市的归属，我们一清二楚。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……我并不介意被代表家族的人这样指责，只要这样能够让你们满意。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>……</p>
+<p class="dlg" data-c="12"><b class="nm">疑惑的市民</b>如果这一切的幕后黑手是他，为什么他也死了？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……</p>
+<p class="nar">狼之主。</p>
+<p class="nar">莱昂图索几乎要脱口而出，最终却还是压回心中。</p>
+<p class="nar">因为，与狼之主有关的一切都是那么荒谬可笑。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>父亲认为，如果家族不应存在，那么，自己也是应该被清除的对象。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>所以，他在做完一切之后，选择了自尽。</p>
+<p class="dlg" data-c="5"><b class="nm">易怒的家族陪审员</b>这真是我听过的最可笑的笑话！</p>
+<p class="dlg" data-c="5"><b class="nm">易怒的家族陪审员</b>你难道想说，他是一个无私的人？他做这一切，是为了所有叙拉古的普通人？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……恰恰相反。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我认为父亲是自私的，他的所作所为，皆是为了他记忆中一幅名为叙拉古的画卷。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>所以，父亲失败了。</p>
+<p class="dlg" data-c="5"><b class="nm">易怒的家族陪审员</b>……原来如此，我明白了。</p>
+<p class="dlg" data-c="5"><b class="nm">易怒的家族陪审员</b>哈，我就说，为什么贝纳尔多死了，你却还活着。</p>
+<p class="dlg" data-c="5"><b class="nm">易怒的家族陪审员</b>虽然不知道你用了什么方法，但你恐怕阻止了你的父亲，然后拿这件事向西西里夫人邀功。</p>
+<p class="dlg" data-c="5"><b class="nm">易怒的家族陪审员</b>所以你才能够从西西里夫人那里获得新城市的管理权，然后站在这里堂而皇之地讲着故事，试图为自己博取一些同情。</p>
+<p class="dlg" data-c="5"><b class="nm">易怒的家族陪审员</b>我说的没错吧，弑父者？</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……</p>
+<p class="nar">莱昂图索深吸了一口气，最终却只是挪开视线，没有反驳。</p>
+<p class="nar">在内心深处，他无法否认这一点。</p>
+<p class="dlg" data-c="5"><b class="nm">易怒的家族陪审员</b>瞧啊，他心虚了！</p>
+<p class="dlg" data-c="0"><b class="nm">冷静的市民陪审员</b>我有一个疑问。</p>
+<p class="dlg" data-c="0"><b class="nm">冷静的市民陪审员</b>即使我们相信这样的无稽之谈，但是，拉维妮娅法官，这和今天的审判有什么关系？</p>
+<p class="dlg" data-c="0"><b class="nm">冷静的市民陪审员</b>难道我们要对一个死人的作为下达判决，还要为他的罪行进行量刑？</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>因为莱昂图索并不是作为一个证人，为了给各位讲一些与他父亲有关的事情，并讨论其所作所为而站在这里。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>今天要审理的案件，事实上是关于新城市的归属。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>莱昂图索擅自决定了这座新城市，以及叙拉古未来的事情。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>莱昂图索，就请你讲述一下，西西里夫人为什么会选择你吧。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我在这件事情中，是父亲的协助者，却又是阻止父亲的人。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>在我了解了这一切之后，我选择了阻止我的父亲。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我认为父亲是错误的，他的作为是无法为叙拉古开辟新时代的。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>将所有家族都拖入斗争，即使家族最后真的不复存在，也不意味着，人们会选择新的生活。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但是，在那之上，我认为这确实是一个机会。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>于是，在事件的最后，我来到了西西里夫人面前并向她提出，我要向叙拉古借一座城市。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>“一座没有家族存在的城市”。</p>
+<p class="dlg" data-c="5"><b class="nm">易怒的家族陪审员</b>开什么玩笑，西西里夫人怎么可能会同意你的请求！</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>因为这并不是一次请求，而是我对叙拉古发起的一次挑战。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>父亲选择的方法对西西里夫人来说是在破坏规则，这是她不能容忍的。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>而我选择的方法……虽然我并不想这么说，但它却是西西里夫人可以允许的，否则，我连站在这里发言的机会都不会有。</p>
+<p class="nar">莱昂图索看向一个方向，那里，站着一名萨科塔神父。</p>
+<p class="nar">神父戴着眼罩，似乎并没有关注正在进行的庭审。</p>
+<p class="dlg" data-c="6"><b class="nm">敏锐的家族陪审员</b>确实，如果是这样的话，西西里夫人下达的命令，是说得通的……</p>
+<p class="dlg" data-c="6"><b class="nm">敏锐的家族陪审员</b>不，甚至应该说，只有这种说法才能解释，为什么西西里夫人会做出那样的决定。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>……如果这是真的，莱昂图索，你今天的所作所为，无疑只是一场作秀。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>审判？你站在这里，不过只是在向我们宣告，你将是这座新城市的所有者而已，不是吗？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>不，这座城市并不属于我。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>新的城市将会正常地引入它应有的一切，除了一样东西——“家族”。</p>
+<p class="dlg" data-c="4"><b class="nm">沉着的家族陪审员</b>你真的以为你阻止得了？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>这是个愚蠢的问题，就好像我问你，家族与普通人的边界真的被尊重过吗？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>家族愿意遵守西西里夫人定下的规矩，只是因为西西里夫人足够强大。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>而所谓家族之间的心照不宣，也只是因为没有足够的力量吞掉对方。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>你们当然会来的，我知道。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但是，这一次你们会知道，你们曾经小看了什么东西。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>当然，我也欢迎想要做出改变的家族与新城市合作。</p>
+<p class="dlg" data-c="0"><b class="nm">冷静的市民陪审员</b>“没有家族的城市”，和“没有家族的叙拉古”，我觉得没有什么区别，都是妄想罢了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>你说它们是妄想，是因为不切实际，还是说难以实现？</p>
+<p class="dlg" data-c="0"><b class="nm">冷静的市民陪审员</b>……当然是不切实际。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>父亲的做法无疑是错误的，但我并不认为这两者是不切实际的想法。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>只是眼下的一切让我们觉得理所当然，所以你才会觉得不切实际。</p>
+<p class="dlg" data-c="0"><b class="nm">冷静的市民陪审员</b>家族在这片土地上根深蒂固，你是不可能把它们连根拔起的，没有人做得到。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但家族可以被改变，他们同样可以变得更文明。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>如果家族无法被消灭，那么本就应当让它们变成别的东西，只要它们变成的东西，是我们想要的，那就是好的。</p>
+<p class="dlg" data-c="0"><b class="nm">冷静的市民陪审员</b>……你真的觉得，你能成功？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我或许会失败，但是，难道你不觉得，这其中有尝试的价值吗？</p>
+<p class="dlg" data-c="0"><b class="nm">冷静的市民陪审员</b>……</p>
+<p class="dlg" data-c="10"><b class="nm">认真的旁听官员</b>你所争取到的，无非是一种西西里夫人的施舍。</p>
+<p class="dlg" data-c="10"><b class="nm">认真的旁听官员</b>家族依然存在，一切看似摇摇欲坠，却绝没有那么容易倾塌。</p>
+<p class="dlg" data-c="10"><b class="nm">认真的旁听官员</b>今天你的所作所为是作秀也好，认真的也好，都是因为西西里夫人允许，才能够进行。</p>
+<p class="dlg" data-c="10"><b class="nm">认真的旁听官员</b>这一切，真的存在意义吗？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……悲哀的是，如果这一切不这么发生，那么，恐怕我们只会如同桌布一样被换掉。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我并不认为自己的成功是必然的，说实话，那天，我甚至做好了死在那里的准备。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但这并不意味着，当机会出现在我面前时，我不会去把握，哪怕那确实是一种施舍。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>或许在任何其他地方，发生同样的事，当事人都可以以更为高洁的态度，对这种施舍作出否定并拒绝。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但在叙拉古，在叙拉古的此时此刻，事情如果只能这样发生，那我愿意接受。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>如果不到万不得已，卢比奥部长又岂会选择使用那种方法，不是吗？</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>……</p>
+<figure class="scene"><img src="../images/bg/dc58f5d6c2.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>你知道这会引起什么后果吗？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我不知道。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我们在做的，是前所未有的事，我又怎么能判断会有怎样的后果？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但我是这么想的。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>拉维妮娅，我不仅欠整个沃尔西尼一个交代，我也欠你，以及你身边的人一个交代，不是吗？</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>在那天之后，我们并没有仔细聊过，只是隐约知道彼此的想法。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我们真的走在同一条道路上吗？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我想要的新城市，真的与你想要的一致吗？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我们彼此之间其实并不知道对方的想法，不是吗？</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>……我相信你。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>如果你相信我，那就更应该审判我。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>不仅是为了你，也是为了那些因为卢比奥而聚集在你身边的官员们。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>否则，他们凭什么要相信我，一个前家族少爷？</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>……你没必要一个人承担这么多的。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>我应该和你站在一起。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……不，我现在深刻理解了你说的那些话，拉维妮娅。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我们的立场是不同的。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我没有办法以一个家族少爷的身份，对你的遭遇和处境感同身受。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>现在我要忍受的，只是卸下这个身份所必须承受的东西罢了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>而且，我们从功利的角度来说，市民们信任你，这也是一个绝好的，为你树立形象的机会。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>……如果你要这么说，那恐怕也有许多人会把这场审判当做一种作秀吧。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>即使被这么认为也没有关系。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>哪怕被认为是一场作秀，有的时候，愿意作秀同样是一种姿态，不是吗？</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我是这么想的，拉维妮娅。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我们并没有在做一件多么伟大的事。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>有一天，我们之间也会互相猜忌。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>有一天，等我们回过神来，或许会发现，把一切搞砸的反而是我们。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但是——</p>
+<figure class="scene"><img src="../images/bg/3d861f151b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>莱昂图索·贝洛内，是什么让你如此坚定地站在这里？</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>身为一个出身家族的人，你却在此时此刻，成为了最为反对家族的人，为什么？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>为什么呢……我也时常在问自己这个问题。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>是我追求效率的想法？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>是被某个追求正义的人的理想所影响？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>是耳濡目染了某个值得敬佩的长官的所作所为？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>是从家族变迁的一点观察中得出的结论？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>或许这些都是原因。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>而把这些原因全都归结到一起，我们或许可以得出一个结论——</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>时候到了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>或许卡拉奇部长躲过了那场刺杀，顺利当上建设部部长，他会为相似的目标而努力。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>或许卢比奥部长选择了继续隐忍，稳坐建设部部长的位置，他也会暗中笼络有志之士，为了改变叙拉古而奋斗。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我并没有蓄谋已久，我甚至只是在某时某刻突然醒悟，然后侥幸走到了这一步。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>如果我死了，也还会有下一个，下下个人出现。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>而这一切从来都不意味着我有多么努力或者多么独特，而只是意味着——</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>叙拉古到了改变的时候。</p>
+<p class="nar">一个又一个的问题不断地抛向莱昂图索，对他的质疑声和谩骂声充斥着整个法庭。</p>
+<p class="nar">他站在法庭中央，认真地，不厌其烦地回答着每一个在他看来有价值的问题。</p>
+<p class="nar">逐渐地，越来越多的人感受到，这个青年想了很多，并且——</p>
+<p class="nar">他是认真的。</p>
+<p class="nar">最后，整个法院里的气势，竟似乎被他一个人压了过去。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>各位到场的陪审员，旁听的市民，以及通过各种媒体观看的市民们。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>直到现在，我的心中依然是忐忑的。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我向西西里夫人借来了这座城市，但我却从没有认为这座城市属于我。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我是为了将来共同建造这座新城市的你们，为了让家族这一存在真正从叙拉古被淘汰而努力的你们，向西西里夫人借了这座城市。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>所以，我认为我是需要被你们审判的，因为我替你们做出了决定。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但是，就让我在这里说一句大话吧——</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>现在的叙拉古，无权审判我。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>因为，能够审判我的，同样只有你们。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>你们将获得这个权力，就好像，你们将获得打造新城市的权力一样。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>说不定，未来的某一刻，决定叙拉古未来的权力，也会在你们的手上呢。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>新的城市，欢迎所有对家族抱有不满，抱有疑问，或者对我有所质疑的人加入。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我想说的，就这些。</p>
+<p class="nar">}}</p>
+</section>
+<section class="ch" id="m2"><h2>密录 2<span class="meta"> · 5278 字</span></h2><p class="note"><span class="nl">小结</span>这段往事的主角，不是亦师亦友的拉维妮娅，也不是好友德米特里，或者父亲贝纳尔多。 不是对他言传身教的卡拉奇部长，也不是以一声铳响惊醒了全城的卢比奥部长。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>莱昂图索、老法官、嚣张的家族成员</b> 等 8 人<span class="sep">｜</span>涉及 <b>拉维妮娅、贝洛内</b><span class="sep">｜</span><em>「这段往事的主角，不是亦师亦友的拉维妮娅，也不是好友德米特里，」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E4%BC%BA%E5%A4%9C/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/2" target="_blank" rel="noopener">PRTS 原文</a></p>
+<p class="nar">狂欢节的喧嚣之下暗流汹涌，但这一切，与陷入昏迷的莱昂图索没有关系。</p>
+<p class="nar">莱昂图索做了一个梦。</p>
+<p class="nar">在梦中，他想起了一段尘封的过往。</p>
+<p class="nar">这段往事的主角，不是亦师亦友的拉维妮娅，也不是好友德米特里，或者父亲贝纳尔多。</p>
+<p class="nar">不是对他言传身教的卡拉奇部长，也不是以一声铳响惊醒了全城的卢比奥部长。</p>
+<p class="nar">而是一个老人。</p>
+<p class="nar">一个被他埋藏在记忆深处的老人。</p>
+<p class="nar">彼时，灰厅刚刚通过建造新移动城市的决议。</p>
+<p class="nar">彼时，拉维妮娅还没来到沃尔西尼，而他接受父亲的命令，接手了家族事务。</p>
+<p class="nar">彼时，叙拉古的雨季还很漫长。</p>
+<figure class="scene"><img src="../images/bg/3d861f151b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>我宣布，恩佐无罪。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>无罪？！可他毁了我妹妹茱莉亚的声带！茱莉亚现在还在昏迷！</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>没有证据可以直接证明，他就是凶手。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>他当然会毁掉所有证据！</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>而且他还打伤了我！</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>根据目击者的证词，是你寻衅滋事在先，他的行为应当被算作正当防卫。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>不过，恩佐先生表示，他能理解你的愤怒，因此在这件事上不追究你的罪责。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>您的意思是，他原谅我？！</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>毕竟，你是茱莉亚的哥哥，也算是我的哥哥。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>我们还是要搞好关系才行嘛，恩尼奥。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>你、你这混账——我从一开始就不喜欢你！</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>只是因为茱莉亚坚持要和你在一起，我才勉强同意。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>结果、结果，你就把她变成了哑巴！</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>我都说了，这和我没有关系。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>她是逃回家的！</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>身为她的男友，我也很难过。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>放心吧，等我把她接回家，我就去找家族的兄弟，请他们帮我一起找出凶手！</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>不行，我绝不会让你带走她。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>各位先生，有何贵干？</p>
+<p class="dlg" data-c="2"><b class="nm">凶狠的家族成员</b>我们来接人。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>但是，今天的审判还没有结束。</p>
+<p class="dlg" data-c="2"><b class="nm">凶狠的家族成员</b>那就现在结束。</p>
+<p class="dlg" data-c="2"><b class="nm">凶狠的家族成员</b>我们会去把茱莉亚接回来。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>……既然如此，那么——</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>等等。</p>
+<p class="dlg" data-c="2"><b class="nm">凶狠的家族成员</b>莱昂图索？！贝洛内的少主居然也在……</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>无论如何，茱莉亚是逃回家的。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>在她醒来之前，她应该静养。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>即使恩佐是她的男友，最多也只有探望的权利。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>我绝不会让他踏进我的家门！</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>恩尼奥，别太得意忘形了。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>如果不是莱昂图索少爷发话，明天你的糕点店一定会成为一座废墟！</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>你——</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>恩尼奥先生，请尊重法院的判决。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>……我明白了。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>恩佐先生，你接受莱昂图索少爷的提议吗？</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>……既然贝洛内的少主发话了，我当然遵从。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>庭审结束后，我就去探望她。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>那么，今天关于本案的审理到此结束。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>您好，尊敬的莱昂图索少爷。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>您好，尊敬的罗索法官。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>拉维妮娅很想念您。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>她给我的信我收到了，看来，她与贝洛内家族相处得很好。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>您对今天的庭审结果并不满意。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>恩佐就是凶手，任谁都看得出来。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>我明白您的意思。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>但是，他把证据都抹去了。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>恩佐的背后，有一些复杂的家族关系。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>这样的结果，已经是我能做到的极限了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>在拉维妮娅的描述中，您是一位嫉恶如仇的人。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>时过境迁，莱昂图索少爷。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>人是会改变的。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>那么，如果您不介意的话，请允许我离开。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>我还有些事情，恩尼奥想必现在非常不忿，我需要去开导他。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>请便。</p>
+<figure class="scene"><img src="../images/bg/e369d4627e.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>自从灰厅宣布建造新移动城市以来，整个沃尔西尼就乱成了一锅粥。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>就像你刚才看到的，法院早就已经失去了职能。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>在沃尔西尼这么多的法官里，还愿意采取庭审的老罗索已经算是很有胆量的了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……我知道。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>那么，你打算什么时候回来？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>你不觉得，恩佐这么高调地去找自己的女朋友，这件事本身说不通吗？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>所谓的“那是他们情侣自己的事”根本就是个说不通的借口。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>他很急躁。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>……你猜测，茱莉亚知道了一些不该知道的事？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>而且，他不会善罢甘休。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>恩佐是萨察家族的人，萨察最近的动向不太妙，你一直想拿他们开刀，不是吗？</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>……看来，我们的莱昂大少爷不打算当正义的使者，那我这边倒也有点有趣的消息。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>哦？</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>在沃尔西尼的普通人之间，有一个传说。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>这些年，不少曾经站上过法庭的家族成员死于非命。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>普通人对此的说法是——他们遭了天谴。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……事实呢？</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>事实当然是无稽之谈。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>这些人的死虽然有些古怪，但无非是敌对家族的暗杀。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>就不存在有人从中作梗的可能？</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>那这个人要同时能做到不留痕迹，以及对所有的家族关系了如指掌。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>沃尔西尼可没有这号人物。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……也许吧。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>他们准备行动了，之后再说。</p>
+<figure class="scene"><img src="../images/bg/87b7e686c7.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="2"><b class="nm">凶狠的家族成员</b>啧，没想到贝洛内的少主也在场。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>没事，至少我还能见到茱莉亚。</p>
+<p class="dlg" data-c="2"><b class="nm">凶狠的家族成员</b>你们之间到底发生了什么？</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>没什么，一点误会而已。你先回去吧，我去找茱莉亚。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>以及，你可以告诉首领，我会亲自向他解释。</p>
+<p class="dlg" data-c="2"><b class="nm">凶狠的家族成员</b>你知道就好。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>呼……</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>得在那之前，见到茱莉亚才行……</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>支走了同伴……有意思。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>见到茱莉亚之后，我得让她……</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>喂，别挡道。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>那是……伊比利亚人的打扮？！</p>
+<p class="dlg" data-c="6"><b class="nm">愤怒的杀手</b>……</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>咕——</p>
+<p class="dlg" data-c="6"><b class="nm">愤怒的杀手</b>去死吧。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>他要直接杀人？！啧，我得——</p>
+<p class="dlg" data-c="4"><b class="nm">古怪的杀手</b>不可！</p>
+<p class="dlg" data-c="6"><b class="nm">愤怒的杀手</b>但——</p>
+<p class="dlg" data-c="4"><b class="nm">古怪的杀手</b>把他带回去。</p>
+<p class="dlg" data-c="4"><b class="nm">古怪的杀手</b>交给我就好。</p>
+<p class="dlg" data-c="6"><b class="nm">愤怒的杀手</b>……我知道了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……德米特，看来，你猜错了。</p>
+<figure class="scene"><img src="../images/bg/f1caead3d6.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>嘶——</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>我怎么了……？</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>对了，我记得我正要去找茱莉亚……在公园里，忽然跳出一个奇装异服的家伙，然后——</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>对了！我、我被打晕了！</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>这里是……我得救了吗？</p>
+<p class="dlg" data-c="4"><b class="nm">古怪的杀手</b>你会死在这里。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>你、你们到底是谁？</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>我可是萨察家族的一员，你们敢杀我？！</p>
+<p class="dlg" data-c="4"><b class="nm">古怪的杀手</b>萨察家族？</p>
+<p class="dlg" data-c="4"><b class="nm">古怪的杀手</b>你勾结萨卢佐家族，将萨察家族储存的源石武器私自贩卖。</p>
+<p class="dlg" data-c="4"><b class="nm">古怪的杀手</b>你们的领袖找你，不就是想问你这件事吗？</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>茱莉亚醒了吗？！</p>
+<p class="dlg" data-c="4"><b class="nm">古怪的杀手</b>可怜的茱莉亚，她因撞破了你和萨卢佐之间的交易而被你毁了声带。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>她想告发我。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>我不想杀她，我还是爱她的。</p>
+<p class="dlg" data-c="6"><b class="nm">愤怒的杀手</b>你居然还好意思说你爱她？！</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>你是恩尼奥？！你是恩尼奥对吧！</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>我懂了，你这是气不过，找了一群人演戏想吓一吓我，对吧？</p>
+<p class="dlg" data-c="6"><b class="nm">愤怒的杀手</b>……不，你会死在这里。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>……你知道你在说什么，对吧？</p>
+<p class="dlg" data-c="6"><b class="nm">愤怒的杀手</b>我知道。</p>
+<p class="dlg" data-c="6"><b class="nm">愤怒的杀手</b>……请动手吧，阁下。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>你们……疯了。你们疯了吧！</p>
+<p class="dlg" data-c="4"><b class="nm">古怪的杀手</b>……？！</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>法官只有判决他人罪名的权力，却没有亲自剥夺他人生命的权力。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>况且，以我刚才听到的内容而言——恩佐犯的罪，似乎还有审判的余地。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我说得没错吧，罗索阁下。</p>
+<p class="dlg" data-c="4"><b class="nm">古怪的杀手</b>……</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>……</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>啧，趁现在——</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>你没有被允许离开，恩佐。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>咕……</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>您总是让我感到意外，莱昂图索少爷。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>让人意外的是您，罗索阁下。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>您表面的圆滑原本已经足够令我吃惊。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>没想到，您在背地里，更是视法律为无物。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>以您的所作所为，根本不配被称作法官。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>可是，莱昂图索少爷，在叙拉古，针对家族成员的判决，何时真正依照过法律？</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>没有人在乎证据。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>也没有人在乎结果。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我不会让这样的事情发生。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>那也只是您不会而已。我见过太多这样的事了。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>况且，一桩罪不至死，十桩呢，百桩呢？</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>家族成员最喜欢吹嘘自己的一生波澜壮阔。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>这些波澜壮阔之中，混了多少他人的血，掺了多少普通人的尸骨？</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>他们真的……罪不至死吗？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>照您这么说，每一个家族的成员都该死。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>谁说不是呢？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>抱歉。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我不能让您杀他。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>没有任何人有权力剥夺他人的生命。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>一个忽视法律的审判者的存在——会让更多人在未来迷失方向。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>未来？看看周围吧，莱昂图索少爷。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>叙拉古没有未来！</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>它只是被西西里夫人、被十二家族、被这滂沱大雨遮住了。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>……</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>即使拉维妮娅有能力影响您，她也绝对无法动摇您作为一名家族继承人所耳濡目染的那一切。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>系统性的暴力，发自内心的傲慢，矫饰的虚伪。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>但是，莱昂图索少爷，您似乎确实不一样。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>您真心认可公正的存在。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>一个家族继承人，为了维护法律的尊严而站在了这里。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>您知道吗，这简直是——</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>对我等最大的侮辱。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>啧，只能先带着恩佐撤退了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>糟糕，人呢？！</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>抱歉，莱昂图索少爷。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>留下是死，但跟你回到家族中，我也是死路一条。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>我还不想死。</p>
+<figure class="scene"><img src="../images/bg/e369d4627e.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>*叙拉古俚语*，这个法官真是疯了。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>居然敢对家族成员动手。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>要不是那位少爷出手，我肯定死在那了。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>不过，抱歉啊，莱昂图索少爷。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>虽然我感谢你帮我逃出那个混账法官的毒手，但是，你也已经知道我背叛的事情了。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>如果跟你回去，和死了也没什么区别。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>……不过，接下来该怎么办呢？</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>直接去投奔萨卢佐家族？</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>他们未必会看得上我……对了！</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>仔细想想，罗索这个混账的真面目可是个大新闻。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>一帮普通人居然敢在家族的眼皮子底下四处猎杀家族成员。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>真是胆大包天！</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>没错，萨卢佐家族里肯定也有被他们杀死的人。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>他们肯定会感兴趣的。</p>
+<figure class="scene"><img src="../images/bg/131dc0e175.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>……</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>……莱昂图索少爷。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>别紧张，恩尼奥。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我来找你，不是为了报复，也不打算从你这里问有关罗索阁下的事。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我只是想问你一个问题。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>……您问吧。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>为什么你要选择相信罗索阁下？</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>您是一位可敬的家族领袖，我看得出来。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>我想要相信您。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>但是……您离我太远了。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>就算您说的是真的，我也看不到，我的妹妹也看不到。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>我听说过家族是怎么复仇的，送一只手、一条腿、一只耳朵到对方门前，之类的。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>如果公平只能这样体现，至少……</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>我应该亲眼看到它发生。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>和您第一次见面后，罗索阁下带我去见了一些人。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>那些人……都和我一样。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>我现在正要去和他们聚会。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我可以去看看吗？</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>您……请便吧。</p>
+<figure class="scene"><img src="../images/bg/78ae754400.webp" alt="" loading="lazy"></figure>
+<p class="nar">跟着恩尼奥走入一家小餐厅中，他发现，里面已经有一些人了。</p>
+<p class="nar">他们大多神情悲苦，有的身上有明显的残疾。</p>
+<p class="nar">见到跟着恩尼奥的他，他们并没有过多反应，只是将桌子挪开，并把椅子摆成一个圆，然后陆续落座，恩尼奥也跟着坐入其中。</p>
+<p class="nar">他站在门口，默默地看着这一切。</p>
+<p class="dlg" data-c="5"><b class="nm">受害者A</b>今天，我们聚在一起，是为了向我们的友邻分享我们的苦楚。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>我先来。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>我的妹妹，发现身为家族一员的男友暗中在和其他家族进行走私，因此被毁了声带。</p>
+<p class="dlg" data-c="5"><b class="nm">受害者A</b>我的女儿几次在家中想要自尽，我只能将她绑住。而施暴者，不仅没有悔改的意思，甚至想要从我身边带走她。</p>
+<p class="dlg" data-c="8"><b class="nm">受害者B</b>我的弟弟……</p>
+<p class="nar">受害者们纷纷把发生在自己身上或者自己亲近之人身上的悲剧说了出来。</p>
+<p class="nar">分享的过程并不平静，有的人愤怒，有的人大哭，有的人痛不能抑。</p>
+<p class="nar">但总有人安慰他们，就像他们感同身受一般。</p>
+<p class="dlg" data-c="8"><b class="nm">受害者B</b>我们的挚友亲朋，或者我们自己，因为遭遇家族的不公对待，有的死了，有的重伤，有的则留下了不可磨灭的阴影。</p>
+<p class="dlg" data-c="8"><b class="nm">受害者B</b>我们对此感到悲痛，感到愤怒，却无能为力。</p>
+<p class="dlg" data-c="7"><b class="nm">受害者C</b>是罗索阁下给了我们希望之道。</p>
+<p class="dlg" data-c="5"><b class="nm">受害者A</b>没错，在我们绝望之时，是罗索阁下告诉我们——我们并非无能为力。</p>
+<p class="dlg" data-c="7"><b class="nm">受害者C</b>罗索阁下告诉我们，我们不应对法律失望，我们应当憎恨的，是那些践踏法律的恶徒。</p>
+<p class="dlg" data-c="8"><b class="nm">受害者B</b>罗索阁下告诉我们，他会替法律为我们做主。</p>
+<p class="dlg" data-c="8"><b class="nm">糕点店店主</b>是的，罗索阁下会代替我们，对罪人降下惩罚。</p>
+<p class="dlg" data-c="1"><b class="nm">受害者们</b>因为，法律是正义的。</p>
+<p class="dlg" data-c="1"><b class="nm">受害者们</b>因为，我们的愤怒是高尚的。</p>
+<p class="dlg" data-c="1"><b class="nm">受害者们</b>因为——那些家族成员，罪有应得！</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……</p>
+<figure class="scene"><img src="../images/bg/131dc0e175.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>是我。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>有一件事，我觉得应该告诉你。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>就在刚才，萨卢佐的人忽然派出一队人往法院去了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>什么？</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>据我们的线人说，好像看到恩佐出现在萨卢佐的据点里。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……啧。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>你打算去法院，对吧？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>嗯。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>我主动告诉你，就是怕你冲动。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>但是，给我一个理由，莱昂。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>牵扯到萨卢佐，已经不是你一个人的事了。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>你是少主，莱昂。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……为了不让我失去当这个少主的信心。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>既然如此，那就没办法了。</p>
+<figure class="scene"><img src="../images/bg/3d861f151b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="3"><b class="nm">法院职员</b>罗索阁下，您找我吗？</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>嗯，最近家族之间的动作越来越剧烈了。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>所以，我决定，这段时间，给法院里的人都放个假吧。</p>
+<p class="dlg" data-c="3"><b class="nm">法院职员</b>您是认真的吗？</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>嗯，传下去吧，现在还在的人可以回家了。</p>
+<p class="dlg" data-c="3"><b class="nm">法院职员</b>……我知道了。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>还有什么事吗？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>很多事。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>……莱昂图索少爷。</p>
+<p class="nar">他看着眼前的老人，老人并不如初见时那样温和，也不如昨夜那样激昂。</p>
+<p class="nar">此时的老人，在他眼中，只有疲惫。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>您不恨我吗？</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>我为什么要恨您？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>萨卢佐的人已经冲着您来了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>如果不是我放走了他——</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>没有这一个恩佐，也会有下一个恩佐。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>他的两面三刀只不过是又一次证明了这个国家的无可救药。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>我想，我们都已经习惯了。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>反倒是您，莱昂图索少爷。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>您本可以坐享胜利，又何必冒险在此时来找我？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我跟着恩尼奥，见到了家族的受害者们组成的……互助会。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>我也是他们的一员。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>当我六十年的坚守，换来的只是家门口的包裹中，妻子那只血淋淋的手时……</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>我就成了那其中的一分子。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但我见到的——</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>是您替他们举起了屠刀。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>为了维护法律的尊严，为了让那些对家族绝望的受害者们不至于对法律绝望——</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>您不惜对他们许下血腥的承诺。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>您不惜亲自跨过法律的界限。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我不相信，现在发生的一切，是您的初衷。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>是他们裹挟了我，还是我为了他们而举起了义愤的屠刀，分清这种事，在叙拉古并不重要。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>反倒是您，莱昂图索少爷。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>您又想做什么？</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>您来找我，是为了看到我的忏悔……</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>还是向我施舍？</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>老东西，我是替那些被你杀害的家族成员来报仇的！</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>恩佐，你见风使舵的本领倒是令人赞叹。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>（低声）莱昂图索少爷……？！</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>……这件事和您没有关系，尊敬的莱昂图索少爷。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>我是代表萨卢佐家族，为了铲除这个在暗中杀害无数家族成员的恶棍而来。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>我们之间的误会，可以之后再讨论。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>也就是说，你现在有萨卢佐做你的靠山。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>是、是又如何？！</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>那倒是正好。</p>
+<p class="dlg" data-c="11"><b class="nm">嚣张的家族成员</b>你要干什么——！</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>德米特。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>有何吩咐，少爷？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>把这些人全都控制住。然后，替我去向萨卢佐家族问个好，请他们派个说得上话的人来。</p>
+<p class="dlg" data-c="9"><b class="nm">德米特里</b>好的。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>您要做什么，莱昂图索少爷？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我会给您两个选择。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>第一个选择，重新审理恩佐的案件，这一次，我会在场，萨卢佐家族的人也会在场。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我向您保证这次审判的安全。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>第二个选择，离开这里。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>出于对法律的尊重，我会护送您到城门口，但在那之后，您的生命安全将不受保障。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>……您是认真的？</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>当然。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我也向您保证，您作出的判决会被执行。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>那么，我当然愿意选择前者。</p>
+<p class="dlg" data-c="13"><b class="nm">老法官</b>即使这次审判之后，我立刻会死，我也甘之若饴。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>您不会死的，不然我可没法向拉维妮娅交代。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>而且，您还要替我告诉她——</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>未来，她如果来到沃尔西尼，贝洛内依然是她坚实的后盾。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>那么，准备开庭吧。</p>
+<figure class="scene"><img src="../images/bg/d2bfb3ff54.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>……</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>你从没告诉过我，老师也没有。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>那个时候，告诉你只会打击你。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>在罗索阁下去世前，他原本想对你坦白。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但我告诉他，未来，会由我亲口告诉你。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>你倒是挑了一个好时候。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我知道，你担心我醒来之后，会因为狂欢节这一连串的事情而受到打击。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但我发自内心地说——</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我感到庆幸，拉维妮娅。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>你瞧，历史总是相似的。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>那时候，沃尔西尼混乱不堪。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>家族互斗，没人关心普通人的死活，因此，罗索阁下成了一把屠刀。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>而现在，新沃尔西尼虽然还有不足之处，但《新都市管理法案》的推行卓有成效。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>诚然，在我们没有关注到的角落，伊雷妮险些做出不明智的举动——</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>但那也只是险些而已。</p>
+<p class="dlg" data-c="7"><b class="nm">拉维妮娅</b>你能这么想，我就放心了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我们都知道，许多事情已经改变了。</p>
+<p class="dlg" data-c="3"><b class="nm">莱昂图索</b>我们要做的，只是再努力一点……仅此而已。</p>
+<p class="nar">}}</p>
+</section>
+<script>window.PFD={"0":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"陪审员"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"r"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],[{"l":"莱昂图索","r":"拉维妮娅"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],"1":[[{"m":"老法官"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"老法官"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"老法官"},"m"],[{"m":"凶狠的家族成员"},"m"],[{"m":"老法官"},"m"],[{"m":"凶狠的家族成员"},"m"],[{"m":"凶狠的家族成员"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"凶狠的家族成员"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"老法官"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"老法官"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],null,null,null,[{"r":"莱昂图索"},"r"],[{"r":"德米特里"},"r"],[{"r":"莱昂图索"},"r"],[{"r":"莱昂图索"},"r"],[{"r":"莱昂图索"},"r"],[{"r":"德米特里"},"r"],[{"r":"莱昂图索"},"r"],[{"r":"莱昂图索"},"r"],[{"r":"德米特里"},"r"],[{"r":"莱昂图索"},"r"],[{"r":"德米特里"},"r"],[{"r":"德米特里"},"r"],[{"r":"德米特里"},"r"],[{"r":"莱昂图索"},"r"],[{"r":"德米特里"},"r"],[{"r":"德米特里"},"r"],[{"r":"莱昂图索"},"r"],[{"r":"德米特里"},"r"],[{"r":"德米特里"},"r"],[{"r":"莱昂图索"},"r"],[{"m":"莱昂图索"},"m"],[{"l":"凶狠的家族成员"},"l"],[{"r":"嚣张的家族成员","l":"凶狠的家族成员"},"r"],[{"r":"嚣张的家族成员","l":"凶狠的家族成员"},"l"],[{"r":"嚣张的家族成员","l":"凶狠的家族成员"},"r"],[{"r":"嚣张的家族成员","l":"凶狠的家族成员"},"r"],[{"r":"嚣张的家族成员","l":"凶狠的家族成员"},"l"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],null,[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],null,[{"m":"愤怒的杀手"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"愤怒的杀手"},"m"],null,[{"l":"古怪的杀手"},"l"],[{"l":"古怪的杀手","r":"愤怒的杀手"},"r"],[{"l":"古怪的杀手","r":"愤怒的杀手"},"l"],[{"l":"古怪的杀手","r":"愤怒的杀手"},"l"],[{"l":"古怪的杀手","r":"愤怒的杀手"},"r"],null,[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"古怪的杀手"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"古怪的杀手"},"m"],[{"m":"古怪的杀手"},"m"],[{"m":"古怪的杀手"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"古怪的杀手"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"愤怒的杀手"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"愤怒的杀手"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"愤怒的杀手"},"m"],[{"m":"愤怒的杀手"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"古怪的杀手"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"古怪的杀手"},"m"],[{"m":"老法官"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"糕点店店主"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"糕点店店主"},"m"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],null,null,[{"r":"莱昂图索"},"r"],[{"r":"德米特里"},"r"],[{"r":"莱昂图索"},"r"],[{"r":"德米特里"},"r"],[{"r":"莱昂图索"},"r"],[{"r":"德米特里"},"r"],[{"r":"德米特里"},"r"],[{"r":"德米特里"},"r"],[{"r":"德米特里"},"r"],[{"r":"莱昂图索"},"r"],[{"r":"德米特里"},"r"],[{"m":"法院职员"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"法院职员"},"m"],[{"m":"老法官"},"m"],[{"m":"法院职员"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"嚣张的家族成员"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"德米特里"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"德米特里"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"老法官"},"m"],[{"m":"老法官"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"拉维妮娅"},"m"],[{"m":"莱昂图索"},"m"],[{"m":"莱昂图索"},"m"]]};window.PFS={"莱昂图索":"../images/npc2/avg_427_vigil_1-h1-s1.webp","拉维妮娅":"../images/npc2/avg_4065_judge_1-h8-s1.webp","陪审员":"../images/npc2/avg_427_vigil_1-h7-s1.webp","老法官":"../images/npc2/avg_npc_177.webp","德米特里":"../images/npc2/avg_npc_690_1-h1-s1.webp"};</script><footer><p>剧情文本与图片来自 <a href="https://prts.wiki/" target="_blank" rel="noopener">PRTS 明日方舟中文 Wiki</a>，感谢明日方舟 Wiki 的整理。仅供学习交流，不用于商业用途；剧情截至 7.5 周年。整理时间 2026-12-02 01:30 · v3.0。</p><p class="sig">by 旭旭只爱迷迭香</p></footer>
+</div>
+<button class="fab" onclick="scrollTo({top:0,behavior:'smooth'})" title="回到顶部">↑</button>
+<div id="sheet"><div class="mask" onclick="closeSheet()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>阅读设置</h3><button class="x" onclick="closeSheet()" title="关闭">✕</button></div><div class="pv"><div class="who">阿米娅</div><p>博士，今天的作战计划已经整理好了——先把故事读顺吧。</p></div><div class="sec"><div class="lbl"><span>字号</span><b id="vFs">16 px</b></div><div class="stp"><button onclick="fsDn()" title="减小字号">A−</button><input id="sFs" type="range" min="13" max="26" step="1"><button onclick="fsUp()" title="增大字号">A＋</button></div></div><div class="sec"><div class="lbl"><span>行距</span><b id="vLh">1.85</b></div><div class="seg" id="sLhSeg"><button data-v="150">1.5</button><button data-v="170">1.7</button><button data-v="185">1.85</button><button data-v="200">2.0</button><button data-v="220">2.2</button></div></div><div class="sec"><div class="lbl"><span>字重</span><b id="vFw">常规</b></div><div class="seg" id="sFwSeg"><button data-v="300">细</button><button data-v="400">常规</button><button data-v="500">中等</button><button data-v="600">中粗</button><button data-v="700">粗</button></div></div><div class="sec"><div class="lbl"><span>字体</span><b></b></div><div class="seg" id="sFfSeg"><button data-v="0" style="font-family:inherit">系统默认</button><button data-v="1" style="font-family:&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif">黑体</button><button data-v="2" style="font-family:&quot;Songti SC&quot;,SimSun,serif">宋体</button><button data-v="3" style="font-family:&quot;Yuanti SC&quot;,&quot;PingFang SC&quot;,sans-serif">圆体</button></div></div><div class="sec"><div class="lbl"><span>界面配色</span><b></b></div><div class="th" id="sTh"><button data-th="" style="background:linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%);color:#ffffff" title="自动">自动</button><button data-th="light" style="background:#faf8f4;color:#2b2823" title="纸白">纸白</button><button data-th="sepia" style="background:#f3e8d0;color:#3a3123" title="米黄">米黄</button><button data-th="ink" style="background:#f4f1e8;color:#1f1d19" title="墨">墨</button><button data-th="green" style="background:#e7efe1;color:#26301f" title="护眼">护眼</button><button data-th="dark" style="background:#1b1a18;color:#ddd8d0" title="深色">深色</button><button data-th="ark" style="background:#0d0e10;color:#e8a33d" title="方舟">方舟</button><button data-th="black" style="background:#000000;color:#cfcac2" title="纯黑">纯黑</button><button data-th="terminal" style="background:#07110b;color:#46d17f" title="终端">终端</button></div></div><div class="sec"><div class="lbl"><span>说话人配色</span><b></b></div><div class="seg" id="sSpkSeg"><button data-v="0">关闭</button><button data-v="1">名字</button><button data-v="2">整句</button></div></div><div class="sec"><div class="lbl"><span>强调色</span><b></b></div><div class="acc" id="acc"><i data-c="#b0472f" style="background:#b0472f" title="#b0472f"></i><i data-c="#c2410c" style="background:#c2410c" title="#c2410c"></i><i data-c="#a16207" style="background:#a16207" title="#a16207"></i><i data-c="#15803d" style="background:#15803d" title="#15803d"></i><i data-c="#0e7490" style="background:#0e7490" title="#0e7490"></i><i data-c="#1d4ed8" style="background:#1d4ed8" title="#1d4ed8"></i><i data-c="#7e22ce" style="background:#7e22ce" title="#7e22ce"></i><i data-c="#be123c" style="background:#be123c" title="#be123c"></i><input id="sAcc" type="color" value="#b0472f" title="自定义颜色"><button id="accOff">跟随主题</button></div></div><div class="sec"><div class="lbl"><span>云同步 · WebDAV</span><b id="syState">未设置</b></div><div class="sy"><input id="syUrl" placeholder="文件地址，如 https://dav.jianguoyun.com/dav/akni-sync.json" autocomplete="off"><input id="syUser" placeholder="账号（坚果云填登录邮箱）" autocomplete="off"><input id="syPass" type="password" placeholder="应用密码（不是登录密码）" autocomplete="off"></div><div class="syb"><button id="syTest">测试连接</button><button id="syNow">立即同步</button><button id="syAuto">自动同步：开</button></div><div class="syb"><button id="syExp">导出到文件</button><button id="syImp">从文件导入</button><input id="syFile" type="file" accept=".json,application/json" hidden></div><p class="syhint">只同步阅读进度和书签，数据存在你自己的网盘。坚果云：账号设置 → 安全选项 → 添加应用密码；地址填 <b>/dav/akni-sync.json</b>。网页版受浏览器跨域限制，同步请用 App。导出 / 导入在任何环境都能用。</p></div><div class="foot"><button id="rsReset">恢复默认</button><button class="pri" onclick="closeSheet()">完成</button></div></div></div>
+
+<div id="bmsheet"><div class="mask" onclick="closeBM()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>书签</h3><button class="x" onclick="closeBM()" title="关闭">✕</button></div><button class="bm-add" onclick="addBM()">☆ 收藏当前位置</button><div class="bm-list" id="bmList"></div></div></div>
+
+<div id="nvsheet"><div class="mask" onclick="closeNav()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>全部页面</h3><button class="x" onclick="closeNav()" title="关闭">✕</button></div><div class="nv"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div></div></div>
+
+
+<script>
+(function(){
+ var D={fs:16,lh:185,fw:400,ff:0,th:'',acc:'',spk:1};
+ var FF=[['系统默认','"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif'],
+         ['黑体','"PingFang SC","Microsoft YaHei","Heiti SC","Noto Sans CJK SC",sans-serif'],
+         ['宋体','"Songti SC","SimSun","Noto Serif CJK SC",serif'],
+         ['圆体','"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif']];
+ var K='rd_settings',S={};
+ try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){S={}}
+ for(var k in D){if(!(k in S))S[k]=D[k]}
+ var R=document.documentElement;
+ function $(id){return document.getElementById(id)}
+ function mark(sel, k){
+  var bs = document.querySelectorAll(sel + ' [data-v]');
+  for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', String(bs[i].dataset.v) === String(S[k]));
+ }
+ var FWN = {300:'细', 400:'常规', 500:'中等', 600:'中粗', 700:'粗'};
+ function sync(){
+  if($('sFs')) $('sFs').value = S.fs;
+  if($('vFs')) $('vFs').textContent = S.fs + ' px';
+  if($('vLh')) $('vLh').textContent = (S.lh / 100).toFixed(2);
+  if($('vFw')) $('vFw').textContent = FWN[S.fw] || S.fw;
+  mark('#sLhSeg', 'lh'); mark('#sFwSeg', 'fw'); mark('#sFfSeg', 'ff'); mark('#sSpkSeg', 'spk');
+  var tw = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < tw.length; i++) tw[i].classList.toggle('on', tw[i].dataset.th === S.th);
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].classList.toggle('on', (as[i].dataset.c || '').toLowerCase() === (S.acc || '').toLowerCase());
+  if($('sAcc') && S.acc) $('sAcc').value = S.acc;
+ }
+ function apply(){
+  R.style.setProperty('--fs',S.fs+'px');
+  R.style.setProperty('--lh',(S.lh/100).toFixed(2));
+  R.style.setProperty('--fw',S.fw);
+  R.style.setProperty('--ff',FF[S.ff][1]);
+  if(S.acc){R.style.setProperty('--acc',S.acc)}else{R.style.removeProperty('--acc')}
+  if(S.th){R.setAttribute('data-theme',S.th)}else{R.removeAttribute('data-theme')}
+  if(window.rdThemes){
+   var t = window.rdThemes[S.th || ''] || null;
+   var mc = document.querySelector('meta[name="theme-color"]');
+   if(t){ R.style.background = t; if(mc) mc.content = t; }
+   else { R.style.removeProperty('background'); if(mc) mc.content = '#faf8f4'; }
+  }
+  document.body.classList.toggle('spk1',+S.spk===1);
+  document.body.classList.toggle('spk2',+S.spk===2);
+  try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
+  sync();
+ }
+ window.rdApply=apply;
+ window.rdSet=function(k,v){S[k]=v;apply()};
+ window.rdReset=function(){S={};for(var k in D){S[k]=D[k]}apply()};
+ window.fsUp=function(){S.fs=Math.min(26,S.fs+1);apply()};
+ window.fsDn=function(){S.fs=Math.max(13,S.fs-1);apply()};
+ window.openSheet=function(){var s=$('sheet');if(s){s.classList.add('on')}};
+ window.closeSheet=function(){var s=$('sheet');if(s){s.classList.remove('on')}};
+ function seg(sel, k, cast){
+  var el = document.querySelector(sel);
+  if(!el) return;
+  el.onclick = function(e){
+   var b = e.target.closest('button');
+   if(!b || b.dataset.v === undefined) return;
+   S[k] = cast ? cast(b.dataset.v) : b.dataset.v;
+   apply();
+  };
+ }
+ function bind(){
+  if($('sFs')) $('sFs').oninput = function(){ S.fs = +this.value; apply(); };
+  seg('#sLhSeg', 'lh', Number); seg('#sFwSeg', 'fw', Number);
+  seg('#sFfSeg', 'ff', Number); seg('#sSpkSeg', 'spk', Number);
+  var th = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < th.length; i++) th[i].onclick = function(){ S.th = this.dataset.th; apply(); };
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].onclick = function(){ S.acc = this.dataset.c; apply(); };
+  if($('sAcc')) $('sAcc').oninput = function(){ S.acc = this.value; apply(); };
+  if($('accOff')) $('accOff').onclick = function(){ S.acc = ''; apply(); };
+  if($('rsReset')) $('rsReset').onclick = function(){ rdReset(); };
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeSheet(); });
+ }
+ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){bind();apply()})}
+ else{bind();apply()}
+})();
+function bindSearch(inputSel,itemSel,parentSel,cntSel){
+ var q=document.querySelector(inputSel);if(!q)return;
+ function run(){var v=q.value.trim().toLowerCase(),shown=0;
+  var items=document.querySelectorAll(itemSel);
+  for(var i=0;i<items.length;i++){var el=items[i];
+   var s=(el.dataset.s||el.textContent||'').toLowerCase();
+   var hit=!v||s.indexOf(v)>=0;
+   el.classList.toggle('hidden',!hit);if(hit)shown++;}
+  if(parentSel){document.querySelectorAll(parentSel).forEach(function(p){
+   var any=p.querySelectorAll(itemSel+':not(.hidden)').length>0;
+   p.classList.toggle('hidden',!any);});}
+  var c=document.querySelector(cntSel);if(c)c.textContent=v?shown+' 项匹配':'';}
+ q.addEventListener('input',run);run();
+}
+</script>
+
+
+<script>
+(function(){
+ var RK='rd_pos',LK='rd_last',BK='rd_marks',MAXB=120;
+ function $(id){return document.getElementById(id)}
+ function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v}catch(e){return d}}
+ function lss(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ function esc(x){return String(x).replace(/[&<>"]/g,function(c){
+  return c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':'&quot;'})}
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function pageName(){return (document.title||'').split(' · ')[0]||'未命名'}
+ function pkey(){return location.pathname}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function curSec(){var a=secs();if(!a.length)return null;var y=(window.pageYOffset||0)+100,b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function pos(){var s=curSec(),a=secs(),y=Math.round(window.pageYOffset||0);
+  if(!s)return {p:pkey(),t:pageName(),c:pageName(),a:'',i:0,n:0,off:y,y:y,ts:Date.now()};
+  var top=s.getBoundingClientRect().top+(window.pageYOffset||0);
+  return {p:pkey(),t:pageName(),c:secTitle(s),a:s.id||'',i:a.indexOf(s)+1,n:a.length,
+   off:Math.max(0,Math.round(y-top)),y:y,ts:Date.now()}}
+ function goTo(a,off){off=off||0;var el=a?document.getElementById(a):null;
+  if(el){el.scrollIntoView(true);window.setTimeout(function(){window.scrollBy(0,off)},170)}
+  else{window.scrollTo(0,off)}}
+ function save(){var r=pos(),all=ls(RK,{});all[r.p]=r;
+  var ks=Object.keys(all);
+  if(ks.length>80){ks.sort(function(x,y){return (all[x].ts||0)-(all[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete all[ks[i]]}
+  lss(RK,all);lss(LK,r)}
+ var tid=null,moved=false;
+ window.addEventListener('scroll',function(){moved=true;
+  if(tid)return;tid=setTimeout(function(){tid=null;if(moved)save()},1200)},{passive:true});
+ window.addEventListener('pagehide',function(){if(moved)save()});
+ document.addEventListener('visibilitychange',function(){if(document.hidden&&moved)save()});
+ var lastY=window.pageYOffset||0;
+ window.setInterval(function(){if(document.hidden)return;
+  var y=window.pageYOffset||0;
+  if(Math.abs(y-lastY)>40){moved=true;lastY=y}
+  if(moved)save()},5000);
+ function toast(m){var t=$('rdtoast');
+  if(!t){t=document.createElement('div');t.id='rdtoast';document.body.appendChild(t)}
+  t.textContent=m;t.className='on';clearTimeout(toast.t);
+  toast.t=setTimeout(function(){t.className=''},1900)}
+ function ago(ts){var d=(Date.now()-ts)/1000;
+  if(d<90)return '刚刚';if(d<3600)return Math.floor(d/60)+' 分钟前';
+  if(d<86400)return Math.floor(d/3600)+' 小时前';
+  if(d<1728000)return Math.floor(d/86400)+' 天前';
+  var t=new Date(ts);return (t.getMonth()+1)+' 月 '+t.getDate()+' 日'}
+ function renderBM(){var box=$('bmList');if(!box)return;
+  var all=ls(BK,[]).filter(function(x){return !x.del});box.innerHTML='';
+  if(!all.length){var p=document.createElement('p');p.className='bm-empty';
+   p.textContent='还没有书签。读到想记住的地方，点上面的「收藏当前位置」；以后在这里一点就能跳回来。';
+   box.appendChild(p);return}
+  all.forEach(function(x){
+   var row=document.createElement('div');row.className='bm-item';
+   var a=document.createElement('a');a.href=x.p+'#bm-'+x.id;
+   var b=document.createElement('b');b.textContent=x.c||x.t;a.appendChild(b);
+   var sm=document.createElement('small');
+   sm.textContent=x.t+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts);
+   a.appendChild(sm);
+   var del=document.createElement('button');del.className='del';del.textContent='✕';
+   del.title='删除这条书签';
+   del.onclick=function(ev){ev.preventDefault();ev.stopPropagation();delBM(x.id)};
+   row.appendChild(a);row.appendChild(del);box.appendChild(row)})}
+ function addBM(){var r=pos();
+  r.id='b'+Date.now().toString(36)+Math.floor(Math.random()*46656).toString(36);
+  var all=ls(BK,[]);all=all.filter(function(x){return !(x.p===r.p&&x.a===r.a)});
+  all.unshift(r);if(all.length>MAXB)all=all.slice(0,MAXB);
+  lss(BK,all);renderBM();toast('已收藏：'+(r.c||r.t))}
+ function delBM(id){var all=ls(BK,[]),hit=null;
+  all=all.filter(function(x){if(x.id===id){hit=x;return false}return true});
+  if(hit){hit.del=1;hit.ts=Date.now();all.push(hit)}
+  lss(BK,all);renderBM();toast('已删除书签')}
+ window.openBM=function(){renderBM();var s=$('bmsheet');if(s)s.classList.add('on')};
+ window.closeBM=function(){var s=$('bmsheet');if(s)s.classList.remove('on')};
+ window.addBM=addBM;
+ function pill(){if($('rdpill'))return;
+  var h=decodeURIComponent(location.hash||'');if(h)return;
+  var r=ls(RK,{})[pkey()];if(!r||!r.off||r.off<150)return;
+  var d=document.createElement('div');d.id='rdpill';d.className='resume';
+  var a=document.createElement('a');a.href='javascript:void(0)';
+  a.textContent='继续上次：'+(r.c||r.t)+(r.n?'（'+r.i+'/'+r.n+'）':'');
+  a.onclick=function(){goTo(r.a,r.off);if(d.parentNode)d.parentNode.removeChild(d)};
+  var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+  x.onclick=function(){if(d.parentNode)d.parentNode.removeChild(d)};
+  d.appendChild(a);d.appendChild(x);document.body.appendChild(d);
+  setTimeout(function(){d.classList.add('fade');
+   setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},650)},5000)}
+ function home(){var box=$('rdhome');if(!box)return;
+  var l=ls(LK,null),bm=ls(BK,[]).filter(function(x){return !x.del}),out='';
+  if(l){out+='<div class="card"><h3>继续阅读</h3><div class="rdk"><b>'+esc(l.c||l.t)+'</b>'
+   +'<span>'+(l.n?'第 '+l.i+'/'+l.n+' 篇 · ':'')+ago(l.ts)+'</span></div>'
+   +'<div class="chipnav"><a href="'+esc(l.p)+'#resume">接着上次读</a>'
+   +'<a href="'+esc(l.p)+'">这页开头</a></div></div>'}
+  if(bm.length){out+='<div class="card"><h3>书签</h3><p class="meta">'+bm.length+' 条 · 点标题直接跳转</p>';
+   bm.slice(0,6).forEach(function(x){
+    out+='<div class="bm-item"><a href="'+esc(x.p)+'#bm-'+esc(x.id)+'"><b>'+esc(x.c||x.t)+'</b>'
+     +'<small>'+esc(x.t)+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts)+'</small></a></div>'});
+   out+='<div class="chipnav"><a href="javascript:void(0)" onclick="openBM()">管理全部书签</a></div></div>'}
+  box.innerHTML=out}
+ function normMarks(a){var m={};(a||[]).forEach(function(x){
+   if(!x||!x.id)return;var o=m[x.id];if(!o||(x.ts||0)>(o.ts||0))m[x.id]=x});
+  var now=Date.now(),arr=[];
+  for(var k in m){var x=m[k];if(x.del&&now-(x.ts||0)>90*864e5)continue;arr.push(x)}
+  arr.sort(function(x,y){return (y.ts||0)-(x.ts||0)});
+  var live=arr.filter(function(x){return !x.del}),dead=arr.filter(function(x){return x.del});
+  return dead.concat(live).slice(0,200)}
+ function mergePos(a,b){var out={};[a||{},b||{}].forEach(function(o){for(var k in o){
+   var r=o[k];if(!r)continue;if(!out[k]||(r.ts||0)>(out[k].ts||0))out[k]=r}});
+  var ks=Object.keys(out);
+  if(ks.length>80){ks.sort(function(x,y){return (out[x].ts||0)-(out[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete out[ks[i]]}
+  return out}
+ function mergeLast(a,b){if(!a)return b||null;if(!b)return a;return (a.ts||0)>=(b.ts||0)?a:b}
+ function syCfg(){var c=ls('rd_sync',null)||{};return {url:c.url||'',user:c.user||'',pass:c.pass||'',
+  auto:c.auto===0?0:1,last:c.last||0}}
+ function dal(method,url,user,pass,body){
+  return new Promise(function(res,rej){
+   if(window.AndroidSync&&window.AndroidSync.request){
+    try{var raw=window.AndroidSync.request(method,url,user||'',pass||'',body||'');
+     var r=JSON.parse(raw);
+     if(r.err){rej(new Error(r.err));return}
+     res({status:r.status,text:r.text||''})}catch(e){rej(e)}
+    return}
+   var h={'Content-Type':'application/json'};
+   if(user||pass){try{h['Authorization']='Basic '+btoa(unescape(encodeURIComponent((user||'')+':'+(pass||''))))}catch(e){}}
+   fetch(url,{method:method,headers:h,body:(method==='PUT'?body:undefined),cache:'no-store',mode:'cors'})
+    .then(function(r){return r.text().then(function(t){res({status:r.status,text:t})})})
+    .catch(function(e){rej(e)})})}
+ function syState(t,cls){var e=$('syState');if(!e)return;e.textContent=t;
+  e.style.color=cls==='err'?'#c0392b':(cls==='ok'?'var(--acc)':'')}
+ function syFill(){var c=syCfg();
+  if($('syUrl'))$('syUrl').value=c.url;if($('syUser'))$('syUser').value=c.user;
+  if($('syPass'))$('syPass').value=c.pass;
+  if($('syAuto'))$('syAuto').textContent='自动同步：'+(c.auto?'开':'关');
+  if(c.url)syState(c.last?'上次 '+ago(c.last):'已设置')}
+ function sySave(){var c=syCfg();
+  c.url=($('syUrl')?$('syUrl').value.trim():'');c.user=($('syUser')?$('syUser').value.trim():'');
+  c.pass=($('syPass')?$('syPass').value:'');
+  lss('rd_sync',c);syState(c.url?'已设置':'未设置');return c}
+ function collect(){return {app:'akni',ver:1,updated:Date.now(),
+  pos:ls(RK,{}),last:ls(LK,null),marks:ls(BK,[])}}
+ function applyMerged(m){lss(RK,m.pos||{});if(m.last)lss(LK,m.last);lss(BK,m.marks||[]);
+  renderBM();home()}
+ function syUrlFix(u){u=(u||'').trim();if(u&&u.slice(-1)==='/')u+='akni-sync.json';return u}
+ function syncNow(silent){
+  var c=sySave();
+  if(!c.url){if(!silent)toast('先填 WebDAV 文件地址');return Promise.resolve(false)}
+  syState('同步中…');
+  return dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   var remote=null;
+   if(g.status===200&&g.text){try{remote=JSON.parse(g.text)}catch(e){remote=null}}
+   else if(g.status!==404&&g.status!==200){throw new Error('读取失败 HTTP '+g.status)}
+   var local=collect();
+   var merged={app:'akni',ver:1,updated:Date.now(),
+    pos:mergePos(local.pos,remote&&remote.pos),
+    last:mergeLast(local.last,remote&&remote.last),
+    marks:normMarks((local.marks||[]).concat((remote&&remote.marks)||[]))};
+   applyMerged(merged);
+   return dal('PUT',syUrlFix(c.url),c.user,c.pass,JSON.stringify(merged)).then(function(w){
+    if(w.status<200||w.status>=300)throw new Error('写入失败 HTTP '+w.status);
+    c.last=Date.now();lss('rd_sync',c);syState('已同步 '+(merged.marks.filter(function(x){return !x.del}).length)+' 书签','ok');
+    if(!silent)toast('同步完成');
+    return true})}).catch(function(e){
+    syState('失败：'+(e&&e.message?e.message:'网络错误'),'err');
+    if(!silent)toast('同步失败：'+(e&&e.message?e.message:'网络错误'));
+    return false})}
+ function syTest(){var c=sySave();
+  if(!c.url){toast('先填地址');return}
+  syState('测试中…');
+  dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   if(g.status===200)syState('连接成功','ok');
+   else if(g.status===404)syState('地址可达（还没有文件）','ok');
+   else if(g.status===401||g.status===403)syState('认证失败 401/403','err');
+   else syState('返回 HTTP '+g.status,'err')}).catch(function(e){
+   syState('连接失败','err')})}
+ window.rdSyncNow=syncNow;window.rdSyncTest=syTest;
+ function syExport(){var d=collect();
+  var blob=new Blob([JSON.stringify(d,null,1)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='akni-sync-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);
+   if(a.parentNode)a.parentNode.removeChild(a)},400);toast('已导出文件')}
+ function syImport(file){var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);
+   var local=collect();
+   applyMerged({pos:mergePos(local.pos,d.pos),last:mergeLast(local.last,d.last),
+    marks:normMarks((local.marks||[]).concat(d.marks||[]))});
+   toast('已导入并合并')}catch(e){toast('文件格式不对')}};
+  r.readAsText(file)}
+ function syBind(){
+  ['syUrl','syUser','syPass'].forEach(function(id){var e=$(id);if(e)e.onchange=function(){sySave()}});
+  if($('syNow'))$('syNow').onclick=function(){syncNow(false)};
+  if($('syTest'))$('syTest').onclick=syTest;
+  if($('syAuto'))$('syAuto').onclick=function(){var c=syCfg();c.auto=c.auto?0:1;lss('rd_sync',c);
+   this.textContent='自动同步：'+(c.auto?'开':'关')};
+  if($('syExp'))$('syExp').onclick=syExport;
+  if($('syImp')&&$('syFile')){$('syImp').onclick=function(){$('syFile').click()};
+   $('syFile').onchange=function(){if(this.files&&this.files[0])syImport(this.files[0]);this.value=''}}
+  syFill()}
+ function syAuto(){var c=syCfg();
+  if(!c.auto||!c.url)return;
+  if(Date.now()-(c.last||0)<3e5)return;
+  setTimeout(function(){syncNow(true)},2200)}
+ function handleHash(){var h=decodeURIComponent(location.hash||'');
+  if(h.indexOf('#bm-')===0){var id=h.slice(4);
+   var m=ls(BK,[]).filter(function(x){return x.id===id})[0];
+   if(m)setTimeout(function(){goTo(m.a,m.off)},220);return true}
+  if(h==='#resume'){var r=ls(RK,{})[pkey()];
+   if(r){setTimeout(function(){goTo(r.a,r.off)},220);return true}}
+  return false}
+ window.addEventListener('hashchange',function(){handleHash()});
+ function init(){syBind();var hit=handleHash();
+  if(hit)return;
+  if(secs().length)setTimeout(pill,700);
+  home();syAuto()}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+ else init();
+})();
+</script>
+
+<script>
+(function(){
+ function $(id){return document.getElementById(id)}
+
+ /* ---- 全部页面面板 ---- */
+ window.openNav=function(){var s=$('nvsheet');if(s)s.classList.add('on')};
+ window.closeNav=function(){var s=$('nvsheet');if(s)s.classList.remove('on')};
+
+ /* ---- 图片点击放大 ---- */
+ var lb=null,lbin=null,lbimg=null;
+ function buildLB(){
+  lb=document.createElement('div');lb.id='lb';
+  lbin=document.createElement('div');lbin.id='lbin';
+  lbimg=document.createElement('img');
+  lbin.appendChild(lbimg);lb.appendChild(lbin);
+  var x=document.createElement('button');x.className='lbx';x.textContent='✕';x.title='关闭';
+  x.onclick=function(e){e.stopPropagation();closeLB()};
+  var t=document.createElement('div');t.className='lbt';
+  t.textContent='点图片：原始大小 / 适应屏幕 · 点空白处关闭';
+  lb.appendChild(x);lb.appendChild(t);
+  lb.addEventListener('click',function(e){
+   if(e.target===lb||e.target===lbin)closeLB()});
+  lbimg.addEventListener('click',function(e){e.stopPropagation();
+   lb.classList.toggle('z');
+   if(lb.classList.contains('z')){
+    lbin.scrollLeft=(lbin.scrollWidth-lbin.clientWidth)/2;
+    lbin.scrollTop=(lbin.scrollHeight-lbin.clientHeight)/2}});
+  document.body.appendChild(lb)}
+ function openLB(src,txt){
+  if(!lb)buildLB();
+  lb.classList.remove('z');lbimg.src=src;lbimg.alt=txt||'';
+  lbin.scrollTop=0;lbin.scrollLeft=0;
+  lb.classList.add('on');document.documentElement.style.overflow='hidden'}
+ function closeLB(){if(!lb)return;
+  lb.classList.remove('on');lbimg.src='';
+  document.documentElement.style.overflow=''}
+ document.addEventListener('click',function(e){
+  var im=e.target&&e.target.closest?e.target.closest('figure.cg img,figure.scene img,.chhead .portrait'):null;
+  if(im){e.preventDefault();openLB(im.getAttribute('src'),im.alt)}},true);
+
+ /* ---- 当前章节指示条 ---- */
+ var chip=null,cur=0;
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function short(s,n){s=(s||'').trim();return s.length>n?s.slice(0,n-1)+'…':s}
+ function curSec(){var a=secs(),y=(window.pageYOffset||0)+Math.round(innerHeight*0.35),b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function buildChip(){
+  chip=document.createElement('button');chip.className='rdchip hide';chip.type='button';
+  chip.title='打开章节单';
+  var b=document.createElement('b');var i=document.createElement('i');
+  chip.appendChild(b);chip.appendChild(i);
+  chip.onclick=function(){openChs()};
+  document.body.appendChild(chip)}
+ function updChip(){
+  var a=secs();
+  if(a.length<2){if(chip)chip.classList.add('hide');return}
+  if(!chip)buildChip();
+  var s=curSec(),idx=a.indexOf(s)+1;
+  chip.firstChild.textContent=short(secTitle(s),12);
+  chip.lastChild.textContent=' '+idx+'/'+a.length;
+  chip.classList.remove('hide');
+  if(idx!==cur){cur=idx;
+   var ns=document.querySelectorAll('.chipnav.chnum a');
+   for(var k=0;k<ns.length;k++)ns[k].classList.toggle('on',k===idx-1)}}
+ var chipTid=null;
+ window.addEventListener('scroll',function(){
+  if(chipTid)return;chipTid=setTimeout(function(){chipTid=null;updChip()},260)},{passive:true});
+
+ /* ---- 章节单 ---- */
+ var chs=null;
+ function openChs(){
+  var a=secs();if(!a.length)return;
+  if(!chs){
+   chs=document.createElement('div');chs.id='chs';
+   var mask=document.createElement('div');mask.className='mask';
+   var panel=document.createElement('div');panel.className='panel';
+   var grab=document.createElement('div');grab.className='grab';
+   var hd=document.createElement('div');hd.className='hd';
+   hd.innerHTML='<h3>跳到章节</h3>';
+   var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+   x.onclick=closeChs;hd.appendChild(x);
+   var list=document.createElement('div');list.className='list';
+   for(var i=0;i<a.length;i++){
+    var row=document.createElement('a');row.href='#'+(a[i].id||'');
+    var num=document.createElement('i');num.textContent=(i+1);
+    var sp=document.createElement('span');sp.textContent=secTitle(a[i]);
+    row.appendChild(num);row.appendChild(sp);
+    row.onclick=function(){setTimeout(closeChs,150)};
+    list.appendChild(row)}
+   panel.appendChild(grab);panel.appendChild(hd);panel.appendChild(list);
+   chs.appendChild(mask);chs.appendChild(panel);
+   document.body.appendChild(chs);
+   mask.onclick=closeChs}
+  else{
+   var rows=chs.querySelectorAll('.list a');
+   for(var k=0;k<rows.length;k++)rows[k].classList.toggle('on',k===cur-1)}
+  chs.classList.add('on');
+  var on=chs.querySelector('.list a.on');
+  if(on&&on.scrollIntoView)on.scrollIntoView({block:'center'})}
+ function closeChs(){if(chs)chs.classList.remove('on')}
+
+ /* ---- Esc 关闭全部浮层 ---- */
+ document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape')return;
+  closeNav();closeLB();closeChs();
+  if(window.closeBM)window.closeBM()});
+
+
+ /* ---- 左右滑动切换章节（组页 / 密录页） ---- */
+ (function(){
+  var a = secs(); if (a.length < 2) return;
+  var sx = 0, sy = 0, st0 = 0, ok = false;
+  function cur(){ var y = (window.pageYOffset||0) + innerHeight*0.35, b = 0;
+   for (var i=0;i<a.length;i++){ var t = a[i].getBoundingClientRect().top + (window.pageYOffset||0);
+    if (t<=y) b=i; else break; } return b; }
+  document.addEventListener("touchstart", function(e){
+   if (e.touches.length !== 1) { ok = false; return; }
+   var t = e.target;
+   if (t.closest && t.closest('.topbar,#lb,.panel,#pfwin,#rgstar,.chnum,.rgtools2,.fab,#nvsheet,#chs,#sheet,#bmsheet')) { ok = false; return; }
+   sx = e.touches[0].clientX; sy = e.touches[0].clientY; st0 = Date.now(); ok = true;
+  }, {passive: true});
+  document.addEventListener("touchend", function(e){
+   if (!ok) return; ok = false;
+   var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+   if (Date.now() - st0 > 800 || Math.abs(dx) < 72 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+   var ci = cur(), ni = ci + (dx < 0 ? 1 : -1);
+   if (ni < 0 || ni >= a.length) return;
+   try { a[ni].scrollIntoView({behavior: 'smooth', block: 'start'}); } catch (err) { a[ni].scrollIntoView(true); }
+  }, {passive: true});
+ })();
+
+ /* ---- 启动 ---- */
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',updChip);
+ else updChip();
+})();
+</script>
+(
+<script>
+(function(){
+ var win = null, stage = null, bgEl = null, spBox = null, boxWrap = null, boxName = null,
+     boxText = null, playBtn = null, modeBtn = null, progEl = null, minBtn = null;
+ var secs = function(){ return [].slice.call(document.querySelectorAll('section.ch')); };
+ function secTitle(sec){ var h = sec.querySelector('h2'); if(!h) return '';
+  var c = h.cloneNode(true), m = c.querySelector('.meta'); if(m && m.parentNode) m.parentNode.removeChild(m);
+  return (c.textContent || '').trim(); }
+ var segs = [], curCh = 0, idx = 0, playing = true, mode = 'stage', timer = null;
+ var pool = {};
+ var pfx = 0, pfy = 0, pfRaf = 0, rsRaf = 0, rsTw = 0, rsTh = 0;
+ function place(){ if (win) win.style.transform = 'translate(' + pfx + 'px,' + pfy + 'px)'; }
+ var PF_SIL = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 480"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232936"/><stop offset="1" stop-color="#04050a"/></linearGradient></defs><ellipse cx="100" cy="58" rx="34" ry="38" fill="#232936"/><path fill="url(#g)" d="M100 96 C56 96 42 124 38 154 L16 474 L184 474 L162 154 C158 124 144 96 100 96 Z"/><path fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" d="M100 96 C56 96 42 124 38 154 L20 462"/></svg>') + '")';
+ try{ mode = localStorage.getItem('rd_pf_mode') === 'novel' ? 'novel' : 'stage'; }catch(e){}
+ var geo = null;
+ try{ geo = JSON.parse(localStorage.getItem('rd_pf') || 'null'); }catch(e){}
+
+ /* 当前章节的节拍：标题 / 章内小标题 / 对白（含站位数据）/ 旁白 / 场景 / CG / 选项 */
+ function buildCh(ch){
+  var sec = secs()[ch]; if(!sec) return [];
+  var out = [{t: 'h', el: sec.querySelector('h2'), text: secTitle(sec)}];
+  var body = sec.querySelector('.body');
+  if (!body) return out;
+  var els = body.querySelectorAll('h3.sh, p.dlg, p.nar, figure.scene img, figure.cg img, div.opt');
+  var di = 0;
+  var perf = (window.PFD && window.PFD[ch]) || null;
+  for (var i = 0; i < els.length; i++) {
+   var el = els[i];
+   if (el.tagName === 'H3') { out.push({t: 'h3', el: el, text: el.textContent.trim()}); continue; }
+   if (el.tagName === 'IMG') {
+    var fig = el.closest('figure');
+    out.push({t: fig && fig.classList.contains('cg') ? 'cg' : 'bg', el: fig, src: el.getAttribute('src')});
+    continue;
+   }
+   if (el.hasAttribute('style')) continue;
+   if (el.classList.contains('dlg')) {
+    var nm = el.querySelector('.nm');
+    var rest = el.cloneNode(true); var n2 = rest.querySelector('.nm');
+    if(n2 && n2.parentNode) n2.parentNode.removeChild(n2);
+    out.push({t: 'd', el: el, name: nm ? nm.textContent.trim() : '',
+              text: (rest.textContent || '').trim(),
+              pf: perf && perf[di] ? perf[di] : null});
+    di++;
+   } else if (el.classList.contains('opt')) {
+    out.push({t: 'opt', el: el, text: (el.textContent || '').trim()});
+   } else {
+    out.push({t: 'n', el: el, text: (el.textContent || '').trim()});
+   }
+  }
+  return out;
+ }
+ function curSecIdx(){
+  var a = secs(); if(!a.length) return 0;
+  var y = (window.pageYOffset || 0) + Math.round(innerHeight * 0.35), b = 0;
+  for(var i = 0; i < a.length; i++){
+   var t = a[i].getBoundingClientRect().top + (window.pageYOffset || 0);
+   if(t <= y) b = i; else break;
+  }
+  return b;
+ }
+ function mark(b){
+  var old = document.querySelectorAll('.pfmark');
+  for(var k = 0; k < old.length; k++) old[k].classList.remove('pfmark');
+  if(!b || !b.el || !b.el.classList) return;
+  b.el.classList.add('pfmark');
+  if(mode === 'novel'){ try{ b.el.scrollIntoView({block: 'center', behavior: 'smooth'}); }catch(e){} }
+ }
+ var seekPlay = true;
+ try{ seekPlay = localStorage.getItem('rd_pf_seekplay') !== '0'; }catch(e){}
+ function applyBgFor(i_){
+  var i2 = i_;
+  while (i2 >= 0) { if (segs[i2] && segs[i2].t === 'bg') break; i2--; }
+  if (i2 < 0) { i2 = i_ + 1; while (i2 < segs.length) { if (segs[i2] && segs[i2].t === 'bg') break; i2++; } }
+  if (i2 >= 0 && i2 < segs.length && segs[i2] && segs[i2].t === 'bg') {
+   bgEl.style.backgroundImage = 'url(' + segs[i2].src + ')';
+   bgEl.style.backgroundSize = 'cover';
+   bgEl.classList.remove('cg');
+  }
+ }
+ var SLOTX = {l: 26, m: 50, r: 74};
+ function renderStage(b){
+  var st = b.pf && b.pf[0], f = b.pf && b.pf[1];
+  if (b.t === 'cg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'contain'; bgEl.classList.add('cg'); for (var pn0 in pool) pool[pn0].className = 'pfspr none'; return; }
+  if (b.t === 'bg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'cover'; bgEl.classList.remove('cg'); return; }
+  var want = {};
+  if (st) { for (var sl in st) { var nm2 = st[sl];
+    if (nm2) want[nm2] = SLOTX[sl] || 50; } }
+  if (!Object.keys(want).length && b.name) want[b.name] = 50;
+  for (var nm in pool) if (!(nm in want)) pool[nm].className = 'pfspr none';
+  for (var nm3 in want) {
+   var el = pool[nm3];
+   if (!el) {
+    el = document.createElement('div');
+    var url = window.PFS[nm3] || PF_SIL;
+    el.style.backgroundImage = (url === PF_SIL) ? url : 'url("' + url + '")';
+    var ghost = url === PF_SIL;
+    el.className = 'pfspr none' + (ghost ? ' ghost' : '');
+    el.setAttribute('data-nm', nm3);
+    if (ghost) el.textContent = nm3;
+    spBox.appendChild(el); pool[nm3] = el;
+   }
+   el.style.left = want[nm3] + '%';
+   var lit = f ? (st && st[f] === nm3) : (nm3 === b.name);
+   el.className = 'pfspr ' + (lit ? 'lit' : 'dim');
+  }
+ }
+ function renderBox(b){
+  if (mode === 'novel' || b.t === 'bg' || b.t === 'cg') { boxWrap.style.display = 'none'; return; }
+  boxWrap.style.display = 'block';
+  if (b.t === 'd') {
+   boxName.textContent = b.name || ''; boxName.style.display = b.name ? 'block' : 'none';
+   boxText.textContent = b.text || '……'; boxText.className = 'pftext';
+  } else if (b.t === 'n') {
+   boxName.style.display = 'none'; boxText.textContent = b.text || '……';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'h' || b.t === 'h3') {
+   boxName.style.display = 'none'; boxText.textContent = '—— ' + b.text + ' ——';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'opt') {
+   boxName.style.display = 'none'; boxText.textContent = '『选择』' + b.text;
+   boxText.className = 'pftext pfnar';
+  }
+ }
+ function render(i_){
+  var b = segs[i_]; if(!b) return;
+  mark(b); renderStage(b); renderBox(b);
+  if (progEl) progEl.textContent = '第 ' + (curCh + 1) + '/' + secs().length + ' 章 · ' +
+   (i_ + 1) + '/' + segs.length;
+ }
+ function arm(){ clearTimeout(timer); if (!playing) return;
+  var b = segs[idx]; if (!b) return;
+  var ms = 800 + Math.min(4600, (b.text || '').length * 40) + (b.t === 'bg' || b.t === 'cg' ? 700 : 0);
+  timer = setTimeout(function(){ if (!playing) return; advance(); }, ms); }
+ function advance(){
+  idx++;
+  if (idx >= segs.length) {
+   if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; applyBgFor(0); }
+   else { playing = false; updateBtn();
+    boxWrap.style.display = 'block'; boxName.style.display = 'none';
+    boxText.textContent = '—— 本页演出结束 ——'; return; }
+  }
+  render(idx); arm(); }
+ function updateBtn(){ if (playBtn) playBtn.textContent = playing ? '⏸' : '▶'; }
+ function play(){ playing = true; updateBtn(); arm(); }
+ function pause(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function halt(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function clamp(v, a, b2){ return Math.max(a, Math.min(b2, v)); }
+ function saveGeo(){
+  try{ localStorage.setItem('rd_pf', JSON.stringify({
+   x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight, mode: mode})); }catch(e){} }
+ function applyMode(){
+  document.body.classList.toggle('pfnovel', mode === 'novel');
+  if (modeBtn) modeBtn.textContent = mode === 'stage' ? '小说模式' : '演出模式';
+  if (segs.length) render(idx);
+  try{ localStorage.setItem('rd_pf_mode', mode); }catch(e){}
+ }
+ function build(){
+  win = document.createElement('div'); win.id = 'pfwin';
+   win.style.left = '0px'; win.style.top = '0px';
+  stage = document.createElement('div'); stage.className = 'pfstage';
+  bgEl = document.createElement('div'); bgEl.className = 'pfbg';
+  spBox = document.createElement('div');
+  boxWrap = document.createElement('div'); boxWrap.className = 'pfbox';
+  boxName = document.createElement('div'); boxName.className = 'pfname';
+  boxText = document.createElement('div'); boxText.className = 'pftext';
+  boxWrap.appendChild(boxName); boxWrap.appendChild(boxText);
+  var barEl = document.createElement('div'); barEl.className = 'pfbar';
+  progEl = document.createElement('div'); progEl.className = 'pfprog';
+  function btn(label, title, fn){
+   var b = document.createElement('button'); b.textContent = label; b.title = title;
+   b.onclick = function(ev){ ev.stopPropagation(); fn(); };
+   barEl.appendChild(b); return b; }
+  btn('⏮', '上一章', function(){ if (curCh > 0) { curCh--; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  playBtn = btn('⏸', '自动播放 / 手动点按', function(){ playing ? pause() : play(); });
+  btn('⏭', '下一章', function(){ if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  modeBtn = btn('', '切换：演出对话框 / 小说阅读', function(){
+   mode = mode === 'stage' ? 'novel' : 'stage'; applyMode(); });
+  var seekBtn = btn(seekPlay ? '联动▶' : '联动⏸', '开关：点正文后是否自动播放（▶=自动播放 / ⏸=仅跳转暂停）', function(){
+   seekPlay = !seekPlay;
+   try{ localStorage.setItem('rd_pf_seekplay', seekPlay ? '1' : '0'); }catch(e){}
+   seekBtn.textContent = seekPlay ? '联动▶' : '联动⏸';
+  });
+  var sp = document.createElement('span'); sp.className = 'sp'; barEl.appendChild(sp);
+  var mb = btn('─', '最小化到角落', function(){ minimize(); }); mb.className = 'minb';
+  var xb = btn('✕', '关闭演出', function(){ pfToggle(); }); xb.className = 'xb';
+  barEl.appendChild(progEl);
+  stage.appendChild(bgEl); stage.appendChild(spBox);
+  stage.appendChild(boxWrap); stage.appendChild(barEl);
+  var rs = document.createElement('div'); rs.className = 'pfrs'; rs.title = '拖拽调整大小';
+  win.appendChild(stage); win.appendChild(rs);
+  document.body.appendChild(win);
+  minBtn = document.createElement('button'); minBtn.id = 'pfmin'; minBtn.textContent = '▷ 演出中 · 点击恢复';
+  minBtn.onclick = function(){ restore(); };
+  document.body.appendChild(minBtn);
+  /* 拖动 / 点按推进 */
+  var dst = null;
+  stage.addEventListener('pointerdown', function(e){
+   if (e.target.closest('.pfbar') || e.target.closest('.pfrs')) return;
+   dst = {x: e.clientX, y: e.clientY, gx: pfx, gy: pfy, moved: false, id: e.pointerId};
+   try{ stage.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  stage.addEventListener('pointermove', function(e){
+   if (!dst || e.pointerId !== dst.id) return;
+   var dx = e.clientX - dst.x, dy = e.clientY - dst.y;
+   if (!dst.moved && Math.abs(dx) + Math.abs(dy) < 9) return;
+   dst.moved = true; stage.classList.add('drag');
+   win.classList.add('dragging');
+   pfx = clamp(dst.gx + dx, 4, innerWidth - 64); pfy = clamp(dst.gy + dy, 4, innerHeight - 64);
+   if (!pfRaf) { pfRaf = requestAnimationFrame(function(){ pfRaf = 0; place(); }); }
+  });
+  stage.addEventListener('pointerup', function(e){
+   stage.classList.remove('drag');
+   if (dst && !dst.moved && e.pointerId === dst.id) advance();
+   dst = null; win.classList.remove('dragging'); place(); saveGeo();
+  });
+  stage.addEventListener('pointercancel', function(){ stage.classList.remove('drag'); dst = null; });
+  /* 缩放 */
+  var rs2 = rs;
+  rs2.addEventListener('pointerdown', function(e){
+   e.stopPropagation();
+   var rs0 = {x: e.clientX, y: e.clientY, w: win.offsetWidth, h: win.offsetHeight, id: e.pointerId};
+   function mv(ev){
+    if (ev.pointerId !== rs0.id) return;
+    rsTw = clamp(rs0.w + (ev.clientX - rs0.x), 240, innerWidth - 16);
+    rsTh = clamp(rs0.h + (ev.clientY - rs0.y), 200, innerHeight - 16);
+    if (!rsRaf) { rsRaf = requestAnimationFrame(function(){ rsRaf = 0; win.style.width = rsTw + 'px'; win.style.height = rsTh + 'px'; }); } }
+   function up(){ window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); saveGeo(); }
+   window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up);
+  });
+ }
+ function minimize(){ if (win) win.style.display = 'none'; if (minBtn) minBtn.style.display = 'block'; }
+ function restore(){ if (win) win.style.display = 'block'; if (minBtn) minBtn.style.display = 'none'; }
+ window.pfToggle = function(){
+  var a = secs();
+  if (!win) build();
+  if (win.style.display === 'block') { halt(); win.style.display = 'none';
+   if (minBtn) minBtn.style.display = 'none'; saveGeo(); return; }
+  if (!a.length) { boxText.textContent = '本页没有可演出的剧情'; boxWrap.style.display = 'block';
+   win.style.display = 'block'; return; }
+  var vw = innerWidth, vh = innerHeight;
+  var w = geo && geo.w ? geo.w : Math.min(360, vw - 24);
+  var h = geo && geo.h ? geo.h : Math.min(300, vh - 130);
+  var x = geo && geo.x !== undefined ? geo.x : vw - w - 12;
+  var y = geo && geo.y !== undefined ? geo.y : vh - h - 96;
+  win.style.width = w + 'px'; win.style.height = h + 'px';
+  pfx = clamp(x, 4, vw - 60); pfy = clamp(y, 4, vh - 60); place();
+  win.style.display = 'block'; restore();
+  applyMode();
+  curCh = curSecIdx(); segs = buildCh(curCh); idx = 0;
+  render(idx); playing = true; updateBtn(); arm();
+ };
+ document.addEventListener('click', function(e){
+  if (!win || win.style.display !== 'block') return;
+  if (e.target.closest && (e.target.closest('a') || e.target.closest('#pfwin'))) return;
+  var el = e.target.closest ? e.target.closest('p.dlg, p.nar') : null;
+  if (!el) return;
+  var sec = el.closest('section.ch'); if (!sec) return;
+  var a = secs(), ch = a.indexOf(sec); if (ch < 0) return;
+  var bs = (ch === curCh) ? segs : buildCh(ch);
+  var k = -1; for (var i = 0; i < bs.length; i++) if (bs[i].el === el) { k = i; break; }
+  if (k < 0) return;
+  curCh = ch; segs = bs; idx = k;
+  if (bs[k] && bs[k].t !== 'bg' && bs[k].t !== 'cg') applyBgFor(k);
+  render(idx);
+  if (seekPlay) { if (!playing) { playing = true; updateBtn(); } arm(); }
+  else { clearTimeout(timer); playing = false; updateBtn(); }
+ });
+ window.addEventListener('pagehide', function(){ halt(); });
+})();
+</script>
+)
+
+</body>
+</html>

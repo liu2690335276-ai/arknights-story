@@ -1,0 +1,2275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4">
+<title>银灰 · 干员密录 · 明日方舟剧情全集</title>
+<script>window.__TM={"": ["linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%)"], "light": ["#faf8f4"], "sepia": ["#f3e8d0"], "ink": ["#f4f1e8"], "green": ["#e7efe1"], "dark": ["#1b1a18"], "ark": ["#0d0e10"], "black": ["#000000"], "terminal": ["#07110b"]};window.__FF=["inherit", "\"PingFang SC\",\"Microsoft YaHei\",sans-serif", "\"Songti SC\",SimSun,serif", "\"Yuanti SC\",\"PingFang SC\",sans-serif"];</script>
+<script>(function(){
+var r=document.documentElement;
+function show(){
+  var c=String(r.className||"").replace(/ ?prehide/g,"");
+  if(c!==r.className)r.className=c;
+}
+function scrollToHash(){
+  var h=decodeURIComponent(location.hash||"").slice(1);
+  if(!h)return;
+  var el=document.getElementById(h);
+  if(el){try{el.scrollIntoView(true)}catch(e){}}
+}
+function restorePos(){
+  var p=null;
+  try{p=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  if(!p||!p.a)return;
+  var el=document.getElementById(p.a);
+  if(el){try{el.scrollIntoView(true)}catch(e){}window.scrollBy(0,p.off||0)}
+}
+try{
+  var s=JSON.parse(localStorage.getItem("rd_settings")||"{}")||{};
+  if(s.fs)r.style.setProperty("--fs",s.fs+"px");
+  if(s.lh)r.style.setProperty("--lh",(s.lh/100).toFixed(2));
+  if(s.fw)r.style.setProperty("--fw",s.fw);
+  if(s.ff!==undefined&&window.__FF[s.ff])r.style.setProperty("--ff",window.__FF[s.ff]);
+  if(s.acc)r.style.setProperty("--acc",s.acc);
+  var th=(s.th||"");
+  if(th&&window.__TM[th]){
+    r.setAttribute("data-theme",th);
+    r.style.background=window.__TM[th][0];
+    var m=document.querySelector("meta[name=theme-color]");
+    if(m)m.content=window.__TM[th][0];
+  }
+}catch(e){}
+try{
+  if("scrollRestoration" in history)history.scrollRestoration="manual";
+  var hasHash=!!location.hash;
+  var last=null;
+  try{last=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  var wantPos=!hasHash&&!!last&&!!last.a&&(last.y||0)>200;
+  if(hasHash||wantPos){
+    r.className=(r.className?r.className+" ":"")+"prehide";
+    var done=false;
+    var settle=function(){
+      if(done)return;
+      done=true;
+      try{if(hasHash)scrollToHash();else restorePos()}catch(e){}
+      setTimeout(show,60);
+    };
+    window.addEventListener("load",settle);
+    setTimeout(settle,900);
+  }
+}catch(e){show()}
+setTimeout(show,1500);
+})();</script>
+<style>
+:root{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--acc:#b0472f;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--fs:16px;--lh:1.85;--fw:400;--rad:12px;
+--ff:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;
+--acc:#e2705a;--card:#232220;--nar:#a8a29a;--sel:#2e2721;
+--spk-s:58%;--spk-l:72%;--spk-l2:80%}}
+html[data-theme="light"]{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+html[data-theme="sepia"]{--bg:#f3e8d0;--fg:#3a3123;--mute:#8b7f6a;--line:#e2d3b4;--card:#fbf3df;--acc:#9a5320;
+--nar:#5c523f;--sel:#f6e6c4;--spk-s:48%;--spk-l:34%;--spk-l2:44%}
+html[data-theme="green"]{--bg:#e7efe1;--fg:#26301f;--mute:#75836b;--line:#cfdcc4;--card:#f2f7ed;--acc:#3d6b31;
+--nar:#4b5943;--sel:#dcebd0;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="dark"]{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;--card:#232220;--acc:#e2705a;
+--nar:#a8a29a;--sel:#2e2721;--spk-s:58%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="black"]{--bg:#000;--fg:#cfcac2;--mute:#7e7870;--line:#2a2825;--card:#0e0e0d;--acc:#e2705a;
+--nar:#9d968c;--sel:#1c1b19;--spk-s:58%;--spk-l:74%;--spk-l2:82%}
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box}
+html{font-size:var(--fs);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-size:var(--fs);line-height:var(--lh);
+font-weight:var(--fw);font-family:var(--ff);
+-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:0 .95rem 4.5rem;
+padding-left:calc(.95rem + var(--sal));padding-right:calc(.95rem + var(--sar));
+padding-bottom:calc(4.5rem + var(--sab))}
+.topbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);
+padding-top:var(--sat)}
+.topbar .in{max-width:44rem;margin:0 auto;display:flex;align-items:center;gap:.15rem;
+padding:.4rem .6rem;overflow:hidden;padding-left:calc(.6rem + var(--sal));
+padding-right:calc(.6rem + var(--sar))}
+.topbar .navs{flex:1;min-width:0;display:flex;align-items:center;gap:.15rem;overflow-x:auto;
+scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent);
+mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent)}
+.topbar .navs::-webkit-scrollbar{display:none}
+.topbar .acts{flex:none;display:flex;align-items:center;gap:.3rem}
+.topbar a{color:var(--mute);font-size:.85rem;padding:.32rem .5rem;border-radius:8px;white-space:nowrap}
+.topbar a:hover{color:var(--fg);background:var(--card);text-decoration:none}
+.topbar a.on{color:var(--acc);font-weight:700}
+.topbar .home{color:var(--fg);font-weight:700}
+.topbar .sp{flex:1}
+.topbar button{background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:8px;
+font-size:.8rem;padding:.28rem .45rem;cursor:pointer}
+header.top{padding:1.6rem 0 .9rem;border-bottom:1px solid var(--line);margin-bottom:1.1rem}
+h1{font-size:1.55rem;margin:0 0 .3rem;line-height:1.35;letter-spacing:.02em}
+h2{font-size:1.2rem;margin:0 0 .2rem;line-height:1.45}
+h3{font-size:1rem}
+.sub,.meta{color:var(--mute);font-size:.85rem;margin:.15rem 0}
+.sub{font-size:.92rem}
+.sum{background:var(--sel);border-left:3px solid var(--acc);border-radius:0 9px 9px 0;
+padding:.5rem .75rem;margin:.55rem 0 .15rem;font-size:.9rem;line-height:1.75;color:var(--nar)}
+.sum b{color:var(--acc);font-size:.72rem;letter-spacing:.12em;margin-right:.45rem;font-weight:700}
+.sum.sm{font-size:.83rem;line-height:1.65;padding:.42rem .62rem;margin:.4rem 0 .1rem;border-left-width:2px}
+p.brief{margin:.1rem 0 .25rem;font-size:.83rem;line-height:1.72;color:var(--mute)}
+p.brief .bl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+padding:0 .28rem;border:1px solid var(--acc);border-radius:4px;opacity:.85}
+p.brief b{color:var(--fg);font-weight:600}
+p.brief .sep{margin:0 .4rem;color:var(--line)}
+p.brief em{font-style:normal;color:var(--nar)}
+p.note{margin:.5rem 0 .35rem;font-size:.9rem;line-height:1.78;color:var(--nar);
+padding:.34rem 0 .34rem .62rem;border-left:2px solid var(--acc);background:var(--sel);
+border-radius:0 8px 8px 0}
+p.note .nl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+vertical-align:.06em}
+p.note .nd{color:var(--mute);font-size:.74rem;margin-left:.45rem;white-space:nowrap}
+p.note.dlg{color:var(--fg);background:transparent;border-left-style:dashed}
+p.note.dlg .nl{color:var(--mute)}
+.fbnote{font-size:.74rem;color:var(--mute);margin:-.35rem 0 .85rem}
+figure.scene.fbscene{margin:.35rem 0 .4rem}
+nav.crumb{font-size:.82rem;color:var(--mute);padding:.7rem 0;display:flex;gap:.35rem;flex-wrap:wrap;
+align-items:center}
+nav.crumb a{color:var(--mute)}nav.crumb a:hover{color:var(--acc)}
+.tag{display:inline-block;font-size:.72rem;color:var(--mute);border:1px solid var(--line);
+border-radius:6px;padding:0 .35rem;margin-right:.3rem;line-height:1.6}
+.chhead{display:flex;gap:1rem;align-items:flex-end}
+.chhead .portrait{width:104px;height:104px;object-fit:cover;object-position:center 12%;
+border-radius:var(--rad);border:1px solid var(--line);flex:none;background:var(--card)}
+.cover{width:100%;aspect-ratio:12/5;object-fit:cover;object-position:center 25%;
+border-radius:var(--rad);border:1px solid var(--line);margin:.9rem 0;display:block;background:var(--card)}
+.cast{margin:.5rem 0 1.2rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:.55rem;margin:.7rem 0 1.2rem}
+.art{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-align:center;
+display:block;color:var(--fg)}
+.art:hover{text-decoration:none;border-color:var(--acc)}
+.art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 10%;display:block;
+background:linear-gradient(180deg,var(--sel),var(--card))}
+.art span{display:block;font-size:.72rem;line-height:1.35;padding:.25rem .1rem .35rem;color:var(--fg);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.art em{display:block;font-size:.66rem;color:var(--mute);font-style:normal;margin-top:-.2rem}
+section.ch{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:2.2rem;
+content-visibility:auto;contain-intrinsic-size:auto 800px}
+section.ch:first-of-type{border-top:0;margin-top:1rem}
+h3.sh{font-size:.95rem;color:var(--mute);font-weight:600;margin:1.8rem 0 .7rem;
+letter-spacing:.08em;border-left:3px solid var(--acc);padding-left:.6rem}
+p{margin:.5rem 0}
+p.nar{color:var(--nar)}
+p.dlg{display:block;margin:.6rem 0}
+p.dlg .nm{color:var(--acc);font-weight:600;margin-right:.5rem}
+figure.scene{margin:1.3rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+figure.scene img{width:100%;max-height:38vh;object-fit:cover;display:block}
+figure.cg{margin:1.4rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#0d0d0d}
+figure.cg img{width:100%;height:auto;display:block}
+.opt{border:1px dashed var(--line);background:var(--sel);border-radius:10px;padding:.6rem .8rem;
+margin:1rem 0;font-size:.9rem}
+.opt b{color:var(--acc);font-weight:600;margin-right:.4rem}
+.opt span{display:inline-block;margin:.12rem .8rem .12rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:1.6rem 0 0;font-size:.9rem}
+.pager a{max-width:48%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:.9rem 1rem;
+margin:.8rem 0}
+.card h3{margin:0 0 .2rem}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1rem 1.05rem;
+margin:.9rem 0}
+.grp h3{margin:0;font-size:1.06rem}
+.grp .gh{display:flex;gap:.85rem;align-items:center}
+.grp .gh img{width:56px;height:56px;border-radius:10px;object-fit:cover;object-position:center 12%;
+border:1px solid var(--line);flex:none;background:var(--sel)}
+.grp .gn{color:var(--mute);font-size:.8rem;margin:.15rem 0 0}
+ol.chs{margin:.7rem 0 0;padding-left:1.35rem;font-size:.92rem}
+ol.chs li{margin:.15rem 0;color:var(--mute)}
+ol.chs li a{color:var(--fg)}
+ol.chs li .wc{font-size:.74rem;color:var(--mute);margin-left:.3rem}
+ol.chs li .nl2{display:block;font-size:.78rem;color:var(--mute);line-height:1.55;
+margin:.1rem 0 .28rem;padding-left:.1rem;border-left:2px solid var(--line);padding-left:.45rem}
+ol.chs li .nl2::before{content:"小结";font-size:.66rem;letter-spacing:.08em;color:var(--acc);
+margin-right:.35rem;opacity:.75}
+.bar{position:sticky;top:2.55rem;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);
+padding:.5rem 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+#q{flex:1;min-width:9rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.92rem}
+#q:focus{outline:2px solid var(--acc);outline-offset:1px}
+select{padding:.42rem .5rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.85rem;max-width:45vw}
+.cnt{color:var(--mute);font-size:.78rem}
+.hidden{display:none!important}
+table.tb{width:100%;border-collapse:collapse;font-size:.86rem;margin:.4rem 0}
+table.tb th,table.tb td{border-bottom:1px solid var(--line);padding:.3rem .35rem;text-align:left;
+vertical-align:top}
+table.tb th{color:var(--mute);font-weight:600;white-space:nowrap}
+.kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .5rem;font-size:.88rem;margin:.5rem 0}
+.kv dt{color:var(--mute)}
+.kv dd{margin:0}
+.opcard{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.opcard img{width:46px;height:46px;border-radius:50%;flex:none;border:1px solid var(--line)}
+.opcard .st{width:8rem;flex:none}
+.opcard .st b{display:block;font-size:.94rem}
+.opcard .st small{color:var(--mute);font-size:.74rem}
+.opcard .ls{font-size:.83rem;line-height:1.7;color:var(--nar)}
+.ecard{display:grid;grid-template-columns:64px 1fr;gap:.7rem;padding:.7rem 0;border-bottom:1px solid var(--line);
+content-visibility:auto;contain-intrinsic-size:auto 120px}
+.ecard img{width:64px;height:64px;object-fit:contain;background:var(--sel);border-radius:10px;
+border:1px solid var(--line)}
+.ecard b{font-size:.94rem}
+.ecard .stats{color:var(--mute);font-size:.76rem;margin-top:.15rem}
+.ecard details{font-size:.82rem;color:var(--nar);margin-top:.25rem}
+.ecard summary{cursor:pointer;color:var(--mute);font-size:.78rem}
+.stg{display:flex;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid var(--line);
+font-size:.9rem;flex-wrap:wrap}
+.stg .cd{font-weight:700;color:var(--acc);min-width:4.2rem}
+.stg .m{color:var(--mute);font-size:.78rem}
+.actcard{display:grid;grid-template-columns:1fr;gap:.5rem;background:var(--card);border:1px solid var(--line);
+border-radius:var(--rad);padding:.7rem;margin:.8rem 0;content-visibility:auto;contain-intrinsic-size:auto 220px}
+.actcard img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:8px;background:var(--sel)}
+.actcard h3{margin:.1rem 0;font-size:1rem}
+.chipnav{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}
+.chipnav a{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;
+color:var(--mute);background:var(--card)}
+.chipnav a:hover{color:var(--fg);border-color:var(--acc);text-decoration:none}
+.tocbar{position:sticky;top:calc(2.55rem + var(--sat));z-index:19;background:var(--bg);padding:.4rem 0;
+border-bottom:1px solid var(--line);display:flex;gap:.5rem;align-items:center}
+.tocbar select{flex:1;max-width:none}
+.fab{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(.9rem + var(--sab));z-index:40;
+width:2.6rem;height:2.6rem;border-radius:50%;
+border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1rem;display:flex;
+align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+footer{margin-top:2.6rem;padding-top:.9rem;border-top:1px solid var(--line);color:var(--mute);font-size:.76rem}
+footer p{margin:0}footer p+p{margin-top:.55rem}
+footer .sig{font-size:.66rem;opacity:.7;letter-spacing:.05em}
+@media(max-width:600px){
+ .wrap{padding:0 .8rem 4rem;padding-left:calc(.8rem + var(--sal));
+ padding-right:calc(.8rem + var(--sar));padding-bottom:calc(4rem + var(--sab))}
+ h1{font-size:1.3rem}
+ h2{font-size:1.08rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:.45rem}
+ .art span{font-size:.66rem}
+ .chhead .portrait{width:76px;height:76px}
+ .opcard .st{width:6rem}
+ .cover{aspect-ratio:4/3}
+ figure.scene img{max-height:30vh}
+ .stg{font-size:.86rem}
+}
+/* ---- 平板 / 大屏：放宽正文宽度，放大图与立绘 ---- */
+@media(min-width:760px){
+ .wrap,.topbar .in{max-width:min(92vw,46rem)}
+ header.top{padding:1.9rem 0 1rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:.68rem}
+ .chhead .portrait{width:120px;height:120px}
+ figure.scene img{max-height:46vh}
+ .card{padding:1.05rem 1.2rem}
+}
+@media(min-width:1000px){
+ .wrap,.topbar .in{max-width:min(90vw,54rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+ figure.scene img{max-height:50vh}
+ figure.cg img{max-height:70vh;object-fit:contain}
+ .chhead .portrait{width:132px;height:132px}
+ h1{font-size:1.7rem}
+ h2{font-size:1.28rem}
+}
+@media(min-width:1400px){
+ .wrap,.topbar .in{max-width:min(84vw,64rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}
+ figure.scene img{max-height:56vh}
+}
+/* 横屏手机 / 矮屏：压缩纵向留白 */
+@media(orientation:landscape) and (max-height:560px){
+ header.top{padding:1rem 0 .7rem}
+ figure.scene img{max-height:52vh}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
+}
+/* ---- 说话人配色 ---- */
+body.spk1 p.dlg .nm,body.spk1 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+body.spk2 p.dlg{color:var(--spk-c,var(--fg))}
+body.spk2 p.dlg .nm,body.spk2 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+/* ---- 阅读设置面板 ---- */
+.fab.set{bottom:calc(4rem + var(--sab));font-size:1.05rem}
+.fab:active{transform:scale(.94)}
+#sheet{position:fixed;inset:0;z-index:60;display:none}
+#sheet.on{display:block}
+#sheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#sheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:88vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(.9rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateX(-50%) translateY(26px);opacity:.4}
+to{transform:translateX(-50%) translateY(0);opacity:1}}
+#sheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#sheet .hd{display:flex;align-items:center;gap:.5rem}
+#sheet .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#sheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#sheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+#sheet .pv{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.6rem .75rem;
+margin:.6rem 0 .1rem}
+#sheet .pv .who{font-size:.76rem;font-weight:600;color:var(--acc);margin-bottom:.2rem;letter-spacing:.03em}
+#sheet .pv p{margin:0;color:var(--nar);font-size:calc(var(--fs) * .95);line-height:var(--lh)}
+#sheet .sec{padding:.6rem 0;border-bottom:1px dashed var(--line)}
+#sheet .sec:last-of-type{border-bottom:0}
+#sheet .lbl{display:flex;align-items:baseline;justify-content:space-between;font-size:.76rem;
+color:var(--mute);margin-bottom:.42rem;letter-spacing:.04em}
+#sheet .lbl b{color:var(--fg);font-size:.82rem;font-weight:600;letter-spacing:0}
+#sheet .stp{display:grid;grid-template-columns:2.3rem 1fr 2.3rem;gap:.5rem;align-items:center}
+#sheet .stp button{height:1.9rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.82rem;cursor:pointer}
+#sheet .stp button:hover{border-color:var(--acc);color:var(--acc)}
+#sheet .stp input{width:100%;accent-color:var(--acc);height:1.3rem}
+#sheet .seg{display:flex;gap:.35rem;flex-wrap:wrap}
+#sheet .seg button{flex:1;min-width:3.2rem;padding:.42rem .3rem;border:1px solid var(--line);
+border-radius:9px;background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer;
+transition:.12s;white-space:nowrap}
+#sheet .seg button:hover{border-color:var(--acc)}
+#sheet .seg button.on{background:var(--acc);color:#fff;border-color:transparent;
+box-shadow:0 2px 9px rgba(0,0,0,.14)}
+#sheet .th{display:flex;gap:.4rem}
+#sheet .th button{flex:1;height:2.85rem;border-radius:11px;border:1px solid var(--line);cursor:pointer;
+font-size:.66rem;display:flex;align-items:flex-end;justify-content:center;padding:0 0 .22rem;
+color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5);transition:.12s;letter-spacing:.03em}
+#sheet .th button:hover{transform:translateY(-1px)}
+#sheet .th button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+#sheet .acc{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+#sheet .acc i{width:1.45rem;height:1.45rem;border-radius:50%;cursor:pointer;
+border:1px solid rgba(0,0,0,.14);display:inline-block;transition:.12s}
+#sheet .acc i:hover{transform:scale(1.12)}
+#sheet .acc i.on{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--acc)}
+#sheet .acc input[type=color]{width:2rem;height:1.85rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);padding:0;cursor:pointer}
+#sheet .acc button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:9px;
+padding:.38rem .55rem;font-size:.76rem;cursor:pointer}
+#sheet .acc button:hover{border-color:var(--acc)}
+#sheet .foot{display:flex;gap:.55rem;margin-top:.8rem}
+#sheet .foot button{flex:1;padding:.6rem;border-radius:11px;border:1px solid var(--line);
+background:var(--card);color:var(--fg);font-size:.86rem;cursor:pointer}
+#sheet .foot button.pri{background:var(--acc);color:#fff;border-color:transparent;font-weight:600}
+.sy{display:flex;flex-direction:column;gap:.42rem;margin-top:.15rem}
+.sy input{width:100%;padding:.45rem .6rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.82rem}
+.sy input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.syb{display:flex;gap:.4rem;margin-top:.45rem;flex-wrap:wrap}
+.syb button{flex:1;min-width:5.2rem;padding:.42rem .4rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer}
+.syb button:hover{border-color:var(--acc);color:var(--acc)}
+.syhint{color:var(--mute);font-size:.72rem;line-height:1.65;margin:.5rem 0 0}
+@media(max-width:600px){
+ #sheet .panel{max-width:none;border-radius:16px 16px 0 0;padding-left:.9rem;padding-right:.9rem}
+ #sheet .seg button{min-width:2.7rem;font-size:.74rem;padding:.4rem .2rem}
+ #sheet .th button{height:2.45rem;font-size:.6rem}
+ #sheet .pv p{font-size:calc(var(--fs) * .92)}
+}
+/* ---- 书签 / 阅读进度 ---- */
+#rdtoast{position:fixed;left:50%;bottom:5rem;transform:translate(-50%,10px);z-index:80;
+background:rgba(28,26,24,.93);color:#fff;font-size:.8rem;padding:.5rem .95rem;border-radius:999px;
+opacity:0;pointer-events:none;transition:.22s;max-width:86vw;text-align:center}
+#rdtoast.on{opacity:1;transform:translate(-50%,0)}
+.resume{position:fixed;left:calc(.8rem + var(--sal));bottom:calc(3.7rem + var(--sab));z-index:45;
+display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+border-radius:999px;padding:.4rem .35rem .4rem .8rem;font-size:.78rem;
+box-shadow:0 4px 18px rgba(0,0,0,.16);max-width:calc(100vw - 5.6rem);
+transition:opacity .55s,transform .55s}
+.resume.fade{opacity:0;transform:translateY(8px);pointer-events:none}
+.resume a{color:var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:15rem}
+.resume .x{border:0;background:transparent;color:var(--mute);font-size:.82rem;cursor:pointer;padding:.1rem .25rem}
+#bmsheet{position:fixed;inset:0;z-index:62;display:none}
+#bmsheet.on{display:block}
+#bmsheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#bmsheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:82vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.6rem 1rem calc(1rem + var(--sab));
+box-shadow:0 -10px 40px rgba(0,0,0,.22);animation:up .2s ease-out}
+#bmsheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#bmsheet .hd{display:flex;align-items:center;gap:.5rem}
+#bmsheet .hd h3{margin:0;font-size:1rem}
+#bmsheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.9rem;height:1.9rem;border-radius:9px}
+#bmsheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+.bm-add{width:100%;margin:.55rem 0 .2rem;padding:.6rem;border-radius:11px;border:1px dashed var(--line);
+background:var(--card);color:var(--fg);font-size:.88rem;cursor:pointer}
+.bm-add:hover{border-color:var(--acc);color:var(--acc)}
+.bm-list{display:flex;flex-direction:column}
+.bm-item{display:flex;gap:.5rem;align-items:flex-start;padding:.62rem 0;border-bottom:1px solid var(--line)}
+.bm-item:last-child{border-bottom:0}
+.bm-item a{flex:1;min-width:0;color:var(--fg);font-size:.9rem;line-height:1.45}
+.bm-item a:hover{color:var(--acc);text-decoration:none}
+.bm-item a b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bm-item a small{display:block;color:var(--mute);font-size:.72rem;margin-top:.12rem}
+.bm-item .del{border:0;background:transparent;color:var(--mute);font-size:.8rem;cursor:pointer;
+padding:.25rem .35rem;border-radius:8px}
+.bm-item .del:hover{background:var(--sel);color:var(--acc)}
+.bm-empty{color:var(--mute);font-size:.84rem;line-height:1.75;padding:.9rem 0}
+#rdhome .rdk{display:flex;align-items:center;gap:.7rem}
+#rdhome .rdk b{font-size:.92rem;font-weight:600}
+#rdhome .rdk span{color:var(--mute);font-size:.78rem}
+.sr{padding:.62rem 0;border-bottom:1px solid var(--line)}
+.sr .sh{display:flex;gap:.5rem;align-items:baseline;font-size:.76rem;color:var(--mute);margin-bottom:.18rem}
+.sr .sh a{color:var(--mute)}
+.sr .st{font-size:.85rem;line-height:1.65;color:var(--nar);margin:0}
+.sr .st b{color:var(--acc);font-weight:600;margin-right:.4rem}
+mark{background:var(--sel);color:var(--fg);border-bottom:1px solid var(--acc);padding:0 .05em}
+.sechit{display:flex;gap:.5rem;align-items:baseline;padding:.4rem 0;border-bottom:1px dashed var(--line);
+font-size:.86rem}
+.sechit small{color:var(--mute);font-size:.72rem}
+:root{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+@media (prefers-color-scheme:dark){:root{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}}
+html[data-theme="light"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="sepia"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="green"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="dark"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+html[data-theme="ark"]{--bg:#0d0e10;--fg:#e7e4dd;--mute:#8b8880;--line:#2a2d31;--card:#15171a;--nar:#b8b3a9;--sel:#1d1a13;--acc:#e8a33d;--spk-s:55%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="ink"]{--bg:#f4f1e8;--fg:#1f1d19;--mute:#7d776a;--line:#ddd7c8;--card:#fbf8f0;--nar:#4d483f;--sel:#e9e3d1;--acc:#2f5d50;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="terminal"]{--bg:#07110b;--fg:#b8f0c8;--mute:#6f9c7f;--line:#1e3a28;--card:#0c1a12;--nar:#8fc7a2;--sel:#0f2418;--acc:#46d17f;--spk-s:60%;--spk-l:70%;--spk-l2:80%}
+html[data-theme="black"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+p.dlg[data-c="0"]{--spk-c:var(--c0)}
+p.dlg[data-c="1"]{--spk-c:var(--c1)}
+p.dlg[data-c="2"]{--spk-c:var(--c2)}
+p.dlg[data-c="3"]{--spk-c:var(--c3)}
+p.dlg[data-c="4"]{--spk-c:var(--c4)}
+p.dlg[data-c="5"]{--spk-c:var(--c5)}
+p.dlg[data-c="6"]{--spk-c:var(--c6)}
+p.dlg[data-c="7"]{--spk-c:var(--c7)}
+p.dlg[data-c="8"]{--spk-c:var(--c8)}
+p.dlg[data-c="9"]{--spk-c:var(--c9)}
+p.dlg[data-c="10"]{--spk-c:var(--c10)}
+p.dlg[data-c="11"]{--spk-c:var(--c11)}
+p.dlg[data-c="12"]{--spk-c:var(--c12)}
+p.dlg[data-c="13"]{--spk-c:var(--c13)}
+
+/* ---- 视觉收紧：更小的圆角、更薄的描边、更克制的强调 ---- */
+.card,.grp,.opt,.actcard,figure.scene,figure.cg,.cover,.chhead .portrait{border-radius:5px}
+.art{border-radius:4px}
+#q,.topbar button,.topbar a,.chipnav a,.stg,.kv,.sheet .panel{border-radius:6px}
+.sum,.sum.sm,p.note{border-radius:0 4px 4px 0}
+.sum{border-left-width:2px}
+p.note{border-left-width:2px;background:transparent;padding-left:.7rem}
+.fab{box-shadow:0 1px 6px rgba(0,0,0,.18)}
+h1,h2{letter-spacing:.01em}
+.meta,.sub,.fbnote,.cnt{letter-spacing:.01em}
+#sheet .th{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+#sheet .th button{height:2.2rem;border-radius:5px;font-size:.6rem;font-weight:600}
+#sheet .th button[data-th=""]{text-shadow:0 1px 2px rgba(0,0,0,.7)}
+/* ---- v2.9：图片放大 / 章节指示 / 全部页面 / 章节单 ---- */
+#lb{position:fixed;inset:0;z-index:120;display:none;background:rgba(2,3,4,.94)}
+#lb.on{display:block}
+#lbin{position:absolute;inset:0;overflow:auto;-webkit-overflow-scrolling:touch;
+display:flex;align-items:flex-start;justify-content:center;padding:2.6rem .4rem calc(2.4rem + var(--sab))}
+#lb img{display:block;max-width:100%;margin:auto;border-radius:4px}
+#lb.z img{max-width:none}
+#lb .lbx{position:fixed;top:calc(.55rem + var(--sat));right:calc(.55rem + var(--sar));width:2.3rem;height:2.3rem;
+border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(18,19,22,.72);color:#eee;
+font-size:1rem;cursor:pointer;z-index:2;line-height:1}
+#lb .lbt{position:fixed;left:0;right:0;bottom:calc(.7rem + var(--sab));text-align:center;color:#cfcac2;
+font-size:.72rem;opacity:.78;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.6);letter-spacing:.02em}
+.rdchip{position:fixed;left:calc(.75rem + var(--sal));bottom:calc(.8rem + var(--sab));z-index:44;
+display:flex;align-items:center;gap:.45rem;background:rgba(12,13,15,.82);border:1px solid rgba(255,255,255,.16);
+color:var(--fg);border-radius:999px;padding:.44rem .8rem;font-size:.78rem;cursor:pointer;
+box-shadow:0 3px 12px rgba(0,0,0,.3);max-width:min(60vw,17rem);backdrop-filter:blur(6px)}
+.rdchip b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.rdchip i{font-style:normal;color:var(--mute);flex:none;font-size:.72rem}
+.rdchip.hide{display:none}
+.rdchip:active{transform:scale(.97)}
+p.brief a{color:var(--fg);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--line)}
+p.brief a:hover{color:var(--acc);border-color:var(--acc)}
+.chipnav.chnum{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.2rem;margin-bottom:.2rem}
+.chipnav.chnum::-webkit-scrollbar{display:none}
+.chipnav.chnum a{flex:none;min-width:2rem;text-align:center}
+.chipnav.chnum a.on{color:var(--acc);border-color:var(--acc);font-weight:700}
+#nvsheet,#chs{position:fixed;inset:0;z-index:63;display:none}
+#nvsheet.on,#chs.on{display:block}
+#nvsheet .mask,#chs .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#nvsheet .panel,#chs .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:86vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(1rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+#nvsheet .grab,#chs .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#nvsheet .hd,#chs .hd{display:flex;align-items:center;gap:.5rem}
+#nvsheet .hd h3,#chs .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#nvsheet .hd .x,#chs .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#nvsheet .hd .x:hover,#chs .hd .x:hover{background:var(--sel);color:var(--fg)}
+#nvsheet .nv{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.6rem 0 .3rem}
+#nvsheet .nv a{display:flex;flex-direction:column;align-items:center;justify-content:center;
+padding:.9rem .3rem;border:1px solid var(--line);border-radius:12px;background:var(--card);
+color:var(--fg);font-size:.86rem;font-weight:600;text-decoration:none}
+#nvsheet .nv a:active{transform:scale(.97)}
+#nvsheet .nv a.on{border-color:var(--acc);color:var(--acc)}
+#chs .list{margin:.5rem 0 .3rem}
+#chs .list a{display:flex;gap:.6rem;align-items:baseline;padding:.52rem .55rem;border-radius:9px;
+color:var(--fg);text-decoration:none;border-bottom:1px dashed var(--line)}
+#chs .list a:last-child{border-bottom:0}
+#chs .list a i{font-style:normal;color:var(--mute);font-size:.74rem;flex:none;min-width:1.7rem}
+#chs .list a span{font-size:.87rem;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#chs .list a.on{background:var(--sel)}
+#chs .list a.on i,#chs .list a.on span{color:var(--acc);font-weight:600}
+/* ---- v2.9：剧情演出悬浮播放器 ---- */
+#pfwin{position:fixed;z-index:70;width:340px;height:280px;background:#000;border:1px solid var(--line);
+border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}
+#pfwin.dragging .pfspr{transition:none!important}
+#pfwin.dragging .pfbox{backdrop-filter:none}
+#pfwin.dragging .pfbg{transition:none}
+#pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:
+ radial-gradient(circle at 50% 30%,#141822 0%,#07090d 100%);cursor:grab;touch-action:none}
+#pfwin .pfstage.drag{cursor:grabbing}
+#pfwin .pfbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55;
+filter:brightness(.8);transition:background-image .3s,opacity .3s}
+#pfwin .pfbg.cg{opacity:1;filter:none;background-size:contain;background-repeat:no-repeat;
+background-position:center}
+#pfwin .pfspr{position:absolute;bottom:12%;height:72%;width:42%;background-size:contain;
+background-repeat:no-repeat;background-position:bottom center;transform:translateX(-50%);
+transition:left .28s,opacity .28s,filter .28s;will-change:left}
+#pfwin .pfspr.dim{opacity:.4;filter:brightness(.4) saturate(.85)}
+#pfwin .pfspr.lit{opacity:1;filter:brightness(1.06) drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+#pfwin .pfspr.none{opacity:0}
+#pfwin .pfspr.ghost{
+border-radius:16px 16px 0 0;display:flex;align-items:flex-end;justify-content:center;
+color:#8d97a8;font-size:.62rem;padding-bottom:6px;text-align:center;
+text-shadow:0 1px 4px rgba(0,0,0,.9)}
+#pfwin .pfbox{position:absolute;left:0;right:0;bottom:0;background:rgba(8,9,12,.8);
+padding:.4rem .6rem .5rem;backdrop-filter:blur(4px)}
+#pfwin .pfname{font-size:.72rem;font-weight:700;color:var(--acc);margin-bottom:.12rem}
+#pfwin .pftext{font-size:.8rem;line-height:1.55;color:var(--fg);min-height:2.4em;max-height:4.3em;overflow:hidden}
+#pfwin .pftext.pfnar{color:#b9c4d4}
+#pfwin .pfbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:.28rem;
+padding:.28rem .4rem;background:linear-gradient(rgba(0,0,0,.6),transparent);z-index:5}
+#pfwin .pfbar button{border:1px solid rgba(255,255,255,.25);background:rgba(15,16,20,.65);color:#eee;
+border-radius:7px;font-size:.72rem;padding:.18rem .45rem;cursor:pointer;font-family:inherit}
+#pfwin .pfbar button:hover{border-color:var(--acc);color:var(--acc)}
+#pfwin .pfbar .sp{flex:1}
+#pfwin .pfbar .minb,#pfwin .pfbar .xb{width:1.5rem;height:1.5rem;padding:0;text-align:center}
+#pfwin .pfprog{position:absolute;top:.34rem;left:.4rem;font-size:.66rem;color:#aeb6c2;z-index:5;
+text-shadow:0 1px 3px rgba(0,0,0,.7);pointer-events:none}
+#pfwin .pfrs{position:absolute;right:0;bottom:0;width:18px;height:18px;cursor:nwse-resize;z-index:6;
+background:linear-gradient(135deg,transparent 50%,rgba(255,255,255,.5) 50%)}
+#pfmin{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(7.6rem + var(--sab));z-index:69;
+border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;
+padding:.4rem .85rem;font-size:.78rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25);display:none}
+body.pfnovel .pfmark{background:var(--sel);border-radius:8px;box-shadow:0 0 0 2px var(--sel)}
+html.prehide body{visibility:hidden}
+html.prehide body{visibility:hidden}
+body.pfnovel #pfwin .pfbox{display:none}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><div class="navs"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html" class="on">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div><div class="acts"><button onclick="pfToggle()" title="剧情演出：悬浮播放器（可拖动 / 缩放 / 最小化）">▷</button><button onclick="openNav()" title="全部页面">☰</button><button onclick="openBM()" title="书签">☆</button><button onclick="openSheet()" title="阅读设置：字号 · 配色 · 说话人颜色">Aa</button></div></div></div>
+<div class="wrap">
+<nav class="crumb"><a href="../index.html">目录</a><span>›</span><a href="../密录/index.html">干员密录</a></nav>
+<header class="top chhead"><img class="portrait" src="../images/portrait/1537d809f6.webp" alt=""><div><h1>银灰 · 干员密录</h1><p class="sub">2 篇 · 1.8 万字 · <a href="../干员/银灰.html">干员档案</a></p></div></header>
+<section class="ch" id="m1"><h2>密录 1<span class="meta"> · 7539 字</span></h2><p class="note"><span class="nl">小结</span>感染者员工挣扎着从服装里掏出一支笔一样的装置，随着他轻轻一按，酒吧中，迪亚特与莱顿的对话清晰地被再现了出来。 恩希欧迪斯走到员工身边，从他怀中掏出一个始终没有停止通讯的终端，对着那一头的人发问。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>恩希欧迪斯、分公司经理、感染者员工？</b> 等 8 人<span class="sep">｜</span>涉及 <b>喀兰贸易、博士</b><span class="sep">｜</span><em>「也就是说，那家喀兰贸易新成立的分公司的员工，」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E9%93%B6%E7%81%B0/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/1" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/阿米娅.html"><img src="../images/portrait/3c45af0715.webp" alt="阿米娅" loading="lazy"><span>阿米娅</span><em>术师</em></a><a class="art" href="../干员/锏.html"><img src="../images/portrait/62ef7b2ad8.webp" alt="锏" loading="lazy"><span>锏</span><em>近卫</em></a></div>
+<h3 class="sh">银灰个人剧情1</h3>
+<figure class="scene"><img src="../images/bg/a9d396e491.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm"><a href="../干员/阿米娅.html">阿米娅</a></b>也就是说，那家喀兰贸易新成立的分公司的员工，并没有收到我们提供给他们的第一批镇痛剂是吗？</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>对。</p>
+<p class="dlg" data-c="12"><b class="nm"><a href="../干员/阿米娅.html">阿米娅</a></b>……</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>而且，这是我们的人在附近的黑市里偶然发现的。</p>
+<p class="dlg" data-c="12"><b class="nm"><a href="../干员/阿米娅.html">阿米娅</a></b>这是……我们生产的镇痛剂，确认过编号吗？</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>嗯，我特意找后勤部确认过，就是我们提供的那一批，基本上不用怀疑，就是有人把我们的药转手给卖了。</p>
+<p class="dlg" data-c="12"><b class="nm"><a href="../干员/阿米娅.html">阿米娅</a></b>……</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>本来这种情况其实是不用请你和博士来的，这么干的公司不算少见，我们已经有一套比较成熟的应对方案了。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>只是，这次这家公司是喀兰贸易的分公司，所以我觉得还是要问一问你们两位的意见。</p>
+<p class="dlg" data-c="12"><b class="nm"><a href="../干员/阿米娅.html">阿米娅</a></b>嗯，我知道……崖心现在是我们的干员，而且喀兰贸易的订货量不小，无论从哪个角度来说，这件事都要小心应对。</p>
+<p class="dlg" data-c="12"><b class="nm"><a href="../干员/阿米娅.html">阿米娅</a></b>问题的核心在于这是对方中层的独断行为，还是被他们的领导者默许的行为。</p>
+<p class="dlg" data-c="12"><b class="nm"><a href="../干员/阿米娅.html">阿米娅</a></b>Medic，和希瓦艾什先生的合约是你主持签订的，你觉得呢？</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>嗯……很难讲呢。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>我们和喀兰贸易的交易已经持续了几个月，这笔大订单本身没有任何问题，他找到我们，希望购买镇痛剂，我们答应了，就这么简单。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>但是我们并不清楚他对于感染者的真实看法。而且从所谓的商业逻辑来说，他确实用钱从我们这里购买了镇痛剂。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>这一批镇痛剂已经是他的了，怎么处置是他的自由。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>只是对我们来说，这并不是用商业行为做借口就能盖过去的事就是了。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>博士，你对这件事有什么看法吗？</p>
+<div class="opt"><b>选项</b><span>希瓦艾什……是谁？</span><span>希瓦艾什，是个什么样的人？</span><span>希瓦艾什，真是个独特的姓氏……</span></div>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>啊！我都忘了，那个时候博士你还不在呢。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>瞧我，最近因为博士越来越可靠了，就下意识地感觉你什么都知道了……</p>
+<p class="dlg" data-c="12"><b class="nm"><a href="../干员/阿米娅.html">阿米娅</a></b>希瓦艾什先生全名恩希欧迪斯·希瓦艾什，是喀兰贸易的总裁，也是我们的一大客户。</p>
+<p class="dlg" data-c="12"><b class="nm"><a href="../干员/阿米娅.html">阿米娅</a></b>他好像一直希望为自己的感染者员工购买一定的人身保障，同时为自己感染了矿石病的妹妹，也就是崖心小姐寻求治疗。</p>
+<p class="dlg" data-c="12"><b class="nm"><a href="../干员/阿米娅.html">阿米娅</a></b>在联络了许多家医药公司后，最终找到了我们。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>没错，他在这件事上很坚定，但也很谨慎。经过了很长一段时间的协商后，最终与我们签订了一份大订单。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>他购买了一份囊括他所有员工的医疗保障协议，以及每家分公司都有的镇痛剂份额。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>因为镇痛剂只有在病发时能够起到作用，所以交给每家分公司的镇痛剂数量我们都做了分别统计。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>以保证每个感染者员工每季度都能拿到一份镇痛剂，而且公司还有储备。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>而这些都是他的要求。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>说真的，我是第一次见到有老板为了自己公司的感染者出手这么阔绰呢。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>至于这位总裁是什么人这一点……</p>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">约一年前</p>
+<figure class="scene"><img src="../images/bg/a9d396e491.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>您要一次订购……这么多吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>没错。你们已经向我证明了你们的镇痛剂确实有效，我希望能为我所有的感染者员工都购买一份。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>相应的，我希望贵公司能够提供一个折扣。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>这……</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>您的这笔订单在以往所有公司与我们签订的订单中都算是庞大的，原则上您希望有一个折扣也是理所当然的事。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>但是，我们罗德岛生产药物的原材料也十分昂贵，其实算下来，一份镇痛剂的价格，和成本并没有相差太多。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>如果你做不了主的话，可以请贵公司的领导人阿米娅小姐来与我商议。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>不，这件事我可以决定。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>我想说的是——</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>罗德岛生产的药物是为了帮助感染者而存在的。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>我希望您能够保证，这些药能够顺利地送到那些感染矿石病的员工手上。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>Medic……小姐，贵公司似乎都是以代号互相称呼，我也入乡随俗吧。你接下来有空吗？</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>欸？</p>
+<figure class="scene"><img src="../images/bg/c13a1c3bf5.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>这里是……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我建立在这座城市的分公司。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>总裁？！您怎么来了！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>安排一下，我要见一见感染矿石病的员工们。</p>
+<figure class="scene"><img src="../images/bg/a9d396e491.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>那天，我就在现场和希瓦艾什先生一起把镇痛剂分给在那里工作的感染者。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>然后，随着我们合作的深入，他还将他的妹妹送来了罗德岛治病，也就是干员崖心小姐。</p>
+<p class="dlg" data-c="12"><b class="nm"><a href="../干员/阿米娅.html">阿米娅</a></b>听起来他不像那些一看就是不太情愿地为自己的员工购买药物的老板。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>是啊，说实话，亲自为员工分发药剂，哪怕只是作秀，这片大地上恐怕也没有几家公司的老板愿意做吧。</p>
+<div class="opt"><b>选项</b><span>所以，你觉得这是这家分公司管理层的独断行为？</span></div>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>……我不敢肯定。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>我没有看透这个人，他给我的感觉就是那种完全猜不透在想什么的类型……</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>我越觉得我应该相信他，就越会对自己敲响警钟。</p>
+<div class="opt"><b>选项</b><span>我们需要确认一下他的想法。</span><span>我们需要小心行事。</span><span>不能忽视崖心的感受。</span></div>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>但是，如果直接拿着这件事去找他谈判的话，我不认为他会直接承认。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>是啊，作为我们的大客户，同时也是崖心的哥哥……</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>稍有不慎，就会演变成大问题呢。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>是啊，在没有直接证据的情况下，武断地和喀兰断绝关系，崖心的处境会很尴尬……我也不希望被她记恨呢。</p>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>所以，博士，我们应该怎么做？</p>
+<div class="opt"><b>选项</b><span>我有一个想法。</span></div>
+<figure class="scene"><img src="../images/bg/c13a1c3bf5.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>好了，上午的工作就到这里了。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>休息时间一小时，所有人排好队，按顺序领饭。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>（低声）呼……按照博士的要求混了进来，接下来就是四处看看了。</p>
+<p class="dlg" data-c="7"><b class="nm">感染者员工</b>哥们，你是新来的吧？</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>啊，对。</p>
+<p class="dlg" data-c="7"><b class="nm">感染者员工</b>那你算是来对了，我们这家公司，对感染者待遇算不错了。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>唉……我就是听说这家公司对感染者不算差才想来试一试的。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>所以照你这么说，这家公司真的挺不错的？</p>
+<p class="dlg" data-c="7"><b class="nm">感染者员工</b>是啊，我以前是在另一个厂房工作的，得病了之后被调到这个专门让感染者员工工作的厂房来。</p>
+<p class="dlg" data-c="7"><b class="nm">感染者员工</b>本来以为会跟听说的那样，大公司的感染者岗位都不是一般人能坚持下来的。</p>
+<p class="dlg" data-c="7"><b class="nm">感染者员工</b>结果比我想象的好了不少……</p>
+<p class="dlg" data-c="7"><b class="nm">感染者员工</b>而且希瓦艾什总裁还从一家医药公司给我们买了对矿石病有效果的镇痛剂……</p>
+<p class="dlg" data-c="7"><b class="nm">感染者员工</b>经理说了，每个月业绩最好的人可以得到一份。</p>
+<p class="dlg" data-c="7"><b class="nm">感染者员工</b>这样的老板上哪儿去找？</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>……</p>
+<figure class="scene"><img src="../images/bg/85c2d1c53e.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>听着，过两天希瓦艾什总裁要来这边视察。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>你们两个平时还算机灵，我打算让你们作为代表见一见总裁，知道自己该怎么做吧？</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>当然当然，总裁愿意给我们工作我们已经感恩戴德了，哪敢说些别的。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>就是，光是现在这样的工作在别的地方想都不敢想……</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>所以您看……</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>哼，这两支镇痛剂，赏你们的。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>谢谢经理，谢谢经理。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>这些药的去向……</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>我们人人都收到了药剂！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>知道就好，行了，都滚吧。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>您走好。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>我们这就滚。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>呸，真不是东西，自己把药都私吞了，还逼我们配合他欺骗总裁。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>能怎么办？你敢去向总裁检举？</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>……不敢。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>我也不敢，谁知道总裁走了会是个什么样。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>而且也不知道总裁是不是真的会向着我们。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>哪里会有向着感染者的公司老板啊。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>就算是这样，刚才有句话倒是真的，在这里的工作也已经是别的地方想都不敢想的了。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>……唉，虽然对不起其他兄弟，但也只能听他的了。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>嗯。这药，你打算怎么办？</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>我老婆在我得病后就跑了，丢下我和女儿两个人，我得给自己留着……</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>你也是辛苦了。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>你呢？</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>我就留着了。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>这药好像只有在病发的时候有抑制疼痛的作用，本身对病情也没什么帮助。等其他人哪个病情发作了，我再给他用。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>……没想到你这么大方。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>都是可怜人，真看别人痛不欲生你就过意得去？</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>……自己的命都顾不上，哪还顾得上别人。</p>
+<figure class="scene"><img src="../images/bg/9e103d1e93.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>博士，你通过通讯器也都听到了。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>唉，这种事，真是到哪里都一样。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>虽然在维多利亚，在员工因为工作不慎感染矿石病后，一些公司也会继续提供岗位给感染者。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>但是，这些岗位和要感染者给他们干白工几乎没有区别。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>一些贵族还整天把这些事情拿出来说，仿佛这就是维多利亚贵族的优雅一样。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>说白了，没有多少公司真的愿意为感染者花钱，也没有多少人会因为虐待感染者真的受到处罚。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>啧。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>不过，根据这些天我潜伏下来的结果来看，感觉这个恩希欧迪斯总裁倒确实挺厉害的。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>几乎白手起家，短短几年时间就把喀兰贸易这家公司做到了在维多利亚有好几家分公司的地步。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>而且，对感染者好像也不差。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>和我们的订单就不用说了，这家公司的感染者岗位待遇基本算是我见过的最好的了。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>也难怪这里的感染者员工好像都挺佩服他的。</p>
+<div class="opt"><b>选项</b><span>这只能证明……他很懂管理学。</span><span>这和他会转卖镇痛剂并不矛盾。</span></div>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>这倒……也是。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>我懂了，博士。也就是说，我们需要一些决定性的证据。</p>
+<div class="opt"><b>选项</b><span>镇痛剂的去向。</span></div>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>没错！</p>
+<figure class="scene"><img src="../images/bg/e59b13069f.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="9"><b class="nm">商业间谍</b>迪亚特先生，好久不见。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>莱顿先生！确实是有一段时间没见了。</p>
+<p class="dlg" data-c="9"><b class="nm">商业间谍</b>这段时间过得可好？</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>哎呀，托你的福，睡得香，吃得好，自在得很。</p>
+<p class="dlg" data-c="9"><b class="nm">商业间谍</b>哈哈，那就好！</p>
+<p class="dlg" data-c="9"><b class="nm">商业间谍</b>那么，不知道我要的东西……</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>你放心，镇痛剂都在箱子里了。</p>
+<p class="dlg" data-c="9"><b class="nm">商业间谍</b>好，好！不愧是迪亚特先生。</p>
+<p class="dlg" data-c="9"><b class="nm">商业间谍</b>哦？这一批，数量比我想的要少一些啊？</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>这段时间是淡季，没有那么多感染者来上工。不过我们公司嘛，你也知道，感染者之间很出名，胜在稳定。</p>
+<p class="dlg" data-c="9"><b class="nm">商业间谍</b>懂的懂的。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>而且，我也不瞒你，和往常一样，我留了一些。我也没有那么狠心，感染者也要生活的嘛！</p>
+<p class="dlg" data-c="9"><b class="nm">商业间谍</b>说得是啊，啧啧，像您这样真心愿意为感染者着想的领导，时下可真是难找了。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>不不不，相信我，莱顿先生，这是一种新的趋势，一种名为文明的趋势。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>乌萨斯的那些野蛮人只知道把感染者抓起来杀了，这真是太落后了。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>而即使是维多利亚的同行们，大多也只知道一味地压榨感染者，这真是太不文明了。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>感染者又不是动物，他们也听得懂人话。适当地给他们一些奖励，他们就会更加辛勤地工作。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>我们这样，既善待感染者，又有生意做，才是更加文明的方式嘛！</p>
+<p class="dlg" data-c="9"><b class="nm">商业间谍</b>说得太对了！要好好感谢维多利亚这个文明的国家，还有我们善待感染者的恩希欧迪斯总裁才行！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>敬文明！</p>
+<p class="dlg" data-c="9"><b class="nm">商业间谍</b>敬文明！</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>……我，他……要不是现在不能暴露，我真想现在就冲上去把这两个混账狠狠揍一顿。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>不过，这样至少能够确认，恩希欧迪斯总裁确实没有参与其中了。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>哼，你们肯定想不到，你们虚伪至极的话已经完全被我录下来了。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>敬镇痛剂！</p>
+<p class="dlg" data-c="9"><b class="nm">商业间谍</b>敬镇痛剂！</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>嘶……呼……忍住，我要忍住，要把这一段全部录下来才行。</p>
+<figure class="scene"><img src="../images/bg/9e103d1e93.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>博士，这样证据应该足够了。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>虽然给你发了一份，不过建议你不要多听，容易晚上睡不着。</p>
+<div class="opt"><b>选项</b><span>放心。</span><span>习惯了。</span><span>一群人渣。</span></div>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>那么，接下来就是告诉恩希欧迪斯总裁这一切了。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>博士，怎么办？</p>
+<div class="opt"><b>选项</b><span>不是说，过几天，他会来这座城市视察。</span></div>
+<figure class="scene"><img src="../images/bg/c13a1c3bf5.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>哎，你听说没有，昨天希瓦艾什总裁好像来到我们这座城市了。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>真的？我听说他会来厂房这边转一转。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>没错。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>太好了，我一直想见见开了这家公司的希瓦艾什总裁是个什么样的人物。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>那你……</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>呃……啊……</p>
+<p class="dlg" data-c="7"><b class="nm">感染者员工</b>怎么了？！</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>救命……我的矿石病病发了！</p>
+<p class="dlg" data-c="7"><b class="nm">感染者员工</b>什么？！</p>
+<p class="dlg" data-c="7"><b class="nm">感染者员工</b>啧，要是这人爆炸就完了，我可不想死！</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>……</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>总之，做戏做全套，去大闹一场吧。</p>
+<figure class="scene"><img src="../images/bg/771326af50.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>总裁，这是上个季度的报表，您请过目。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>嗯。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>然后，您如果要参观公司的话，我特意找了几个感染者员工的代表还有一般员工的代表来为您带路。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>比起我，还是他们给您说一些公司的东西更有说服力。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>总裁好。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>总裁您好。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>排练了几次？要特意给我看的东西真的已经准备好了吗？</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>呃……这……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>迪亚特，我并不在乎你对我隐瞒了多少，我只在乎，你拿出了多少成绩。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>只是，如果你打算欺骗别人，就不要轻易让人看出来。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>……是。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你们是在喀兰贸易工作时感染的吗？</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>我是，总裁。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>我是听说这里待遇好才来的。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你们觉得喀兰贸易如何？</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>我觉得这里的待遇真的挺好的。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>我也这么想。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>另外……</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>闪开！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>那边在吵什么？</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>让开，让开！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>我记得你是新来没多久的……你到这里来干什么，没看到总裁在这里吗！</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>您就是恩希欧迪斯总裁吗？救救我，我的身体出了问题，我需要药！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>药剂应该已经来到了你们的手上。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>没有啊，我什么都没收到！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>……</p>
+<figure class="scene"><img src="../images/bg/9e103d1e93.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>博士，你要我假装矿石病病发，然后去找希瓦艾什总裁？</p>
+<div class="opt"><b>选项</b><span>那时候，他的身边没有我们的人。</span><span>在没有外人时，一个人的反应很难作假。</span></div>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>原来如此，用这种方法来确认希瓦艾什总裁对感染者的真实看法吗……</p>
+<figure class="scene"><img src="../images/bg/771326af50.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……不用紧张，你会没事的。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>迪亚特，拿药来。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>是、是！</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>您不怕我吗……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你是喀兰贸易的员工，我为什么要怕你？</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>总裁竟然会这么亲切地对待感染者，我从没见过这样的人……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>只要加入喀兰贸易，就都是我的员工，感染者与否，我并不在乎。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>比起这个，应当分发给这位员工的镇痛剂呢？</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>这……哈哈，对了，他是新入职的，还没有轮到他呢！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>谎言还不够高明，迪亚特，每批次额外的配给就是为了应对这种情况。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>总裁，迪亚特，他……根本没有给员工分发镇痛剂，我这里，有证据……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>哦？</p>
+<p class="nar">感染者员工挣扎着从服装里掏出一支笔一样的装置，随着他轻轻一按，酒吧中，迪亚特与莱顿的对话清晰地被再现了出来。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>你、你是什么时候！</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>……迪亚特，你这混蛋！</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>总裁，迪亚特总经理根本没有向所有感染者员工发放镇痛剂，不仅如此，他还欺骗所有人说镇痛剂只给业绩最好者发放！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>你！</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>别冲动啊！</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>总裁对这个感染者这么好，我今天也豁出去了！</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>不仅这样，他还违背了员工手册上的条例，压缩我们的休息时间，让我们不停地工作！</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>虽然他怕做得太过火被您发现，所以一直控制在一个度上，但是他确实做了这些事，您随便找一个这里的人问问都知道！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>……啧。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>他说的没错，总裁！迪亚特总是把自己当成我们的救星，侮辱我们，逼迫我们服侍他，这个人就是个彻底的混蛋！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>你们！</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>他还要把药留着照顾女儿，这里就用我的这份镇痛剂吧，总裁！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……我知道了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你的好意，我就心领了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>不过，这位员工的矿石病病情还很危险，以防万一，这里交给我处理就好。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>但这样您不就危险了吗！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>相信我。</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>……我知道了，我相信您。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>……我也相信您！今天发生的事，我这辈子都不会忘记的！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>去吧，离这里远一些。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>（低声）这就是恩希欧迪斯·希瓦艾什……好厉害的人……</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>总、总裁……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>别紧张，迪亚特。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>身为管理者，你应当了解，该向你的下属展现哪一面，又要将哪一面藏起来。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>无论你要施恩还是威慑，都应当确保你的对象不会背叛你。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>像刚才那两个人，很显然，你的威慑仅仅流于表面。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>这……您不生气？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我为什么要生气？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>虽然你无视了我定下的规则，但你拿出了你的成绩，我又为何要生气？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>镇痛剂的去向，我可以不在乎，你可以当作这是我对你的奖励。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>……总裁，您骗了我们吗！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>哈、哈哈，哈哈哈！不愧是总裁！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>没错！这些感染者早晚都是要死的，这些药给他们又有什么用！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>而且身为贵族，教会感染者，谁才是真正的高贵者，有时候也是必要的。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>我就知道您也是为了在其他贵族面前树立形象才去找那个什么罗德岛买药签合同！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>这次是我错了。如果您愿意放我一马，我愿意将我转卖这些药剂赚的钱其中的一半交给您！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>当然，不会有任何人知道。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>一半？</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>呃……七成，不，八成！我、我也是要生活的，总裁。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>呵。比起这个，我更好奇，你一个人应该是做不成这些事的，让我见一见你的协助者们。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我也想知道一些能够更好地处理罗德岛的药剂的方法。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>您对这方面感兴趣吗？没问题，这里有几个联络方式，您去找他们，说是我介绍的就好！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>其他分公司的人有参与吗？</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>这……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你是我在这项事业上的第一个合伙人，想一想其中的含义。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>啊哈，瞧我，糊涂了，您看我的这份备忘录就知道了。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>那个，您要是打算做些什么，请千万带上我，嘿嘿……</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>你们就这么正大光明地在我面前说这些，就不怕我们说出去吗？</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>说出去？</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>你难道以为你今天能够活着走出这里吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>一名员工的损失，对这家公司的体量来说，并不算什么。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>我是不会让你们称心如意的！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>感染者能够不借助施术单元使用法术。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你们的传染具备不确定性。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你们死后，还可能引起二次传染，危害周边的环境和人。</p>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>你……</p>
+<p class="nar">恩希欧迪斯走到员工身边，从他怀中掏出一个始终没有停止通讯的终端，对着那一头的人发问。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我想知道，为什么你们会认为，你们值得被善待？</p>
+<figure class="scene"><img src="../images/bg/9e103d1e93.webp" alt="" loading="lazy"></figure>
+<div class="opt"><b>选项</b><span>适可而止吧。</span><span>并不是感染者期望如此。</span><span>这正是我们努力的目标。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>事实上我也认为，让这场闹剧在这里停下是一个不坏的选择。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我应当感谢你。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>而你，恐怕也应当感谢我，罗德岛的博士。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这是一种过时的辩护论点。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我们并非在经历一个过程，而是已经处在了一个千百年以来累积的结果中。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>想撼动这样的结果，何其困难？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>当你根本无法看见目标时，所谓的努力，只是自欺欺人的同义词。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但我想，今天的我不会轻易地给出不切实际的评价。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>因为你出现在了我的面前。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>总之，不知道这些情报，足够向罗德岛表现喀兰贸易的诚意吗？</p>
+<div class="opt"><b>选项</b><span>足够。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>那再好不过。</p>
+<figure class="scene"><img src="../images/bg/771326af50.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>欸……？</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>总……裁？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>感谢你提供的情报，迪亚特，你让喀兰贸易在罗德岛挽回了声誉。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>难道这个人……是罗德岛的人？！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你应当早一些发现。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>以及，很遗憾，你被解雇了。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>您……难道只是在欺骗我？</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>可是，为什么？！</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>难道您真的同情这些感染者吗！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你并不是一个值得讨论这个话题的对象。</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>可、可……您不是认可我拿出的成绩了吗！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我只是说，你拿出了成绩。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但是，难道你认为，你拿出了令我满意的成绩吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你没有。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>激进的手段应当有激进手段的回报，而你凭借这样的手段却仅仅取得了正常管理就能取得的结果……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你凭什么认为你能令我满意？</p>
+<p class="dlg" data-c="1"><b class="nm">分公司经理</b>我……</p>
+<p class="nar">分公司经理迪亚特软软地瘫坐在地上，像一摊烂泥一般。</p>
+<figure class="scene"><img src="../images/bg/c13a1c3bf5.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>总裁，是总裁！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>为了保障各位感染者员工的人身安全，我前往罗德岛为各位购买了药剂与保险。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>然而公司管理上的疏忽，以及管理人员的失职，却让药物没有正确地送到各位手上，对此，我感到十分痛心。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>这不怪您！</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>错的是迪亚特！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>是的，迪亚特已经被解雇，并且，新的经理将从各位之中挑选。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我希望通过这种方式，你们能够更好地进行工作。</p>
+<p class="dlg" data-c="11"><b class="nm">感染者员工们</b>什么？太棒了！</p>
+<p class="dlg" data-c="11"><b class="nm">感染者员工们</b>总裁万岁！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>在此，我想特别感谢两个人。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>来自罗德岛的两位秘密检察官……正是他们的勇敢行为，才让我能够发现迪亚特一直以来对我掩藏的秘密。</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>那不是那个新人吗……</p>
+<p class="dlg" data-c="8"><b class="nm">感染者员工B</b>原来他们就是给我们制作药品的公司的人吗？！</p>
+<p class="dlg" data-c="6"><b class="nm">感染者员工A</b>为了感染者，他们居然愿意做到这个地步……</p>
+<div class="opt"><b>选项</b><span>这是罗德岛的职责所在。</span><span>你们总是可以相信罗德岛。</span><span>感染者的生命同样珍贵。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>有诸多人对于购买药物这件事不理解，而这种不理解，最终转化成了对公司方针的阳奉阴违。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>为了杜绝这种情况，我决定与罗德岛商谈，由罗德岛派出秘密队伍，在喀兰贸易的分公司中进行暗中监察。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>意在揪出像迪亚特这样危害公司运营，同时又在损害罗德岛形象的人。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>而作为回报，罗德岛愿意加深与喀兰贸易的合作，并且进一步下调药物的价格。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>是这样对吧，Dr.{@nickname}。</p>
+<div class="opt"><b>选项</b><span>……正是如此。</span></div>
+<p class="dlg" data-c="4"><b class="nm">感染者员工？</b>啊？博士，还有这种事吗？！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>接下来，罗德岛愿意为在工作的所有员工提供一次免费的现场体检。</p>
+<figure class="scene"><img src="../images/bg/c13a1c3bf5.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="10"><b class="nm">Medic</b>各位员工，请在这边排队，我们会为每个人都发放一份镇痛剂。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<div class="opt"><b>选项</b><span>你是什么时候发现的？</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这个问题过于缺乏意义。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>应该是我反问你，你真的有打算骗过我吗？罗德岛的Dr.{@nickname}。</p>
+<div class="opt"><b>选项</b><span>没有。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你知道在我看到那名“感染者”时就有可能露出马脚。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但是对你来说，在那时，你的目的已经达成。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>之后无论怎样发展，你都没有输，真是好算计。</p>
+<div class="opt"><b>选项</b><span>过奖。</span><span>我也没有十全把握。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>罗德岛忽然空降了一位善于运筹帷幄、调兵遣将的领导人，这并不是一个秘密。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但我在见到你之前，确实没想到，这样的人物，竟然会亲自来到我的公司，在我面前上演这样一出闹剧。</p>
+<div class="opt"><b>选项</b><span>看来你对罗德岛的评价很高。</span><span>我这么有名？</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我的妹妹在罗德岛接受治疗。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我最得力的两个部下也会向我传达在罗德岛的见闻。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>任何人在掀开你们神秘面纱的一角后，恐怕都不会小觑你们。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我的妹妹与我最得力的两个部下都不止一次提及你的名字。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我无法不知道你的存在。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>所以，我想知道，Dr.{@nickname}，我给出的答复，是否令你满意？</p>
+<div class="opt"><b>选项</b><span>满意。</span><span>不满意。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你嘴上这样说，眼神却在直白地告诉我你并非这么想。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你的演技并不糟糕，那么，你是想告诉我，这一次，就这样吧。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>对吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我并不讨厌直白的人。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>而且你在刚才默许了我对你行为的小小报复。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这意味着我们的合作还将继续，对吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>不过，这也令我有些疑惑。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这毫无疑问是一场演员、场景以及道具都有所欠缺的闹剧。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>它不具备任何从观众角度来说令其感到心潮澎湃的要素。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你对此心知肚明，甚至准备了十分残酷的结尾。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>告诉我，如果我令你失望，会发生什么？</p>
+<div class="opt"><b>选项</b><span>你会失去一个合作伙伴，仅此而已。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>对一场闹剧来说，一个充满现实主义的结尾会显得编剧过于小题大做。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>除非，这场闹剧的核心对于你这个编剧来说，足够重要。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>而这个核心，是我对于感染者的看法。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>Dr.{@nickname}，这个问题对你来说，有多重要？</p>
+<div class="opt"><b>选项</b><span>很重要。</span><span>我们会慎重挑选每一个合作伙伴。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>即使那位医疗干员小姐要求我亲手将药剂交给员工们，我也依然没有认为这是某种你们的信念。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>看来，我要稍微修正一些我的观念……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>只是，我见过许多理想主义者，他们高谈阔论着这片大地上的一切。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但在那之中，唯独没有感染者这个词。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你知道这意味着什么吗，Dr.{@nickname}？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这意味着，你们如果不是疯子，那么……</p>
+<p class="dlg" data-c="13"><b class="nm"><a href="../干员/锏.html">锏</a></b>你人呢，该出发了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……我马上会到。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>看来这场谈话要到此为止了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我还无法回答你的问题，Dr.{@nickname}。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>不过，如果你会下棋，我期待未来拜访罗德岛的时候，能够与你切磋一番。</p>
+<figure class="scene"><img src="../images/bg/9e103d1e93.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="13"><b class="nm"><a href="../干员/锏.html">锏</a></b>发生什么了？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>没什么，一点小插曲。</p>
+<p class="dlg" data-c="13"><b class="nm"><a href="../干员/锏.html">锏</a></b>你看起来可不像只是经历了一点小插曲的样子。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你知道吗，罗德岛的新领袖，是个失忆了的人。</p>
+<p class="dlg" data-c="13"><b class="nm"><a href="../干员/锏.html">锏</a></b>……？怎么忽然没头没脑的。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这个人似乎在很短的时间里就令罗德岛上的诸多干员折服，并且确立了明确的行动方针。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>一个失忆的人。</p>
+<p class="dlg" data-c="13"><b class="nm"><a href="../干员/锏.html">锏</a></b>听起来是挺古怪的，但是，这和你有什么关系？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>还不知道。</p>
+<p class="dlg" data-c="13"><b class="nm"><a href="../干员/锏.html">锏</a></b>还不知道？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>还不知道。</p>
+<p class="nar">}}</p>
+</section>
+<section class="ch" id="m2"><h2>密录 2<span class="meta"> · 1.0 万字</span></h2><p class="note"><span class="nl">小结</span>凯尔希说着，从堆积如山的档案中抽出一份文件递给你。 这似乎是一份临时干员合作申请，干员的代号叫作银灰。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>恩希欧迪斯、感染者哥哥、<a href="../干员/凯尔希.html">凯尔希</a></b> 等 8 人<span class="sep">｜</span>涉及 <b>博士、谢拉格</b><span class="sep">｜</span><em>「我承认，博士，哪怕在你插手谢拉格的事情时，我都没有像现在一样感到棘手。」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E9%93%B6%E7%81%B0/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/2" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/凯尔希.html"><img src="../images/portrait/8e777f2c6f.webp" alt="凯尔希" loading="lazy"><span>凯尔希</span><em>医疗</em></a><a class="art" href="../干员/杜宾.html"><img src="../images/portrait/8375f0bbcb.webp" alt="杜宾" loading="lazy"><span>杜宾</span><em>近卫</em></a></div>
+<h3 class="sh">银灰个人剧情2</h3>
+<figure class="scene"><img src="../images/bg/9e103d1e93.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>博士，你应当已经了解，希瓦艾什家对外的探索，是从我的祖辈，也就是我的祖父开始的。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>在谢拉格盛传的版本是，他跟着一个冒险家外出冒险，最后带回了无数金银财宝。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>实际上，祖父确实跟着冒险家外出了十几年，但是并没有带回任何值钱的东西。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>有的只是书籍和一些在当时很先进的工具和图纸。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这些东西，影响了我的父亲——奥拉维尔。最终，父亲成了整个谢拉格，第一个真正外出留学的人。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>父亲在维多利亚留学的过程中，邂逅了我的母亲，伊丽莎白，同时也结识了一些贵族。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这位瓦尔顿子爵就是我父亲当时结识的朋友之一。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我在留学期间，途经这座城市时，受过他的一些照顾，也认识了他的一对孩子——哥哥卡尔，妹妹凯特。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>卡尔与我同龄，心气很高，在当时将我视作对手，处处与我作对，不过人并不坏。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>只可惜，在我离开这里后，忽然传来了他被感染者袭击而死的噩耗。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>卡尔死后，瓦尔顿子爵就对感染者愈发仇恨，制定了数条对感染者不利的规则。</p>
+<div class="opt"><b>选项</b><span>我听说，维多利亚是一个愿意保障感染者人权的国家。</span><span>而你将这样的人的委托交给了罗德岛。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>实际上，这完全视管理各座城市的贵族而定。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>喀兰贸易不同的分公司，根据当地的情况，也需要制订完全不同的感染者策略。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>罗德岛的名誉由我担保，你大可放心，博士。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你也不必紧张，罗德岛近期的动作我只是有所耳闻，并不知道你们想干什么。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但我推测，与一名实权子爵的联系，无论如何应当也对你们有利。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>总之，凯特，就是这次被绑架的对象，而绑架她的，又是感染者。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这也是瓦尔顿子爵虽然反感感染者，却同意了我向你们委托的理由之一。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>他非常担心是自己过去的行为遭到了反噬，因此，他不惜用上一切手段。</p>
+<div class="opt"><b>选项</b><span>……</span></div>
+<figure class="scene"><img src="../images/bg/a9d396e491.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>……</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>塞克郡的领主，瓦尔顿子爵，他的女儿被一群感染者绑架，对方提出要子爵在二十日内交出十万镑的赎金，否则就撕票。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>这位子爵希望我们能够找到他女儿的所在地，并进行营救。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>瓦尔顿此人，在维多利亚西部贵族圈中也是小有名气，因为几年前长子被感染者所杀，他对感染者极为严苛。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>在他所治理的塞克郡，针对感染者的各项法规要比其他郡都严格，他本人也多次公开发表言论，认为应该效仿乌萨斯对待感染者的政策。</p>
+<p class="dlg" data-c="5"><b class="nm"><a href="../干员/杜宾.html">杜宾</a></b>更重要的是，瓦尔顿姓开斯特。</p>
+<p class="dlg" data-c="5"><b class="nm"><a href="../干员/杜宾.html">杜宾</a></b>开斯特家族在维多利亚西部非常具有影响力，如果我们能够与这个家族产生联系，或许能够省去许多的麻烦。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>但问题也正是出在这里。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>这样一位敌视感染者的子爵自然不是直接向我们发出委托的人。实际上，这份委托是通过某位中间人转交到我们手中的。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>这个中间人，名叫恩希欧迪斯。</p>
+<div class="opt"><b>选项</b><span>和我无关。</span><span>巧合吧。</span><span>他猜到了什么，这并不奇怪。</span></div>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>如果这与你有关，那我会认为这是在离间你与罗德岛的关系。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>他应当没有这么鲁莽。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>在我们需要的时刻恰好出现的蛋糕……我很难相信存在这样的巧合。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>不过，我也承认，即使将恩希欧迪斯考虑在内，这份委托依然十分诱人。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>我也这么认为。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>为了寻找罗德岛的停靠点，我们近期在维多利亚西部的一些移动城市中确实有些动作。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>考虑到恩希欧迪斯的留学史，以及他在维多利亚部分贵族圈子中留下的名声，他会知道一些并不奇怪。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>事实上，应当避讳这一点的是他，而非我们，可他却没有避讳。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>除了理解为对你的信任，我想不出别的解释。</p>
+<div class="opt"><b>选项</b><span>信任……</span><span>（耸肩）</span><span>你就别揶揄我了。</span></div>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>你的谢拉格之旅确实赢得了他的“信任”，不是吗？</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>看来你心中有数。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>或者，我会当作是这么一回事。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>虽然当我看到你的任务报告时，我确实有这样的冲动。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>不过，如今光是这份委托的到来，已经足以证明你谢拉格之旅的价值了。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>当然，我无意于插手你的人际关系。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>只是，既然我们没有停止与喀兰贸易的合作，那么，对于如何处理与恩希欧迪斯的关系就必须要小心谨慎。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>我承认你的谢拉格之旅确实带来了一些我们预想之外的利益。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>但你也应当知道我们接下来行动的特殊性，我极度不推荐在之后的行动中与任何维多利亚相关人物产生超出商业合作的联系。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>这很危险，对你来说，对他来说，都是。</p>
+<figure class="scene"><img src="../images/bg/9e103d1e93.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="2"><b class="nm">术师干员</b>博士，发现目标了，他们躲在城郊的一片树林里。</p>
+<div class="opt"><b>选项</b><span>辛苦了。</span></div>
+<p class="dlg" data-c="2"><b class="nm">术师干员</b>不辛苦，在贫民窟稍微打听和跟踪一下就发现了。</p>
+<p class="dlg" data-c="2"><b class="nm">术师干员</b>唉，这座城市对感染者也确实很不好，这里的感染者过得都挺惨的。</p>
+<p class="dlg" data-c="2"><b class="nm">术师干员</b>绑架那个贵族女孩的好像是这座城市唯一比较成规模的感染者群体。</p>
+<p class="dlg" data-c="2"><b class="nm">术师干员</b>他们的戒备以没接受过训练的水平来说还算森严，所以我先在周围拍了一些照片。</p>
+<p class="dlg" data-c="2"><b class="nm">术师干员</b>这些，是他们据点周围的照片。</p>
+<p class="dlg" data-c="2"><b class="nm">术师干员</b>然后这张，是我拍到的他们的首领。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……嗯？</p>
+<p class="dlg" data-c="2"><b class="nm">术师干员</b>怎么了？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……原来如此，是这么一回事……吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……博士，我有个不情之请。</p>
+<figure class="scene"><img src="../images/bg/f33aa0581f.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="3"><b class="nm">感染者手下</b>老大，我们的食物储备不太多了。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>不行就把“沙子”给宰了，让弟兄们吃顿肉。</p>
+<p class="dlg" data-c="3"><b class="nm">感染者手下</b>这、这怎么行，“沙子”不是老大你养的驮兽吗！</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>人都要饿死了，还管畜生？</p>
+<p class="dlg" data-c="3"><b class="nm">感染者手下</b>……唉。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>……再忍一忍，等我们拿到这笔钱，就搞个新身份，然后去别的城市过好日子。</p>
+<p class="dlg" data-c="3"><b class="nm">感染者手下</b>我知道了。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>哥哥，要不然，我悄悄回家一趟吧。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你蠢吗？就你这点身手，去了就回不来了，给我乖乖在这里当人质。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>还有，我跟你说了，别离我们太近，急着想感染矿石病吗？滚远点。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>嗯……</p>
+<p class="dlg" data-c="3"><b class="nm">感染者手下</b>你、你们是谁！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>不必紧张，我是来和你们的首领对话的。</p>
+<p class="dlg" data-c="3"><b class="nm">感染者手下</b>我们不欢迎你，快滚，再不滚就别怪我动手了！</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>恩希欧迪斯哥哥……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>卡尔，不请我们进去吗？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>……退下，让他过来。</p>
+<p class="dlg" data-c="3"><b class="nm">感染者手下</b>可是……</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你打不过他的。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我没有带武器，也没有带护卫，你可以放心。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>喀兰贸易的总裁恩希欧迪斯光临寒舍，真是蓬荜生辉啊。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>上次见面，我记得已经是八年前的那场舞会了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>那时候，身为瓦尔顿子爵长子的你，是那么的意气风发。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>然后，在你登场的瞬间，所有人的眼光都被你夺走了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>啧。*维多利亚俚语*。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>听好了，恩希欧迪斯，我没兴趣和你扯些贵族车轱辘话，我早就不玩那一套了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我现在只关心，你是怎么找到这里的，你和这个莫名其妙的兜帽人，你们好像只有两个人，你们来干什么！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……我听说你死于感染者暴乱，看来那件事另有隐情。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你听不懂我说话吗？！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>只是有些好奇而已。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>恩希欧迪斯哥哥，如果是父亲请你来的……请你回去吧。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>我是不会跟你走的。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>凯特，这起绑架，是你和卡尔共同策划的，对吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>并且，如果我没猜错的话，提出这项建议的，不是卡尔，是你。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>……是的。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>哥哥变成感染者后，这些年来过得非常不好，我一直在暗中想要帮助哥哥和他的朋友们，但是光靠我一个人做不到……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>所以你提出让你哥哥绑架你，勒索你们的父亲。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>瓦尔顿子爵那么宠爱你，他会伤心的。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>我知道……我也不希望父亲难过，但是，把哥哥害成这样……</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>住嘴，凯特！</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>……对不起，哥哥，我不该提的。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>无论如何，恩希欧迪斯，如果你们是来当老不死的说客的，我建议你们直接滚。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>如果你是想来带走凯特的，那最好问一问我的兄弟们。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>不用紧张，二位，我虽然确实接受了你父亲的委托，但我现在是以个人的身份来到这里的。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这位则是我的朋友，叫他博士就好。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……而我来，是为了帮助你。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>帮助，啊，帮助，施舍，俯视。不如还是用你最喜欢的词汇吧，应该是……交易，对，交易。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你可以按照你喜欢的方式理解。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>在你的眼里，我可能还是那个只想着出风头的蠢蛋贵族吧。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>如果是那时候的我，可能确实还有和你交易的筹码。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>但是我现在什么都没有，恩希欧迪斯。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你想和我交易？你用什么，和我交换什么？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这要视我们接下来的交谈内容而定。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>首先，我可以向你保证，这里接下来将发生的一切，瓦尔顿子爵不会知道。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>啊……除了凯特以外，真是不知道有多久没人这么正经地跟我说话了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>即使这些话是从你嘴里说出来，我居然也会感到有些怀念。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>首先，我感谢你愿意以你的方式尊重我，虽然我一点也没感到被尊重，恩希欧迪斯。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>当你堂而皇之地走入这里，以你那种浑然天成的姿态和我说话时，我就已经知道，你帮不了我。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你刚才不是想知道我为什么没死，又为什么跟老不死的闹成这样吗？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我就告诉你吧。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>那场舞会中，我完全被你抢了风头，这让当时的我十分不爽。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>那天晚上，我提前离开了会场，想着只要你在塞克郡，你出现在哪，我就不出现在哪。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>然后，胡思乱想的时候，我的车不小心撞到了一个女人。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我虽然不是什么好东西，但也不至于撞了人就跑，于是就载她去了医院。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>到了医院我才发现，这女人居然是个感染者，没人愿意医治她。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>这很好笑，你知道吗，那些医生看到我这个领主儿子，都殷勤地凑上来想给她看病，但是看到她皮肤上的源石结晶又都往后退。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我当时不理解，我真的不理解，我知道矿石病很可怕，但事情好像不应该是这样的。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>然后，我脾气也上来了，干脆带回家，逼着我家的私人医生给她看病。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>老不死的知道之后自然勃然大怒，但是被我硬顶了回去。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这件事我有印象，只是当时我已经准备动身前往下一座城市。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>是啊，你这混蛋，出了这么大的风头后，没过多久就走了，不知道多少姑娘的心都跟着你一起走了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>现在想起来，我当时也只是脑子进水了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我不是不觉得矿石病可怕，只是看别人那么怕，我就觉得有什么好怕的？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>现在我倒是知道矿石病很可怕了，有的病人死了是真的会啪一下炸开。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>有的倒是不会，但死得也很痛苦。嘿，你当心点，说不定我下一秒就爆炸了，把你和你的朋友也炸飞了。</p>
+<div class="opt"><b>选项</b><span>然后呢？</span><span>其实爆炸并不多见。</span></div>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>嗯？戴兜帽的，你反应跟恩希欧迪斯不一样，你也是感染者？</p>
+<div class="opt"><b>选项</b><span>我有许多感染者朋友。</span><span>我可以给你看病。</span></div>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>难怪你看起来很放松。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你要是很无聊，可以去跟我的弟兄们坐坐。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>这件事跟你没关系。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你是医生？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>得了吧，我可付不起医药费。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>总之，老不死的不让她住家里，我就把她安顿在了我自己的别院里。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>她很长一段时间里都以为我要把她怎么样，其实我当时也没多想，就想把她治好。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我当时可是个十足的蠢货啊，谁跟我过不去，我就要跟谁对着干。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>老不死的要赶走她，我就偏不让她走，她觉得会拖累我，我就偏要好好照顾她。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你们相爱了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>没错，常见的戏码，贵族与平民相爱，不被长辈认可，最后父子之间反目成仇。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>其中的区别也不过是，平民是感染者，而父亲间接害死了平民，贵族为了报复父亲，把自己也变成了感染者。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>原来如此，你的“死讯”以及瓦尔顿子爵突然对感染者的深恶痛绝原来是由此而来。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>可不是嘛，被寄予厚望的长子因为与感染者相爱，最后与自己反目成仇，不愿意承认自己失败的他，只能将一切归咎于感染者。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>而我，已经是他最厌恶的感染者了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我的死讯货真价实，恩希欧迪斯。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>名叫卡尔·开斯特的人，七年前就死了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你看，你又露出了这种表情。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>恩希欧迪斯，你以为，就算我拿到了赎金又能怎么样？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我把这笔钱分给我的小弟，然后我们换一座城市生活，再隐姓埋名就真的可以无忧无虑地过上好日子？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>不，我们依然会因为感染者的身份而被各种店铺拒之门外。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>会被看不起，会被扔石子，会被赶到贫民窟里喝冷空气。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>即使想要找工作也没人要，只能找个小巷子自己等死。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>这钱对我们当然有用，我已经有好几个兄弟因为吃不起饭而饿死了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>但这钱又有多少用？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>这些年，我和这群感染者兄弟在这座城市摸爬滚打，我算是明白了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>感染者活不了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>听说有个叫整合运动的组织在联合感染者，还有个叫罗德岛的组织在救助感染者。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>也不知道他们什么时候能帮到我们头上来。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>可能我这辈子是等不到了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>但是，他们至少有能力帮我，因为他们知道我和在这里拼命活下去的人是怎么回事。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>而你不知道。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>哥哥……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>所以说，恩希欧迪斯，你要么现在把我杀了，把凯特带回去找老不死的领赏。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>要么，就请回吧，你把这一切告诉老不死的也没关系。有什么关系？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>重点是，你帮不了我。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>看来，是我有些自讨没趣了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>走吧，博士。</p>
+<figure class="scene"><img src="../images/bg/791a545650.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<div class="opt"><b>选项</b><span>……</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>博士，我有一个问题。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>在面对卡尔时，我表现得有些进退失据吗？</p>
+<div class="opt"><b>选项</b><span>没有。</span><span>你和往常一样。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>也就是说，我往常的表现在他面前并不管用。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……嗯？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>那是……卡尔？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>他一个人要去……那是城区的方向？</p>
+<div class="opt"><b>选项</b><span>……跟上。</span><span>他的表情……</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<figure class="scene"><img src="../images/bg/9e103d1e93.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>求求您了，我的妹妹真的需要一套能防护感染的设备。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我现在只有这么一点钱，但是您放心，等过几天，我就有钱了，您就让我先赊个账，我到时候一定双倍还您！</p>
+<p class="dlg" data-c="11"><b class="nm">商人</b>去去去，天天来这里叫，烦不烦。</p>
+<p class="dlg" data-c="11"><b class="nm">商人</b>鬼才相信你过几天就能搞到钱啊，欠钱的都这么说，我怎么知道你是不是拿到东西就跑了。</p>
+<p class="dlg" data-c="11"><b class="nm">商人</b>而且瓦尔顿老爷有规定，城区不准卖东西给感染者的。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>但是贫民窟没有那样的设备卖啊！</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我找遍了所有地方才找到您这里，都说您是大善人，您就看我可怜，帮我这一次吧。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>您看我身上有什么东西，您想要的，随便拿。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>或者我在您这里打工行不行？我一定不会让别人看出我是感染者的！</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>求求您了……求求您了……行行好吧……</p>
+<p class="dlg" data-c="11"><b class="nm">商人</b>……行了行了，看你的穷酸样，身上哪有值钱的东西？</p>
+<p class="dlg" data-c="11"><b class="nm">商人</b>进来吧，再让你嚎下去，我真怕卫兵等会儿就过来了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>谢谢您，谢谢您！</p>
+<p class="dlg" data-c="11"><b class="nm">商人</b>别跪了，怕你脏了我的地板。</p>
+<figure class="scene"><img src="../images/bg/9e103d1e93.webp" alt="" loading="lazy"></figure>
+<div class="opt"><b>选项</b><span>我们需要一套简易防护套装备用。</span></div>
+<p class="dlg" data-c="2"><b class="nm">术师干员</b>我这就安排。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<div class="opt"><b>选项</b><span>意外吗？</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>有一些。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>不，我承认，我相当意外。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>现在，我有些理解，为什么他说我无法帮助他。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……凯特，你打算跟我们到什么时候？</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>对不起……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你知道这些吗？</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>是的，我知道，但我什么都做不了。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>如果我现在上去，哥哥只会让我滚。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>恩希欧迪斯哥哥，我知道这么说很无耻，但是，我……我想请您帮助哥哥！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>卡尔拒绝了我的帮助。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>如果哥哥只是想要赎金的话，我不会冒险溜出来和您见面……我不想让他误会。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>但是，您是值得依赖的人，我没有别的人可以依赖，只能拜托您了！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我会尽我所能。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>绑架的计划，确实是我主动向哥哥提起的。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>在我被“绑架”后，我一直和哥哥还有他身边的感染者们生活在一起。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>虽然我不敢说完全理解他们，但是也多多少少能感觉到一些。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>哥哥当年，是当着父亲母亲还有我的面，将一块源石插进自己的胳膊，然后冲出家门的。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>我是过了两年才偶然在贫民窟找到他。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>他的脾气从过去的急躁变成了现在的暴躁，但他给我感觉最大的变化是——</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>他虽然活着，但是又好像没有在活着。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>抱歉，我不知道该怎么形容……</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>为了他的感染者朋友，他在贫民窟打了许多架，把自己打得遍体鳞伤，但他一点也不在乎。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>像刚才那样，只要是为了别人，不管多么要他低声下气的事他都会去做。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>但他唯独不在乎他自己。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>这一次的绑架也是，哥哥他其实……</p>
+<div class="opt"><b>选项</b><span>他从一开始，就没打算要赎金。</span><span>他想要用自己的命去做些什么，对吗？</span></div>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>是的……</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>……凯特？</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>啊，糟了，哥哥……</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>还有恩希欧迪斯和兜帽人……你、你们都看到了？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>凯特，是你带他们来的吗？</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>不是的，哥哥……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>是我跟踪了你，卡尔。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>如今的老爷，连跟踪别人都可以这么直白地说出来了吗，哈！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>卡尔。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我说过，恩希欧迪斯，你帮不了我。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你就应该继续坐在你的云端俯视着一切，我这样可怜的存在不应该激起你的任何感想。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>这样，我会好过一点，你也会好过一点。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>走，凯特。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>……嗯。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>抱歉，恩希欧迪斯哥哥。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>博士，我把你要的东西带来了。</p>
+<div class="opt"><b>选项</b><span>谢谢。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<div class="opt"><b>选项</b><span>你怎么看？</span></div>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>欸，博士，您是在问我吗？</p>
+<div class="opt"><b>选项</b><span>没错。</span></div>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>呃，这一路我基本都是作为您的护卫暗中跟着，也算是看了全程。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>对这事确实也有一点想法。既然您问了，我就说说看，您看我说得对不对。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>对这个卡尔来说，赎金只是他目的的一部分。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>他确实想要赎金，但却不是为了自己要，而是为了聚集在他身边的这些感染者弟兄要。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>而他自己，其实根本不在乎。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>他过去是贵族大少爷，把自己变成感染者后，作为乞丐在这座城市生活了许多年。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>这种身份上的落差让他在面对对于感染者的压迫时有更加深刻的感觉。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>因为过去的他，或许就是压迫者中的一员。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>另一方面，爱人的死让过去的他在冲动下向父亲选择了最不理智的报复手段。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>而这种手段带来的结果除了让他流落街头，还让他的父亲开始了对感染者进一步的压迫。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>这一直是他的一个心结。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>所以我想，他真正想做的事，是在拿到赎金之后了。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>至于他具体会做什么……普通人的命都算不上什么贵重的东西，何况咱们感染者的命。</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>真要拿来用，无非是自杀，或者杀别人了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<div class="opt"><b>选项</b><span>走吧。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>博士，那边是卡尔营地的方向。</p>
+<div class="opt"><b>选项</b><span>我认路。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>既然如此，看来我们要在这里先告别了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>有一点，我要向你表达歉意。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>原本，这项委托由我作为中间人转交给罗德岛后，我不应该再插手。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>不过，看来情况有些变化。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我承认，博士，哪怕在你插手谢拉格的事情时，我都没有像现在一样感到棘手。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你在提醒我，让我回答那个我在一年多以前就一直在回避的问题。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>Dr.{@nickname}，我再问你一遍，这个问题对你来说，很重要吗？</p>
+<div class="opt"><b>选项</b><span>对我来说，很重要。</span><span>我会慎重挑选每一个合作伙伴。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……那么，恐怕我也应该给出我的答案了。</p>
+<div class="opt"><b>选项</b><span>罗德岛会坚持罗德岛的做法。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>正如我也有我的做法。</p>
+<div class="opt"><b>选项</b><span>我只有一个问题。</span></div>
+<div class="opt"><b>选项</b><span>恩希欧迪斯，你用什么，换他的命？</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">三日后</p>
+<figure class="scene"><img src="../images/bg/1bdbadc8c4.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>……博士，老实说，我到现在都觉得不可思议，你居然是那个救助感染者的罗德岛的人。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我一直以为你们只是个传说。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我更想不到的是，你们居然会和恩希欧迪斯走在一起。</p>
+<div class="opt"><b>选项</b><span>人生总是很奇妙。</span><span>莫名其妙就认识了。</span></div>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>……哈哈，是啊，人生总是很奇妙。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>恩希欧迪斯这人啊，我当年是真的讨厌他。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>但他其实没有什么讨人厌的地方，只是我嫉妒他而已。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>现在也一样。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>别的不说，我愿意相信你，博士。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>所以，要是等一会儿我出了什么事……凯特还有我这帮弟兄，就麻烦你照顾了。</p>
+<div class="opt"><b>选项</b><span>……</span></div>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>恩希欧迪斯？怎么是你？！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你难道真的以为，瓦尔顿子爵会冒着风险来到这样的荒郊野岭和你交易？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>……你说什么？！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>子爵已经授权我作为他的代理人来和你交易。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>他……这可是他的亲生女儿，他怎么能，他怎么会，他怎么敢！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>是你绑架了子爵的女儿，现在，你又有什么资格来评价子爵的决定？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>好……好，好！太好了！</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>既然这样，来人，把人质带上来！</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>哥……</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>一手交钱，一手交人。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你的人走到中间，把箱子放下之后，我们再放人。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>没问题。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>去吧，凯特。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>（低声）回你该回的地方。</p>
+<p class="dlg" data-c="0"><b class="nm">贵族妹妹</b>哥哥……呜……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>看来交易完成了。</p>
+<p class="dlg" data-c="3"><b class="nm">感染者手下</b>老大，箱子到手了！</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>到手的话，就赶紧跑！</p>
+<p class="dlg" data-c="3"><b class="nm">感染者手下</b>欸？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你们不会真以为，子爵会放过我们吧？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我说得对吧，恩希欧迪斯。</p>
+<p class="dlg" data-c="3"><b class="nm">感染者手下</b>啧，兄弟们，快跑！</p>
+<p class="dlg" data-c="3"><b class="nm">近卫干员</b>博士，怎么办？</p>
+<p class="dlg" data-c="2"><b class="nm">术师干员</b>对一名子爵的卫兵出手会惹上许多麻烦……但是，难道我们就这么看着吗？</p>
+<div class="opt"><b>选项</b><span>确保他们的安全。</span></div>
+<div class="opt"><b>选项</b><span>但是不必出手。</span></div>
+<figure class="scene"><img src="../images/bg/1bdbadc8c4.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我以为你会让他们事先跑得远一点。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>钱得交到他们手上才行啊。而且，就他们这点水平，我怕真先让他们跑了，现在就是你押着他们上来威胁我了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>交给他们……也就是说，你一开始就没打算活着离开这里，对吗？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>活着？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>怎么才算活着，恩希欧迪斯？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>是心跳的时候算活着吗？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>还是看着心爱的人的尸体被像破布一样拖走算活着？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>还是看着其他得病的人因为没有药而活活在我眼前咽气算活着？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我不知道怎么算活着啊，恩希欧迪斯。我只知道，我想怎么死。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>原本今天我和老不死的都应该死在这里。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我会告诉他，他的儿子还活着，接着杀了他，然后自杀。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我只有这一点愿望了，我只有这一点愿望，恩希欧迪斯。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>为什么你连这一点愿望都要扑灭呢？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>既然你拒绝了我的帮助，我只能选择以我的方式来解决问题。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>……哈哈，说的也是，你就是这样的人。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>另外，有一点你可以放心，子爵已经知道了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>当子爵听到自己的儿子竟然还活着时，他脸上的惊恐，十分精彩。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你是想让我死得安心一点吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>确实有这个想法。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>我改变主意了，恩希欧迪斯，我会先杀了你，再去杀了老不死的。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>之后呢？</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>之后再说！</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>给我去死吧，恩希欧迪斯！</p>
+<figure class="scene"><img src="../images/bg/1bdbadc8c4.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>？！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你醒了。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>恩希欧迪斯，你，我为什么……</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>……</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>你为什么没有杀了我？是在可怜我吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>卡尔，当你说我无法帮助你的时候，你实际上是在说，我不理解感染者的处境。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我必须承认，事实确实如此。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……在我返回子爵身边时，博士问了我一个问题。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我用什么来换你的命？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我想了很久，我不希望用复仇、希望、未来之类的词语来回答这个问题。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>最终，我得出了我此时的结论。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>用你所有朋友的命，来换你的命。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>什么？！</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>包括你在内，现在，你们在这座城市里已经死了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>接下来，他们会前往我在附近一座城市的分公司，在那里开始新的生活。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你也一样。当然，如果你有别的想法，我会尊重你的意见。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>……他们，没死？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>追捕他们的是我的人。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>……哈，哈哈……你这家伙，真的是，傲慢。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我不否认。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>子爵方面你不用担心，只是你的妹妹……我很遗憾，你恐怕必须与她分开。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>……就算我不接受你的安排，我也不会去见她。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>就这么忘了我这个哥哥最好。</p>
+<p class="dlg" data-c="2"><b class="nm">感染者哥哥</b>总之，让我……想一想。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>现在开始，你有的是时间。</p>
+<figure class="scene"><img src="../images/bg/1bdbadc8c4.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……博士。</p>
+<div class="opt"><b>选项</b><span>我配合得还不错吧。</span><span>你应该感谢我。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>堪称完美。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>确实。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这项委托的本意是向你表达歉意，却没想到最终反而欠了你更大的人情。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>而且，也没有帮你与瓦尔顿子爵建立关系。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这是我前所未有的失态。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但是，这次的意外，也让我对一些事物有了新的想法。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>给我一些时间，博士，我会给你一份让你满意的回报。</p>
+<figure class="scene"><img src="../images/bg/a9d396e491.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>任务报告我已经看了。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>从结果上来说，这份委托失败了，我们不仅没有与瓦尔顿子爵建立关系，甚至可能被他排斥。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>通过瓦尔顿子爵的渠道寻找罗德岛停靠点的计划显然也就不可行了。</p>
+<div class="opt"><b>选项</b><span>抱歉。</span><span>我不后悔。</span><span>换作是你，也会这么做的。</span></div>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>我还没有说完。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>但是站在罗德岛的立场，你做出了正确的选择。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>也没有什么需要后悔的地方。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>除非万不得已，我也不希望罗德岛与这样的贵族有所交集。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>我的做法可能会比你的更加果决。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>不过我不否认，我们会获得类似的结果。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>况且，我们在这件事上也并不是毫无收获。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>即使是我，也无法立刻判断出它会带来怎样的后果。</p>
+<p class="nar">凯尔希说着，从堆积如山的档案中抽出一份文件递给你。</p>
+<p class="nar">这似乎是一份临时干员合作申请，干员的代号叫作银灰。</p>
+<p class="nar">恩希欧迪斯。</p>
+<div class="opt"><b>选项</b><span>这怎么可能？！</span><span>……</span><span>他……</span></div>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>昨天他就到了。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>当他提出想要作为干员加入罗德岛时，你可以想象人事部当时的困惑。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>这件事不得不由我出面应对，而结果是——</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>他接受了我给他开出的种种条件，并且完美通过了干员测试。</p>
+<div class="opt"><b>选项</b><span>难怪刚才路上其他人的眼神有些奇怪。</span></div>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/凯尔希.html">凯尔希</a></b>他现在正在会客室等你，正好，由你来带他参观罗德岛吧。</p>
+<div class="opt"><b>选项</b><span>……</span></div>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<div class="opt"><b>选项</b><span>你这是什么意思？</span><span>这就是你说的回报吗！</span><span>银灰？</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我的妹妹恩希亚在这里接受治疗的同时担任干员，我这个做哥哥的因为担心她所以跟了过来。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>有什么奇怪的地方？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>没错。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这是我深思熟虑的结果。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>用家族名作为代号，很好记，不是吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>卡尔接受了我的安排，没有人会知道他和他朋友们的下落，你可以放心。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>说起来，你们发放的这款监测手环我用下来确实要比过去使用的更加出色。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我对于采购一批相当感兴趣。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>或许我们可以展开聊一聊。</p>
+<div class="opt"><b>选项</b><span>为什么你会成为干员？</span><span>凯尔希告诉我的时候，我以为我听错了。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你是指签署了那份凯尔希女士起草的不平等合约吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>为了成为罗德岛的一员，这是我应当付出的代价。</p>
+<div class="opt"><b>选项</b><span>你明知道我不是在问这个。</span><span>为什么？</span><span>罗德岛不适合你。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>别这么咄咄逼人。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>如果我对罗德岛别有图谋，那我不会这么做，不是吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我以为聪明如你，一定能够猜到理由。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你可以说得更直白一些，“你不适合罗德岛”。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我必须承认，即便对我来说，这也是一次大胆的尝试。</p>
+<div class="opt"><b>选项</b><span>有话直说。</span><span>你到底想干什么？</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我想和你交个朋友，{@nickname}。</p>
+<div class="opt"><b>选项</b><span>堂堂喀兰贸易总裁，会缺朋友吗？</span><span>我以为，我们已经是朋友了。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我有众多商业合作伙伴、下属、竞争对手、敌人，唯独没有——</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>朋友。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我相信你我之间确实存在一种心照不宣的默契。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但人与人之间的理解永远存在偏差，我并不信任心照不宣，博士。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>当你想要了解一个人的想法时，最好的做法永远是直接询问他，不是吗？</p>
+<div class="opt"><b>选项</b><span>你的身边有许多人可以胜任。</span><span>你有许多理解者。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>比如说？</p>
+<div class="opt"><b>选项</b><span>恩雅。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>恩雅如今做得很好，好得超乎我的想象。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我与她确实达成了某种意义上的互相理解，但也正因如此，我们才清楚地知道对方的选择。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>她会是一个很好的对手，博士，我只能这样描述。</p>
+<div class="opt"><b>选项</b><span>恩希亚。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我知道恩希亚已经成长，她对诸多事物都有着敏锐的洞见。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我会给她一切她想要的东西，也会尊重她的意见。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但我无法告诉她的事情比能告诉她的事情更多。</p>
+<div class="opt"><b>选项</b><span>诺希斯。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>诺希斯似乎因为他的本领以及性格，已经在你们的实验室中有了不小的名声。他知道许多事，但这是我们多年相处的结果。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>他不是一个适合分享的对象，他比我更清楚这一点。</p>
+<div class="opt"><b>选项</b><span>锏。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>锏与我的关系匪浅，她也确实能够洞察许多事情。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>只是，她不在乎。她刻意地让自己置身诸多事情之外，对她来说，许多时候，我只是在自讨苦吃。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我并不否认。</p>
+<div class="opt"><b>选项</b><span>角峰与讯使。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>马特洪与魏斯……我信任他们，我也将许多事务交给他们处理。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我并不会说是上下级的关系让我与他们产生隔阂，只是以现实来说，我们之间是托付与被托付的关系，难以成为互相分享的关系。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>如你所见。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我可以与你提到的每一个人分享我的某一部分。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但因为不同的原因，我无法与他们分享一切，正如他们也无法与我分享他们的一切。</p>
+<div class="opt"><b>选项</b><span>你将他们划分得太过仔细。</span><span>……因为他们都与谢拉格有关。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……这并非我本人所愿。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>就好像没有人在那一年问我愿不愿意成为家主那样。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我已经习惯于衡量每一个接触到的人的价值，为他们设计好他们在我前进道路上的位置。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>在我为他们划分的领域中，我对他们真诚。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但没有人可以承担全部。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>没错。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我事业的核心是谢拉格这片土地，以至于当我环顾四周时，我身边的人也都与这片土地息息相关。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这在大多数时候并非坏事。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但是，当我需要一个客观的视角来评判与分享有关我的一切时，就会发现，我缺少这个视角。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我的父母意外去世的那一年，恩雅和恩希亚还很小。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>家主的重任自然而然地来到了我的肩上，为了妹妹，也为了家族，我咬牙撑起了希瓦艾什家。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>在做了几年家主之后，我意识到，如果我只是在谢拉格当这个家主，那么一切都不会改变。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>所以我选择了离开谢拉格，像我父亲那样前往维多利亚学习。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>在留学过程中发生的事情，如果你感兴趣，会是日后一项不错的谈资。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>从结果来说，这个选择是正确的，如果我没有走出来，我不会真正理解谢拉格需要什么，又将面临什么。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>几年后，我主动结束了留学，带着积累的资本和人脉，回到谢拉格，建立了喀兰贸易。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>这个过程原本应该更长一些，我必须承认，留学的时间中，虽然大部分被学习以及有目的的社交填满，但也并非没有放松的时刻。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>只可惜，我心中无时无刻不在敲响的警钟让我提前做出了选择。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>在那之后，就是喀兰贸易的发展史了。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>喀兰贸易今日的成就，不是我一人之功，但我也确实为它，为这片土地付出了一切。</p>
+<div class="opt"><b>选项</b><span>我懂了，你累了。</span><span>你想要与人分享。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>博士，看来我们在揶揄他人的品味上也有一些共通之处。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我不会说我没有感到过疲惫，只是，我从来不是不懂得放松的重要性的人。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>如果我只是因为需要一个倾诉对象而来到这里……那我恐怕没有资格成为你的朋友。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>没错。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你我这样的人，不会将自己认可的付出用辛苦来形容，更不会以此作为软弱的借口。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>恰恰相反，我希望与一个我所认可的人分享我在这一路上所看到的一切。</p>
+<div class="opt"><b>选项</b><span>但是这和你加入罗德岛有什么关系？</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我原以为，我们的事业只会在贸易层面有相交之处，但你试图告诉我，你的事业与所有人息息相关。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你说服了我。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>谢拉格在过去几乎没有发生过天灾，也因此，谢拉格人对感染者几乎没有先天的歧视。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但是感染者究竟在这个社会中处在什么样的位置，他们经历着什么，又将经历什么。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我必须承认，我考虑得不够仔细。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>当我按照维多利亚的法规颁布公司章程时，我所想的，只不过是一些管理学上司空见惯的技巧。</p>
+<div class="opt"><b>选项</b><span>已经足够了。</span><span>我不会强求你。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>如果要成为你的朋友的话，那就还不够，不是吗？</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>但如果我们成为了朋友，你就有了强求的权力。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我应当更加了解感染者，更加了解罗德岛的事业。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>你让我意识到，这不仅对喀兰贸易很重要，对我看待这片大地的方式同样重要。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>而在认识你之后，达成这个目的最简单的方法，很显然，是与罗德岛，与你共同行动。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>所以我成为了银灰。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>或者，有一个更加单纯的理由，朋友之间需要偶尔见一见，不是吗？</p>
+<div class="opt"><b>选项</b><span>……</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我已经习惯于用交易来处理与他人的交往，一方付出价值，另一方付出同等的价值，各不相欠。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>而友情、亲情、爱情中的付出却无法用价值来衡量。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>因此，我必须小心挑选对象。</p>
+<div class="opt"><b>选项</b><span>我对你留学的经历倒是挺感兴趣。</span><span>看来我没有拒绝的权力。</span><span>你的眼光可真差。</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我会在罗德岛逗留几天，我们有的是时间。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>或许你还能从一些小故事中，了解维多利亚贵族们不为人知的秘密。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>很显然，博士，如果这场对话有第三者在场，他应当能够轻易地发现——</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我今天来的目的本就不是“确立”友谊，我只是来与一位朋友聊天而已。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>如果是这样，那你的品位，恐怕也算不上好。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>好了，博士，你应当还有带我参观舰内设施的任务。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>接下来我们可以边走边说。</p>
+<div class="opt"><b>选项</b><span>没问题。</span><span>好吧。</span><span>唉……</span></div>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>……以及，博士。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>我承认，这一次我的做法有些唐突，或许给你带来了一些困扰。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>不过，下一次见到我时，你应当感到高兴。</p>
+<p class="dlg" data-c="0"><b class="nm">恩希欧迪斯</b>毕竟我是能够帮你解决难题的最好人选，不是吗？</p>
+<p class="nar">}}</p>
+</section>
+<script>window.PFD={"0":[[{"l":"阿米娅"},"l"],[{"l":"阿米娅","r":"近卫干员"},"r"],[{"l":"阿米娅","r":"近卫干员"},"l"],[{"l":"阿米娅","r":"近卫干员"},"r"],[{"l":"阿米娅","r":"近卫干员"},"l"],[{"l":"阿米娅","r":"近卫干员"},"r"],[{"l":"阿米娅","r":"近卫干员"},"l"],[{"l":"阿米娅","r":"近卫干员"},"r"],[{"l":"阿米娅","r":"近卫干员"},"r"],[{"l":"阿米娅","r":"近卫干员"},"l"],null,[{"l":"阿米娅"},"l"],[{"l":"Medic"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"阿米娅"},"r"],[{"l":"Medic","r":"阿米娅"},"l"],null,null,null,null,null,null,null,null,null,null,null,[{"r":"感染者员工"},"r"],[{"l":"感染者员工？","r":"感染者员工"},"l"],[{"l":"感染者员工？","r":"感染者员工"},"r"],[{"l":"感染者员工？","r":"感染者员工"},"l"],[{"l":"感染者员工？","r":"感染者员工"},"l"],[{"l":"感染者员工？","r":"感染者员工"},"r"],[{"l":"感染者员工？","r":"感染者员工"},"r"],[{"l":"感染者员工？","r":"感染者员工"},"r"],[{"l":"感染者员工？","r":"感染者员工"},"r"],[{"l":"感染者员工？","r":"感染者员工"},"r"],[{"l":"感染者员工？","r":"感染者员工"},"r"],[{"l":"感染者员工？","r":"感染者员工"},"l"],null,null,[{"l":"感染者员工A"},"l"],[{"r":"感染者员工B"},"r"],[{"l":"感染者员工A"},"l"],[{"l":"分公司经理"},"l"],[{"l":"感染者员工A"},"l"],null,[{"r":"感染者员工B"},"r"],[{"l":"分公司经理","r":"感染者员工B"},"l"],[{"l":"感染者员工A"},"l"],[{"r":"感染者员工B"},"r"],[{"l":"感染者员工A"},"l"],[{"l":"感染者员工A","r":"感染者员工B"},"r"],[{"l":"感染者员工A","r":"感染者员工B"},"l"],[{"l":"感染者员工A","r":"感染者员工B"},"r"],[{"l":"感染者员工A","r":"感染者员工B"},"r"],[{"l":"感染者员工A","r":"感染者员工B"},"l"],[{"l":"感染者员工A","r":"感染者员工B"},"r"],[{"l":"感染者员工A","r":"感染者员工B"},"l"],[{"l":"感染者员工A","r":"感染者员工B"},"r"],[{"l":"感染者员工A","r":"感染者员工B"},"l"],[{"l":"感染者员工A","r":"感染者员工B"},"r"],[{"l":"感染者员工A","r":"感染者员工B"},"l"],[{"l":"感染者员工A","r":"感染者员工B"},"r"],[{"l":"感染者员工A","r":"感染者员工B"},"r"],[{"l":"感染者员工A","r":"感染者员工B"},"l"],[{"l":"感染者员工A","r":"感染者员工B"},"r"],[{"l":"感染者员工A","r":"感染者员工B"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"l"],[{"l":"商业间谍","r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"l"],[{"l":"商业间谍","r":"分公司经理"},"l"],[{"l":"商业间谍","r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"l"],[{"l":"商业间谍","r":"分公司经理"},"l"],[{"l":"商业间谍","r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"l"],[{"l":"商业间谍","r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"l"],[{"l":"商业间谍","r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"l"],[{"l":"商业间谍","r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"l"],null,null,null,[{"r":"分公司经理"},"r"],[{"l":"商业间谍","r":"分公司经理"},"l"],null,null,null,null,null,[{"l":"感染者员工A"},"l"],[{"l":"感染者员工A","r":"感染者员工B"},"r"],[{"l":"感染者员工A","r":"感染者员工B"},"l"],[{"l":"感染者员工A","r":"感染者员工B"},"r"],[{"l":"感染者员工A","r":"感染者员工B"},"l"],null,null,null,null,null,null,null,null,null,[{"r":"分公司经理"},"r"],[{"r":"分公司经理"},"r"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"感染者员工B"},"r"],[{"r":"感染者员工A"},"r"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"l":"分公司经理"},"l"],[{"l":"分公司经理"},"l"],[{"l":"分公司经理"},"l"],[{"l":"分公司经理"},"l"],[{"l":"分公司经理"},"l"],[{"l":"分公司经理"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"分公司经理"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"分公司经理"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"分公司经理"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"分公司经理"},"l"],[{"l":"分公司经理"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"分公司经理"},"r"],[{"l":"恩希欧迪斯","r":"分公司经理"},"l"],[{"l":"恩希欧迪斯","r":"分公司经理"},"r"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"感染者员工们"},"r"],[{"r":"感染者员工们"},"r"],null,null,[{"r":"感染者员工A"},"r"],[{"r":"感染者员工B"},"r"],[{"r":"感染者员工A"},"r"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"l":"锏"},"l"],[{"l":"恩希欧迪斯"},"l"],null,null,null,null,[{"r":"恩希欧迪斯"},"r"],[{"r":"锏"},"r"],[{"r":"恩希欧迪斯"},"r"],[{"r":"锏"},"r"],[{"r":"恩希欧迪斯"},"r"],[{"r":"恩希欧迪斯"},"r"],[{"r":"锏"},"r"],[{"r":"恩希欧迪斯"},"r"],[{"r":"锏"},"r"],[{"r":"恩希欧迪斯"},"r"]],"1":[[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"恩希欧迪斯"},"m"],[{"m":"凯尔希"},"m"],[{"m":"凯尔希"},"m"],[{"m":"凯尔希"},"m"],[{"m":"凯尔希"},"m"],[{"m":"凯尔希"},"m"],[{"r":"杜宾"},"r"],[{"r":"杜宾"},"r"],[{"l":"凯尔希","r":"杜宾"},"l"],[{"l":"凯尔希","r":"杜宾"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"恩希欧迪斯"},"r"],[{"l":"术师干员","r":"恩希欧迪斯"},"l"],[{"l":"术师干员","r":"恩希欧迪斯"},"r"],null,null,null,[{"r":"感染者手下"},"r"],[{"r":"？？？"},"r"],[{"r":"感染者手下"},"r"],[{"r":"？？？"},"r"],[{"r":"感染者手下"},"r"],null,[{"r":"感染者哥哥"},"r"],[{"r":"感染者哥哥"},"r"],[{"r":"贵族妹妹"},"r"],null,null,null,[{"l":"贵族妹妹"},"l"],null,[{"l":"感染者哥哥"},"l"],[{"l":"感染者手下"},"l"],[{"l":"感染者哥哥"},"l"],null,null,null,null,null,null,null,null,null,null,null,[{"l":"贵族妹妹"},"l"],[{"l":"贵族妹妹"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹"},"l"],[{"l":"贵族妹妹"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"恩希欧迪斯"},"r"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"r"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"r"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"r"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"r"],[{"l":"贵族妹妹","r":"恩希欧迪斯"},"l"],null,null,null,null,[{"l":"感染者哥哥"},"l"],[{"l":"贵族妹妹"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"感染者手下"},"r"],[{"l":"感染者哥哥","r":"感染者手下"},"l"],[{"l":"感染者哥哥","r":"感染者手下"},"r"],[{"l":"感染者哥哥","r":"感染者手下"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"l":"恩希欧迪斯"},"l"],[{"l":"感染者哥哥"},"l"],[{"l":"感染者哥哥"},"l"],[{"l":"感染者哥哥"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"感染者哥哥"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"感染者哥哥"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"感染者哥哥"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"恩希欧迪斯"},"l"],[{"l":"感染者哥哥"},"l"],[{"l":"感染者哥哥"},"l"],[{"l":"感染者哥哥"},"l"],[{"l":"恩希欧迪斯"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]};window.PFS={"恩希欧迪斯":"../images/npc2/avg_172_svrash_1-h1-s1.webp","分公司经理":"../images/npc2/avg_npc_223.webp","感染者员工？":"../images/npc2/avg_npc_001.webp","Medic":"../images/npc2/char_016_medic.webp","感染者员工A":"../images/npc2/avg_npc_006.webp","感染者员工B":"../images/npc2/avg_npc_006.webp","阿米娅":"../images/npc2/char_002_amiya_1.webp","感染者员工":"../images/npc2/avg_npc_002.webp","商业间谍":"../images/npc2/avg_npc_222.webp","锏":"../images/npc2/avg_npc_257_1-h1-s1.webp","近卫干员":"../images/npc2/char_013_riop.webp","感染者员工们":"../images/npc2/avg_npc_006.webp","感染者哥哥":"../images/npc2/avg_172_svrash_1-h1-s1.webp","凯尔希":"../images/npc2/char_003_kalts_1.webp","贵族妹妹":"../images/npc2/avg_npc_243.webp","术师干员":"../images/npc2/avg_npc_411_1-h9-s1.webp","感染者手下":"../images/npc2/avg_npc_007.webp","杜宾":"../images/npc2/char_130_doberm_ex.webp"};</script><footer><p>剧情文本与图片来自 <a href="https://prts.wiki/" target="_blank" rel="noopener">PRTS 明日方舟中文 Wiki</a>，感谢明日方舟 Wiki 的整理。仅供学习交流，不用于商业用途；剧情截至 7.5 周年。整理时间 2026-12-02 01:30 · v3.0。</p><p class="sig">by 旭旭只爱迷迭香</p></footer>
+</div>
+<button class="fab" onclick="scrollTo({top:0,behavior:'smooth'})" title="回到顶部">↑</button>
+<div id="sheet"><div class="mask" onclick="closeSheet()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>阅读设置</h3><button class="x" onclick="closeSheet()" title="关闭">✕</button></div><div class="pv"><div class="who">阿米娅</div><p>博士，今天的作战计划已经整理好了——先把故事读顺吧。</p></div><div class="sec"><div class="lbl"><span>字号</span><b id="vFs">16 px</b></div><div class="stp"><button onclick="fsDn()" title="减小字号">A−</button><input id="sFs" type="range" min="13" max="26" step="1"><button onclick="fsUp()" title="增大字号">A＋</button></div></div><div class="sec"><div class="lbl"><span>行距</span><b id="vLh">1.85</b></div><div class="seg" id="sLhSeg"><button data-v="150">1.5</button><button data-v="170">1.7</button><button data-v="185">1.85</button><button data-v="200">2.0</button><button data-v="220">2.2</button></div></div><div class="sec"><div class="lbl"><span>字重</span><b id="vFw">常规</b></div><div class="seg" id="sFwSeg"><button data-v="300">细</button><button data-v="400">常规</button><button data-v="500">中等</button><button data-v="600">中粗</button><button data-v="700">粗</button></div></div><div class="sec"><div class="lbl"><span>字体</span><b></b></div><div class="seg" id="sFfSeg"><button data-v="0" style="font-family:inherit">系统默认</button><button data-v="1" style="font-family:&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif">黑体</button><button data-v="2" style="font-family:&quot;Songti SC&quot;,SimSun,serif">宋体</button><button data-v="3" style="font-family:&quot;Yuanti SC&quot;,&quot;PingFang SC&quot;,sans-serif">圆体</button></div></div><div class="sec"><div class="lbl"><span>界面配色</span><b></b></div><div class="th" id="sTh"><button data-th="" style="background:linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%);color:#ffffff" title="自动">自动</button><button data-th="light" style="background:#faf8f4;color:#2b2823" title="纸白">纸白</button><button data-th="sepia" style="background:#f3e8d0;color:#3a3123" title="米黄">米黄</button><button data-th="ink" style="background:#f4f1e8;color:#1f1d19" title="墨">墨</button><button data-th="green" style="background:#e7efe1;color:#26301f" title="护眼">护眼</button><button data-th="dark" style="background:#1b1a18;color:#ddd8d0" title="深色">深色</button><button data-th="ark" style="background:#0d0e10;color:#e8a33d" title="方舟">方舟</button><button data-th="black" style="background:#000000;color:#cfcac2" title="纯黑">纯黑</button><button data-th="terminal" style="background:#07110b;color:#46d17f" title="终端">终端</button></div></div><div class="sec"><div class="lbl"><span>说话人配色</span><b></b></div><div class="seg" id="sSpkSeg"><button data-v="0">关闭</button><button data-v="1">名字</button><button data-v="2">整句</button></div></div><div class="sec"><div class="lbl"><span>强调色</span><b></b></div><div class="acc" id="acc"><i data-c="#b0472f" style="background:#b0472f" title="#b0472f"></i><i data-c="#c2410c" style="background:#c2410c" title="#c2410c"></i><i data-c="#a16207" style="background:#a16207" title="#a16207"></i><i data-c="#15803d" style="background:#15803d" title="#15803d"></i><i data-c="#0e7490" style="background:#0e7490" title="#0e7490"></i><i data-c="#1d4ed8" style="background:#1d4ed8" title="#1d4ed8"></i><i data-c="#7e22ce" style="background:#7e22ce" title="#7e22ce"></i><i data-c="#be123c" style="background:#be123c" title="#be123c"></i><input id="sAcc" type="color" value="#b0472f" title="自定义颜色"><button id="accOff">跟随主题</button></div></div><div class="sec"><div class="lbl"><span>云同步 · WebDAV</span><b id="syState">未设置</b></div><div class="sy"><input id="syUrl" placeholder="文件地址，如 https://dav.jianguoyun.com/dav/akni-sync.json" autocomplete="off"><input id="syUser" placeholder="账号（坚果云填登录邮箱）" autocomplete="off"><input id="syPass" type="password" placeholder="应用密码（不是登录密码）" autocomplete="off"></div><div class="syb"><button id="syTest">测试连接</button><button id="syNow">立即同步</button><button id="syAuto">自动同步：开</button></div><div class="syb"><button id="syExp">导出到文件</button><button id="syImp">从文件导入</button><input id="syFile" type="file" accept=".json,application/json" hidden></div><p class="syhint">只同步阅读进度和书签，数据存在你自己的网盘。坚果云：账号设置 → 安全选项 → 添加应用密码；地址填 <b>/dav/akni-sync.json</b>。网页版受浏览器跨域限制，同步请用 App。导出 / 导入在任何环境都能用。</p></div><div class="foot"><button id="rsReset">恢复默认</button><button class="pri" onclick="closeSheet()">完成</button></div></div></div>
+
+<div id="bmsheet"><div class="mask" onclick="closeBM()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>书签</h3><button class="x" onclick="closeBM()" title="关闭">✕</button></div><button class="bm-add" onclick="addBM()">☆ 收藏当前位置</button><div class="bm-list" id="bmList"></div></div></div>
+
+<div id="nvsheet"><div class="mask" onclick="closeNav()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>全部页面</h3><button class="x" onclick="closeNav()" title="关闭">✕</button></div><div class="nv"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div></div></div>
+
+
+<script>
+(function(){
+ var D={fs:16,lh:185,fw:400,ff:0,th:'',acc:'',spk:1};
+ var FF=[['系统默认','"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif'],
+         ['黑体','"PingFang SC","Microsoft YaHei","Heiti SC","Noto Sans CJK SC",sans-serif'],
+         ['宋体','"Songti SC","SimSun","Noto Serif CJK SC",serif'],
+         ['圆体','"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif']];
+ var K='rd_settings',S={};
+ try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){S={}}
+ for(var k in D){if(!(k in S))S[k]=D[k]}
+ var R=document.documentElement;
+ function $(id){return document.getElementById(id)}
+ function mark(sel, k){
+  var bs = document.querySelectorAll(sel + ' [data-v]');
+  for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', String(bs[i].dataset.v) === String(S[k]));
+ }
+ var FWN = {300:'细', 400:'常规', 500:'中等', 600:'中粗', 700:'粗'};
+ function sync(){
+  if($('sFs')) $('sFs').value = S.fs;
+  if($('vFs')) $('vFs').textContent = S.fs + ' px';
+  if($('vLh')) $('vLh').textContent = (S.lh / 100).toFixed(2);
+  if($('vFw')) $('vFw').textContent = FWN[S.fw] || S.fw;
+  mark('#sLhSeg', 'lh'); mark('#sFwSeg', 'fw'); mark('#sFfSeg', 'ff'); mark('#sSpkSeg', 'spk');
+  var tw = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < tw.length; i++) tw[i].classList.toggle('on', tw[i].dataset.th === S.th);
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].classList.toggle('on', (as[i].dataset.c || '').toLowerCase() === (S.acc || '').toLowerCase());
+  if($('sAcc') && S.acc) $('sAcc').value = S.acc;
+ }
+ function apply(){
+  R.style.setProperty('--fs',S.fs+'px');
+  R.style.setProperty('--lh',(S.lh/100).toFixed(2));
+  R.style.setProperty('--fw',S.fw);
+  R.style.setProperty('--ff',FF[S.ff][1]);
+  if(S.acc){R.style.setProperty('--acc',S.acc)}else{R.style.removeProperty('--acc')}
+  if(S.th){R.setAttribute('data-theme',S.th)}else{R.removeAttribute('data-theme')}
+  if(window.rdThemes){
+   var t = window.rdThemes[S.th || ''] || null;
+   var mc = document.querySelector('meta[name="theme-color"]');
+   if(t){ R.style.background = t; if(mc) mc.content = t; }
+   else { R.style.removeProperty('background'); if(mc) mc.content = '#faf8f4'; }
+  }
+  document.body.classList.toggle('spk1',+S.spk===1);
+  document.body.classList.toggle('spk2',+S.spk===2);
+  try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
+  sync();
+ }
+ window.rdApply=apply;
+ window.rdSet=function(k,v){S[k]=v;apply()};
+ window.rdReset=function(){S={};for(var k in D){S[k]=D[k]}apply()};
+ window.fsUp=function(){S.fs=Math.min(26,S.fs+1);apply()};
+ window.fsDn=function(){S.fs=Math.max(13,S.fs-1);apply()};
+ window.openSheet=function(){var s=$('sheet');if(s){s.classList.add('on')}};
+ window.closeSheet=function(){var s=$('sheet');if(s){s.classList.remove('on')}};
+ function seg(sel, k, cast){
+  var el = document.querySelector(sel);
+  if(!el) return;
+  el.onclick = function(e){
+   var b = e.target.closest('button');
+   if(!b || b.dataset.v === undefined) return;
+   S[k] = cast ? cast(b.dataset.v) : b.dataset.v;
+   apply();
+  };
+ }
+ function bind(){
+  if($('sFs')) $('sFs').oninput = function(){ S.fs = +this.value; apply(); };
+  seg('#sLhSeg', 'lh', Number); seg('#sFwSeg', 'fw', Number);
+  seg('#sFfSeg', 'ff', Number); seg('#sSpkSeg', 'spk', Number);
+  var th = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < th.length; i++) th[i].onclick = function(){ S.th = this.dataset.th; apply(); };
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].onclick = function(){ S.acc = this.dataset.c; apply(); };
+  if($('sAcc')) $('sAcc').oninput = function(){ S.acc = this.value; apply(); };
+  if($('accOff')) $('accOff').onclick = function(){ S.acc = ''; apply(); };
+  if($('rsReset')) $('rsReset').onclick = function(){ rdReset(); };
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeSheet(); });
+ }
+ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){bind();apply()})}
+ else{bind();apply()}
+})();
+function bindSearch(inputSel,itemSel,parentSel,cntSel){
+ var q=document.querySelector(inputSel);if(!q)return;
+ function run(){var v=q.value.trim().toLowerCase(),shown=0;
+  var items=document.querySelectorAll(itemSel);
+  for(var i=0;i<items.length;i++){var el=items[i];
+   var s=(el.dataset.s||el.textContent||'').toLowerCase();
+   var hit=!v||s.indexOf(v)>=0;
+   el.classList.toggle('hidden',!hit);if(hit)shown++;}
+  if(parentSel){document.querySelectorAll(parentSel).forEach(function(p){
+   var any=p.querySelectorAll(itemSel+':not(.hidden)').length>0;
+   p.classList.toggle('hidden',!any);});}
+  var c=document.querySelector(cntSel);if(c)c.textContent=v?shown+' 项匹配':'';}
+ q.addEventListener('input',run);run();
+}
+</script>
+
+
+<script>
+(function(){
+ var RK='rd_pos',LK='rd_last',BK='rd_marks',MAXB=120;
+ function $(id){return document.getElementById(id)}
+ function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v}catch(e){return d}}
+ function lss(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ function esc(x){return String(x).replace(/[&<>"]/g,function(c){
+  return c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':'&quot;'})}
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function pageName(){return (document.title||'').split(' · ')[0]||'未命名'}
+ function pkey(){return location.pathname}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function curSec(){var a=secs();if(!a.length)return null;var y=(window.pageYOffset||0)+100,b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function pos(){var s=curSec(),a=secs(),y=Math.round(window.pageYOffset||0);
+  if(!s)return {p:pkey(),t:pageName(),c:pageName(),a:'',i:0,n:0,off:y,y:y,ts:Date.now()};
+  var top=s.getBoundingClientRect().top+(window.pageYOffset||0);
+  return {p:pkey(),t:pageName(),c:secTitle(s),a:s.id||'',i:a.indexOf(s)+1,n:a.length,
+   off:Math.max(0,Math.round(y-top)),y:y,ts:Date.now()}}
+ function goTo(a,off){off=off||0;var el=a?document.getElementById(a):null;
+  if(el){el.scrollIntoView(true);window.setTimeout(function(){window.scrollBy(0,off)},170)}
+  else{window.scrollTo(0,off)}}
+ function save(){var r=pos(),all=ls(RK,{});all[r.p]=r;
+  var ks=Object.keys(all);
+  if(ks.length>80){ks.sort(function(x,y){return (all[x].ts||0)-(all[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete all[ks[i]]}
+  lss(RK,all);lss(LK,r)}
+ var tid=null,moved=false;
+ window.addEventListener('scroll',function(){moved=true;
+  if(tid)return;tid=setTimeout(function(){tid=null;if(moved)save()},1200)},{passive:true});
+ window.addEventListener('pagehide',function(){if(moved)save()});
+ document.addEventListener('visibilitychange',function(){if(document.hidden&&moved)save()});
+ var lastY=window.pageYOffset||0;
+ window.setInterval(function(){if(document.hidden)return;
+  var y=window.pageYOffset||0;
+  if(Math.abs(y-lastY)>40){moved=true;lastY=y}
+  if(moved)save()},5000);
+ function toast(m){var t=$('rdtoast');
+  if(!t){t=document.createElement('div');t.id='rdtoast';document.body.appendChild(t)}
+  t.textContent=m;t.className='on';clearTimeout(toast.t);
+  toast.t=setTimeout(function(){t.className=''},1900)}
+ function ago(ts){var d=(Date.now()-ts)/1000;
+  if(d<90)return '刚刚';if(d<3600)return Math.floor(d/60)+' 分钟前';
+  if(d<86400)return Math.floor(d/3600)+' 小时前';
+  if(d<1728000)return Math.floor(d/86400)+' 天前';
+  var t=new Date(ts);return (t.getMonth()+1)+' 月 '+t.getDate()+' 日'}
+ function renderBM(){var box=$('bmList');if(!box)return;
+  var all=ls(BK,[]).filter(function(x){return !x.del});box.innerHTML='';
+  if(!all.length){var p=document.createElement('p');p.className='bm-empty';
+   p.textContent='还没有书签。读到想记住的地方，点上面的「收藏当前位置」；以后在这里一点就能跳回来。';
+   box.appendChild(p);return}
+  all.forEach(function(x){
+   var row=document.createElement('div');row.className='bm-item';
+   var a=document.createElement('a');a.href=x.p+'#bm-'+x.id;
+   var b=document.createElement('b');b.textContent=x.c||x.t;a.appendChild(b);
+   var sm=document.createElement('small');
+   sm.textContent=x.t+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts);
+   a.appendChild(sm);
+   var del=document.createElement('button');del.className='del';del.textContent='✕';
+   del.title='删除这条书签';
+   del.onclick=function(ev){ev.preventDefault();ev.stopPropagation();delBM(x.id)};
+   row.appendChild(a);row.appendChild(del);box.appendChild(row)})}
+ function addBM(){var r=pos();
+  r.id='b'+Date.now().toString(36)+Math.floor(Math.random()*46656).toString(36);
+  var all=ls(BK,[]);all=all.filter(function(x){return !(x.p===r.p&&x.a===r.a)});
+  all.unshift(r);if(all.length>MAXB)all=all.slice(0,MAXB);
+  lss(BK,all);renderBM();toast('已收藏：'+(r.c||r.t))}
+ function delBM(id){var all=ls(BK,[]),hit=null;
+  all=all.filter(function(x){if(x.id===id){hit=x;return false}return true});
+  if(hit){hit.del=1;hit.ts=Date.now();all.push(hit)}
+  lss(BK,all);renderBM();toast('已删除书签')}
+ window.openBM=function(){renderBM();var s=$('bmsheet');if(s)s.classList.add('on')};
+ window.closeBM=function(){var s=$('bmsheet');if(s)s.classList.remove('on')};
+ window.addBM=addBM;
+ function pill(){if($('rdpill'))return;
+  var h=decodeURIComponent(location.hash||'');if(h)return;
+  var r=ls(RK,{})[pkey()];if(!r||!r.off||r.off<150)return;
+  var d=document.createElement('div');d.id='rdpill';d.className='resume';
+  var a=document.createElement('a');a.href='javascript:void(0)';
+  a.textContent='继续上次：'+(r.c||r.t)+(r.n?'（'+r.i+'/'+r.n+'）':'');
+  a.onclick=function(){goTo(r.a,r.off);if(d.parentNode)d.parentNode.removeChild(d)};
+  var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+  x.onclick=function(){if(d.parentNode)d.parentNode.removeChild(d)};
+  d.appendChild(a);d.appendChild(x);document.body.appendChild(d);
+  setTimeout(function(){d.classList.add('fade');
+   setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},650)},5000)}
+ function home(){var box=$('rdhome');if(!box)return;
+  var l=ls(LK,null),bm=ls(BK,[]).filter(function(x){return !x.del}),out='';
+  if(l){out+='<div class="card"><h3>继续阅读</h3><div class="rdk"><b>'+esc(l.c||l.t)+'</b>'
+   +'<span>'+(l.n?'第 '+l.i+'/'+l.n+' 篇 · ':'')+ago(l.ts)+'</span></div>'
+   +'<div class="chipnav"><a href="'+esc(l.p)+'#resume">接着上次读</a>'
+   +'<a href="'+esc(l.p)+'">这页开头</a></div></div>'}
+  if(bm.length){out+='<div class="card"><h3>书签</h3><p class="meta">'+bm.length+' 条 · 点标题直接跳转</p>';
+   bm.slice(0,6).forEach(function(x){
+    out+='<div class="bm-item"><a href="'+esc(x.p)+'#bm-'+esc(x.id)+'"><b>'+esc(x.c||x.t)+'</b>'
+     +'<small>'+esc(x.t)+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts)+'</small></a></div>'});
+   out+='<div class="chipnav"><a href="javascript:void(0)" onclick="openBM()">管理全部书签</a></div></div>'}
+  box.innerHTML=out}
+ function normMarks(a){var m={};(a||[]).forEach(function(x){
+   if(!x||!x.id)return;var o=m[x.id];if(!o||(x.ts||0)>(o.ts||0))m[x.id]=x});
+  var now=Date.now(),arr=[];
+  for(var k in m){var x=m[k];if(x.del&&now-(x.ts||0)>90*864e5)continue;arr.push(x)}
+  arr.sort(function(x,y){return (y.ts||0)-(x.ts||0)});
+  var live=arr.filter(function(x){return !x.del}),dead=arr.filter(function(x){return x.del});
+  return dead.concat(live).slice(0,200)}
+ function mergePos(a,b){var out={};[a||{},b||{}].forEach(function(o){for(var k in o){
+   var r=o[k];if(!r)continue;if(!out[k]||(r.ts||0)>(out[k].ts||0))out[k]=r}});
+  var ks=Object.keys(out);
+  if(ks.length>80){ks.sort(function(x,y){return (out[x].ts||0)-(out[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete out[ks[i]]}
+  return out}
+ function mergeLast(a,b){if(!a)return b||null;if(!b)return a;return (a.ts||0)>=(b.ts||0)?a:b}
+ function syCfg(){var c=ls('rd_sync',null)||{};return {url:c.url||'',user:c.user||'',pass:c.pass||'',
+  auto:c.auto===0?0:1,last:c.last||0}}
+ function dal(method,url,user,pass,body){
+  return new Promise(function(res,rej){
+   if(window.AndroidSync&&window.AndroidSync.request){
+    try{var raw=window.AndroidSync.request(method,url,user||'',pass||'',body||'');
+     var r=JSON.parse(raw);
+     if(r.err){rej(new Error(r.err));return}
+     res({status:r.status,text:r.text||''})}catch(e){rej(e)}
+    return}
+   var h={'Content-Type':'application/json'};
+   if(user||pass){try{h['Authorization']='Basic '+btoa(unescape(encodeURIComponent((user||'')+':'+(pass||''))))}catch(e){}}
+   fetch(url,{method:method,headers:h,body:(method==='PUT'?body:undefined),cache:'no-store',mode:'cors'})
+    .then(function(r){return r.text().then(function(t){res({status:r.status,text:t})})})
+    .catch(function(e){rej(e)})})}
+ function syState(t,cls){var e=$('syState');if(!e)return;e.textContent=t;
+  e.style.color=cls==='err'?'#c0392b':(cls==='ok'?'var(--acc)':'')}
+ function syFill(){var c=syCfg();
+  if($('syUrl'))$('syUrl').value=c.url;if($('syUser'))$('syUser').value=c.user;
+  if($('syPass'))$('syPass').value=c.pass;
+  if($('syAuto'))$('syAuto').textContent='自动同步：'+(c.auto?'开':'关');
+  if(c.url)syState(c.last?'上次 '+ago(c.last):'已设置')}
+ function sySave(){var c=syCfg();
+  c.url=($('syUrl')?$('syUrl').value.trim():'');c.user=($('syUser')?$('syUser').value.trim():'');
+  c.pass=($('syPass')?$('syPass').value:'');
+  lss('rd_sync',c);syState(c.url?'已设置':'未设置');return c}
+ function collect(){return {app:'akni',ver:1,updated:Date.now(),
+  pos:ls(RK,{}),last:ls(LK,null),marks:ls(BK,[])}}
+ function applyMerged(m){lss(RK,m.pos||{});if(m.last)lss(LK,m.last);lss(BK,m.marks||[]);
+  renderBM();home()}
+ function syUrlFix(u){u=(u||'').trim();if(u&&u.slice(-1)==='/')u+='akni-sync.json';return u}
+ function syncNow(silent){
+  var c=sySave();
+  if(!c.url){if(!silent)toast('先填 WebDAV 文件地址');return Promise.resolve(false)}
+  syState('同步中…');
+  return dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   var remote=null;
+   if(g.status===200&&g.text){try{remote=JSON.parse(g.text)}catch(e){remote=null}}
+   else if(g.status!==404&&g.status!==200){throw new Error('读取失败 HTTP '+g.status)}
+   var local=collect();
+   var merged={app:'akni',ver:1,updated:Date.now(),
+    pos:mergePos(local.pos,remote&&remote.pos),
+    last:mergeLast(local.last,remote&&remote.last),
+    marks:normMarks((local.marks||[]).concat((remote&&remote.marks)||[]))};
+   applyMerged(merged);
+   return dal('PUT',syUrlFix(c.url),c.user,c.pass,JSON.stringify(merged)).then(function(w){
+    if(w.status<200||w.status>=300)throw new Error('写入失败 HTTP '+w.status);
+    c.last=Date.now();lss('rd_sync',c);syState('已同步 '+(merged.marks.filter(function(x){return !x.del}).length)+' 书签','ok');
+    if(!silent)toast('同步完成');
+    return true})}).catch(function(e){
+    syState('失败：'+(e&&e.message?e.message:'网络错误'),'err');
+    if(!silent)toast('同步失败：'+(e&&e.message?e.message:'网络错误'));
+    return false})}
+ function syTest(){var c=sySave();
+  if(!c.url){toast('先填地址');return}
+  syState('测试中…');
+  dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   if(g.status===200)syState('连接成功','ok');
+   else if(g.status===404)syState('地址可达（还没有文件）','ok');
+   else if(g.status===401||g.status===403)syState('认证失败 401/403','err');
+   else syState('返回 HTTP '+g.status,'err')}).catch(function(e){
+   syState('连接失败','err')})}
+ window.rdSyncNow=syncNow;window.rdSyncTest=syTest;
+ function syExport(){var d=collect();
+  var blob=new Blob([JSON.stringify(d,null,1)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='akni-sync-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);
+   if(a.parentNode)a.parentNode.removeChild(a)},400);toast('已导出文件')}
+ function syImport(file){var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);
+   var local=collect();
+   applyMerged({pos:mergePos(local.pos,d.pos),last:mergeLast(local.last,d.last),
+    marks:normMarks((local.marks||[]).concat(d.marks||[]))});
+   toast('已导入并合并')}catch(e){toast('文件格式不对')}};
+  r.readAsText(file)}
+ function syBind(){
+  ['syUrl','syUser','syPass'].forEach(function(id){var e=$(id);if(e)e.onchange=function(){sySave()}});
+  if($('syNow'))$('syNow').onclick=function(){syncNow(false)};
+  if($('syTest'))$('syTest').onclick=syTest;
+  if($('syAuto'))$('syAuto').onclick=function(){var c=syCfg();c.auto=c.auto?0:1;lss('rd_sync',c);
+   this.textContent='自动同步：'+(c.auto?'开':'关')};
+  if($('syExp'))$('syExp').onclick=syExport;
+  if($('syImp')&&$('syFile')){$('syImp').onclick=function(){$('syFile').click()};
+   $('syFile').onchange=function(){if(this.files&&this.files[0])syImport(this.files[0]);this.value=''}}
+  syFill()}
+ function syAuto(){var c=syCfg();
+  if(!c.auto||!c.url)return;
+  if(Date.now()-(c.last||0)<3e5)return;
+  setTimeout(function(){syncNow(true)},2200)}
+ function handleHash(){var h=decodeURIComponent(location.hash||'');
+  if(h.indexOf('#bm-')===0){var id=h.slice(4);
+   var m=ls(BK,[]).filter(function(x){return x.id===id})[0];
+   if(m)setTimeout(function(){goTo(m.a,m.off)},220);return true}
+  if(h==='#resume'){var r=ls(RK,{})[pkey()];
+   if(r){setTimeout(function(){goTo(r.a,r.off)},220);return true}}
+  return false}
+ window.addEventListener('hashchange',function(){handleHash()});
+ function init(){syBind();var hit=handleHash();
+  if(hit)return;
+  if(secs().length)setTimeout(pill,700);
+  home();syAuto()}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+ else init();
+})();
+</script>
+
+<script>
+(function(){
+ function $(id){return document.getElementById(id)}
+
+ /* ---- 全部页面面板 ---- */
+ window.openNav=function(){var s=$('nvsheet');if(s)s.classList.add('on')};
+ window.closeNav=function(){var s=$('nvsheet');if(s)s.classList.remove('on')};
+
+ /* ---- 图片点击放大 ---- */
+ var lb=null,lbin=null,lbimg=null;
+ function buildLB(){
+  lb=document.createElement('div');lb.id='lb';
+  lbin=document.createElement('div');lbin.id='lbin';
+  lbimg=document.createElement('img');
+  lbin.appendChild(lbimg);lb.appendChild(lbin);
+  var x=document.createElement('button');x.className='lbx';x.textContent='✕';x.title='关闭';
+  x.onclick=function(e){e.stopPropagation();closeLB()};
+  var t=document.createElement('div');t.className='lbt';
+  t.textContent='点图片：原始大小 / 适应屏幕 · 点空白处关闭';
+  lb.appendChild(x);lb.appendChild(t);
+  lb.addEventListener('click',function(e){
+   if(e.target===lb||e.target===lbin)closeLB()});
+  lbimg.addEventListener('click',function(e){e.stopPropagation();
+   lb.classList.toggle('z');
+   if(lb.classList.contains('z')){
+    lbin.scrollLeft=(lbin.scrollWidth-lbin.clientWidth)/2;
+    lbin.scrollTop=(lbin.scrollHeight-lbin.clientHeight)/2}});
+  document.body.appendChild(lb)}
+ function openLB(src,txt){
+  if(!lb)buildLB();
+  lb.classList.remove('z');lbimg.src=src;lbimg.alt=txt||'';
+  lbin.scrollTop=0;lbin.scrollLeft=0;
+  lb.classList.add('on');document.documentElement.style.overflow='hidden'}
+ function closeLB(){if(!lb)return;
+  lb.classList.remove('on');lbimg.src='';
+  document.documentElement.style.overflow=''}
+ document.addEventListener('click',function(e){
+  var im=e.target&&e.target.closest?e.target.closest('figure.cg img,figure.scene img,.chhead .portrait'):null;
+  if(im){e.preventDefault();openLB(im.getAttribute('src'),im.alt)}},true);
+
+ /* ---- 当前章节指示条 ---- */
+ var chip=null,cur=0;
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function short(s,n){s=(s||'').trim();return s.length>n?s.slice(0,n-1)+'…':s}
+ function curSec(){var a=secs(),y=(window.pageYOffset||0)+Math.round(innerHeight*0.35),b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function buildChip(){
+  chip=document.createElement('button');chip.className='rdchip hide';chip.type='button';
+  chip.title='打开章节单';
+  var b=document.createElement('b');var i=document.createElement('i');
+  chip.appendChild(b);chip.appendChild(i);
+  chip.onclick=function(){openChs()};
+  document.body.appendChild(chip)}
+ function updChip(){
+  var a=secs();
+  if(a.length<2){if(chip)chip.classList.add('hide');return}
+  if(!chip)buildChip();
+  var s=curSec(),idx=a.indexOf(s)+1;
+  chip.firstChild.textContent=short(secTitle(s),12);
+  chip.lastChild.textContent=' '+idx+'/'+a.length;
+  chip.classList.remove('hide');
+  if(idx!==cur){cur=idx;
+   var ns=document.querySelectorAll('.chipnav.chnum a');
+   for(var k=0;k<ns.length;k++)ns[k].classList.toggle('on',k===idx-1)}}
+ var chipTid=null;
+ window.addEventListener('scroll',function(){
+  if(chipTid)return;chipTid=setTimeout(function(){chipTid=null;updChip()},260)},{passive:true});
+
+ /* ---- 章节单 ---- */
+ var chs=null;
+ function openChs(){
+  var a=secs();if(!a.length)return;
+  if(!chs){
+   chs=document.createElement('div');chs.id='chs';
+   var mask=document.createElement('div');mask.className='mask';
+   var panel=document.createElement('div');panel.className='panel';
+   var grab=document.createElement('div');grab.className='grab';
+   var hd=document.createElement('div');hd.className='hd';
+   hd.innerHTML='<h3>跳到章节</h3>';
+   var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+   x.onclick=closeChs;hd.appendChild(x);
+   var list=document.createElement('div');list.className='list';
+   for(var i=0;i<a.length;i++){
+    var row=document.createElement('a');row.href='#'+(a[i].id||'');
+    var num=document.createElement('i');num.textContent=(i+1);
+    var sp=document.createElement('span');sp.textContent=secTitle(a[i]);
+    row.appendChild(num);row.appendChild(sp);
+    row.onclick=function(){setTimeout(closeChs,150)};
+    list.appendChild(row)}
+   panel.appendChild(grab);panel.appendChild(hd);panel.appendChild(list);
+   chs.appendChild(mask);chs.appendChild(panel);
+   document.body.appendChild(chs);
+   mask.onclick=closeChs}
+  else{
+   var rows=chs.querySelectorAll('.list a');
+   for(var k=0;k<rows.length;k++)rows[k].classList.toggle('on',k===cur-1)}
+  chs.classList.add('on');
+  var on=chs.querySelector('.list a.on');
+  if(on&&on.scrollIntoView)on.scrollIntoView({block:'center'})}
+ function closeChs(){if(chs)chs.classList.remove('on')}
+
+ /* ---- Esc 关闭全部浮层 ---- */
+ document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape')return;
+  closeNav();closeLB();closeChs();
+  if(window.closeBM)window.closeBM()});
+
+
+ /* ---- 左右滑动切换章节（组页 / 密录页） ---- */
+ (function(){
+  var a = secs(); if (a.length < 2) return;
+  var sx = 0, sy = 0, st0 = 0, ok = false;
+  function cur(){ var y = (window.pageYOffset||0) + innerHeight*0.35, b = 0;
+   for (var i=0;i<a.length;i++){ var t = a[i].getBoundingClientRect().top + (window.pageYOffset||0);
+    if (t<=y) b=i; else break; } return b; }
+  document.addEventListener("touchstart", function(e){
+   if (e.touches.length !== 1) { ok = false; return; }
+   var t = e.target;
+   if (t.closest && t.closest('.topbar,#lb,.panel,#pfwin,#rgstar,.chnum,.rgtools2,.fab,#nvsheet,#chs,#sheet,#bmsheet')) { ok = false; return; }
+   sx = e.touches[0].clientX; sy = e.touches[0].clientY; st0 = Date.now(); ok = true;
+  }, {passive: true});
+  document.addEventListener("touchend", function(e){
+   if (!ok) return; ok = false;
+   var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+   if (Date.now() - st0 > 800 || Math.abs(dx) < 72 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+   var ci = cur(), ni = ci + (dx < 0 ? 1 : -1);
+   if (ni < 0 || ni >= a.length) return;
+   try { a[ni].scrollIntoView({behavior: 'smooth', block: 'start'}); } catch (err) { a[ni].scrollIntoView(true); }
+  }, {passive: true});
+ })();
+
+ /* ---- 启动 ---- */
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',updChip);
+ else updChip();
+})();
+</script>
+(
+<script>
+(function(){
+ var win = null, stage = null, bgEl = null, spBox = null, boxWrap = null, boxName = null,
+     boxText = null, playBtn = null, modeBtn = null, progEl = null, minBtn = null;
+ var secs = function(){ return [].slice.call(document.querySelectorAll('section.ch')); };
+ function secTitle(sec){ var h = sec.querySelector('h2'); if(!h) return '';
+  var c = h.cloneNode(true), m = c.querySelector('.meta'); if(m && m.parentNode) m.parentNode.removeChild(m);
+  return (c.textContent || '').trim(); }
+ var segs = [], curCh = 0, idx = 0, playing = true, mode = 'stage', timer = null;
+ var pool = {};
+ var pfx = 0, pfy = 0, pfRaf = 0, rsRaf = 0, rsTw = 0, rsTh = 0;
+ function place(){ if (win) win.style.transform = 'translate(' + pfx + 'px,' + pfy + 'px)'; }
+ var PF_SIL = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 480"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232936"/><stop offset="1" stop-color="#04050a"/></linearGradient></defs><ellipse cx="100" cy="58" rx="34" ry="38" fill="#232936"/><path fill="url(#g)" d="M100 96 C56 96 42 124 38 154 L16 474 L184 474 L162 154 C158 124 144 96 100 96 Z"/><path fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" d="M100 96 C56 96 42 124 38 154 L20 462"/></svg>') + '")';
+ try{ mode = localStorage.getItem('rd_pf_mode') === 'novel' ? 'novel' : 'stage'; }catch(e){}
+ var geo = null;
+ try{ geo = JSON.parse(localStorage.getItem('rd_pf') || 'null'); }catch(e){}
+
+ /* 当前章节的节拍：标题 / 章内小标题 / 对白（含站位数据）/ 旁白 / 场景 / CG / 选项 */
+ function buildCh(ch){
+  var sec = secs()[ch]; if(!sec) return [];
+  var out = [{t: 'h', el: sec.querySelector('h2'), text: secTitle(sec)}];
+  var body = sec.querySelector('.body');
+  if (!body) return out;
+  var els = body.querySelectorAll('h3.sh, p.dlg, p.nar, figure.scene img, figure.cg img, div.opt');
+  var di = 0;
+  var perf = (window.PFD && window.PFD[ch]) || null;
+  for (var i = 0; i < els.length; i++) {
+   var el = els[i];
+   if (el.tagName === 'H3') { out.push({t: 'h3', el: el, text: el.textContent.trim()}); continue; }
+   if (el.tagName === 'IMG') {
+    var fig = el.closest('figure');
+    out.push({t: fig && fig.classList.contains('cg') ? 'cg' : 'bg', el: fig, src: el.getAttribute('src')});
+    continue;
+   }
+   if (el.hasAttribute('style')) continue;
+   if (el.classList.contains('dlg')) {
+    var nm = el.querySelector('.nm');
+    var rest = el.cloneNode(true); var n2 = rest.querySelector('.nm');
+    if(n2 && n2.parentNode) n2.parentNode.removeChild(n2);
+    out.push({t: 'd', el: el, name: nm ? nm.textContent.trim() : '',
+              text: (rest.textContent || '').trim(),
+              pf: perf && perf[di] ? perf[di] : null});
+    di++;
+   } else if (el.classList.contains('opt')) {
+    out.push({t: 'opt', el: el, text: (el.textContent || '').trim()});
+   } else {
+    out.push({t: 'n', el: el, text: (el.textContent || '').trim()});
+   }
+  }
+  return out;
+ }
+ function curSecIdx(){
+  var a = secs(); if(!a.length) return 0;
+  var y = (window.pageYOffset || 0) + Math.round(innerHeight * 0.35), b = 0;
+  for(var i = 0; i < a.length; i++){
+   var t = a[i].getBoundingClientRect().top + (window.pageYOffset || 0);
+   if(t <= y) b = i; else break;
+  }
+  return b;
+ }
+ function mark(b){
+  var old = document.querySelectorAll('.pfmark');
+  for(var k = 0; k < old.length; k++) old[k].classList.remove('pfmark');
+  if(!b || !b.el || !b.el.classList) return;
+  b.el.classList.add('pfmark');
+  if(mode === 'novel'){ try{ b.el.scrollIntoView({block: 'center', behavior: 'smooth'}); }catch(e){} }
+ }
+ var seekPlay = true;
+ try{ seekPlay = localStorage.getItem('rd_pf_seekplay') !== '0'; }catch(e){}
+ function applyBgFor(i_){
+  var i2 = i_;
+  while (i2 >= 0) { if (segs[i2] && segs[i2].t === 'bg') break; i2--; }
+  if (i2 < 0) { i2 = i_ + 1; while (i2 < segs.length) { if (segs[i2] && segs[i2].t === 'bg') break; i2++; } }
+  if (i2 >= 0 && i2 < segs.length && segs[i2] && segs[i2].t === 'bg') {
+   bgEl.style.backgroundImage = 'url(' + segs[i2].src + ')';
+   bgEl.style.backgroundSize = 'cover';
+   bgEl.classList.remove('cg');
+  }
+ }
+ var SLOTX = {l: 26, m: 50, r: 74};
+ function renderStage(b){
+  var st = b.pf && b.pf[0], f = b.pf && b.pf[1];
+  if (b.t === 'cg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'contain'; bgEl.classList.add('cg'); for (var pn0 in pool) pool[pn0].className = 'pfspr none'; return; }
+  if (b.t === 'bg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'cover'; bgEl.classList.remove('cg'); return; }
+  var want = {};
+  if (st) { for (var sl in st) { var nm2 = st[sl];
+    if (nm2) want[nm2] = SLOTX[sl] || 50; } }
+  if (!Object.keys(want).length && b.name) want[b.name] = 50;
+  for (var nm in pool) if (!(nm in want)) pool[nm].className = 'pfspr none';
+  for (var nm3 in want) {
+   var el = pool[nm3];
+   if (!el) {
+    el = document.createElement('div');
+    var url = window.PFS[nm3] || PF_SIL;
+    el.style.backgroundImage = (url === PF_SIL) ? url : 'url("' + url + '")';
+    var ghost = url === PF_SIL;
+    el.className = 'pfspr none' + (ghost ? ' ghost' : '');
+    el.setAttribute('data-nm', nm3);
+    if (ghost) el.textContent = nm3;
+    spBox.appendChild(el); pool[nm3] = el;
+   }
+   el.style.left = want[nm3] + '%';
+   var lit = f ? (st && st[f] === nm3) : (nm3 === b.name);
+   el.className = 'pfspr ' + (lit ? 'lit' : 'dim');
+  }
+ }
+ function renderBox(b){
+  if (mode === 'novel' || b.t === 'bg' || b.t === 'cg') { boxWrap.style.display = 'none'; return; }
+  boxWrap.style.display = 'block';
+  if (b.t === 'd') {
+   boxName.textContent = b.name || ''; boxName.style.display = b.name ? 'block' : 'none';
+   boxText.textContent = b.text || '……'; boxText.className = 'pftext';
+  } else if (b.t === 'n') {
+   boxName.style.display = 'none'; boxText.textContent = b.text || '……';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'h' || b.t === 'h3') {
+   boxName.style.display = 'none'; boxText.textContent = '—— ' + b.text + ' ——';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'opt') {
+   boxName.style.display = 'none'; boxText.textContent = '『选择』' + b.text;
+   boxText.className = 'pftext pfnar';
+  }
+ }
+ function render(i_){
+  var b = segs[i_]; if(!b) return;
+  mark(b); renderStage(b); renderBox(b);
+  if (progEl) progEl.textContent = '第 ' + (curCh + 1) + '/' + secs().length + ' 章 · ' +
+   (i_ + 1) + '/' + segs.length;
+ }
+ function arm(){ clearTimeout(timer); if (!playing) return;
+  var b = segs[idx]; if (!b) return;
+  var ms = 800 + Math.min(4600, (b.text || '').length * 40) + (b.t === 'bg' || b.t === 'cg' ? 700 : 0);
+  timer = setTimeout(function(){ if (!playing) return; advance(); }, ms); }
+ function advance(){
+  idx++;
+  if (idx >= segs.length) {
+   if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; applyBgFor(0); }
+   else { playing = false; updateBtn();
+    boxWrap.style.display = 'block'; boxName.style.display = 'none';
+    boxText.textContent = '—— 本页演出结束 ——'; return; }
+  }
+  render(idx); arm(); }
+ function updateBtn(){ if (playBtn) playBtn.textContent = playing ? '⏸' : '▶'; }
+ function play(){ playing = true; updateBtn(); arm(); }
+ function pause(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function halt(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function clamp(v, a, b2){ return Math.max(a, Math.min(b2, v)); }
+ function saveGeo(){
+  try{ localStorage.setItem('rd_pf', JSON.stringify({
+   x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight, mode: mode})); }catch(e){} }
+ function applyMode(){
+  document.body.classList.toggle('pfnovel', mode === 'novel');
+  if (modeBtn) modeBtn.textContent = mode === 'stage' ? '小说模式' : '演出模式';
+  if (segs.length) render(idx);
+  try{ localStorage.setItem('rd_pf_mode', mode); }catch(e){}
+ }
+ function build(){
+  win = document.createElement('div'); win.id = 'pfwin';
+   win.style.left = '0px'; win.style.top = '0px';
+  stage = document.createElement('div'); stage.className = 'pfstage';
+  bgEl = document.createElement('div'); bgEl.className = 'pfbg';
+  spBox = document.createElement('div');
+  boxWrap = document.createElement('div'); boxWrap.className = 'pfbox';
+  boxName = document.createElement('div'); boxName.className = 'pfname';
+  boxText = document.createElement('div'); boxText.className = 'pftext';
+  boxWrap.appendChild(boxName); boxWrap.appendChild(boxText);
+  var barEl = document.createElement('div'); barEl.className = 'pfbar';
+  progEl = document.createElement('div'); progEl.className = 'pfprog';
+  function btn(label, title, fn){
+   var b = document.createElement('button'); b.textContent = label; b.title = title;
+   b.onclick = function(ev){ ev.stopPropagation(); fn(); };
+   barEl.appendChild(b); return b; }
+  btn('⏮', '上一章', function(){ if (curCh > 0) { curCh--; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  playBtn = btn('⏸', '自动播放 / 手动点按', function(){ playing ? pause() : play(); });
+  btn('⏭', '下一章', function(){ if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  modeBtn = btn('', '切换：演出对话框 / 小说阅读', function(){
+   mode = mode === 'stage' ? 'novel' : 'stage'; applyMode(); });
+  var seekBtn = btn(seekPlay ? '联动▶' : '联动⏸', '开关：点正文后是否自动播放（▶=自动播放 / ⏸=仅跳转暂停）', function(){
+   seekPlay = !seekPlay;
+   try{ localStorage.setItem('rd_pf_seekplay', seekPlay ? '1' : '0'); }catch(e){}
+   seekBtn.textContent = seekPlay ? '联动▶' : '联动⏸';
+  });
+  var sp = document.createElement('span'); sp.className = 'sp'; barEl.appendChild(sp);
+  var mb = btn('─', '最小化到角落', function(){ minimize(); }); mb.className = 'minb';
+  var xb = btn('✕', '关闭演出', function(){ pfToggle(); }); xb.className = 'xb';
+  barEl.appendChild(progEl);
+  stage.appendChild(bgEl); stage.appendChild(spBox);
+  stage.appendChild(boxWrap); stage.appendChild(barEl);
+  var rs = document.createElement('div'); rs.className = 'pfrs'; rs.title = '拖拽调整大小';
+  win.appendChild(stage); win.appendChild(rs);
+  document.body.appendChild(win);
+  minBtn = document.createElement('button'); minBtn.id = 'pfmin'; minBtn.textContent = '▷ 演出中 · 点击恢复';
+  minBtn.onclick = function(){ restore(); };
+  document.body.appendChild(minBtn);
+  /* 拖动 / 点按推进 */
+  var dst = null;
+  stage.addEventListener('pointerdown', function(e){
+   if (e.target.closest('.pfbar') || e.target.closest('.pfrs')) return;
+   dst = {x: e.clientX, y: e.clientY, gx: pfx, gy: pfy, moved: false, id: e.pointerId};
+   try{ stage.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  stage.addEventListener('pointermove', function(e){
+   if (!dst || e.pointerId !== dst.id) return;
+   var dx = e.clientX - dst.x, dy = e.clientY - dst.y;
+   if (!dst.moved && Math.abs(dx) + Math.abs(dy) < 9) return;
+   dst.moved = true; stage.classList.add('drag');
+   win.classList.add('dragging');
+   pfx = clamp(dst.gx + dx, 4, innerWidth - 64); pfy = clamp(dst.gy + dy, 4, innerHeight - 64);
+   if (!pfRaf) { pfRaf = requestAnimationFrame(function(){ pfRaf = 0; place(); }); }
+  });
+  stage.addEventListener('pointerup', function(e){
+   stage.classList.remove('drag');
+   if (dst && !dst.moved && e.pointerId === dst.id) advance();
+   dst = null; win.classList.remove('dragging'); place(); saveGeo();
+  });
+  stage.addEventListener('pointercancel', function(){ stage.classList.remove('drag'); dst = null; });
+  /* 缩放 */
+  var rs2 = rs;
+  rs2.addEventListener('pointerdown', function(e){
+   e.stopPropagation();
+   var rs0 = {x: e.clientX, y: e.clientY, w: win.offsetWidth, h: win.offsetHeight, id: e.pointerId};
+   function mv(ev){
+    if (ev.pointerId !== rs0.id) return;
+    rsTw = clamp(rs0.w + (ev.clientX - rs0.x), 240, innerWidth - 16);
+    rsTh = clamp(rs0.h + (ev.clientY - rs0.y), 200, innerHeight - 16);
+    if (!rsRaf) { rsRaf = requestAnimationFrame(function(){ rsRaf = 0; win.style.width = rsTw + 'px'; win.style.height = rsTh + 'px'; }); } }
+   function up(){ window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); saveGeo(); }
+   window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up);
+  });
+ }
+ function minimize(){ if (win) win.style.display = 'none'; if (minBtn) minBtn.style.display = 'block'; }
+ function restore(){ if (win) win.style.display = 'block'; if (minBtn) minBtn.style.display = 'none'; }
+ window.pfToggle = function(){
+  var a = secs();
+  if (!win) build();
+  if (win.style.display === 'block') { halt(); win.style.display = 'none';
+   if (minBtn) minBtn.style.display = 'none'; saveGeo(); return; }
+  if (!a.length) { boxText.textContent = '本页没有可演出的剧情'; boxWrap.style.display = 'block';
+   win.style.display = 'block'; return; }
+  var vw = innerWidth, vh = innerHeight;
+  var w = geo && geo.w ? geo.w : Math.min(360, vw - 24);
+  var h = geo && geo.h ? geo.h : Math.min(300, vh - 130);
+  var x = geo && geo.x !== undefined ? geo.x : vw - w - 12;
+  var y = geo && geo.y !== undefined ? geo.y : vh - h - 96;
+  win.style.width = w + 'px'; win.style.height = h + 'px';
+  pfx = clamp(x, 4, vw - 60); pfy = clamp(y, 4, vh - 60); place();
+  win.style.display = 'block'; restore();
+  applyMode();
+  curCh = curSecIdx(); segs = buildCh(curCh); idx = 0;
+  render(idx); playing = true; updateBtn(); arm();
+ };
+ document.addEventListener('click', function(e){
+  if (!win || win.style.display !== 'block') return;
+  if (e.target.closest && (e.target.closest('a') || e.target.closest('#pfwin'))) return;
+  var el = e.target.closest ? e.target.closest('p.dlg, p.nar') : null;
+  if (!el) return;
+  var sec = el.closest('section.ch'); if (!sec) return;
+  var a = secs(), ch = a.indexOf(sec); if (ch < 0) return;
+  var bs = (ch === curCh) ? segs : buildCh(ch);
+  var k = -1; for (var i = 0; i < bs.length; i++) if (bs[i].el === el) { k = i; break; }
+  if (k < 0) return;
+  curCh = ch; segs = bs; idx = k;
+  if (bs[k] && bs[k].t !== 'bg' && bs[k].t !== 'cg') applyBgFor(k);
+  render(idx);
+  if (seekPlay) { if (!playing) { playing = true; updateBtn(); } arm(); }
+  else { clearTimeout(timer); playing = false; updateBtn(); }
+ });
+ window.addEventListener('pagehide', function(){ halt(); });
+})();
+</script>
+)
+
+</body>
+</html>

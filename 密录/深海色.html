@@ -1,0 +1,1790 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4">
+<title>深海色 · 干员密录 · 明日方舟剧情全集</title>
+<script>window.__TM={"": ["linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%)"], "light": ["#faf8f4"], "sepia": ["#f3e8d0"], "ink": ["#f4f1e8"], "green": ["#e7efe1"], "dark": ["#1b1a18"], "ark": ["#0d0e10"], "black": ["#000000"], "terminal": ["#07110b"]};window.__FF=["inherit", "\"PingFang SC\",\"Microsoft YaHei\",sans-serif", "\"Songti SC\",SimSun,serif", "\"Yuanti SC\",\"PingFang SC\",sans-serif"];</script>
+<script>(function(){
+var r=document.documentElement;
+function show(){
+  var c=String(r.className||"").replace(/ ?prehide/g,"");
+  if(c!==r.className)r.className=c;
+}
+function scrollToHash(){
+  var h=decodeURIComponent(location.hash||"").slice(1);
+  if(!h)return;
+  var el=document.getElementById(h);
+  if(el){try{el.scrollIntoView(true)}catch(e){}}
+}
+function restorePos(){
+  var p=null;
+  try{p=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  if(!p||!p.a)return;
+  var el=document.getElementById(p.a);
+  if(el){try{el.scrollIntoView(true)}catch(e){}window.scrollBy(0,p.off||0)}
+}
+try{
+  var s=JSON.parse(localStorage.getItem("rd_settings")||"{}")||{};
+  if(s.fs)r.style.setProperty("--fs",s.fs+"px");
+  if(s.lh)r.style.setProperty("--lh",(s.lh/100).toFixed(2));
+  if(s.fw)r.style.setProperty("--fw",s.fw);
+  if(s.ff!==undefined&&window.__FF[s.ff])r.style.setProperty("--ff",window.__FF[s.ff]);
+  if(s.acc)r.style.setProperty("--acc",s.acc);
+  var th=(s.th||"");
+  if(th&&window.__TM[th]){
+    r.setAttribute("data-theme",th);
+    r.style.background=window.__TM[th][0];
+    var m=document.querySelector("meta[name=theme-color]");
+    if(m)m.content=window.__TM[th][0];
+  }
+}catch(e){}
+try{
+  if("scrollRestoration" in history)history.scrollRestoration="manual";
+  var hasHash=!!location.hash;
+  var last=null;
+  try{last=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  var wantPos=!hasHash&&!!last&&!!last.a&&(last.y||0)>200;
+  if(hasHash||wantPos){
+    r.className=(r.className?r.className+" ":"")+"prehide";
+    var done=false;
+    var settle=function(){
+      if(done)return;
+      done=true;
+      try{if(hasHash)scrollToHash();else restorePos()}catch(e){}
+      setTimeout(show,60);
+    };
+    window.addEventListener("load",settle);
+    setTimeout(settle,900);
+  }
+}catch(e){show()}
+setTimeout(show,1500);
+})();</script>
+<style>
+:root{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--acc:#b0472f;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--fs:16px;--lh:1.85;--fw:400;--rad:12px;
+--ff:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;
+--acc:#e2705a;--card:#232220;--nar:#a8a29a;--sel:#2e2721;
+--spk-s:58%;--spk-l:72%;--spk-l2:80%}}
+html[data-theme="light"]{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+html[data-theme="sepia"]{--bg:#f3e8d0;--fg:#3a3123;--mute:#8b7f6a;--line:#e2d3b4;--card:#fbf3df;--acc:#9a5320;
+--nar:#5c523f;--sel:#f6e6c4;--spk-s:48%;--spk-l:34%;--spk-l2:44%}
+html[data-theme="green"]{--bg:#e7efe1;--fg:#26301f;--mute:#75836b;--line:#cfdcc4;--card:#f2f7ed;--acc:#3d6b31;
+--nar:#4b5943;--sel:#dcebd0;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="dark"]{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;--card:#232220;--acc:#e2705a;
+--nar:#a8a29a;--sel:#2e2721;--spk-s:58%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="black"]{--bg:#000;--fg:#cfcac2;--mute:#7e7870;--line:#2a2825;--card:#0e0e0d;--acc:#e2705a;
+--nar:#9d968c;--sel:#1c1b19;--spk-s:58%;--spk-l:74%;--spk-l2:82%}
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box}
+html{font-size:var(--fs);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-size:var(--fs);line-height:var(--lh);
+font-weight:var(--fw);font-family:var(--ff);
+-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:0 .95rem 4.5rem;
+padding-left:calc(.95rem + var(--sal));padding-right:calc(.95rem + var(--sar));
+padding-bottom:calc(4.5rem + var(--sab))}
+.topbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);
+padding-top:var(--sat)}
+.topbar .in{max-width:44rem;margin:0 auto;display:flex;align-items:center;gap:.15rem;
+padding:.4rem .6rem;overflow:hidden;padding-left:calc(.6rem + var(--sal));
+padding-right:calc(.6rem + var(--sar))}
+.topbar .navs{flex:1;min-width:0;display:flex;align-items:center;gap:.15rem;overflow-x:auto;
+scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent);
+mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent)}
+.topbar .navs::-webkit-scrollbar{display:none}
+.topbar .acts{flex:none;display:flex;align-items:center;gap:.3rem}
+.topbar a{color:var(--mute);font-size:.85rem;padding:.32rem .5rem;border-radius:8px;white-space:nowrap}
+.topbar a:hover{color:var(--fg);background:var(--card);text-decoration:none}
+.topbar a.on{color:var(--acc);font-weight:700}
+.topbar .home{color:var(--fg);font-weight:700}
+.topbar .sp{flex:1}
+.topbar button{background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:8px;
+font-size:.8rem;padding:.28rem .45rem;cursor:pointer}
+header.top{padding:1.6rem 0 .9rem;border-bottom:1px solid var(--line);margin-bottom:1.1rem}
+h1{font-size:1.55rem;margin:0 0 .3rem;line-height:1.35;letter-spacing:.02em}
+h2{font-size:1.2rem;margin:0 0 .2rem;line-height:1.45}
+h3{font-size:1rem}
+.sub,.meta{color:var(--mute);font-size:.85rem;margin:.15rem 0}
+.sub{font-size:.92rem}
+.sum{background:var(--sel);border-left:3px solid var(--acc);border-radius:0 9px 9px 0;
+padding:.5rem .75rem;margin:.55rem 0 .15rem;font-size:.9rem;line-height:1.75;color:var(--nar)}
+.sum b{color:var(--acc);font-size:.72rem;letter-spacing:.12em;margin-right:.45rem;font-weight:700}
+.sum.sm{font-size:.83rem;line-height:1.65;padding:.42rem .62rem;margin:.4rem 0 .1rem;border-left-width:2px}
+p.brief{margin:.1rem 0 .25rem;font-size:.83rem;line-height:1.72;color:var(--mute)}
+p.brief .bl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+padding:0 .28rem;border:1px solid var(--acc);border-radius:4px;opacity:.85}
+p.brief b{color:var(--fg);font-weight:600}
+p.brief .sep{margin:0 .4rem;color:var(--line)}
+p.brief em{font-style:normal;color:var(--nar)}
+p.note{margin:.5rem 0 .35rem;font-size:.9rem;line-height:1.78;color:var(--nar);
+padding:.34rem 0 .34rem .62rem;border-left:2px solid var(--acc);background:var(--sel);
+border-radius:0 8px 8px 0}
+p.note .nl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+vertical-align:.06em}
+p.note .nd{color:var(--mute);font-size:.74rem;margin-left:.45rem;white-space:nowrap}
+p.note.dlg{color:var(--fg);background:transparent;border-left-style:dashed}
+p.note.dlg .nl{color:var(--mute)}
+.fbnote{font-size:.74rem;color:var(--mute);margin:-.35rem 0 .85rem}
+figure.scene.fbscene{margin:.35rem 0 .4rem}
+nav.crumb{font-size:.82rem;color:var(--mute);padding:.7rem 0;display:flex;gap:.35rem;flex-wrap:wrap;
+align-items:center}
+nav.crumb a{color:var(--mute)}nav.crumb a:hover{color:var(--acc)}
+.tag{display:inline-block;font-size:.72rem;color:var(--mute);border:1px solid var(--line);
+border-radius:6px;padding:0 .35rem;margin-right:.3rem;line-height:1.6}
+.chhead{display:flex;gap:1rem;align-items:flex-end}
+.chhead .portrait{width:104px;height:104px;object-fit:cover;object-position:center 12%;
+border-radius:var(--rad);border:1px solid var(--line);flex:none;background:var(--card)}
+.cover{width:100%;aspect-ratio:12/5;object-fit:cover;object-position:center 25%;
+border-radius:var(--rad);border:1px solid var(--line);margin:.9rem 0;display:block;background:var(--card)}
+.cast{margin:.5rem 0 1.2rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:.55rem;margin:.7rem 0 1.2rem}
+.art{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-align:center;
+display:block;color:var(--fg)}
+.art:hover{text-decoration:none;border-color:var(--acc)}
+.art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 10%;display:block;
+background:linear-gradient(180deg,var(--sel),var(--card))}
+.art span{display:block;font-size:.72rem;line-height:1.35;padding:.25rem .1rem .35rem;color:var(--fg);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.art em{display:block;font-size:.66rem;color:var(--mute);font-style:normal;margin-top:-.2rem}
+section.ch{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:2.2rem;
+content-visibility:auto;contain-intrinsic-size:auto 800px}
+section.ch:first-of-type{border-top:0;margin-top:1rem}
+h3.sh{font-size:.95rem;color:var(--mute);font-weight:600;margin:1.8rem 0 .7rem;
+letter-spacing:.08em;border-left:3px solid var(--acc);padding-left:.6rem}
+p{margin:.5rem 0}
+p.nar{color:var(--nar)}
+p.dlg{display:block;margin:.6rem 0}
+p.dlg .nm{color:var(--acc);font-weight:600;margin-right:.5rem}
+figure.scene{margin:1.3rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+figure.scene img{width:100%;max-height:38vh;object-fit:cover;display:block}
+figure.cg{margin:1.4rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#0d0d0d}
+figure.cg img{width:100%;height:auto;display:block}
+.opt{border:1px dashed var(--line);background:var(--sel);border-radius:10px;padding:.6rem .8rem;
+margin:1rem 0;font-size:.9rem}
+.opt b{color:var(--acc);font-weight:600;margin-right:.4rem}
+.opt span{display:inline-block;margin:.12rem .8rem .12rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:1.6rem 0 0;font-size:.9rem}
+.pager a{max-width:48%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:.9rem 1rem;
+margin:.8rem 0}
+.card h3{margin:0 0 .2rem}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1rem 1.05rem;
+margin:.9rem 0}
+.grp h3{margin:0;font-size:1.06rem}
+.grp .gh{display:flex;gap:.85rem;align-items:center}
+.grp .gh img{width:56px;height:56px;border-radius:10px;object-fit:cover;object-position:center 12%;
+border:1px solid var(--line);flex:none;background:var(--sel)}
+.grp .gn{color:var(--mute);font-size:.8rem;margin:.15rem 0 0}
+ol.chs{margin:.7rem 0 0;padding-left:1.35rem;font-size:.92rem}
+ol.chs li{margin:.15rem 0;color:var(--mute)}
+ol.chs li a{color:var(--fg)}
+ol.chs li .wc{font-size:.74rem;color:var(--mute);margin-left:.3rem}
+ol.chs li .nl2{display:block;font-size:.78rem;color:var(--mute);line-height:1.55;
+margin:.1rem 0 .28rem;padding-left:.1rem;border-left:2px solid var(--line);padding-left:.45rem}
+ol.chs li .nl2::before{content:"小结";font-size:.66rem;letter-spacing:.08em;color:var(--acc);
+margin-right:.35rem;opacity:.75}
+.bar{position:sticky;top:2.55rem;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);
+padding:.5rem 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+#q{flex:1;min-width:9rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.92rem}
+#q:focus{outline:2px solid var(--acc);outline-offset:1px}
+select{padding:.42rem .5rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.85rem;max-width:45vw}
+.cnt{color:var(--mute);font-size:.78rem}
+.hidden{display:none!important}
+table.tb{width:100%;border-collapse:collapse;font-size:.86rem;margin:.4rem 0}
+table.tb th,table.tb td{border-bottom:1px solid var(--line);padding:.3rem .35rem;text-align:left;
+vertical-align:top}
+table.tb th{color:var(--mute);font-weight:600;white-space:nowrap}
+.kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .5rem;font-size:.88rem;margin:.5rem 0}
+.kv dt{color:var(--mute)}
+.kv dd{margin:0}
+.opcard{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.opcard img{width:46px;height:46px;border-radius:50%;flex:none;border:1px solid var(--line)}
+.opcard .st{width:8rem;flex:none}
+.opcard .st b{display:block;font-size:.94rem}
+.opcard .st small{color:var(--mute);font-size:.74rem}
+.opcard .ls{font-size:.83rem;line-height:1.7;color:var(--nar)}
+.ecard{display:grid;grid-template-columns:64px 1fr;gap:.7rem;padding:.7rem 0;border-bottom:1px solid var(--line);
+content-visibility:auto;contain-intrinsic-size:auto 120px}
+.ecard img{width:64px;height:64px;object-fit:contain;background:var(--sel);border-radius:10px;
+border:1px solid var(--line)}
+.ecard b{font-size:.94rem}
+.ecard .stats{color:var(--mute);font-size:.76rem;margin-top:.15rem}
+.ecard details{font-size:.82rem;color:var(--nar);margin-top:.25rem}
+.ecard summary{cursor:pointer;color:var(--mute);font-size:.78rem}
+.stg{display:flex;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid var(--line);
+font-size:.9rem;flex-wrap:wrap}
+.stg .cd{font-weight:700;color:var(--acc);min-width:4.2rem}
+.stg .m{color:var(--mute);font-size:.78rem}
+.actcard{display:grid;grid-template-columns:1fr;gap:.5rem;background:var(--card);border:1px solid var(--line);
+border-radius:var(--rad);padding:.7rem;margin:.8rem 0;content-visibility:auto;contain-intrinsic-size:auto 220px}
+.actcard img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:8px;background:var(--sel)}
+.actcard h3{margin:.1rem 0;font-size:1rem}
+.chipnav{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}
+.chipnav a{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;
+color:var(--mute);background:var(--card)}
+.chipnav a:hover{color:var(--fg);border-color:var(--acc);text-decoration:none}
+.tocbar{position:sticky;top:calc(2.55rem + var(--sat));z-index:19;background:var(--bg);padding:.4rem 0;
+border-bottom:1px solid var(--line);display:flex;gap:.5rem;align-items:center}
+.tocbar select{flex:1;max-width:none}
+.fab{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(.9rem + var(--sab));z-index:40;
+width:2.6rem;height:2.6rem;border-radius:50%;
+border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1rem;display:flex;
+align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+footer{margin-top:2.6rem;padding-top:.9rem;border-top:1px solid var(--line);color:var(--mute);font-size:.76rem}
+footer p{margin:0}footer p+p{margin-top:.55rem}
+footer .sig{font-size:.66rem;opacity:.7;letter-spacing:.05em}
+@media(max-width:600px){
+ .wrap{padding:0 .8rem 4rem;padding-left:calc(.8rem + var(--sal));
+ padding-right:calc(.8rem + var(--sar));padding-bottom:calc(4rem + var(--sab))}
+ h1{font-size:1.3rem}
+ h2{font-size:1.08rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:.45rem}
+ .art span{font-size:.66rem}
+ .chhead .portrait{width:76px;height:76px}
+ .opcard .st{width:6rem}
+ .cover{aspect-ratio:4/3}
+ figure.scene img{max-height:30vh}
+ .stg{font-size:.86rem}
+}
+/* ---- 平板 / 大屏：放宽正文宽度，放大图与立绘 ---- */
+@media(min-width:760px){
+ .wrap,.topbar .in{max-width:min(92vw,46rem)}
+ header.top{padding:1.9rem 0 1rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:.68rem}
+ .chhead .portrait{width:120px;height:120px}
+ figure.scene img{max-height:46vh}
+ .card{padding:1.05rem 1.2rem}
+}
+@media(min-width:1000px){
+ .wrap,.topbar .in{max-width:min(90vw,54rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+ figure.scene img{max-height:50vh}
+ figure.cg img{max-height:70vh;object-fit:contain}
+ .chhead .portrait{width:132px;height:132px}
+ h1{font-size:1.7rem}
+ h2{font-size:1.28rem}
+}
+@media(min-width:1400px){
+ .wrap,.topbar .in{max-width:min(84vw,64rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}
+ figure.scene img{max-height:56vh}
+}
+/* 横屏手机 / 矮屏：压缩纵向留白 */
+@media(orientation:landscape) and (max-height:560px){
+ header.top{padding:1rem 0 .7rem}
+ figure.scene img{max-height:52vh}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
+}
+/* ---- 说话人配色 ---- */
+body.spk1 p.dlg .nm,body.spk1 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+body.spk2 p.dlg{color:var(--spk-c,var(--fg))}
+body.spk2 p.dlg .nm,body.spk2 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+/* ---- 阅读设置面板 ---- */
+.fab.set{bottom:calc(4rem + var(--sab));font-size:1.05rem}
+.fab:active{transform:scale(.94)}
+#sheet{position:fixed;inset:0;z-index:60;display:none}
+#sheet.on{display:block}
+#sheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#sheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:88vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(.9rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateX(-50%) translateY(26px);opacity:.4}
+to{transform:translateX(-50%) translateY(0);opacity:1}}
+#sheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#sheet .hd{display:flex;align-items:center;gap:.5rem}
+#sheet .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#sheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#sheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+#sheet .pv{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.6rem .75rem;
+margin:.6rem 0 .1rem}
+#sheet .pv .who{font-size:.76rem;font-weight:600;color:var(--acc);margin-bottom:.2rem;letter-spacing:.03em}
+#sheet .pv p{margin:0;color:var(--nar);font-size:calc(var(--fs) * .95);line-height:var(--lh)}
+#sheet .sec{padding:.6rem 0;border-bottom:1px dashed var(--line)}
+#sheet .sec:last-of-type{border-bottom:0}
+#sheet .lbl{display:flex;align-items:baseline;justify-content:space-between;font-size:.76rem;
+color:var(--mute);margin-bottom:.42rem;letter-spacing:.04em}
+#sheet .lbl b{color:var(--fg);font-size:.82rem;font-weight:600;letter-spacing:0}
+#sheet .stp{display:grid;grid-template-columns:2.3rem 1fr 2.3rem;gap:.5rem;align-items:center}
+#sheet .stp button{height:1.9rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.82rem;cursor:pointer}
+#sheet .stp button:hover{border-color:var(--acc);color:var(--acc)}
+#sheet .stp input{width:100%;accent-color:var(--acc);height:1.3rem}
+#sheet .seg{display:flex;gap:.35rem;flex-wrap:wrap}
+#sheet .seg button{flex:1;min-width:3.2rem;padding:.42rem .3rem;border:1px solid var(--line);
+border-radius:9px;background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer;
+transition:.12s;white-space:nowrap}
+#sheet .seg button:hover{border-color:var(--acc)}
+#sheet .seg button.on{background:var(--acc);color:#fff;border-color:transparent;
+box-shadow:0 2px 9px rgba(0,0,0,.14)}
+#sheet .th{display:flex;gap:.4rem}
+#sheet .th button{flex:1;height:2.85rem;border-radius:11px;border:1px solid var(--line);cursor:pointer;
+font-size:.66rem;display:flex;align-items:flex-end;justify-content:center;padding:0 0 .22rem;
+color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5);transition:.12s;letter-spacing:.03em}
+#sheet .th button:hover{transform:translateY(-1px)}
+#sheet .th button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+#sheet .acc{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+#sheet .acc i{width:1.45rem;height:1.45rem;border-radius:50%;cursor:pointer;
+border:1px solid rgba(0,0,0,.14);display:inline-block;transition:.12s}
+#sheet .acc i:hover{transform:scale(1.12)}
+#sheet .acc i.on{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--acc)}
+#sheet .acc input[type=color]{width:2rem;height:1.85rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);padding:0;cursor:pointer}
+#sheet .acc button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:9px;
+padding:.38rem .55rem;font-size:.76rem;cursor:pointer}
+#sheet .acc button:hover{border-color:var(--acc)}
+#sheet .foot{display:flex;gap:.55rem;margin-top:.8rem}
+#sheet .foot button{flex:1;padding:.6rem;border-radius:11px;border:1px solid var(--line);
+background:var(--card);color:var(--fg);font-size:.86rem;cursor:pointer}
+#sheet .foot button.pri{background:var(--acc);color:#fff;border-color:transparent;font-weight:600}
+.sy{display:flex;flex-direction:column;gap:.42rem;margin-top:.15rem}
+.sy input{width:100%;padding:.45rem .6rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.82rem}
+.sy input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.syb{display:flex;gap:.4rem;margin-top:.45rem;flex-wrap:wrap}
+.syb button{flex:1;min-width:5.2rem;padding:.42rem .4rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer}
+.syb button:hover{border-color:var(--acc);color:var(--acc)}
+.syhint{color:var(--mute);font-size:.72rem;line-height:1.65;margin:.5rem 0 0}
+@media(max-width:600px){
+ #sheet .panel{max-width:none;border-radius:16px 16px 0 0;padding-left:.9rem;padding-right:.9rem}
+ #sheet .seg button{min-width:2.7rem;font-size:.74rem;padding:.4rem .2rem}
+ #sheet .th button{height:2.45rem;font-size:.6rem}
+ #sheet .pv p{font-size:calc(var(--fs) * .92)}
+}
+/* ---- 书签 / 阅读进度 ---- */
+#rdtoast{position:fixed;left:50%;bottom:5rem;transform:translate(-50%,10px);z-index:80;
+background:rgba(28,26,24,.93);color:#fff;font-size:.8rem;padding:.5rem .95rem;border-radius:999px;
+opacity:0;pointer-events:none;transition:.22s;max-width:86vw;text-align:center}
+#rdtoast.on{opacity:1;transform:translate(-50%,0)}
+.resume{position:fixed;left:calc(.8rem + var(--sal));bottom:calc(3.7rem + var(--sab));z-index:45;
+display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+border-radius:999px;padding:.4rem .35rem .4rem .8rem;font-size:.78rem;
+box-shadow:0 4px 18px rgba(0,0,0,.16);max-width:calc(100vw - 5.6rem);
+transition:opacity .55s,transform .55s}
+.resume.fade{opacity:0;transform:translateY(8px);pointer-events:none}
+.resume a{color:var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:15rem}
+.resume .x{border:0;background:transparent;color:var(--mute);font-size:.82rem;cursor:pointer;padding:.1rem .25rem}
+#bmsheet{position:fixed;inset:0;z-index:62;display:none}
+#bmsheet.on{display:block}
+#bmsheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#bmsheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:82vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.6rem 1rem calc(1rem + var(--sab));
+box-shadow:0 -10px 40px rgba(0,0,0,.22);animation:up .2s ease-out}
+#bmsheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#bmsheet .hd{display:flex;align-items:center;gap:.5rem}
+#bmsheet .hd h3{margin:0;font-size:1rem}
+#bmsheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.9rem;height:1.9rem;border-radius:9px}
+#bmsheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+.bm-add{width:100%;margin:.55rem 0 .2rem;padding:.6rem;border-radius:11px;border:1px dashed var(--line);
+background:var(--card);color:var(--fg);font-size:.88rem;cursor:pointer}
+.bm-add:hover{border-color:var(--acc);color:var(--acc)}
+.bm-list{display:flex;flex-direction:column}
+.bm-item{display:flex;gap:.5rem;align-items:flex-start;padding:.62rem 0;border-bottom:1px solid var(--line)}
+.bm-item:last-child{border-bottom:0}
+.bm-item a{flex:1;min-width:0;color:var(--fg);font-size:.9rem;line-height:1.45}
+.bm-item a:hover{color:var(--acc);text-decoration:none}
+.bm-item a b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bm-item a small{display:block;color:var(--mute);font-size:.72rem;margin-top:.12rem}
+.bm-item .del{border:0;background:transparent;color:var(--mute);font-size:.8rem;cursor:pointer;
+padding:.25rem .35rem;border-radius:8px}
+.bm-item .del:hover{background:var(--sel);color:var(--acc)}
+.bm-empty{color:var(--mute);font-size:.84rem;line-height:1.75;padding:.9rem 0}
+#rdhome .rdk{display:flex;align-items:center;gap:.7rem}
+#rdhome .rdk b{font-size:.92rem;font-weight:600}
+#rdhome .rdk span{color:var(--mute);font-size:.78rem}
+.sr{padding:.62rem 0;border-bottom:1px solid var(--line)}
+.sr .sh{display:flex;gap:.5rem;align-items:baseline;font-size:.76rem;color:var(--mute);margin-bottom:.18rem}
+.sr .sh a{color:var(--mute)}
+.sr .st{font-size:.85rem;line-height:1.65;color:var(--nar);margin:0}
+.sr .st b{color:var(--acc);font-weight:600;margin-right:.4rem}
+mark{background:var(--sel);color:var(--fg);border-bottom:1px solid var(--acc);padding:0 .05em}
+.sechit{display:flex;gap:.5rem;align-items:baseline;padding:.4rem 0;border-bottom:1px dashed var(--line);
+font-size:.86rem}
+.sechit small{color:var(--mute);font-size:.72rem}
+:root{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+@media (prefers-color-scheme:dark){:root{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}}
+html[data-theme="light"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="sepia"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="green"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="dark"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+html[data-theme="ark"]{--bg:#0d0e10;--fg:#e7e4dd;--mute:#8b8880;--line:#2a2d31;--card:#15171a;--nar:#b8b3a9;--sel:#1d1a13;--acc:#e8a33d;--spk-s:55%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="ink"]{--bg:#f4f1e8;--fg:#1f1d19;--mute:#7d776a;--line:#ddd7c8;--card:#fbf8f0;--nar:#4d483f;--sel:#e9e3d1;--acc:#2f5d50;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="terminal"]{--bg:#07110b;--fg:#b8f0c8;--mute:#6f9c7f;--line:#1e3a28;--card:#0c1a12;--nar:#8fc7a2;--sel:#0f2418;--acc:#46d17f;--spk-s:60%;--spk-l:70%;--spk-l2:80%}
+html[data-theme="black"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+p.dlg[data-c="0"]{--spk-c:var(--c0)}
+p.dlg[data-c="1"]{--spk-c:var(--c1)}
+p.dlg[data-c="2"]{--spk-c:var(--c2)}
+p.dlg[data-c="3"]{--spk-c:var(--c3)}
+p.dlg[data-c="4"]{--spk-c:var(--c4)}
+p.dlg[data-c="5"]{--spk-c:var(--c5)}
+p.dlg[data-c="6"]{--spk-c:var(--c6)}
+p.dlg[data-c="7"]{--spk-c:var(--c7)}
+p.dlg[data-c="8"]{--spk-c:var(--c8)}
+p.dlg[data-c="9"]{--spk-c:var(--c9)}
+p.dlg[data-c="10"]{--spk-c:var(--c10)}
+p.dlg[data-c="11"]{--spk-c:var(--c11)}
+p.dlg[data-c="12"]{--spk-c:var(--c12)}
+p.dlg[data-c="13"]{--spk-c:var(--c13)}
+
+/* ---- 视觉收紧：更小的圆角、更薄的描边、更克制的强调 ---- */
+.card,.grp,.opt,.actcard,figure.scene,figure.cg,.cover,.chhead .portrait{border-radius:5px}
+.art{border-radius:4px}
+#q,.topbar button,.topbar a,.chipnav a,.stg,.kv,.sheet .panel{border-radius:6px}
+.sum,.sum.sm,p.note{border-radius:0 4px 4px 0}
+.sum{border-left-width:2px}
+p.note{border-left-width:2px;background:transparent;padding-left:.7rem}
+.fab{box-shadow:0 1px 6px rgba(0,0,0,.18)}
+h1,h2{letter-spacing:.01em}
+.meta,.sub,.fbnote,.cnt{letter-spacing:.01em}
+#sheet .th{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+#sheet .th button{height:2.2rem;border-radius:5px;font-size:.6rem;font-weight:600}
+#sheet .th button[data-th=""]{text-shadow:0 1px 2px rgba(0,0,0,.7)}
+/* ---- v2.9：图片放大 / 章节指示 / 全部页面 / 章节单 ---- */
+#lb{position:fixed;inset:0;z-index:120;display:none;background:rgba(2,3,4,.94)}
+#lb.on{display:block}
+#lbin{position:absolute;inset:0;overflow:auto;-webkit-overflow-scrolling:touch;
+display:flex;align-items:flex-start;justify-content:center;padding:2.6rem .4rem calc(2.4rem + var(--sab))}
+#lb img{display:block;max-width:100%;margin:auto;border-radius:4px}
+#lb.z img{max-width:none}
+#lb .lbx{position:fixed;top:calc(.55rem + var(--sat));right:calc(.55rem + var(--sar));width:2.3rem;height:2.3rem;
+border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(18,19,22,.72);color:#eee;
+font-size:1rem;cursor:pointer;z-index:2;line-height:1}
+#lb .lbt{position:fixed;left:0;right:0;bottom:calc(.7rem + var(--sab));text-align:center;color:#cfcac2;
+font-size:.72rem;opacity:.78;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.6);letter-spacing:.02em}
+.rdchip{position:fixed;left:calc(.75rem + var(--sal));bottom:calc(.8rem + var(--sab));z-index:44;
+display:flex;align-items:center;gap:.45rem;background:rgba(12,13,15,.82);border:1px solid rgba(255,255,255,.16);
+color:var(--fg);border-radius:999px;padding:.44rem .8rem;font-size:.78rem;cursor:pointer;
+box-shadow:0 3px 12px rgba(0,0,0,.3);max-width:min(60vw,17rem);backdrop-filter:blur(6px)}
+.rdchip b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.rdchip i{font-style:normal;color:var(--mute);flex:none;font-size:.72rem}
+.rdchip.hide{display:none}
+.rdchip:active{transform:scale(.97)}
+p.brief a{color:var(--fg);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--line)}
+p.brief a:hover{color:var(--acc);border-color:var(--acc)}
+.chipnav.chnum{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.2rem;margin-bottom:.2rem}
+.chipnav.chnum::-webkit-scrollbar{display:none}
+.chipnav.chnum a{flex:none;min-width:2rem;text-align:center}
+.chipnav.chnum a.on{color:var(--acc);border-color:var(--acc);font-weight:700}
+#nvsheet,#chs{position:fixed;inset:0;z-index:63;display:none}
+#nvsheet.on,#chs.on{display:block}
+#nvsheet .mask,#chs .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#nvsheet .panel,#chs .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:86vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(1rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+#nvsheet .grab,#chs .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#nvsheet .hd,#chs .hd{display:flex;align-items:center;gap:.5rem}
+#nvsheet .hd h3,#chs .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#nvsheet .hd .x,#chs .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#nvsheet .hd .x:hover,#chs .hd .x:hover{background:var(--sel);color:var(--fg)}
+#nvsheet .nv{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.6rem 0 .3rem}
+#nvsheet .nv a{display:flex;flex-direction:column;align-items:center;justify-content:center;
+padding:.9rem .3rem;border:1px solid var(--line);border-radius:12px;background:var(--card);
+color:var(--fg);font-size:.86rem;font-weight:600;text-decoration:none}
+#nvsheet .nv a:active{transform:scale(.97)}
+#nvsheet .nv a.on{border-color:var(--acc);color:var(--acc)}
+#chs .list{margin:.5rem 0 .3rem}
+#chs .list a{display:flex;gap:.6rem;align-items:baseline;padding:.52rem .55rem;border-radius:9px;
+color:var(--fg);text-decoration:none;border-bottom:1px dashed var(--line)}
+#chs .list a:last-child{border-bottom:0}
+#chs .list a i{font-style:normal;color:var(--mute);font-size:.74rem;flex:none;min-width:1.7rem}
+#chs .list a span{font-size:.87rem;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#chs .list a.on{background:var(--sel)}
+#chs .list a.on i,#chs .list a.on span{color:var(--acc);font-weight:600}
+/* ---- v2.9：剧情演出悬浮播放器 ---- */
+#pfwin{position:fixed;z-index:70;width:340px;height:280px;background:#000;border:1px solid var(--line);
+border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}
+#pfwin.dragging .pfspr{transition:none!important}
+#pfwin.dragging .pfbox{backdrop-filter:none}
+#pfwin.dragging .pfbg{transition:none}
+#pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:
+ radial-gradient(circle at 50% 30%,#141822 0%,#07090d 100%);cursor:grab;touch-action:none}
+#pfwin .pfstage.drag{cursor:grabbing}
+#pfwin .pfbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55;
+filter:brightness(.8);transition:background-image .3s,opacity .3s}
+#pfwin .pfbg.cg{opacity:1;filter:none;background-size:contain;background-repeat:no-repeat;
+background-position:center}
+#pfwin .pfspr{position:absolute;bottom:12%;height:72%;width:42%;background-size:contain;
+background-repeat:no-repeat;background-position:bottom center;transform:translateX(-50%);
+transition:left .28s,opacity .28s,filter .28s;will-change:left}
+#pfwin .pfspr.dim{opacity:.4;filter:brightness(.4) saturate(.85)}
+#pfwin .pfspr.lit{opacity:1;filter:brightness(1.06) drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+#pfwin .pfspr.none{opacity:0}
+#pfwin .pfspr.ghost{
+border-radius:16px 16px 0 0;display:flex;align-items:flex-end;justify-content:center;
+color:#8d97a8;font-size:.62rem;padding-bottom:6px;text-align:center;
+text-shadow:0 1px 4px rgba(0,0,0,.9)}
+#pfwin .pfbox{position:absolute;left:0;right:0;bottom:0;background:rgba(8,9,12,.8);
+padding:.4rem .6rem .5rem;backdrop-filter:blur(4px)}
+#pfwin .pfname{font-size:.72rem;font-weight:700;color:var(--acc);margin-bottom:.12rem}
+#pfwin .pftext{font-size:.8rem;line-height:1.55;color:var(--fg);min-height:2.4em;max-height:4.3em;overflow:hidden}
+#pfwin .pftext.pfnar{color:#b9c4d4}
+#pfwin .pfbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:.28rem;
+padding:.28rem .4rem;background:linear-gradient(rgba(0,0,0,.6),transparent);z-index:5}
+#pfwin .pfbar button{border:1px solid rgba(255,255,255,.25);background:rgba(15,16,20,.65);color:#eee;
+border-radius:7px;font-size:.72rem;padding:.18rem .45rem;cursor:pointer;font-family:inherit}
+#pfwin .pfbar button:hover{border-color:var(--acc);color:var(--acc)}
+#pfwin .pfbar .sp{flex:1}
+#pfwin .pfbar .minb,#pfwin .pfbar .xb{width:1.5rem;height:1.5rem;padding:0;text-align:center}
+#pfwin .pfprog{position:absolute;top:.34rem;left:.4rem;font-size:.66rem;color:#aeb6c2;z-index:5;
+text-shadow:0 1px 3px rgba(0,0,0,.7);pointer-events:none}
+#pfwin .pfrs{position:absolute;right:0;bottom:0;width:18px;height:18px;cursor:nwse-resize;z-index:6;
+background:linear-gradient(135deg,transparent 50%,rgba(255,255,255,.5) 50%)}
+#pfmin{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(7.6rem + var(--sab));z-index:69;
+border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;
+padding:.4rem .85rem;font-size:.78rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25);display:none}
+body.pfnovel .pfmark{background:var(--sel);border-radius:8px;box-shadow:0 0 0 2px var(--sel)}
+html.prehide body{visibility:hidden}
+html.prehide body{visibility:hidden}
+body.pfnovel #pfwin .pfbox{display:none}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><div class="navs"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html" class="on">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div><div class="acts"><button onclick="pfToggle()" title="剧情演出：悬浮播放器（可拖动 / 缩放 / 最小化）">▷</button><button onclick="openNav()" title="全部页面">☰</button><button onclick="openBM()" title="书签">☆</button><button onclick="openSheet()" title="阅读设置：字号 · 配色 · 说话人颜色">Aa</button></div></div></div>
+<div class="wrap">
+<nav class="crumb"><a href="../index.html">目录</a><span>›</span><a href="../密录/index.html">干员密录</a></nav>
+<header class="top chhead"><img class="portrait" src="../images/portrait/92a0b47d2c.webp" alt=""><div><h1>深海色 · 干员密录</h1><p class="sub">2 篇 · 7620 字 · <a href="../干员/深海色.html">干员档案</a></p></div></header>
+<section class="ch" id="m1"><h2>密录 1<span class="meta"> · 4026 字</span></h2><p class="note"><span class="nl">小结</span>很快，这些四处游走的颜色遍布了整个房屋，甚至连窗板间的缝隙也填满了浓烈的蓝色，将阳光彻底阻隔在室外。 可房间内门窗紧闭，阳光只能从钉在窗户上的几块木板之间进入，勉强让房间不至于陷入完全的黑暗之中。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>怪异的画家、外来的教士、画店店主</b> 等 6 人<span class="sep">｜</span><em>「他整整袍子，走上前去，见到一面巨大的画板立在地上，」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E6%B7%B1%E6%B5%B7%E8%89%B2/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/1" target="_blank" rel="noopener">PRTS 原文</a></p>
+<figure class="scene"><img src="../images/bg/ba9dc59cb6.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>您好，先生，本店还没有到开门的时间，请下午再来吧。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>很抱歉我来得不是时候，但我来到此地并非为了购买画作，只是为了向您打听些事。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>冒昧来访，还请收下薄礼。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>（从袖中摸出金币塞入门缝）</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>这是……</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>一点心意而已，如果您能帮到我，还会有更多财物用以答谢您的付出。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>啊，很荣幸见到您，店主先生。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>嗯咳……这位先生您有什么事需要帮忙？</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>在上个月，一幅我珍若生命的画作因为保存不当受潮严重，随后油彩大片脱落。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>我恰好听闻此地有一位绘匠技艺精湛，善于修补，所以才找到此地碰碰运气，希望她能够挽救此画。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>这……恐怕有些难度，那个人并不好找。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>莫非她住的地方离镇子还有些距离？我这里还有些多余的金币。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>（再从袖子中摸出几枚金币）</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>并非如此，她就住在镇子里，只是她这个人性格古怪，从没人敢轻易靠近。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>她脾气暴烈，常常出手伤人？或者孤僻高傲，总是难以亲近？</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>事实上，她……称得上热情活泼。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>哦？</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>她自己留在屋里作画还好，最多也就是会从屋内传出怪声，但当她出门写生时……大家都对她避之不及，生怕自己成为她的参照模特。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>只要被她盯上，再怎么推脱也没用，哪怕有要事，也只能坐下等她画完。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>您也知道，作画不是立刻就能完成的，一坐下一天的时间都耽误了。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>为什么不拒绝呢？</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>拒绝……？</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>对啊……为什么没有人拒绝？为什么没人能拒绝？</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>（神情恍惚地喃喃自语）</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>先生、店主先生，您还好吗？</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>没、没事……适才我回想了下她曾经和我说过些什么，但是脑子里乱糟糟的，什么也想不起来。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>这还真是古怪……呵呵。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>算了，她这人疯疯癫癫，怪话连篇，记不得也没有关系。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>如果先生您在和她相处的过程中有觉得被冒犯的地方，还请不要放在心上。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>呵呵，想不到您居然会维护这样一位古怪的画家。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>她来到这里后虽然行为举止怪异，但是也从来没有伤害过这里的人，更何况……</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>更何况我们店里挂在墙壁上的，有一半都是她的画作，很受顾客欢迎。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>真是勤奋高产的绘匠啊，呵呵。真是让我更加好奇了。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>先生，既然您坚持，那请您跟我来吧，我带您去找她。</p>
+<figure class="scene"><img src="../images/bg/05bb08bc39.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>她就住在这间房子里，我还有事情，就带您到这里了。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>您不愿陪我一起进去吗？</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>这……先生，我还有事，还是不奉陪了。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>那就谢谢您了。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>（从袖子里抓出一大把金币）</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>这是您的报酬。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>谢谢！谢谢！先生您实在是太客气了！如果您还有需要办的事情，可以去店里找我。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>再见了，店主先生。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>哎？好好，先生再见。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>真是藏了一个好地方啊。</p>
+<figure class="scene"><img src="../images/bg/976f7ff630.webp" alt="" loading="lazy"></figure>
+<p class="nar">已经快到中午，本应是光线充足的时刻。</p>
+<p class="nar">可房间内门窗紧闭，阳光只能从钉在窗户上的几块木板之间进入，勉强让房间不至于陷入完全的黑暗之中。</p>
+<p class="nar">从最幽暗的角落，几声细微的刮擦声传入外来者的耳中。</p>
+<p class="nar">他整整袍子，走上前去，见到一面巨大的画板立在地上，一个女人举起画笔在上面铺叠着色彩。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>看，这样更好不是吗？</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>颜色可以在画布上延展得更远，我必须一笔涂抹到底，不能中断……不能，坚决不能。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>……</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>好久不见了……</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>嗯……？</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>啊，原来是你，请坐吧。</p>
+<p class="dlg" data-c="11"><b class="nm">奇怪的外来人</b>你有多久没有清理过这里了，这面镜子已经照不出任何的事物了。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>哈哈哈，教士先生，你是在嫌弃我肮脏破败的小屋吗？你不知道，在这里，我可以迸发出不计其数的灵感。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>你还是和以前一样，除了自己的艺术，其他什么都不在乎。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你倒是变了很多，从前你的眉头不会皱这么紧。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>是吗……</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你陷入苦恼了吗？</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>……</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你不想说就算了。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>想起初次见到你的时候，你也像现在一样，沉醉在作画中。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你初次见我？那是什么时候的事了，太久远了，记不清了。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>那天，你和使者初次见面，我就在那块礁石后面。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>原来那时你也在海岸边……我只记得使者向我展露的美，我从未见过那样美丽的生物。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>我想，使者也感受到了你的仰慕，仅仅一次简单的接触过后，就引领你走向大群，成为我们的同胞。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>我始终感激。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>但你却在距离海洋只有一步之遥的地方掉头折返。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>我无意辩解。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>你背离族群，伤害同胞，只是为了完成这幅画作吗？</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>（手指抚上画布）</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>如此美丽，却背负上如此的罪恶。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>我深感抱歉。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>可你的歉意也并未让你的画笔有过丝毫停顿。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>唉，你太固执，太狭隘，将自己拘束在画布之中，看不到遥远的未来。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>你不理解族群也不适合族群，既然你始终无法融入，那便应当被清理，成为族群的养分。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>这才是你最应有的归宿，我很遗憾，但也欣喜。同胞，我们终将成为一体。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>（抖抖袖子）</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你介意收起那东西，多等一会儿吗？我想在一切结束前把它完成。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>（整整袖口）</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>我花了很长时间来到这里，不在乎短短片刻。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>那就好。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>正好，在终结你的生命之前，我也有些话想要问你。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>可以，但我的画笔不会停止。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>为什么……你要选择离开我们？</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>在族群中生命永存，我们彼此之间亲密相连，一同分担你的喜怒忧乐。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>呵……你们所说的分担，不过是变相剥夺我所有的情绪，让我沦为族群生存意志的复诵者。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>你的情绪宣泄毫无意义，它无法平息你的怒火，也无法消弭你的悲伤，只会让你在无限的惊惧中沉沦，一步步走向灭亡。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>为了族群，我们将赘余的过激情绪封存，持续的紧张状态不利于族群的生存延续。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>你应该主动舍弃，同我们一道拥抱平静与安宁，不再被自己的情绪左右。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>可是……作为一个艺术家，我的悲鸣、呐喊和嘶吼都是我创作的养料。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>我融入你们的原因从来不是追求平静安宁。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>你到底希望从我们身上得到什么呢？</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>融入或者离开，在我眼里，最渴求的东西从未改变。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>美，永恒的美，栖息在一切生命之中的美。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>难道你没有得到吗？</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>使者的美不过向你显露了片刻，便已足够撼动你的终生，你还不能满足吗？</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>使者甚至在你的体内留下了种子，令你成为我们的同类，共享美丽。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>是啊，你们身体内蕴藏着的，是超越一切的终极之美。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>但你们可曾在意过，欣赏过？</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你们所做的每一次选择，都将你们导向永恒的艺术，但面对艺术，你们却始终无动于衷。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>面对生存与进化的诘问，你们选择抛弃对美的认知。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>而我在融入你们的过程中，也变得越来越麻木，不再创作，也不再欣赏。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你不知道当我发现自己的画笔已经落满尘埃时的心情……那一刻的痛苦让我意识到自己必须离开族群。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>原来是这样……你还是无法割舍人类的欲望。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>人类创造艺术，不过是表达自我的方式；人类欣赏艺术，也不过是从中寻找自我。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>自始至终，不过是对镜自怜。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>多么自私，多么可悲……</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>（放下画笔）</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>你完成了。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>是的，我完成了。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>蓝色，满目的蓝色。你既已见过海洋的深邃，就应该明白在画布的方寸之间，无法承载磅礴汹涌的巨浪。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你在上面看到了海……可我笔下描绘的，只是一捧水。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>水的命运从海洋开始，亦终结于海洋。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>那也是水的命运，不是海的。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>你既已落下最后一笔，那就该动身离开了。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>我耗费数月，日夜不眠，终于在今天完成了它。你来的时间正好，作为它的第一位观赏者，或许应该再多看看。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>对于我们而言，这只是一张铺满色块的布而已，它没有任何意义。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>布？你错了，你常说我的目光拘泥于画布之上，看不到真正的伟大，而你……你又何尝不是如此呢？</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>什么？</p>
+<p class="nar">顷刻间，房间内所有物体的表面都自行剥落，露出底下的颜色——一种怪异的蓝色。</p>
+<p class="nar">更准确来说，是一种像生物般开始吞噬四周颜色的蓝色。</p>
+<p class="nar">很快，这些四处游走的颜色遍布了整个房屋，甚至连窗板间的缝隙也填满了浓烈的蓝色，将阳光彻底阻隔在室外。</p>
+<p class="nar">而本应彻底陷入黑暗的房间内却变得异常明亮，只有蓝色，满目的蓝色。</p>
+<p class="nar">闪烁着不祥光芒的蓝色，充斥着森然杀机的蓝色。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>啊……原来如此，这才是你作品的全貌。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>是我低估了你……这半年来你进步太多。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>回去吧，教士先生，就当作从未见过我，你已经错过了逮捕我的最好时机。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>真是可惜……</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你不该有那么多问题，猎杀与捕食从来不需多言，行动就够了。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>自始至终，你就不应该孤身来找我。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>原来是这样……</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>是什么？</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>这些年，我始终都无法进行下一步的蜕变，为此我困扰了很久，一直试图寻找原因。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>现在看来……我也有些属于人类的欲望。好奇心，大概这就是我无法进一步蜕变的原因吧……</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>似乎你也在同一个地方停下了，不论你自己的意愿如何，总有些属于人类的东西如影随形，无法抛弃。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>呵……真是可悲。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>离开这里吧，教士先生，你和我一样，无法成为它们，所以也像我一样，逃离吧。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>……</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>……不。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>嘶——你这家伙还不死心。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你能对我造成的伤害，也就只有这点皮肉伤罢了。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>……该死。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你在我身上留下了什么？</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>一个小小的“标记”而已。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>你现在比我强大太多，我无法独自将你清除，但总有同胞可以。这个“标记”将为他们指引道路，只要你还在呼吸，“标记”便会永远闪烁。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>我给过你机会了……教士先生。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>你既然选择逃离，那便永远逃离吧。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>而我已经来到末路，再无前进的可能，那便永远地留在路途之中吧。</p>
+<p class="dlg" data-c="5"><b class="nm">外来的教士</b>而我的遗体亦会成为后来者的养分，他们将比我走得更远。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>我尊重你的选择……</p>
+<p class="nar">在外来者的双眼中，所有的蓝色开始扭曲，它们挣扎着脱离原本附着的地方。</p>
+<p class="nar">大量的黏液掉在地板上，扭动着向外来者靠近，沾湿了他的袍角，顺着他的袍子不断向上攀附。</p>
+<p class="nar">将他紧紧包围的同时，股股黏液聚合成细条，逐渐变粗，最终形成一只只触手将动弹不得的他淹没。</p>
+<p class="nar">最后留在他逐渐模糊视线中的，只有一个女人怜悯的双眼。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>我们的道路只是短暂交叠，你却以为我们在行同一条道路。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>你以为我是逃离，但其实我只是走到了分岔路。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>我的前路，依然可追。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>再见了……</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>……看来，这里是没法继续待了。</p>
+<p class="dlg" data-c="7"><b class="nm">怪异的画家</b>在哪里可以不被打扰呢……</p>
+<figure class="scene"><img src="../images/bg/ba9dc59cb6.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>刚刚那一声巨响是怎么回事？</p>
+<p class="dlg" data-c="3"><b class="nm">大胆的镇民</b>哎，你也听到了？刚刚在屋子里听到就赶紧出来了。</p>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>啊，这一片废墟是……绘匠的家？</p>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>怎么会突然就坍塌了？</p>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>我今天……没看到她出门，搞不好是被埋在底下了。</p>
+<p class="dlg" data-c="3"><b class="nm">大胆的镇民</b>你快去多喊些帮手来清理！</p>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>哎，好。</p>
+<p class="dlg" data-c="3"><b class="nm">大胆的镇民</b>喂，绘匠，你在底下吗？能听到我的声音吗？</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>怎么回事？呼……呼……我一听到消息就来了，这屋子怎么突然就倒了？！</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>绘匠人呢？那位来修复画作的客人呢？</p>
+<p class="dlg" data-c="3"><b class="nm">大胆的镇民</b>别问了，还不快过来和我一起挖！</p>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>来了来了，我带人来了。</p>
+<p class="dlg" data-c="3"><b class="nm">大胆的镇民</b>你有看到什么吗？</p>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>没有，你们呢？</p>
+<p class="dlg" data-c="13"><b class="nm">其余镇民</b>（齐齐摇头）</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>什么都没有啊，是死是活，都没有见到踪影。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>难道他们已经离开了？</p>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>我刚刚带人过来时把这附近都走遍了，没有一个人说见过绘匠。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>等等，这是什么？</p>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>一幅画？</p>
+<p class="dlg" data-c="3"><b class="nm">大胆的镇民</b>奇怪，被埋在砖石和沙砾之下这么久，这幅画为何一点脏污也不见？</p>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>这画上画的是什么？我实在是看不懂。</p>
+<p class="dlg" data-c="8"><b class="nm">画店店主</b>仅从露出的一角来看，就是一片蓝色，是天空吗？还是那片……</p>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>嘘……</p>
+<p class="dlg" data-c="3"><b class="nm">大胆的镇民</b>这是什么形容？干脆挖出来看看得了。</p>
+<p class="dlg" data-c="3"><b class="nm">大胆的镇民</b>啊——！</p>
+<p class="dlg" data-c="12"><b class="nm">担心的镇民</b>怎么了？</p>
+<p class="dlg" data-c="3"><b class="nm">大胆的镇民</b>这是什么玩意啊？！</p>
+<p class="nar">阳光下，一团湿滑稀薄的黏液附在他的掌心，牵连在画布之上，拉扯出无数黏稠的细丝。</p>
+<p class="nar">}}</p>
+</section>
+<section class="ch" id="m2"><h2>密录 2<span class="meta"> · 3594 字</span></h2><p class="note"><span class="nl">小结</span>越过画布，深海色突然发现，眼前被画布挡住的景色，正是自己笔下刚绘制出的那一方。 过了许久，一幅画作完成，但那不是深海色所想的画，而是“那幅画”的临摹。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b><a href="../干员/深海色.html">深海色</a>、“辅助干员”、“助祭”</b> 等 5 人<span class="sep">｜</span><em>「过了许久，一幅画作完成，但那不是深海色所想的画，而是“那幅画”的临摹。」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E6%B7%B1%E6%B5%B7%E8%89%B2/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/2" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/深海色.html"><img src="../images/portrait/92a0b47d2c.webp" alt="深海色" loading="lazy"><span>深海色</span><em>辅助</em></a></div>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">滴答，滴答……</p>
+<p class="nar">画画，画画……</p>
+<p class="nar">滴答，滴答……</p>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>您好，有您的邮件！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>放在门口就行，谢谢。</p>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>好的！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>刚刚想好怎么下笔，这下全忘了……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>唉……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>不管了，一会再想吧！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>先去看看送来的是什么东西。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>一幅画？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>可我只会画画，不会买画，究竟是谁寄来的……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>奇怪，收件人和寄件人都没写名字。</p>
+<p class="nar">但深海色很明白，这幅画就是寄给她的。</p>
+<p class="nar">无论是用色，还是笔触，都让她感到熟悉。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>虽然不知道是谁寄来的，但谢谢你的礼物。</p>
+<p class="nar">于是，深海色将它放在了画架旁，随后重新开始了自己的创作。</p>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="nar">过了许久，一幅画作完成，但那不是深海色所想的画，而是“那幅画”的临摹。</p>
+<p class="nar">她的注意力不断被那奇异的熟悉感吸走，这让她的眼睛不由自主离开画布让她的思维不断临摹画框里的色彩让她——</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>或许我该休息一阵了。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>今天也太热闹了……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>你怎么来了？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>来看你画画，今天有新画吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>还没有。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>可画布上不是已经画了些东西吗？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>一条小溪，一片树林，一座木屋？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那是临摹的，有人送给了我一幅画，我的脑袋里都是它，下笔也只能临摹它。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>临摹也是画啊。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那是复制别人的思想与技法，只能算是练习，不能说是我的画。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>对我来说没什么区别，只要是用你的手拿着画笔蘸着颜料涂出来的信息，我都喜欢。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>总之，今天不画了，走吧。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>怎么了？你怎么也在看那幅画？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>我觉得……好熟悉……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>你不这么觉得吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>因为这份亲切感我已经一笔都画不下去了，你要是喜欢的话，就把它带回去吧。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>可你已经见过它了，我带走它是没用的。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>也是……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那我们该怎么办？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>去调查？去探险？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>好像也没有别的办法了……就听你的吧。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>好的，我们现在就出发！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>等、等等！你不准备一下吗？至少把这幅画带上！</p>
+<figure class="scene"><img src="../images/bg/a9d396e491.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>你问我这个包裹是哪里来的？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>是的，上面既没有写收件人也没有写寄件人，但这确实是我的包裹，所以我想询问一下，它是从哪里寄过来的。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>总不能是突然——</p>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>对不起，我确实没有印象收到过这份邮包。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>欸？</p>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>我从外头回来，过检查的时候没有看到过这个包裹，你确定是我送的吗？</p>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>不过你别担心，我现在就去查，一定能给你一个答复的，说不定是人事那边的反诈骗演习呢？</p>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>请稍等一会，我马上回来！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>你跑到哪里去了？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>刚刚给我送包裹的信使先生说没有印象……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>我问了我的朋友，它们知道这幅画从哪里来。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>是哪里来的？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>顺着河流一路走，一路走，就能看到。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>一条小溪，一片树林，一座木屋。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>别逗了，大地上有这么多溪流，我怎么知道是哪一条啊……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>朋友们把位置告诉我了，我来给你带路。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>好吧，你先在这里等我一会……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>你去哪里？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>我去拿画笔和画布。</p>
+<figure class="scene"><img src="../images/bg/791a545650.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>等等，先停一下！</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>怎么了？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>让我休息一会……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>好的。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>我们走了多久？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>几天？几周？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>你累了吗，需要我帮你背画画工具吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>不用，我是画家，这我还背得动……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>怎么了，你也想画画？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>我想，但我不会，学也学不会。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那就帮我准备颜料吧，反正都休息了，我想画一会画。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>好的。</p>
+<figure class="scene"><img src="../images/bg/791a545650.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>还是不行吗……</p>
+<p class="nar">即使看着眼前截然不同的景色，深海色笔下画出的，仍是那幅画中的场景。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>现在这幅画不好吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>虽然木屋还没画，但……太奇怪了……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>明明颜料都不一样，为什么最后还是会画得分毫不差？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>你还在临摹吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>唉，是啊……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>画自然景色画得逼真也叫作临摹吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那叫拟真。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>不一样吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>嗯，不一样的。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>那我觉得，你应当说自己是在拟真而不是在临摹。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>能不能别混淆概念了……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>你看看前面。</p>
+<p class="nar">越过画布，深海色突然发现，眼前被画布挡住的景色，正是自己笔下刚绘制出的那一方。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>这，怎么回事？我们眼前不应该是草地吗？哪里来的溪流？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>你画得真好，和自然一模一样。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>顺着这条小溪走下去，我们会不会就到目的地了？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>或许吧……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>唉，真是越来越奇怪了……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>帮我收下画架好吗，助手？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>好的。</p>
+<figure class="scene"><img src="../images/bg/f33aa0581f.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>你在疑惑什么，深海色？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>我觉得……很熟悉……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>还是那幅画吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>是这个地方，这片森林，这条小溪。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>画里画的就是这个地方……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>我看到前面的小屋了，木制的，就是画里的那一座。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>终于到了……</p>
+<figure class="scene"><img src="../images/bg/f33aa0581f.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>就是这里吗？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>从我这个角度看，是一样的。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那我们进去吧。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>嗯，我在门口等你。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>你不想进去看看吗？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>我进不去，我看不见门。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>门就在这里，你看，我把它打开了。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>我还是什么都没看见，对不起。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>你去吧，我在这里等你。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那，你等我一会，我马上回来。</p>
+<figure class="scene"><img src="../images/bg/15b181dd81.webp" alt="" loading="lazy"></figure>
+<p class="nar">这屋子已经很久没有住人了，家具破败不堪，画作四处散落，所有东西都蒙上了厚厚一层灰。</p>
+<p class="nar">随之而来的，是如影随形的熟悉感，没有那幅画上的那么诡异，取而代之的，是亲切与眷恋。</p>
+<p class="nar">就像是……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>家？</p>
+<p class="nar">深海色随手拿起一幅画，抹去灰尘，露出残破的真相。</p>
+<p class="dlg" data-c="10"><b class="nm">？？？</b>当绘画成为生命，生活便堕落为毒药。</p>
+<p class="dlg" data-c="10"><b class="nm">？？？</b>除了顺流而下，再无选择。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>树林、溪流、木屋……怎么都是一模一样的画？</p>
+<p class="nar">深海色取下一幅墙上的挂画，吹开枷锁，往事猛然挣脱。</p>
+<p class="dlg" data-c="10"><b class="nm">？？？</b>听说远方有着为绘匠而备的天堂……</p>
+<p class="dlg" data-c="10"><b class="nm">？？？</b>从此顺流而下，便能抵达。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>咳咳……这个椭圆画框不是肖像画才用的吗？怎么还是它？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>不会连素描本里也……</p>
+<p class="nar">深海色翻开桌上的素描本，纸张颤动，传达出陈旧的警示。</p>
+<p class="dlg" data-c="10"><b class="nm">？？？</b>画不出美的手，未见过美的心，未抵天堂，自毁近在咫尺。</p>
+<p class="dlg" data-c="10"><b class="nm">？？？</b>顺流……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>果然……每一页都只有屋外的景色。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>这座屋子的主人，大概是疯了吧……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>既然她画了这么多，那这一幅，也留给她好了。</p>
+<p class="nar">画落在脱毛的地毯上，发出一声闷响。</p>
+<p class="nar">它将在这里被遗忘，被尘埃淹没。</p>
+<p class="nar">直到……</p>
+<p class="dlg" data-c="10"><b class="nm">？？？</b>她画下的最后一幅画，成为永恒。</p>
+<figure class="scene"><img src="../images/bg/f33aa0581f.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>你回来了，有什么发现吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>没有。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>那幅画呢？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>丢屋子里了，我不想再记起它了。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>那么，你能画画了吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>在这里？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>嗯。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那不还是只能画出同样的场景？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>不试试看怎么知道呢。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>嗯……也对，我试试看。</p>
+<figure class="scene"><img src="../images/bg/f33aa0581f.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>好了。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>这不是同一幅画吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>不一样的，你看，这里的光线和角度，还有用色的方法都和那幅画有区别。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>好像，缺了些什么……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>不是技巧上的问题……奇怪……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>怎么了？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>……你之前说，你的朋友告诉了你画从这里来。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>是的，有什么问题吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>你的朋友，能够走进屋子吗？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>它们做不到。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那它们怎么能知道画的所在……</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>“顺流而下，在溪流的尽头。”</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>它们是这样说的。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>哦？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>溪流的尽头有什么？</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>有屋子的主人想要的东西。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>哼……</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>助手，这幅画你先帮我收起来吧。</p>
+<p class="dlg" data-c="0"><b class="nm">“辅助干员”</b>好的。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>然后，我们可以沿着溪流走下去。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>溪流的尽头究竟有什么呢？</p>
+<figure class="scene"><img src="../images/bg/30497367b9.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>助手，还有水吗？</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>只有眼前的海水了。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>好饿……好累……没人想来这里画画吧……</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>画画？当然不是。</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>来这里是为了活下去。</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>你看。</p>
+<p class="nar">顺着助手所指的方向看去，能看到一堆杂乱的绘画工具。</p>
+<p class="nar">颜料早已干涸，木制画架碎落一地。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>真可怜……</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>别的地方已经没有她的容身之所了。</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>而生存，是容不下杂质的。</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>为了活下去，就得抛弃一切。</p>
+<p class="nar">在一堆礁石中，深海色看到了一个熟悉的画框。</p>
+<p class="nar">支离破碎，濒临死亡。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>这就是包裹里的那幅画……</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>是的。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>她想要把画送给我……</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>是的。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>而我把它丢回了屋子里？</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>是的，毕竟你已经不需要它了。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>或许我该……留个纪念？</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>那我们可以把你的临摹寄回去，怎么样？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>就这样做吧。</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>那我们呢？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>我们继续前进。</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>这里已经是尽头了，你要去哪里？</p>
+<p class="nar">深海色踏入了海洋。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>她被海洋带走了，不是吗？</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>被海洋浸湿，就再也回不去了。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>她有得选吗？</p>
+<p class="dlg" data-c="4"><b class="nm">“助祭”</b>没有。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那我想，我也没有，对吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>走吧，助手，做事得有始有终。</p>
+<figure class="scene"><img src="../images/bg/09e2846d83.webp" alt="" loading="lazy"></figure>
+<p class="nar">灌满海洋的不是水。</p>
+<p class="nar">是墨，是油，是色彩。</p>
+<p class="nar">它浸润了深海色的每一根神经，刷去了她心中所有的情感。</p>
+<p class="nar">她变得纯粹，变得完美。</p>
+<p class="nar">许多声音同她一起鸣唱，呼喊着生存的和谐。</p>
+<p class="nar">她凑上前去，想要应和那声音。</p>
+<p class="nar">但她没唱，她拿起了笔。</p>
+<p class="nar">鸣唱戛然而止。</p>
+<p class="dlg" data-c="1"><b class="nm">“助手”</b>生存的表达不应是这样的，深海色。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>我还活着，我想要画。</p>
+<p class="dlg" data-c="1"><b class="nm">“助手”</b>绘画没有防卫功效，绘画不能补充营养，这是种错误的生存逻辑！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>是啊，可画画就是活着，我怎么能不画呢？</p>
+<p class="nar">笔尖蘸着海墨，色彩在水中飞舞。</p>
+<p class="dlg" data-c="1"><b class="nm">“助手”</b>你忘记自己拥抱海洋的初衷了吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>我当然记得，为了生存抛弃绘画，在那苦恨中走向末路。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>所以她溺死了，我还活着，我要表达。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>不再抛弃色彩，不再舍离纸笔，我再也不愿停下了。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>一起来画吧，助手。</p>
+<p class="dlg" data-c="1"><b class="nm">“助手”</b>我们应当积蓄能量，克服弱点，力求进化。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>是啊，我们能够在绘画上更进一步。</p>
+<p class="dlg" data-c="1"><b class="nm">“助手”</b>那是进化的谬误。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>就算是吧，那又怎么样呢？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>我不会，也不想听从大群的呼唤。我将仅剩的自我全留给绘画。</p>
+<p class="nar">随着她的笔，她的涂抹，她的表达，海底逐渐铺满了色彩。</p>
+<figure class="scene"><img src="../images/bg/ed00ab2ef5.webp" alt="" loading="lazy"></figure>
+<p class="nar">即使是海水，都抵挡不住这股宣泄。</p>
+<p class="nar">海水与油墨混合散开，不久后又搅到一起，循环往复，终究还是在这海洋中留下了烙印。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>快来，助手，我一个人可忙不过来。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>别让色块散开，把它聚拢到我这儿来。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>你说什么？那些同胞走远了？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那是它们的大群，和我们，和我又有什么关系？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>调色完成了吗？海洋还等着我们为它染上色彩呢！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>助手，你还在吗？</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>助手？</p>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>呼，就画到这里吧……</p>
+<p class="nar">深海色面前的画布上，数个蓝色色块组成了画面的主体。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>这是关于我们的故事，不过最后的处理是不是太过激烈了？</p>
+<p class="nar">调色盘中伸展而出的细长腕足左右摇晃着，也不知道是在肯定还是在否定。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>可能是因为海嗣的生活实在太压抑了，用些激进的表达方式来抗议那段生活，应该也无可厚非呀。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那这幅画就结束了。我得把它盖好再处理一下，不然周边的干员再来投诉，人事部的人真的会把我从船上赶下去的。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>难得有一个不受那些家伙骚扰，能够安心画画的地方。我可不想再东躲西藏了。</p>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>您好，有您的邮件！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>来了！</p>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>深海色干员对吧，这是您订的东西，一些绘画耗材和一个画框。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>是的，谢谢你。</p>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>请先确认一下，无误的话请在这里签个字。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>是这里吗？</p>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>是的。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>好……嘞！</p>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>我还以为您的字也会是蓝色的呢。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>哈哈。</p>
+<p class="dlg" data-c="9"><b class="nm">罗德岛信使</b>那祝您今天生活愉快！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>谢谢！</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>嘿咻。</p>
+<p class="dlg" data-c="6"><b class="nm"><a href="../干员/深海色.html">深海色</a></b>那么，下一幅画什么好呢？</p>
+<p class="nar">}}</p>
+</section>
+<script>window.PFD={"0":[[{"m":"画店店主"},"m"],[{"m":"奇怪的外来人"},"m"],[{"m":"奇怪的外来人"},"m"],[{"m":"奇怪的外来人"},"m"],[{"m":"画店店主"},"m"],[{"m":"奇怪的外来人"},"m"],[{"l":"奇怪的外来人"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人","r":"画店店主"},"l"],[{"l":"奇怪的外来人","r":"画店店主"},"r"],[{"l":"奇怪的外来人"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"l":"担心的镇民"},"l"],[{"l":"担心的镇民","r":"大胆的镇民"},"r"],[{"l":"担心的镇民","r":"大胆的镇民"},"l"],[{"l":"担心的镇民","r":"大胆的镇民"},"l"],[{"l":"担心的镇民","r":"大胆的镇民"},"l"],[{"l":"担心的镇民","r":"大胆的镇民"},"r"],[{"l":"担心的镇民","r":"大胆的镇民"},"l"],[{"l":"担心的镇民","r":"大胆的镇民"},"r"],null,null,[{"r":"大胆的镇民"},"r"],[{"l":"担心的镇民","r":"大胆的镇民"},"l"],[{"r":"大胆的镇民"},"r"],[{"l":"担心的镇民","r":"大胆的镇民"},"l"],null,null,null,[{"l":"担心的镇民"},"l"],null,[{"l":"担心的镇民"},"l"],[{"l":"担心的镇民","r":"大胆的镇民"},"r"],[{"l":"担心的镇民","r":"大胆的镇民"},"l"],null,[{"l":"担心的镇民"},"l"],[{"l":"担心的镇民","r":"大胆的镇民"},"r"],[{"r":"大胆的镇民"},"r"],[{"l":"担心的镇民","r":"大胆的镇民"},"l"],[{"l":"担心的镇民","r":"大胆的镇民"},"r"]],"1":[null,[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"罗德岛信使"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"l":"深海色"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色"},"l"],[{"m":"罗德岛信使"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"罗德岛信使"},"m"],[{"m":"深海色"},"m"],[{"m":"罗德岛信使"},"m"],[{"m":"罗德岛信使"},"m"],[{"m":"罗德岛信使"},"m"],[{"l":"深海色"},"l"],[{"l":"深海色"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"r":"“辅助干员”"},"r"],[{"r":"深海色"},"r"],[{"l":"深海色"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色"},"l"],[{"r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"r":"“辅助干员”"},"r"],[{"r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],null,null,null,null,[{"r":"？？？"},"r"],[{"r":"？？？"},"r"],[{"l":"深海色","r":"？？？"},"l"],[{"l":"深海色","r":"？？？"},"l"],[{"r":"？？？"},"r"],[{"r":"？？？"},"r"],[{"l":"深海色","r":"？？？"},"l"],[{"l":"深海色","r":"？？？"},"l"],[{"l":"深海色","r":"？？？"},"l"],null,[{"l":"？？？","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"r"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"l":"深海色","r":"“辅助干员”"},"l"],[{"m":"深海色"},"m"],[{"m":"“助祭”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助祭”"},"m"],[{"m":"“助祭”"},"m"],[{"m":"“助祭”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助祭”"},"m"],[{"m":"“助祭”"},"m"],[{"m":"“助祭”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助祭”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助祭”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助祭”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助祭”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助祭”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助祭”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助祭”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助祭”"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"“助手”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助手”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助手”"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"“助手”"},"m"],[{"m":"深海色"},"m"],[{"m":"“助手”"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],null,null,null,null,null,null,null,[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"罗德岛信使"},"m"],[{"m":"深海色"},"m"],[{"m":"罗德岛信使"},"m"],[{"m":"深海色"},"m"],[{"m":"罗德岛信使"},"m"],[{"m":"深海色"},"m"],[{"m":"罗德岛信使"},"m"],[{"m":"深海色"},"m"],[{"m":"罗德岛信使"},"m"],[{"m":"深海色"},"m"],[{"m":"罗德岛信使"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"],[{"m":"深海色"},"m"]]};window.PFS={"画店店主":"../images/npc2/avg_NPC_178.webp","深海色":"../images/npc2/avg_110_deepcl_1-h8-s1.webp","“辅助干员”":"../images/npc2/avg_npc_088.webp","罗德岛信使":"../images/npc2/avg_npc_002.webp","“助手”":"../images/npc2/avg_npc_457_1-h1-s1.webp"};</script><footer><p>剧情文本与图片来自 <a href="https://prts.wiki/" target="_blank" rel="noopener">PRTS 明日方舟中文 Wiki</a>，感谢明日方舟 Wiki 的整理。仅供学习交流，不用于商业用途；剧情截至 7.5 周年。整理时间 2026-12-02 01:30 · v3.0。</p><p class="sig">by 旭旭只爱迷迭香</p></footer>
+</div>
+<button class="fab" onclick="scrollTo({top:0,behavior:'smooth'})" title="回到顶部">↑</button>
+<div id="sheet"><div class="mask" onclick="closeSheet()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>阅读设置</h3><button class="x" onclick="closeSheet()" title="关闭">✕</button></div><div class="pv"><div class="who">阿米娅</div><p>博士，今天的作战计划已经整理好了——先把故事读顺吧。</p></div><div class="sec"><div class="lbl"><span>字号</span><b id="vFs">16 px</b></div><div class="stp"><button onclick="fsDn()" title="减小字号">A−</button><input id="sFs" type="range" min="13" max="26" step="1"><button onclick="fsUp()" title="增大字号">A＋</button></div></div><div class="sec"><div class="lbl"><span>行距</span><b id="vLh">1.85</b></div><div class="seg" id="sLhSeg"><button data-v="150">1.5</button><button data-v="170">1.7</button><button data-v="185">1.85</button><button data-v="200">2.0</button><button data-v="220">2.2</button></div></div><div class="sec"><div class="lbl"><span>字重</span><b id="vFw">常规</b></div><div class="seg" id="sFwSeg"><button data-v="300">细</button><button data-v="400">常规</button><button data-v="500">中等</button><button data-v="600">中粗</button><button data-v="700">粗</button></div></div><div class="sec"><div class="lbl"><span>字体</span><b></b></div><div class="seg" id="sFfSeg"><button data-v="0" style="font-family:inherit">系统默认</button><button data-v="1" style="font-family:&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif">黑体</button><button data-v="2" style="font-family:&quot;Songti SC&quot;,SimSun,serif">宋体</button><button data-v="3" style="font-family:&quot;Yuanti SC&quot;,&quot;PingFang SC&quot;,sans-serif">圆体</button></div></div><div class="sec"><div class="lbl"><span>界面配色</span><b></b></div><div class="th" id="sTh"><button data-th="" style="background:linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%);color:#ffffff" title="自动">自动</button><button data-th="light" style="background:#faf8f4;color:#2b2823" title="纸白">纸白</button><button data-th="sepia" style="background:#f3e8d0;color:#3a3123" title="米黄">米黄</button><button data-th="ink" style="background:#f4f1e8;color:#1f1d19" title="墨">墨</button><button data-th="green" style="background:#e7efe1;color:#26301f" title="护眼">护眼</button><button data-th="dark" style="background:#1b1a18;color:#ddd8d0" title="深色">深色</button><button data-th="ark" style="background:#0d0e10;color:#e8a33d" title="方舟">方舟</button><button data-th="black" style="background:#000000;color:#cfcac2" title="纯黑">纯黑</button><button data-th="terminal" style="background:#07110b;color:#46d17f" title="终端">终端</button></div></div><div class="sec"><div class="lbl"><span>说话人配色</span><b></b></div><div class="seg" id="sSpkSeg"><button data-v="0">关闭</button><button data-v="1">名字</button><button data-v="2">整句</button></div></div><div class="sec"><div class="lbl"><span>强调色</span><b></b></div><div class="acc" id="acc"><i data-c="#b0472f" style="background:#b0472f" title="#b0472f"></i><i data-c="#c2410c" style="background:#c2410c" title="#c2410c"></i><i data-c="#a16207" style="background:#a16207" title="#a16207"></i><i data-c="#15803d" style="background:#15803d" title="#15803d"></i><i data-c="#0e7490" style="background:#0e7490" title="#0e7490"></i><i data-c="#1d4ed8" style="background:#1d4ed8" title="#1d4ed8"></i><i data-c="#7e22ce" style="background:#7e22ce" title="#7e22ce"></i><i data-c="#be123c" style="background:#be123c" title="#be123c"></i><input id="sAcc" type="color" value="#b0472f" title="自定义颜色"><button id="accOff">跟随主题</button></div></div><div class="sec"><div class="lbl"><span>云同步 · WebDAV</span><b id="syState">未设置</b></div><div class="sy"><input id="syUrl" placeholder="文件地址，如 https://dav.jianguoyun.com/dav/akni-sync.json" autocomplete="off"><input id="syUser" placeholder="账号（坚果云填登录邮箱）" autocomplete="off"><input id="syPass" type="password" placeholder="应用密码（不是登录密码）" autocomplete="off"></div><div class="syb"><button id="syTest">测试连接</button><button id="syNow">立即同步</button><button id="syAuto">自动同步：开</button></div><div class="syb"><button id="syExp">导出到文件</button><button id="syImp">从文件导入</button><input id="syFile" type="file" accept=".json,application/json" hidden></div><p class="syhint">只同步阅读进度和书签，数据存在你自己的网盘。坚果云：账号设置 → 安全选项 → 添加应用密码；地址填 <b>/dav/akni-sync.json</b>。网页版受浏览器跨域限制，同步请用 App。导出 / 导入在任何环境都能用。</p></div><div class="foot"><button id="rsReset">恢复默认</button><button class="pri" onclick="closeSheet()">完成</button></div></div></div>
+
+<div id="bmsheet"><div class="mask" onclick="closeBM()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>书签</h3><button class="x" onclick="closeBM()" title="关闭">✕</button></div><button class="bm-add" onclick="addBM()">☆ 收藏当前位置</button><div class="bm-list" id="bmList"></div></div></div>
+
+<div id="nvsheet"><div class="mask" onclick="closeNav()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>全部页面</h3><button class="x" onclick="closeNav()" title="关闭">✕</button></div><div class="nv"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div></div></div>
+
+
+<script>
+(function(){
+ var D={fs:16,lh:185,fw:400,ff:0,th:'',acc:'',spk:1};
+ var FF=[['系统默认','"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif'],
+         ['黑体','"PingFang SC","Microsoft YaHei","Heiti SC","Noto Sans CJK SC",sans-serif'],
+         ['宋体','"Songti SC","SimSun","Noto Serif CJK SC",serif'],
+         ['圆体','"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif']];
+ var K='rd_settings',S={};
+ try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){S={}}
+ for(var k in D){if(!(k in S))S[k]=D[k]}
+ var R=document.documentElement;
+ function $(id){return document.getElementById(id)}
+ function mark(sel, k){
+  var bs = document.querySelectorAll(sel + ' [data-v]');
+  for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', String(bs[i].dataset.v) === String(S[k]));
+ }
+ var FWN = {300:'细', 400:'常规', 500:'中等', 600:'中粗', 700:'粗'};
+ function sync(){
+  if($('sFs')) $('sFs').value = S.fs;
+  if($('vFs')) $('vFs').textContent = S.fs + ' px';
+  if($('vLh')) $('vLh').textContent = (S.lh / 100).toFixed(2);
+  if($('vFw')) $('vFw').textContent = FWN[S.fw] || S.fw;
+  mark('#sLhSeg', 'lh'); mark('#sFwSeg', 'fw'); mark('#sFfSeg', 'ff'); mark('#sSpkSeg', 'spk');
+  var tw = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < tw.length; i++) tw[i].classList.toggle('on', tw[i].dataset.th === S.th);
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].classList.toggle('on', (as[i].dataset.c || '').toLowerCase() === (S.acc || '').toLowerCase());
+  if($('sAcc') && S.acc) $('sAcc').value = S.acc;
+ }
+ function apply(){
+  R.style.setProperty('--fs',S.fs+'px');
+  R.style.setProperty('--lh',(S.lh/100).toFixed(2));
+  R.style.setProperty('--fw',S.fw);
+  R.style.setProperty('--ff',FF[S.ff][1]);
+  if(S.acc){R.style.setProperty('--acc',S.acc)}else{R.style.removeProperty('--acc')}
+  if(S.th){R.setAttribute('data-theme',S.th)}else{R.removeAttribute('data-theme')}
+  if(window.rdThemes){
+   var t = window.rdThemes[S.th || ''] || null;
+   var mc = document.querySelector('meta[name="theme-color"]');
+   if(t){ R.style.background = t; if(mc) mc.content = t; }
+   else { R.style.removeProperty('background'); if(mc) mc.content = '#faf8f4'; }
+  }
+  document.body.classList.toggle('spk1',+S.spk===1);
+  document.body.classList.toggle('spk2',+S.spk===2);
+  try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
+  sync();
+ }
+ window.rdApply=apply;
+ window.rdSet=function(k,v){S[k]=v;apply()};
+ window.rdReset=function(){S={};for(var k in D){S[k]=D[k]}apply()};
+ window.fsUp=function(){S.fs=Math.min(26,S.fs+1);apply()};
+ window.fsDn=function(){S.fs=Math.max(13,S.fs-1);apply()};
+ window.openSheet=function(){var s=$('sheet');if(s){s.classList.add('on')}};
+ window.closeSheet=function(){var s=$('sheet');if(s){s.classList.remove('on')}};
+ function seg(sel, k, cast){
+  var el = document.querySelector(sel);
+  if(!el) return;
+  el.onclick = function(e){
+   var b = e.target.closest('button');
+   if(!b || b.dataset.v === undefined) return;
+   S[k] = cast ? cast(b.dataset.v) : b.dataset.v;
+   apply();
+  };
+ }
+ function bind(){
+  if($('sFs')) $('sFs').oninput = function(){ S.fs = +this.value; apply(); };
+  seg('#sLhSeg', 'lh', Number); seg('#sFwSeg', 'fw', Number);
+  seg('#sFfSeg', 'ff', Number); seg('#sSpkSeg', 'spk', Number);
+  var th = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < th.length; i++) th[i].onclick = function(){ S.th = this.dataset.th; apply(); };
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].onclick = function(){ S.acc = this.dataset.c; apply(); };
+  if($('sAcc')) $('sAcc').oninput = function(){ S.acc = this.value; apply(); };
+  if($('accOff')) $('accOff').onclick = function(){ S.acc = ''; apply(); };
+  if($('rsReset')) $('rsReset').onclick = function(){ rdReset(); };
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeSheet(); });
+ }
+ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){bind();apply()})}
+ else{bind();apply()}
+})();
+function bindSearch(inputSel,itemSel,parentSel,cntSel){
+ var q=document.querySelector(inputSel);if(!q)return;
+ function run(){var v=q.value.trim().toLowerCase(),shown=0;
+  var items=document.querySelectorAll(itemSel);
+  for(var i=0;i<items.length;i++){var el=items[i];
+   var s=(el.dataset.s||el.textContent||'').toLowerCase();
+   var hit=!v||s.indexOf(v)>=0;
+   el.classList.toggle('hidden',!hit);if(hit)shown++;}
+  if(parentSel){document.querySelectorAll(parentSel).forEach(function(p){
+   var any=p.querySelectorAll(itemSel+':not(.hidden)').length>0;
+   p.classList.toggle('hidden',!any);});}
+  var c=document.querySelector(cntSel);if(c)c.textContent=v?shown+' 项匹配':'';}
+ q.addEventListener('input',run);run();
+}
+</script>
+
+
+<script>
+(function(){
+ var RK='rd_pos',LK='rd_last',BK='rd_marks',MAXB=120;
+ function $(id){return document.getElementById(id)}
+ function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v}catch(e){return d}}
+ function lss(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ function esc(x){return String(x).replace(/[&<>"]/g,function(c){
+  return c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':'&quot;'})}
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function pageName(){return (document.title||'').split(' · ')[0]||'未命名'}
+ function pkey(){return location.pathname}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function curSec(){var a=secs();if(!a.length)return null;var y=(window.pageYOffset||0)+100,b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function pos(){var s=curSec(),a=secs(),y=Math.round(window.pageYOffset||0);
+  if(!s)return {p:pkey(),t:pageName(),c:pageName(),a:'',i:0,n:0,off:y,y:y,ts:Date.now()};
+  var top=s.getBoundingClientRect().top+(window.pageYOffset||0);
+  return {p:pkey(),t:pageName(),c:secTitle(s),a:s.id||'',i:a.indexOf(s)+1,n:a.length,
+   off:Math.max(0,Math.round(y-top)),y:y,ts:Date.now()}}
+ function goTo(a,off){off=off||0;var el=a?document.getElementById(a):null;
+  if(el){el.scrollIntoView(true);window.setTimeout(function(){window.scrollBy(0,off)},170)}
+  else{window.scrollTo(0,off)}}
+ function save(){var r=pos(),all=ls(RK,{});all[r.p]=r;
+  var ks=Object.keys(all);
+  if(ks.length>80){ks.sort(function(x,y){return (all[x].ts||0)-(all[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete all[ks[i]]}
+  lss(RK,all);lss(LK,r)}
+ var tid=null,moved=false;
+ window.addEventListener('scroll',function(){moved=true;
+  if(tid)return;tid=setTimeout(function(){tid=null;if(moved)save()},1200)},{passive:true});
+ window.addEventListener('pagehide',function(){if(moved)save()});
+ document.addEventListener('visibilitychange',function(){if(document.hidden&&moved)save()});
+ var lastY=window.pageYOffset||0;
+ window.setInterval(function(){if(document.hidden)return;
+  var y=window.pageYOffset||0;
+  if(Math.abs(y-lastY)>40){moved=true;lastY=y}
+  if(moved)save()},5000);
+ function toast(m){var t=$('rdtoast');
+  if(!t){t=document.createElement('div');t.id='rdtoast';document.body.appendChild(t)}
+  t.textContent=m;t.className='on';clearTimeout(toast.t);
+  toast.t=setTimeout(function(){t.className=''},1900)}
+ function ago(ts){var d=(Date.now()-ts)/1000;
+  if(d<90)return '刚刚';if(d<3600)return Math.floor(d/60)+' 分钟前';
+  if(d<86400)return Math.floor(d/3600)+' 小时前';
+  if(d<1728000)return Math.floor(d/86400)+' 天前';
+  var t=new Date(ts);return (t.getMonth()+1)+' 月 '+t.getDate()+' 日'}
+ function renderBM(){var box=$('bmList');if(!box)return;
+  var all=ls(BK,[]).filter(function(x){return !x.del});box.innerHTML='';
+  if(!all.length){var p=document.createElement('p');p.className='bm-empty';
+   p.textContent='还没有书签。读到想记住的地方，点上面的「收藏当前位置」；以后在这里一点就能跳回来。';
+   box.appendChild(p);return}
+  all.forEach(function(x){
+   var row=document.createElement('div');row.className='bm-item';
+   var a=document.createElement('a');a.href=x.p+'#bm-'+x.id;
+   var b=document.createElement('b');b.textContent=x.c||x.t;a.appendChild(b);
+   var sm=document.createElement('small');
+   sm.textContent=x.t+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts);
+   a.appendChild(sm);
+   var del=document.createElement('button');del.className='del';del.textContent='✕';
+   del.title='删除这条书签';
+   del.onclick=function(ev){ev.preventDefault();ev.stopPropagation();delBM(x.id)};
+   row.appendChild(a);row.appendChild(del);box.appendChild(row)})}
+ function addBM(){var r=pos();
+  r.id='b'+Date.now().toString(36)+Math.floor(Math.random()*46656).toString(36);
+  var all=ls(BK,[]);all=all.filter(function(x){return !(x.p===r.p&&x.a===r.a)});
+  all.unshift(r);if(all.length>MAXB)all=all.slice(0,MAXB);
+  lss(BK,all);renderBM();toast('已收藏：'+(r.c||r.t))}
+ function delBM(id){var all=ls(BK,[]),hit=null;
+  all=all.filter(function(x){if(x.id===id){hit=x;return false}return true});
+  if(hit){hit.del=1;hit.ts=Date.now();all.push(hit)}
+  lss(BK,all);renderBM();toast('已删除书签')}
+ window.openBM=function(){renderBM();var s=$('bmsheet');if(s)s.classList.add('on')};
+ window.closeBM=function(){var s=$('bmsheet');if(s)s.classList.remove('on')};
+ window.addBM=addBM;
+ function pill(){if($('rdpill'))return;
+  var h=decodeURIComponent(location.hash||'');if(h)return;
+  var r=ls(RK,{})[pkey()];if(!r||!r.off||r.off<150)return;
+  var d=document.createElement('div');d.id='rdpill';d.className='resume';
+  var a=document.createElement('a');a.href='javascript:void(0)';
+  a.textContent='继续上次：'+(r.c||r.t)+(r.n?'（'+r.i+'/'+r.n+'）':'');
+  a.onclick=function(){goTo(r.a,r.off);if(d.parentNode)d.parentNode.removeChild(d)};
+  var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+  x.onclick=function(){if(d.parentNode)d.parentNode.removeChild(d)};
+  d.appendChild(a);d.appendChild(x);document.body.appendChild(d);
+  setTimeout(function(){d.classList.add('fade');
+   setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},650)},5000)}
+ function home(){var box=$('rdhome');if(!box)return;
+  var l=ls(LK,null),bm=ls(BK,[]).filter(function(x){return !x.del}),out='';
+  if(l){out+='<div class="card"><h3>继续阅读</h3><div class="rdk"><b>'+esc(l.c||l.t)+'</b>'
+   +'<span>'+(l.n?'第 '+l.i+'/'+l.n+' 篇 · ':'')+ago(l.ts)+'</span></div>'
+   +'<div class="chipnav"><a href="'+esc(l.p)+'#resume">接着上次读</a>'
+   +'<a href="'+esc(l.p)+'">这页开头</a></div></div>'}
+  if(bm.length){out+='<div class="card"><h3>书签</h3><p class="meta">'+bm.length+' 条 · 点标题直接跳转</p>';
+   bm.slice(0,6).forEach(function(x){
+    out+='<div class="bm-item"><a href="'+esc(x.p)+'#bm-'+esc(x.id)+'"><b>'+esc(x.c||x.t)+'</b>'
+     +'<small>'+esc(x.t)+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts)+'</small></a></div>'});
+   out+='<div class="chipnav"><a href="javascript:void(0)" onclick="openBM()">管理全部书签</a></div></div>'}
+  box.innerHTML=out}
+ function normMarks(a){var m={};(a||[]).forEach(function(x){
+   if(!x||!x.id)return;var o=m[x.id];if(!o||(x.ts||0)>(o.ts||0))m[x.id]=x});
+  var now=Date.now(),arr=[];
+  for(var k in m){var x=m[k];if(x.del&&now-(x.ts||0)>90*864e5)continue;arr.push(x)}
+  arr.sort(function(x,y){return (y.ts||0)-(x.ts||0)});
+  var live=arr.filter(function(x){return !x.del}),dead=arr.filter(function(x){return x.del});
+  return dead.concat(live).slice(0,200)}
+ function mergePos(a,b){var out={};[a||{},b||{}].forEach(function(o){for(var k in o){
+   var r=o[k];if(!r)continue;if(!out[k]||(r.ts||0)>(out[k].ts||0))out[k]=r}});
+  var ks=Object.keys(out);
+  if(ks.length>80){ks.sort(function(x,y){return (out[x].ts||0)-(out[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete out[ks[i]]}
+  return out}
+ function mergeLast(a,b){if(!a)return b||null;if(!b)return a;return (a.ts||0)>=(b.ts||0)?a:b}
+ function syCfg(){var c=ls('rd_sync',null)||{};return {url:c.url||'',user:c.user||'',pass:c.pass||'',
+  auto:c.auto===0?0:1,last:c.last||0}}
+ function dal(method,url,user,pass,body){
+  return new Promise(function(res,rej){
+   if(window.AndroidSync&&window.AndroidSync.request){
+    try{var raw=window.AndroidSync.request(method,url,user||'',pass||'',body||'');
+     var r=JSON.parse(raw);
+     if(r.err){rej(new Error(r.err));return}
+     res({status:r.status,text:r.text||''})}catch(e){rej(e)}
+    return}
+   var h={'Content-Type':'application/json'};
+   if(user||pass){try{h['Authorization']='Basic '+btoa(unescape(encodeURIComponent((user||'')+':'+(pass||''))))}catch(e){}}
+   fetch(url,{method:method,headers:h,body:(method==='PUT'?body:undefined),cache:'no-store',mode:'cors'})
+    .then(function(r){return r.text().then(function(t){res({status:r.status,text:t})})})
+    .catch(function(e){rej(e)})})}
+ function syState(t,cls){var e=$('syState');if(!e)return;e.textContent=t;
+  e.style.color=cls==='err'?'#c0392b':(cls==='ok'?'var(--acc)':'')}
+ function syFill(){var c=syCfg();
+  if($('syUrl'))$('syUrl').value=c.url;if($('syUser'))$('syUser').value=c.user;
+  if($('syPass'))$('syPass').value=c.pass;
+  if($('syAuto'))$('syAuto').textContent='自动同步：'+(c.auto?'开':'关');
+  if(c.url)syState(c.last?'上次 '+ago(c.last):'已设置')}
+ function sySave(){var c=syCfg();
+  c.url=($('syUrl')?$('syUrl').value.trim():'');c.user=($('syUser')?$('syUser').value.trim():'');
+  c.pass=($('syPass')?$('syPass').value:'');
+  lss('rd_sync',c);syState(c.url?'已设置':'未设置');return c}
+ function collect(){return {app:'akni',ver:1,updated:Date.now(),
+  pos:ls(RK,{}),last:ls(LK,null),marks:ls(BK,[])}}
+ function applyMerged(m){lss(RK,m.pos||{});if(m.last)lss(LK,m.last);lss(BK,m.marks||[]);
+  renderBM();home()}
+ function syUrlFix(u){u=(u||'').trim();if(u&&u.slice(-1)==='/')u+='akni-sync.json';return u}
+ function syncNow(silent){
+  var c=sySave();
+  if(!c.url){if(!silent)toast('先填 WebDAV 文件地址');return Promise.resolve(false)}
+  syState('同步中…');
+  return dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   var remote=null;
+   if(g.status===200&&g.text){try{remote=JSON.parse(g.text)}catch(e){remote=null}}
+   else if(g.status!==404&&g.status!==200){throw new Error('读取失败 HTTP '+g.status)}
+   var local=collect();
+   var merged={app:'akni',ver:1,updated:Date.now(),
+    pos:mergePos(local.pos,remote&&remote.pos),
+    last:mergeLast(local.last,remote&&remote.last),
+    marks:normMarks((local.marks||[]).concat((remote&&remote.marks)||[]))};
+   applyMerged(merged);
+   return dal('PUT',syUrlFix(c.url),c.user,c.pass,JSON.stringify(merged)).then(function(w){
+    if(w.status<200||w.status>=300)throw new Error('写入失败 HTTP '+w.status);
+    c.last=Date.now();lss('rd_sync',c);syState('已同步 '+(merged.marks.filter(function(x){return !x.del}).length)+' 书签','ok');
+    if(!silent)toast('同步完成');
+    return true})}).catch(function(e){
+    syState('失败：'+(e&&e.message?e.message:'网络错误'),'err');
+    if(!silent)toast('同步失败：'+(e&&e.message?e.message:'网络错误'));
+    return false})}
+ function syTest(){var c=sySave();
+  if(!c.url){toast('先填地址');return}
+  syState('测试中…');
+  dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   if(g.status===200)syState('连接成功','ok');
+   else if(g.status===404)syState('地址可达（还没有文件）','ok');
+   else if(g.status===401||g.status===403)syState('认证失败 401/403','err');
+   else syState('返回 HTTP '+g.status,'err')}).catch(function(e){
+   syState('连接失败','err')})}
+ window.rdSyncNow=syncNow;window.rdSyncTest=syTest;
+ function syExport(){var d=collect();
+  var blob=new Blob([JSON.stringify(d,null,1)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='akni-sync-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);
+   if(a.parentNode)a.parentNode.removeChild(a)},400);toast('已导出文件')}
+ function syImport(file){var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);
+   var local=collect();
+   applyMerged({pos:mergePos(local.pos,d.pos),last:mergeLast(local.last,d.last),
+    marks:normMarks((local.marks||[]).concat(d.marks||[]))});
+   toast('已导入并合并')}catch(e){toast('文件格式不对')}};
+  r.readAsText(file)}
+ function syBind(){
+  ['syUrl','syUser','syPass'].forEach(function(id){var e=$(id);if(e)e.onchange=function(){sySave()}});
+  if($('syNow'))$('syNow').onclick=function(){syncNow(false)};
+  if($('syTest'))$('syTest').onclick=syTest;
+  if($('syAuto'))$('syAuto').onclick=function(){var c=syCfg();c.auto=c.auto?0:1;lss('rd_sync',c);
+   this.textContent='自动同步：'+(c.auto?'开':'关')};
+  if($('syExp'))$('syExp').onclick=syExport;
+  if($('syImp')&&$('syFile')){$('syImp').onclick=function(){$('syFile').click()};
+   $('syFile').onchange=function(){if(this.files&&this.files[0])syImport(this.files[0]);this.value=''}}
+  syFill()}
+ function syAuto(){var c=syCfg();
+  if(!c.auto||!c.url)return;
+  if(Date.now()-(c.last||0)<3e5)return;
+  setTimeout(function(){syncNow(true)},2200)}
+ function handleHash(){var h=decodeURIComponent(location.hash||'');
+  if(h.indexOf('#bm-')===0){var id=h.slice(4);
+   var m=ls(BK,[]).filter(function(x){return x.id===id})[0];
+   if(m)setTimeout(function(){goTo(m.a,m.off)},220);return true}
+  if(h==='#resume'){var r=ls(RK,{})[pkey()];
+   if(r){setTimeout(function(){goTo(r.a,r.off)},220);return true}}
+  return false}
+ window.addEventListener('hashchange',function(){handleHash()});
+ function init(){syBind();var hit=handleHash();
+  if(hit)return;
+  if(secs().length)setTimeout(pill,700);
+  home();syAuto()}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+ else init();
+})();
+</script>
+
+<script>
+(function(){
+ function $(id){return document.getElementById(id)}
+
+ /* ---- 全部页面面板 ---- */
+ window.openNav=function(){var s=$('nvsheet');if(s)s.classList.add('on')};
+ window.closeNav=function(){var s=$('nvsheet');if(s)s.classList.remove('on')};
+
+ /* ---- 图片点击放大 ---- */
+ var lb=null,lbin=null,lbimg=null;
+ function buildLB(){
+  lb=document.createElement('div');lb.id='lb';
+  lbin=document.createElement('div');lbin.id='lbin';
+  lbimg=document.createElement('img');
+  lbin.appendChild(lbimg);lb.appendChild(lbin);
+  var x=document.createElement('button');x.className='lbx';x.textContent='✕';x.title='关闭';
+  x.onclick=function(e){e.stopPropagation();closeLB()};
+  var t=document.createElement('div');t.className='lbt';
+  t.textContent='点图片：原始大小 / 适应屏幕 · 点空白处关闭';
+  lb.appendChild(x);lb.appendChild(t);
+  lb.addEventListener('click',function(e){
+   if(e.target===lb||e.target===lbin)closeLB()});
+  lbimg.addEventListener('click',function(e){e.stopPropagation();
+   lb.classList.toggle('z');
+   if(lb.classList.contains('z')){
+    lbin.scrollLeft=(lbin.scrollWidth-lbin.clientWidth)/2;
+    lbin.scrollTop=(lbin.scrollHeight-lbin.clientHeight)/2}});
+  document.body.appendChild(lb)}
+ function openLB(src,txt){
+  if(!lb)buildLB();
+  lb.classList.remove('z');lbimg.src=src;lbimg.alt=txt||'';
+  lbin.scrollTop=0;lbin.scrollLeft=0;
+  lb.classList.add('on');document.documentElement.style.overflow='hidden'}
+ function closeLB(){if(!lb)return;
+  lb.classList.remove('on');lbimg.src='';
+  document.documentElement.style.overflow=''}
+ document.addEventListener('click',function(e){
+  var im=e.target&&e.target.closest?e.target.closest('figure.cg img,figure.scene img,.chhead .portrait'):null;
+  if(im){e.preventDefault();openLB(im.getAttribute('src'),im.alt)}},true);
+
+ /* ---- 当前章节指示条 ---- */
+ var chip=null,cur=0;
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function short(s,n){s=(s||'').trim();return s.length>n?s.slice(0,n-1)+'…':s}
+ function curSec(){var a=secs(),y=(window.pageYOffset||0)+Math.round(innerHeight*0.35),b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function buildChip(){
+  chip=document.createElement('button');chip.className='rdchip hide';chip.type='button';
+  chip.title='打开章节单';
+  var b=document.createElement('b');var i=document.createElement('i');
+  chip.appendChild(b);chip.appendChild(i);
+  chip.onclick=function(){openChs()};
+  document.body.appendChild(chip)}
+ function updChip(){
+  var a=secs();
+  if(a.length<2){if(chip)chip.classList.add('hide');return}
+  if(!chip)buildChip();
+  var s=curSec(),idx=a.indexOf(s)+1;
+  chip.firstChild.textContent=short(secTitle(s),12);
+  chip.lastChild.textContent=' '+idx+'/'+a.length;
+  chip.classList.remove('hide');
+  if(idx!==cur){cur=idx;
+   var ns=document.querySelectorAll('.chipnav.chnum a');
+   for(var k=0;k<ns.length;k++)ns[k].classList.toggle('on',k===idx-1)}}
+ var chipTid=null;
+ window.addEventListener('scroll',function(){
+  if(chipTid)return;chipTid=setTimeout(function(){chipTid=null;updChip()},260)},{passive:true});
+
+ /* ---- 章节单 ---- */
+ var chs=null;
+ function openChs(){
+  var a=secs();if(!a.length)return;
+  if(!chs){
+   chs=document.createElement('div');chs.id='chs';
+   var mask=document.createElement('div');mask.className='mask';
+   var panel=document.createElement('div');panel.className='panel';
+   var grab=document.createElement('div');grab.className='grab';
+   var hd=document.createElement('div');hd.className='hd';
+   hd.innerHTML='<h3>跳到章节</h3>';
+   var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+   x.onclick=closeChs;hd.appendChild(x);
+   var list=document.createElement('div');list.className='list';
+   for(var i=0;i<a.length;i++){
+    var row=document.createElement('a');row.href='#'+(a[i].id||'');
+    var num=document.createElement('i');num.textContent=(i+1);
+    var sp=document.createElement('span');sp.textContent=secTitle(a[i]);
+    row.appendChild(num);row.appendChild(sp);
+    row.onclick=function(){setTimeout(closeChs,150)};
+    list.appendChild(row)}
+   panel.appendChild(grab);panel.appendChild(hd);panel.appendChild(list);
+   chs.appendChild(mask);chs.appendChild(panel);
+   document.body.appendChild(chs);
+   mask.onclick=closeChs}
+  else{
+   var rows=chs.querySelectorAll('.list a');
+   for(var k=0;k<rows.length;k++)rows[k].classList.toggle('on',k===cur-1)}
+  chs.classList.add('on');
+  var on=chs.querySelector('.list a.on');
+  if(on&&on.scrollIntoView)on.scrollIntoView({block:'center'})}
+ function closeChs(){if(chs)chs.classList.remove('on')}
+
+ /* ---- Esc 关闭全部浮层 ---- */
+ document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape')return;
+  closeNav();closeLB();closeChs();
+  if(window.closeBM)window.closeBM()});
+
+
+ /* ---- 左右滑动切换章节（组页 / 密录页） ---- */
+ (function(){
+  var a = secs(); if (a.length < 2) return;
+  var sx = 0, sy = 0, st0 = 0, ok = false;
+  function cur(){ var y = (window.pageYOffset||0) + innerHeight*0.35, b = 0;
+   for (var i=0;i<a.length;i++){ var t = a[i].getBoundingClientRect().top + (window.pageYOffset||0);
+    if (t<=y) b=i; else break; } return b; }
+  document.addEventListener("touchstart", function(e){
+   if (e.touches.length !== 1) { ok = false; return; }
+   var t = e.target;
+   if (t.closest && t.closest('.topbar,#lb,.panel,#pfwin,#rgstar,.chnum,.rgtools2,.fab,#nvsheet,#chs,#sheet,#bmsheet')) { ok = false; return; }
+   sx = e.touches[0].clientX; sy = e.touches[0].clientY; st0 = Date.now(); ok = true;
+  }, {passive: true});
+  document.addEventListener("touchend", function(e){
+   if (!ok) return; ok = false;
+   var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+   if (Date.now() - st0 > 800 || Math.abs(dx) < 72 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+   var ci = cur(), ni = ci + (dx < 0 ? 1 : -1);
+   if (ni < 0 || ni >= a.length) return;
+   try { a[ni].scrollIntoView({behavior: 'smooth', block: 'start'}); } catch (err) { a[ni].scrollIntoView(true); }
+  }, {passive: true});
+ })();
+
+ /* ---- 启动 ---- */
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',updChip);
+ else updChip();
+})();
+</script>
+(
+<script>
+(function(){
+ var win = null, stage = null, bgEl = null, spBox = null, boxWrap = null, boxName = null,
+     boxText = null, playBtn = null, modeBtn = null, progEl = null, minBtn = null;
+ var secs = function(){ return [].slice.call(document.querySelectorAll('section.ch')); };
+ function secTitle(sec){ var h = sec.querySelector('h2'); if(!h) return '';
+  var c = h.cloneNode(true), m = c.querySelector('.meta'); if(m && m.parentNode) m.parentNode.removeChild(m);
+  return (c.textContent || '').trim(); }
+ var segs = [], curCh = 0, idx = 0, playing = true, mode = 'stage', timer = null;
+ var pool = {};
+ var pfx = 0, pfy = 0, pfRaf = 0, rsRaf = 0, rsTw = 0, rsTh = 0;
+ function place(){ if (win) win.style.transform = 'translate(' + pfx + 'px,' + pfy + 'px)'; }
+ var PF_SIL = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 480"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232936"/><stop offset="1" stop-color="#04050a"/></linearGradient></defs><ellipse cx="100" cy="58" rx="34" ry="38" fill="#232936"/><path fill="url(#g)" d="M100 96 C56 96 42 124 38 154 L16 474 L184 474 L162 154 C158 124 144 96 100 96 Z"/><path fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" d="M100 96 C56 96 42 124 38 154 L20 462"/></svg>') + '")';
+ try{ mode = localStorage.getItem('rd_pf_mode') === 'novel' ? 'novel' : 'stage'; }catch(e){}
+ var geo = null;
+ try{ geo = JSON.parse(localStorage.getItem('rd_pf') || 'null'); }catch(e){}
+
+ /* 当前章节的节拍：标题 / 章内小标题 / 对白（含站位数据）/ 旁白 / 场景 / CG / 选项 */
+ function buildCh(ch){
+  var sec = secs()[ch]; if(!sec) return [];
+  var out = [{t: 'h', el: sec.querySelector('h2'), text: secTitle(sec)}];
+  var body = sec.querySelector('.body');
+  if (!body) return out;
+  var els = body.querySelectorAll('h3.sh, p.dlg, p.nar, figure.scene img, figure.cg img, div.opt');
+  var di = 0;
+  var perf = (window.PFD && window.PFD[ch]) || null;
+  for (var i = 0; i < els.length; i++) {
+   var el = els[i];
+   if (el.tagName === 'H3') { out.push({t: 'h3', el: el, text: el.textContent.trim()}); continue; }
+   if (el.tagName === 'IMG') {
+    var fig = el.closest('figure');
+    out.push({t: fig && fig.classList.contains('cg') ? 'cg' : 'bg', el: fig, src: el.getAttribute('src')});
+    continue;
+   }
+   if (el.hasAttribute('style')) continue;
+   if (el.classList.contains('dlg')) {
+    var nm = el.querySelector('.nm');
+    var rest = el.cloneNode(true); var n2 = rest.querySelector('.nm');
+    if(n2 && n2.parentNode) n2.parentNode.removeChild(n2);
+    out.push({t: 'd', el: el, name: nm ? nm.textContent.trim() : '',
+              text: (rest.textContent || '').trim(),
+              pf: perf && perf[di] ? perf[di] : null});
+    di++;
+   } else if (el.classList.contains('opt')) {
+    out.push({t: 'opt', el: el, text: (el.textContent || '').trim()});
+   } else {
+    out.push({t: 'n', el: el, text: (el.textContent || '').trim()});
+   }
+  }
+  return out;
+ }
+ function curSecIdx(){
+  var a = secs(); if(!a.length) return 0;
+  var y = (window.pageYOffset || 0) + Math.round(innerHeight * 0.35), b = 0;
+  for(var i = 0; i < a.length; i++){
+   var t = a[i].getBoundingClientRect().top + (window.pageYOffset || 0);
+   if(t <= y) b = i; else break;
+  }
+  return b;
+ }
+ function mark(b){
+  var old = document.querySelectorAll('.pfmark');
+  for(var k = 0; k < old.length; k++) old[k].classList.remove('pfmark');
+  if(!b || !b.el || !b.el.classList) return;
+  b.el.classList.add('pfmark');
+  if(mode === 'novel'){ try{ b.el.scrollIntoView({block: 'center', behavior: 'smooth'}); }catch(e){} }
+ }
+ var seekPlay = true;
+ try{ seekPlay = localStorage.getItem('rd_pf_seekplay') !== '0'; }catch(e){}
+ function applyBgFor(i_){
+  var i2 = i_;
+  while (i2 >= 0) { if (segs[i2] && segs[i2].t === 'bg') break; i2--; }
+  if (i2 < 0) { i2 = i_ + 1; while (i2 < segs.length) { if (segs[i2] && segs[i2].t === 'bg') break; i2++; } }
+  if (i2 >= 0 && i2 < segs.length && segs[i2] && segs[i2].t === 'bg') {
+   bgEl.style.backgroundImage = 'url(' + segs[i2].src + ')';
+   bgEl.style.backgroundSize = 'cover';
+   bgEl.classList.remove('cg');
+  }
+ }
+ var SLOTX = {l: 26, m: 50, r: 74};
+ function renderStage(b){
+  var st = b.pf && b.pf[0], f = b.pf && b.pf[1];
+  if (b.t === 'cg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'contain'; bgEl.classList.add('cg'); for (var pn0 in pool) pool[pn0].className = 'pfspr none'; return; }
+  if (b.t === 'bg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'cover'; bgEl.classList.remove('cg'); return; }
+  var want = {};
+  if (st) { for (var sl in st) { var nm2 = st[sl];
+    if (nm2) want[nm2] = SLOTX[sl] || 50; } }
+  if (!Object.keys(want).length && b.name) want[b.name] = 50;
+  for (var nm in pool) if (!(nm in want)) pool[nm].className = 'pfspr none';
+  for (var nm3 in want) {
+   var el = pool[nm3];
+   if (!el) {
+    el = document.createElement('div');
+    var url = window.PFS[nm3] || PF_SIL;
+    el.style.backgroundImage = (url === PF_SIL) ? url : 'url("' + url + '")';
+    var ghost = url === PF_SIL;
+    el.className = 'pfspr none' + (ghost ? ' ghost' : '');
+    el.setAttribute('data-nm', nm3);
+    if (ghost) el.textContent = nm3;
+    spBox.appendChild(el); pool[nm3] = el;
+   }
+   el.style.left = want[nm3] + '%';
+   var lit = f ? (st && st[f] === nm3) : (nm3 === b.name);
+   el.className = 'pfspr ' + (lit ? 'lit' : 'dim');
+  }
+ }
+ function renderBox(b){
+  if (mode === 'novel' || b.t === 'bg' || b.t === 'cg') { boxWrap.style.display = 'none'; return; }
+  boxWrap.style.display = 'block';
+  if (b.t === 'd') {
+   boxName.textContent = b.name || ''; boxName.style.display = b.name ? 'block' : 'none';
+   boxText.textContent = b.text || '……'; boxText.className = 'pftext';
+  } else if (b.t === 'n') {
+   boxName.style.display = 'none'; boxText.textContent = b.text || '……';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'h' || b.t === 'h3') {
+   boxName.style.display = 'none'; boxText.textContent = '—— ' + b.text + ' ——';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'opt') {
+   boxName.style.display = 'none'; boxText.textContent = '『选择』' + b.text;
+   boxText.className = 'pftext pfnar';
+  }
+ }
+ function render(i_){
+  var b = segs[i_]; if(!b) return;
+  mark(b); renderStage(b); renderBox(b);
+  if (progEl) progEl.textContent = '第 ' + (curCh + 1) + '/' + secs().length + ' 章 · ' +
+   (i_ + 1) + '/' + segs.length;
+ }
+ function arm(){ clearTimeout(timer); if (!playing) return;
+  var b = segs[idx]; if (!b) return;
+  var ms = 800 + Math.min(4600, (b.text || '').length * 40) + (b.t === 'bg' || b.t === 'cg' ? 700 : 0);
+  timer = setTimeout(function(){ if (!playing) return; advance(); }, ms); }
+ function advance(){
+  idx++;
+  if (idx >= segs.length) {
+   if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; applyBgFor(0); }
+   else { playing = false; updateBtn();
+    boxWrap.style.display = 'block'; boxName.style.display = 'none';
+    boxText.textContent = '—— 本页演出结束 ——'; return; }
+  }
+  render(idx); arm(); }
+ function updateBtn(){ if (playBtn) playBtn.textContent = playing ? '⏸' : '▶'; }
+ function play(){ playing = true; updateBtn(); arm(); }
+ function pause(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function halt(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function clamp(v, a, b2){ return Math.max(a, Math.min(b2, v)); }
+ function saveGeo(){
+  try{ localStorage.setItem('rd_pf', JSON.stringify({
+   x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight, mode: mode})); }catch(e){} }
+ function applyMode(){
+  document.body.classList.toggle('pfnovel', mode === 'novel');
+  if (modeBtn) modeBtn.textContent = mode === 'stage' ? '小说模式' : '演出模式';
+  if (segs.length) render(idx);
+  try{ localStorage.setItem('rd_pf_mode', mode); }catch(e){}
+ }
+ function build(){
+  win = document.createElement('div'); win.id = 'pfwin';
+   win.style.left = '0px'; win.style.top = '0px';
+  stage = document.createElement('div'); stage.className = 'pfstage';
+  bgEl = document.createElement('div'); bgEl.className = 'pfbg';
+  spBox = document.createElement('div');
+  boxWrap = document.createElement('div'); boxWrap.className = 'pfbox';
+  boxName = document.createElement('div'); boxName.className = 'pfname';
+  boxText = document.createElement('div'); boxText.className = 'pftext';
+  boxWrap.appendChild(boxName); boxWrap.appendChild(boxText);
+  var barEl = document.createElement('div'); barEl.className = 'pfbar';
+  progEl = document.createElement('div'); progEl.className = 'pfprog';
+  function btn(label, title, fn){
+   var b = document.createElement('button'); b.textContent = label; b.title = title;
+   b.onclick = function(ev){ ev.stopPropagation(); fn(); };
+   barEl.appendChild(b); return b; }
+  btn('⏮', '上一章', function(){ if (curCh > 0) { curCh--; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  playBtn = btn('⏸', '自动播放 / 手动点按', function(){ playing ? pause() : play(); });
+  btn('⏭', '下一章', function(){ if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  modeBtn = btn('', '切换：演出对话框 / 小说阅读', function(){
+   mode = mode === 'stage' ? 'novel' : 'stage'; applyMode(); });
+  var seekBtn = btn(seekPlay ? '联动▶' : '联动⏸', '开关：点正文后是否自动播放（▶=自动播放 / ⏸=仅跳转暂停）', function(){
+   seekPlay = !seekPlay;
+   try{ localStorage.setItem('rd_pf_seekplay', seekPlay ? '1' : '0'); }catch(e){}
+   seekBtn.textContent = seekPlay ? '联动▶' : '联动⏸';
+  });
+  var sp = document.createElement('span'); sp.className = 'sp'; barEl.appendChild(sp);
+  var mb = btn('─', '最小化到角落', function(){ minimize(); }); mb.className = 'minb';
+  var xb = btn('✕', '关闭演出', function(){ pfToggle(); }); xb.className = 'xb';
+  barEl.appendChild(progEl);
+  stage.appendChild(bgEl); stage.appendChild(spBox);
+  stage.appendChild(boxWrap); stage.appendChild(barEl);
+  var rs = document.createElement('div'); rs.className = 'pfrs'; rs.title = '拖拽调整大小';
+  win.appendChild(stage); win.appendChild(rs);
+  document.body.appendChild(win);
+  minBtn = document.createElement('button'); minBtn.id = 'pfmin'; minBtn.textContent = '▷ 演出中 · 点击恢复';
+  minBtn.onclick = function(){ restore(); };
+  document.body.appendChild(minBtn);
+  /* 拖动 / 点按推进 */
+  var dst = null;
+  stage.addEventListener('pointerdown', function(e){
+   if (e.target.closest('.pfbar') || e.target.closest('.pfrs')) return;
+   dst = {x: e.clientX, y: e.clientY, gx: pfx, gy: pfy, moved: false, id: e.pointerId};
+   try{ stage.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  stage.addEventListener('pointermove', function(e){
+   if (!dst || e.pointerId !== dst.id) return;
+   var dx = e.clientX - dst.x, dy = e.clientY - dst.y;
+   if (!dst.moved && Math.abs(dx) + Math.abs(dy) < 9) return;
+   dst.moved = true; stage.classList.add('drag');
+   win.classList.add('dragging');
+   pfx = clamp(dst.gx + dx, 4, innerWidth - 64); pfy = clamp(dst.gy + dy, 4, innerHeight - 64);
+   if (!pfRaf) { pfRaf = requestAnimationFrame(function(){ pfRaf = 0; place(); }); }
+  });
+  stage.addEventListener('pointerup', function(e){
+   stage.classList.remove('drag');
+   if (dst && !dst.moved && e.pointerId === dst.id) advance();
+   dst = null; win.classList.remove('dragging'); place(); saveGeo();
+  });
+  stage.addEventListener('pointercancel', function(){ stage.classList.remove('drag'); dst = null; });
+  /* 缩放 */
+  var rs2 = rs;
+  rs2.addEventListener('pointerdown', function(e){
+   e.stopPropagation();
+   var rs0 = {x: e.clientX, y: e.clientY, w: win.offsetWidth, h: win.offsetHeight, id: e.pointerId};
+   function mv(ev){
+    if (ev.pointerId !== rs0.id) return;
+    rsTw = clamp(rs0.w + (ev.clientX - rs0.x), 240, innerWidth - 16);
+    rsTh = clamp(rs0.h + (ev.clientY - rs0.y), 200, innerHeight - 16);
+    if (!rsRaf) { rsRaf = requestAnimationFrame(function(){ rsRaf = 0; win.style.width = rsTw + 'px'; win.style.height = rsTh + 'px'; }); } }
+   function up(){ window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); saveGeo(); }
+   window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up);
+  });
+ }
+ function minimize(){ if (win) win.style.display = 'none'; if (minBtn) minBtn.style.display = 'block'; }
+ function restore(){ if (win) win.style.display = 'block'; if (minBtn) minBtn.style.display = 'none'; }
+ window.pfToggle = function(){
+  var a = secs();
+  if (!win) build();
+  if (win.style.display === 'block') { halt(); win.style.display = 'none';
+   if (minBtn) minBtn.style.display = 'none'; saveGeo(); return; }
+  if (!a.length) { boxText.textContent = '本页没有可演出的剧情'; boxWrap.style.display = 'block';
+   win.style.display = 'block'; return; }
+  var vw = innerWidth, vh = innerHeight;
+  var w = geo && geo.w ? geo.w : Math.min(360, vw - 24);
+  var h = geo && geo.h ? geo.h : Math.min(300, vh - 130);
+  var x = geo && geo.x !== undefined ? geo.x : vw - w - 12;
+  var y = geo && geo.y !== undefined ? geo.y : vh - h - 96;
+  win.style.width = w + 'px'; win.style.height = h + 'px';
+  pfx = clamp(x, 4, vw - 60); pfy = clamp(y, 4, vh - 60); place();
+  win.style.display = 'block'; restore();
+  applyMode();
+  curCh = curSecIdx(); segs = buildCh(curCh); idx = 0;
+  render(idx); playing = true; updateBtn(); arm();
+ };
+ document.addEventListener('click', function(e){
+  if (!win || win.style.display !== 'block') return;
+  if (e.target.closest && (e.target.closest('a') || e.target.closest('#pfwin'))) return;
+  var el = e.target.closest ? e.target.closest('p.dlg, p.nar') : null;
+  if (!el) return;
+  var sec = el.closest('section.ch'); if (!sec) return;
+  var a = secs(), ch = a.indexOf(sec); if (ch < 0) return;
+  var bs = (ch === curCh) ? segs : buildCh(ch);
+  var k = -1; for (var i = 0; i < bs.length; i++) if (bs[i].el === el) { k = i; break; }
+  if (k < 0) return;
+  curCh = ch; segs = bs; idx = k;
+  if (bs[k] && bs[k].t !== 'bg' && bs[k].t !== 'cg') applyBgFor(k);
+  render(idx);
+  if (seekPlay) { if (!playing) { playing = true; updateBtn(); } arm(); }
+  else { clearTimeout(timer); playing = false; updateBtn(); }
+ });
+ window.addEventListener('pagehide', function(){ halt(); });
+})();
+</script>
+)
+
+</body>
+</html>

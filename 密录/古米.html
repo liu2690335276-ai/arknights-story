@@ -1,0 +1,1909 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4">
+<title>古米 · 干员密录 · 明日方舟剧情全集</title>
+<script>window.__TM={"": ["linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%)"], "light": ["#faf8f4"], "sepia": ["#f3e8d0"], "ink": ["#f4f1e8"], "green": ["#e7efe1"], "dark": ["#1b1a18"], "ark": ["#0d0e10"], "black": ["#000000"], "terminal": ["#07110b"]};window.__FF=["inherit", "\"PingFang SC\",\"Microsoft YaHei\",sans-serif", "\"Songti SC\",SimSun,serif", "\"Yuanti SC\",\"PingFang SC\",sans-serif"];</script>
+<script>(function(){
+var r=document.documentElement;
+function show(){
+  var c=String(r.className||"").replace(/ ?prehide/g,"");
+  if(c!==r.className)r.className=c;
+}
+function scrollToHash(){
+  var h=decodeURIComponent(location.hash||"").slice(1);
+  if(!h)return;
+  var el=document.getElementById(h);
+  if(el){try{el.scrollIntoView(true)}catch(e){}}
+}
+function restorePos(){
+  var p=null;
+  try{p=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  if(!p||!p.a)return;
+  var el=document.getElementById(p.a);
+  if(el){try{el.scrollIntoView(true)}catch(e){}window.scrollBy(0,p.off||0)}
+}
+try{
+  var s=JSON.parse(localStorage.getItem("rd_settings")||"{}")||{};
+  if(s.fs)r.style.setProperty("--fs",s.fs+"px");
+  if(s.lh)r.style.setProperty("--lh",(s.lh/100).toFixed(2));
+  if(s.fw)r.style.setProperty("--fw",s.fw);
+  if(s.ff!==undefined&&window.__FF[s.ff])r.style.setProperty("--ff",window.__FF[s.ff]);
+  if(s.acc)r.style.setProperty("--acc",s.acc);
+  var th=(s.th||"");
+  if(th&&window.__TM[th]){
+    r.setAttribute("data-theme",th);
+    r.style.background=window.__TM[th][0];
+    var m=document.querySelector("meta[name=theme-color]");
+    if(m)m.content=window.__TM[th][0];
+  }
+}catch(e){}
+try{
+  if("scrollRestoration" in history)history.scrollRestoration="manual";
+  var hasHash=!!location.hash;
+  var last=null;
+  try{last=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  var wantPos=!hasHash&&!!last&&!!last.a&&(last.y||0)>200;
+  if(hasHash||wantPos){
+    r.className=(r.className?r.className+" ":"")+"prehide";
+    var done=false;
+    var settle=function(){
+      if(done)return;
+      done=true;
+      try{if(hasHash)scrollToHash();else restorePos()}catch(e){}
+      setTimeout(show,60);
+    };
+    window.addEventListener("load",settle);
+    setTimeout(settle,900);
+  }
+}catch(e){show()}
+setTimeout(show,1500);
+})();</script>
+<style>
+:root{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--acc:#b0472f;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--fs:16px;--lh:1.85;--fw:400;--rad:12px;
+--ff:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;
+--acc:#e2705a;--card:#232220;--nar:#a8a29a;--sel:#2e2721;
+--spk-s:58%;--spk-l:72%;--spk-l2:80%}}
+html[data-theme="light"]{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+html[data-theme="sepia"]{--bg:#f3e8d0;--fg:#3a3123;--mute:#8b7f6a;--line:#e2d3b4;--card:#fbf3df;--acc:#9a5320;
+--nar:#5c523f;--sel:#f6e6c4;--spk-s:48%;--spk-l:34%;--spk-l2:44%}
+html[data-theme="green"]{--bg:#e7efe1;--fg:#26301f;--mute:#75836b;--line:#cfdcc4;--card:#f2f7ed;--acc:#3d6b31;
+--nar:#4b5943;--sel:#dcebd0;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="dark"]{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;--card:#232220;--acc:#e2705a;
+--nar:#a8a29a;--sel:#2e2721;--spk-s:58%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="black"]{--bg:#000;--fg:#cfcac2;--mute:#7e7870;--line:#2a2825;--card:#0e0e0d;--acc:#e2705a;
+--nar:#9d968c;--sel:#1c1b19;--spk-s:58%;--spk-l:74%;--spk-l2:82%}
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box}
+html{font-size:var(--fs);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-size:var(--fs);line-height:var(--lh);
+font-weight:var(--fw);font-family:var(--ff);
+-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:0 .95rem 4.5rem;
+padding-left:calc(.95rem + var(--sal));padding-right:calc(.95rem + var(--sar));
+padding-bottom:calc(4.5rem + var(--sab))}
+.topbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);
+padding-top:var(--sat)}
+.topbar .in{max-width:44rem;margin:0 auto;display:flex;align-items:center;gap:.15rem;
+padding:.4rem .6rem;overflow:hidden;padding-left:calc(.6rem + var(--sal));
+padding-right:calc(.6rem + var(--sar))}
+.topbar .navs{flex:1;min-width:0;display:flex;align-items:center;gap:.15rem;overflow-x:auto;
+scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent);
+mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent)}
+.topbar .navs::-webkit-scrollbar{display:none}
+.topbar .acts{flex:none;display:flex;align-items:center;gap:.3rem}
+.topbar a{color:var(--mute);font-size:.85rem;padding:.32rem .5rem;border-radius:8px;white-space:nowrap}
+.topbar a:hover{color:var(--fg);background:var(--card);text-decoration:none}
+.topbar a.on{color:var(--acc);font-weight:700}
+.topbar .home{color:var(--fg);font-weight:700}
+.topbar .sp{flex:1}
+.topbar button{background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:8px;
+font-size:.8rem;padding:.28rem .45rem;cursor:pointer}
+header.top{padding:1.6rem 0 .9rem;border-bottom:1px solid var(--line);margin-bottom:1.1rem}
+h1{font-size:1.55rem;margin:0 0 .3rem;line-height:1.35;letter-spacing:.02em}
+h2{font-size:1.2rem;margin:0 0 .2rem;line-height:1.45}
+h3{font-size:1rem}
+.sub,.meta{color:var(--mute);font-size:.85rem;margin:.15rem 0}
+.sub{font-size:.92rem}
+.sum{background:var(--sel);border-left:3px solid var(--acc);border-radius:0 9px 9px 0;
+padding:.5rem .75rem;margin:.55rem 0 .15rem;font-size:.9rem;line-height:1.75;color:var(--nar)}
+.sum b{color:var(--acc);font-size:.72rem;letter-spacing:.12em;margin-right:.45rem;font-weight:700}
+.sum.sm{font-size:.83rem;line-height:1.65;padding:.42rem .62rem;margin:.4rem 0 .1rem;border-left-width:2px}
+p.brief{margin:.1rem 0 .25rem;font-size:.83rem;line-height:1.72;color:var(--mute)}
+p.brief .bl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+padding:0 .28rem;border:1px solid var(--acc);border-radius:4px;opacity:.85}
+p.brief b{color:var(--fg);font-weight:600}
+p.brief .sep{margin:0 .4rem;color:var(--line)}
+p.brief em{font-style:normal;color:var(--nar)}
+p.note{margin:.5rem 0 .35rem;font-size:.9rem;line-height:1.78;color:var(--nar);
+padding:.34rem 0 .34rem .62rem;border-left:2px solid var(--acc);background:var(--sel);
+border-radius:0 8px 8px 0}
+p.note .nl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+vertical-align:.06em}
+p.note .nd{color:var(--mute);font-size:.74rem;margin-left:.45rem;white-space:nowrap}
+p.note.dlg{color:var(--fg);background:transparent;border-left-style:dashed}
+p.note.dlg .nl{color:var(--mute)}
+.fbnote{font-size:.74rem;color:var(--mute);margin:-.35rem 0 .85rem}
+figure.scene.fbscene{margin:.35rem 0 .4rem}
+nav.crumb{font-size:.82rem;color:var(--mute);padding:.7rem 0;display:flex;gap:.35rem;flex-wrap:wrap;
+align-items:center}
+nav.crumb a{color:var(--mute)}nav.crumb a:hover{color:var(--acc)}
+.tag{display:inline-block;font-size:.72rem;color:var(--mute);border:1px solid var(--line);
+border-radius:6px;padding:0 .35rem;margin-right:.3rem;line-height:1.6}
+.chhead{display:flex;gap:1rem;align-items:flex-end}
+.chhead .portrait{width:104px;height:104px;object-fit:cover;object-position:center 12%;
+border-radius:var(--rad);border:1px solid var(--line);flex:none;background:var(--card)}
+.cover{width:100%;aspect-ratio:12/5;object-fit:cover;object-position:center 25%;
+border-radius:var(--rad);border:1px solid var(--line);margin:.9rem 0;display:block;background:var(--card)}
+.cast{margin:.5rem 0 1.2rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:.55rem;margin:.7rem 0 1.2rem}
+.art{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-align:center;
+display:block;color:var(--fg)}
+.art:hover{text-decoration:none;border-color:var(--acc)}
+.art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 10%;display:block;
+background:linear-gradient(180deg,var(--sel),var(--card))}
+.art span{display:block;font-size:.72rem;line-height:1.35;padding:.25rem .1rem .35rem;color:var(--fg);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.art em{display:block;font-size:.66rem;color:var(--mute);font-style:normal;margin-top:-.2rem}
+section.ch{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:2.2rem;
+content-visibility:auto;contain-intrinsic-size:auto 800px}
+section.ch:first-of-type{border-top:0;margin-top:1rem}
+h3.sh{font-size:.95rem;color:var(--mute);font-weight:600;margin:1.8rem 0 .7rem;
+letter-spacing:.08em;border-left:3px solid var(--acc);padding-left:.6rem}
+p{margin:.5rem 0}
+p.nar{color:var(--nar)}
+p.dlg{display:block;margin:.6rem 0}
+p.dlg .nm{color:var(--acc);font-weight:600;margin-right:.5rem}
+figure.scene{margin:1.3rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+figure.scene img{width:100%;max-height:38vh;object-fit:cover;display:block}
+figure.cg{margin:1.4rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#0d0d0d}
+figure.cg img{width:100%;height:auto;display:block}
+.opt{border:1px dashed var(--line);background:var(--sel);border-radius:10px;padding:.6rem .8rem;
+margin:1rem 0;font-size:.9rem}
+.opt b{color:var(--acc);font-weight:600;margin-right:.4rem}
+.opt span{display:inline-block;margin:.12rem .8rem .12rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:1.6rem 0 0;font-size:.9rem}
+.pager a{max-width:48%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:.9rem 1rem;
+margin:.8rem 0}
+.card h3{margin:0 0 .2rem}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1rem 1.05rem;
+margin:.9rem 0}
+.grp h3{margin:0;font-size:1.06rem}
+.grp .gh{display:flex;gap:.85rem;align-items:center}
+.grp .gh img{width:56px;height:56px;border-radius:10px;object-fit:cover;object-position:center 12%;
+border:1px solid var(--line);flex:none;background:var(--sel)}
+.grp .gn{color:var(--mute);font-size:.8rem;margin:.15rem 0 0}
+ol.chs{margin:.7rem 0 0;padding-left:1.35rem;font-size:.92rem}
+ol.chs li{margin:.15rem 0;color:var(--mute)}
+ol.chs li a{color:var(--fg)}
+ol.chs li .wc{font-size:.74rem;color:var(--mute);margin-left:.3rem}
+ol.chs li .nl2{display:block;font-size:.78rem;color:var(--mute);line-height:1.55;
+margin:.1rem 0 .28rem;padding-left:.1rem;border-left:2px solid var(--line);padding-left:.45rem}
+ol.chs li .nl2::before{content:"小结";font-size:.66rem;letter-spacing:.08em;color:var(--acc);
+margin-right:.35rem;opacity:.75}
+.bar{position:sticky;top:2.55rem;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);
+padding:.5rem 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+#q{flex:1;min-width:9rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.92rem}
+#q:focus{outline:2px solid var(--acc);outline-offset:1px}
+select{padding:.42rem .5rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.85rem;max-width:45vw}
+.cnt{color:var(--mute);font-size:.78rem}
+.hidden{display:none!important}
+table.tb{width:100%;border-collapse:collapse;font-size:.86rem;margin:.4rem 0}
+table.tb th,table.tb td{border-bottom:1px solid var(--line);padding:.3rem .35rem;text-align:left;
+vertical-align:top}
+table.tb th{color:var(--mute);font-weight:600;white-space:nowrap}
+.kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .5rem;font-size:.88rem;margin:.5rem 0}
+.kv dt{color:var(--mute)}
+.kv dd{margin:0}
+.opcard{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.opcard img{width:46px;height:46px;border-radius:50%;flex:none;border:1px solid var(--line)}
+.opcard .st{width:8rem;flex:none}
+.opcard .st b{display:block;font-size:.94rem}
+.opcard .st small{color:var(--mute);font-size:.74rem}
+.opcard .ls{font-size:.83rem;line-height:1.7;color:var(--nar)}
+.ecard{display:grid;grid-template-columns:64px 1fr;gap:.7rem;padding:.7rem 0;border-bottom:1px solid var(--line);
+content-visibility:auto;contain-intrinsic-size:auto 120px}
+.ecard img{width:64px;height:64px;object-fit:contain;background:var(--sel);border-radius:10px;
+border:1px solid var(--line)}
+.ecard b{font-size:.94rem}
+.ecard .stats{color:var(--mute);font-size:.76rem;margin-top:.15rem}
+.ecard details{font-size:.82rem;color:var(--nar);margin-top:.25rem}
+.ecard summary{cursor:pointer;color:var(--mute);font-size:.78rem}
+.stg{display:flex;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid var(--line);
+font-size:.9rem;flex-wrap:wrap}
+.stg .cd{font-weight:700;color:var(--acc);min-width:4.2rem}
+.stg .m{color:var(--mute);font-size:.78rem}
+.actcard{display:grid;grid-template-columns:1fr;gap:.5rem;background:var(--card);border:1px solid var(--line);
+border-radius:var(--rad);padding:.7rem;margin:.8rem 0;content-visibility:auto;contain-intrinsic-size:auto 220px}
+.actcard img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:8px;background:var(--sel)}
+.actcard h3{margin:.1rem 0;font-size:1rem}
+.chipnav{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}
+.chipnav a{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;
+color:var(--mute);background:var(--card)}
+.chipnav a:hover{color:var(--fg);border-color:var(--acc);text-decoration:none}
+.tocbar{position:sticky;top:calc(2.55rem + var(--sat));z-index:19;background:var(--bg);padding:.4rem 0;
+border-bottom:1px solid var(--line);display:flex;gap:.5rem;align-items:center}
+.tocbar select{flex:1;max-width:none}
+.fab{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(.9rem + var(--sab));z-index:40;
+width:2.6rem;height:2.6rem;border-radius:50%;
+border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1rem;display:flex;
+align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+footer{margin-top:2.6rem;padding-top:.9rem;border-top:1px solid var(--line);color:var(--mute);font-size:.76rem}
+footer p{margin:0}footer p+p{margin-top:.55rem}
+footer .sig{font-size:.66rem;opacity:.7;letter-spacing:.05em}
+@media(max-width:600px){
+ .wrap{padding:0 .8rem 4rem;padding-left:calc(.8rem + var(--sal));
+ padding-right:calc(.8rem + var(--sar));padding-bottom:calc(4rem + var(--sab))}
+ h1{font-size:1.3rem}
+ h2{font-size:1.08rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:.45rem}
+ .art span{font-size:.66rem}
+ .chhead .portrait{width:76px;height:76px}
+ .opcard .st{width:6rem}
+ .cover{aspect-ratio:4/3}
+ figure.scene img{max-height:30vh}
+ .stg{font-size:.86rem}
+}
+/* ---- 平板 / 大屏：放宽正文宽度，放大图与立绘 ---- */
+@media(min-width:760px){
+ .wrap,.topbar .in{max-width:min(92vw,46rem)}
+ header.top{padding:1.9rem 0 1rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:.68rem}
+ .chhead .portrait{width:120px;height:120px}
+ figure.scene img{max-height:46vh}
+ .card{padding:1.05rem 1.2rem}
+}
+@media(min-width:1000px){
+ .wrap,.topbar .in{max-width:min(90vw,54rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+ figure.scene img{max-height:50vh}
+ figure.cg img{max-height:70vh;object-fit:contain}
+ .chhead .portrait{width:132px;height:132px}
+ h1{font-size:1.7rem}
+ h2{font-size:1.28rem}
+}
+@media(min-width:1400px){
+ .wrap,.topbar .in{max-width:min(84vw,64rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}
+ figure.scene img{max-height:56vh}
+}
+/* 横屏手机 / 矮屏：压缩纵向留白 */
+@media(orientation:landscape) and (max-height:560px){
+ header.top{padding:1rem 0 .7rem}
+ figure.scene img{max-height:52vh}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
+}
+/* ---- 说话人配色 ---- */
+body.spk1 p.dlg .nm,body.spk1 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+body.spk2 p.dlg{color:var(--spk-c,var(--fg))}
+body.spk2 p.dlg .nm,body.spk2 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+/* ---- 阅读设置面板 ---- */
+.fab.set{bottom:calc(4rem + var(--sab));font-size:1.05rem}
+.fab:active{transform:scale(.94)}
+#sheet{position:fixed;inset:0;z-index:60;display:none}
+#sheet.on{display:block}
+#sheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#sheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:88vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(.9rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateX(-50%) translateY(26px);opacity:.4}
+to{transform:translateX(-50%) translateY(0);opacity:1}}
+#sheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#sheet .hd{display:flex;align-items:center;gap:.5rem}
+#sheet .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#sheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#sheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+#sheet .pv{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.6rem .75rem;
+margin:.6rem 0 .1rem}
+#sheet .pv .who{font-size:.76rem;font-weight:600;color:var(--acc);margin-bottom:.2rem;letter-spacing:.03em}
+#sheet .pv p{margin:0;color:var(--nar);font-size:calc(var(--fs) * .95);line-height:var(--lh)}
+#sheet .sec{padding:.6rem 0;border-bottom:1px dashed var(--line)}
+#sheet .sec:last-of-type{border-bottom:0}
+#sheet .lbl{display:flex;align-items:baseline;justify-content:space-between;font-size:.76rem;
+color:var(--mute);margin-bottom:.42rem;letter-spacing:.04em}
+#sheet .lbl b{color:var(--fg);font-size:.82rem;font-weight:600;letter-spacing:0}
+#sheet .stp{display:grid;grid-template-columns:2.3rem 1fr 2.3rem;gap:.5rem;align-items:center}
+#sheet .stp button{height:1.9rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.82rem;cursor:pointer}
+#sheet .stp button:hover{border-color:var(--acc);color:var(--acc)}
+#sheet .stp input{width:100%;accent-color:var(--acc);height:1.3rem}
+#sheet .seg{display:flex;gap:.35rem;flex-wrap:wrap}
+#sheet .seg button{flex:1;min-width:3.2rem;padding:.42rem .3rem;border:1px solid var(--line);
+border-radius:9px;background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer;
+transition:.12s;white-space:nowrap}
+#sheet .seg button:hover{border-color:var(--acc)}
+#sheet .seg button.on{background:var(--acc);color:#fff;border-color:transparent;
+box-shadow:0 2px 9px rgba(0,0,0,.14)}
+#sheet .th{display:flex;gap:.4rem}
+#sheet .th button{flex:1;height:2.85rem;border-radius:11px;border:1px solid var(--line);cursor:pointer;
+font-size:.66rem;display:flex;align-items:flex-end;justify-content:center;padding:0 0 .22rem;
+color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5);transition:.12s;letter-spacing:.03em}
+#sheet .th button:hover{transform:translateY(-1px)}
+#sheet .th button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+#sheet .acc{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+#sheet .acc i{width:1.45rem;height:1.45rem;border-radius:50%;cursor:pointer;
+border:1px solid rgba(0,0,0,.14);display:inline-block;transition:.12s}
+#sheet .acc i:hover{transform:scale(1.12)}
+#sheet .acc i.on{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--acc)}
+#sheet .acc input[type=color]{width:2rem;height:1.85rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);padding:0;cursor:pointer}
+#sheet .acc button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:9px;
+padding:.38rem .55rem;font-size:.76rem;cursor:pointer}
+#sheet .acc button:hover{border-color:var(--acc)}
+#sheet .foot{display:flex;gap:.55rem;margin-top:.8rem}
+#sheet .foot button{flex:1;padding:.6rem;border-radius:11px;border:1px solid var(--line);
+background:var(--card);color:var(--fg);font-size:.86rem;cursor:pointer}
+#sheet .foot button.pri{background:var(--acc);color:#fff;border-color:transparent;font-weight:600}
+.sy{display:flex;flex-direction:column;gap:.42rem;margin-top:.15rem}
+.sy input{width:100%;padding:.45rem .6rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.82rem}
+.sy input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.syb{display:flex;gap:.4rem;margin-top:.45rem;flex-wrap:wrap}
+.syb button{flex:1;min-width:5.2rem;padding:.42rem .4rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer}
+.syb button:hover{border-color:var(--acc);color:var(--acc)}
+.syhint{color:var(--mute);font-size:.72rem;line-height:1.65;margin:.5rem 0 0}
+@media(max-width:600px){
+ #sheet .panel{max-width:none;border-radius:16px 16px 0 0;padding-left:.9rem;padding-right:.9rem}
+ #sheet .seg button{min-width:2.7rem;font-size:.74rem;padding:.4rem .2rem}
+ #sheet .th button{height:2.45rem;font-size:.6rem}
+ #sheet .pv p{font-size:calc(var(--fs) * .92)}
+}
+/* ---- 书签 / 阅读进度 ---- */
+#rdtoast{position:fixed;left:50%;bottom:5rem;transform:translate(-50%,10px);z-index:80;
+background:rgba(28,26,24,.93);color:#fff;font-size:.8rem;padding:.5rem .95rem;border-radius:999px;
+opacity:0;pointer-events:none;transition:.22s;max-width:86vw;text-align:center}
+#rdtoast.on{opacity:1;transform:translate(-50%,0)}
+.resume{position:fixed;left:calc(.8rem + var(--sal));bottom:calc(3.7rem + var(--sab));z-index:45;
+display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+border-radius:999px;padding:.4rem .35rem .4rem .8rem;font-size:.78rem;
+box-shadow:0 4px 18px rgba(0,0,0,.16);max-width:calc(100vw - 5.6rem);
+transition:opacity .55s,transform .55s}
+.resume.fade{opacity:0;transform:translateY(8px);pointer-events:none}
+.resume a{color:var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:15rem}
+.resume .x{border:0;background:transparent;color:var(--mute);font-size:.82rem;cursor:pointer;padding:.1rem .25rem}
+#bmsheet{position:fixed;inset:0;z-index:62;display:none}
+#bmsheet.on{display:block}
+#bmsheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#bmsheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:82vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.6rem 1rem calc(1rem + var(--sab));
+box-shadow:0 -10px 40px rgba(0,0,0,.22);animation:up .2s ease-out}
+#bmsheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#bmsheet .hd{display:flex;align-items:center;gap:.5rem}
+#bmsheet .hd h3{margin:0;font-size:1rem}
+#bmsheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.9rem;height:1.9rem;border-radius:9px}
+#bmsheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+.bm-add{width:100%;margin:.55rem 0 .2rem;padding:.6rem;border-radius:11px;border:1px dashed var(--line);
+background:var(--card);color:var(--fg);font-size:.88rem;cursor:pointer}
+.bm-add:hover{border-color:var(--acc);color:var(--acc)}
+.bm-list{display:flex;flex-direction:column}
+.bm-item{display:flex;gap:.5rem;align-items:flex-start;padding:.62rem 0;border-bottom:1px solid var(--line)}
+.bm-item:last-child{border-bottom:0}
+.bm-item a{flex:1;min-width:0;color:var(--fg);font-size:.9rem;line-height:1.45}
+.bm-item a:hover{color:var(--acc);text-decoration:none}
+.bm-item a b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bm-item a small{display:block;color:var(--mute);font-size:.72rem;margin-top:.12rem}
+.bm-item .del{border:0;background:transparent;color:var(--mute);font-size:.8rem;cursor:pointer;
+padding:.25rem .35rem;border-radius:8px}
+.bm-item .del:hover{background:var(--sel);color:var(--acc)}
+.bm-empty{color:var(--mute);font-size:.84rem;line-height:1.75;padding:.9rem 0}
+#rdhome .rdk{display:flex;align-items:center;gap:.7rem}
+#rdhome .rdk b{font-size:.92rem;font-weight:600}
+#rdhome .rdk span{color:var(--mute);font-size:.78rem}
+.sr{padding:.62rem 0;border-bottom:1px solid var(--line)}
+.sr .sh{display:flex;gap:.5rem;align-items:baseline;font-size:.76rem;color:var(--mute);margin-bottom:.18rem}
+.sr .sh a{color:var(--mute)}
+.sr .st{font-size:.85rem;line-height:1.65;color:var(--nar);margin:0}
+.sr .st b{color:var(--acc);font-weight:600;margin-right:.4rem}
+mark{background:var(--sel);color:var(--fg);border-bottom:1px solid var(--acc);padding:0 .05em}
+.sechit{display:flex;gap:.5rem;align-items:baseline;padding:.4rem 0;border-bottom:1px dashed var(--line);
+font-size:.86rem}
+.sechit small{color:var(--mute);font-size:.72rem}
+:root{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+@media (prefers-color-scheme:dark){:root{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}}
+html[data-theme="light"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="sepia"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="green"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="dark"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+html[data-theme="ark"]{--bg:#0d0e10;--fg:#e7e4dd;--mute:#8b8880;--line:#2a2d31;--card:#15171a;--nar:#b8b3a9;--sel:#1d1a13;--acc:#e8a33d;--spk-s:55%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="ink"]{--bg:#f4f1e8;--fg:#1f1d19;--mute:#7d776a;--line:#ddd7c8;--card:#fbf8f0;--nar:#4d483f;--sel:#e9e3d1;--acc:#2f5d50;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="terminal"]{--bg:#07110b;--fg:#b8f0c8;--mute:#6f9c7f;--line:#1e3a28;--card:#0c1a12;--nar:#8fc7a2;--sel:#0f2418;--acc:#46d17f;--spk-s:60%;--spk-l:70%;--spk-l2:80%}
+html[data-theme="black"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+p.dlg[data-c="0"]{--spk-c:var(--c0)}
+p.dlg[data-c="1"]{--spk-c:var(--c1)}
+p.dlg[data-c="2"]{--spk-c:var(--c2)}
+p.dlg[data-c="3"]{--spk-c:var(--c3)}
+p.dlg[data-c="4"]{--spk-c:var(--c4)}
+p.dlg[data-c="5"]{--spk-c:var(--c5)}
+p.dlg[data-c="6"]{--spk-c:var(--c6)}
+p.dlg[data-c="7"]{--spk-c:var(--c7)}
+p.dlg[data-c="8"]{--spk-c:var(--c8)}
+p.dlg[data-c="9"]{--spk-c:var(--c9)}
+p.dlg[data-c="10"]{--spk-c:var(--c10)}
+p.dlg[data-c="11"]{--spk-c:var(--c11)}
+p.dlg[data-c="12"]{--spk-c:var(--c12)}
+p.dlg[data-c="13"]{--spk-c:var(--c13)}
+
+/* ---- 视觉收紧：更小的圆角、更薄的描边、更克制的强调 ---- */
+.card,.grp,.opt,.actcard,figure.scene,figure.cg,.cover,.chhead .portrait{border-radius:5px}
+.art{border-radius:4px}
+#q,.topbar button,.topbar a,.chipnav a,.stg,.kv,.sheet .panel{border-radius:6px}
+.sum,.sum.sm,p.note{border-radius:0 4px 4px 0}
+.sum{border-left-width:2px}
+p.note{border-left-width:2px;background:transparent;padding-left:.7rem}
+.fab{box-shadow:0 1px 6px rgba(0,0,0,.18)}
+h1,h2{letter-spacing:.01em}
+.meta,.sub,.fbnote,.cnt{letter-spacing:.01em}
+#sheet .th{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+#sheet .th button{height:2.2rem;border-radius:5px;font-size:.6rem;font-weight:600}
+#sheet .th button[data-th=""]{text-shadow:0 1px 2px rgba(0,0,0,.7)}
+/* ---- v2.9：图片放大 / 章节指示 / 全部页面 / 章节单 ---- */
+#lb{position:fixed;inset:0;z-index:120;display:none;background:rgba(2,3,4,.94)}
+#lb.on{display:block}
+#lbin{position:absolute;inset:0;overflow:auto;-webkit-overflow-scrolling:touch;
+display:flex;align-items:flex-start;justify-content:center;padding:2.6rem .4rem calc(2.4rem + var(--sab))}
+#lb img{display:block;max-width:100%;margin:auto;border-radius:4px}
+#lb.z img{max-width:none}
+#lb .lbx{position:fixed;top:calc(.55rem + var(--sat));right:calc(.55rem + var(--sar));width:2.3rem;height:2.3rem;
+border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(18,19,22,.72);color:#eee;
+font-size:1rem;cursor:pointer;z-index:2;line-height:1}
+#lb .lbt{position:fixed;left:0;right:0;bottom:calc(.7rem + var(--sab));text-align:center;color:#cfcac2;
+font-size:.72rem;opacity:.78;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.6);letter-spacing:.02em}
+.rdchip{position:fixed;left:calc(.75rem + var(--sal));bottom:calc(.8rem + var(--sab));z-index:44;
+display:flex;align-items:center;gap:.45rem;background:rgba(12,13,15,.82);border:1px solid rgba(255,255,255,.16);
+color:var(--fg);border-radius:999px;padding:.44rem .8rem;font-size:.78rem;cursor:pointer;
+box-shadow:0 3px 12px rgba(0,0,0,.3);max-width:min(60vw,17rem);backdrop-filter:blur(6px)}
+.rdchip b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.rdchip i{font-style:normal;color:var(--mute);flex:none;font-size:.72rem}
+.rdchip.hide{display:none}
+.rdchip:active{transform:scale(.97)}
+p.brief a{color:var(--fg);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--line)}
+p.brief a:hover{color:var(--acc);border-color:var(--acc)}
+.chipnav.chnum{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.2rem;margin-bottom:.2rem}
+.chipnav.chnum::-webkit-scrollbar{display:none}
+.chipnav.chnum a{flex:none;min-width:2rem;text-align:center}
+.chipnav.chnum a.on{color:var(--acc);border-color:var(--acc);font-weight:700}
+#nvsheet,#chs{position:fixed;inset:0;z-index:63;display:none}
+#nvsheet.on,#chs.on{display:block}
+#nvsheet .mask,#chs .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#nvsheet .panel,#chs .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:86vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(1rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+#nvsheet .grab,#chs .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#nvsheet .hd,#chs .hd{display:flex;align-items:center;gap:.5rem}
+#nvsheet .hd h3,#chs .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#nvsheet .hd .x,#chs .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#nvsheet .hd .x:hover,#chs .hd .x:hover{background:var(--sel);color:var(--fg)}
+#nvsheet .nv{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.6rem 0 .3rem}
+#nvsheet .nv a{display:flex;flex-direction:column;align-items:center;justify-content:center;
+padding:.9rem .3rem;border:1px solid var(--line);border-radius:12px;background:var(--card);
+color:var(--fg);font-size:.86rem;font-weight:600;text-decoration:none}
+#nvsheet .nv a:active{transform:scale(.97)}
+#nvsheet .nv a.on{border-color:var(--acc);color:var(--acc)}
+#chs .list{margin:.5rem 0 .3rem}
+#chs .list a{display:flex;gap:.6rem;align-items:baseline;padding:.52rem .55rem;border-radius:9px;
+color:var(--fg);text-decoration:none;border-bottom:1px dashed var(--line)}
+#chs .list a:last-child{border-bottom:0}
+#chs .list a i{font-style:normal;color:var(--mute);font-size:.74rem;flex:none;min-width:1.7rem}
+#chs .list a span{font-size:.87rem;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#chs .list a.on{background:var(--sel)}
+#chs .list a.on i,#chs .list a.on span{color:var(--acc);font-weight:600}
+/* ---- v2.9：剧情演出悬浮播放器 ---- */
+#pfwin{position:fixed;z-index:70;width:340px;height:280px;background:#000;border:1px solid var(--line);
+border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}
+#pfwin.dragging .pfspr{transition:none!important}
+#pfwin.dragging .pfbox{backdrop-filter:none}
+#pfwin.dragging .pfbg{transition:none}
+#pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:
+ radial-gradient(circle at 50% 30%,#141822 0%,#07090d 100%);cursor:grab;touch-action:none}
+#pfwin .pfstage.drag{cursor:grabbing}
+#pfwin .pfbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55;
+filter:brightness(.8);transition:background-image .3s,opacity .3s}
+#pfwin .pfbg.cg{opacity:1;filter:none;background-size:contain;background-repeat:no-repeat;
+background-position:center}
+#pfwin .pfspr{position:absolute;bottom:12%;height:72%;width:42%;background-size:contain;
+background-repeat:no-repeat;background-position:bottom center;transform:translateX(-50%);
+transition:left .28s,opacity .28s,filter .28s;will-change:left}
+#pfwin .pfspr.dim{opacity:.4;filter:brightness(.4) saturate(.85)}
+#pfwin .pfspr.lit{opacity:1;filter:brightness(1.06) drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+#pfwin .pfspr.none{opacity:0}
+#pfwin .pfspr.ghost{
+border-radius:16px 16px 0 0;display:flex;align-items:flex-end;justify-content:center;
+color:#8d97a8;font-size:.62rem;padding-bottom:6px;text-align:center;
+text-shadow:0 1px 4px rgba(0,0,0,.9)}
+#pfwin .pfbox{position:absolute;left:0;right:0;bottom:0;background:rgba(8,9,12,.8);
+padding:.4rem .6rem .5rem;backdrop-filter:blur(4px)}
+#pfwin .pfname{font-size:.72rem;font-weight:700;color:var(--acc);margin-bottom:.12rem}
+#pfwin .pftext{font-size:.8rem;line-height:1.55;color:var(--fg);min-height:2.4em;max-height:4.3em;overflow:hidden}
+#pfwin .pftext.pfnar{color:#b9c4d4}
+#pfwin .pfbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:.28rem;
+padding:.28rem .4rem;background:linear-gradient(rgba(0,0,0,.6),transparent);z-index:5}
+#pfwin .pfbar button{border:1px solid rgba(255,255,255,.25);background:rgba(15,16,20,.65);color:#eee;
+border-radius:7px;font-size:.72rem;padding:.18rem .45rem;cursor:pointer;font-family:inherit}
+#pfwin .pfbar button:hover{border-color:var(--acc);color:var(--acc)}
+#pfwin .pfbar .sp{flex:1}
+#pfwin .pfbar .minb,#pfwin .pfbar .xb{width:1.5rem;height:1.5rem;padding:0;text-align:center}
+#pfwin .pfprog{position:absolute;top:.34rem;left:.4rem;font-size:.66rem;color:#aeb6c2;z-index:5;
+text-shadow:0 1px 3px rgba(0,0,0,.7);pointer-events:none}
+#pfwin .pfrs{position:absolute;right:0;bottom:0;width:18px;height:18px;cursor:nwse-resize;z-index:6;
+background:linear-gradient(135deg,transparent 50%,rgba(255,255,255,.5) 50%)}
+#pfmin{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(7.6rem + var(--sab));z-index:69;
+border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;
+padding:.4rem .85rem;font-size:.78rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25);display:none}
+body.pfnovel .pfmark{background:var(--sel);border-radius:8px;box-shadow:0 0 0 2px var(--sel)}
+html.prehide body{visibility:hidden}
+html.prehide body{visibility:hidden}
+body.pfnovel #pfwin .pfbox{display:none}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><div class="navs"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html" class="on">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div><div class="acts"><button onclick="pfToggle()" title="剧情演出：悬浮播放器（可拖动 / 缩放 / 最小化）">▷</button><button onclick="openNav()" title="全部页面">☰</button><button onclick="openBM()" title="书签">☆</button><button onclick="openSheet()" title="阅读设置：字号 · 配色 · 说话人颜色">Aa</button></div></div></div>
+<div class="wrap">
+<nav class="crumb"><a href="../index.html">目录</a><span>›</span><a href="../密录/index.html">干员密录</a></nav>
+<header class="top chhead"><img class="portrait" src="../images/portrait/2d2040aaf5.webp" alt=""><div><h1>古米 · 干员密录</h1><p class="sub">2 篇 · 8767 字 · <a href="../干员/古米.html">干员档案</a></p></div></header>
+<section class="ch" id="m1"><h2>密录 1<span class="meta"> · 4687 字</span></h2><p class="note"><span class="nl">小结</span>爸爸妈妈说，他们不想错过我的成长。所以不管有多难，都会努力争取，至少在重要的日子里，能陪在我身边。 爸爸妈妈说，他们想让我了解他们的生活，所以会记录下来，留给我，在我想念他们的时候可以有更多陪伴。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b>拉达、罗德岛干员、乌萨斯平民</b> 等 8 人<span class="sep">｜</span><em>「“原来拉达的爸爸妈妈是很了不起的研究者，之前真是对不起呀。”」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E5%8F%A4%E7%B1%B3/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/1" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/古米.html"><img src="../images/portrait/2d2040aaf5.webp" alt="古米" loading="lazy"><span>古米</span><em>重装</em></a><a class="art" href="../干员/真理.html"><img src="../images/portrait/fec369bd18.webp" alt="真理" loading="lazy"><span>真理</span><em>辅助</em></a></div>
+<figure class="scene"><img src="../images/bg/86e3ccfa81.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>发绳、水杯，还有这个抱枕……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>这些都要带走！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>这本书也带上，安娜姐肯定会高兴的。还有这个播放器……索尼娅姐听歌用得上……！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>嗯？这张照片是……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>这是……初等学校毕业那天，爸爸妈妈特地回家我们三个人一起拍的……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>爸爸、妈妈……</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>拉达，差不多了吗？</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>抱歉，虽然也想让你再多待一会，但我们不好在乌萨斯久留，万一被查出身份就糟糕了。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>车队留给我们的时间不多，得抓紧了。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>啊，对不起，我很快就好了！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>收拾东西比预想的要多花了一点时间，这里变得有一点点乱，很多东西都找不到了。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>唉，那群整合运动……当初在城区乱来一气，这都干的什么事儿啊。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>拉达你接下来打算怎么办？还有什么想去的地方吗？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>嗯……已经没有什么了！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>奶奶过世之后，原本我就是一个人住，所以没关系了，只要把东西收拾好就可以出发啦！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>这样啊……这个年纪就独自生活，真不容易。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>欸嘿嘿，还好啦，早就已经习惯了。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>奶奶教了我怎么烹饪，之后好几年都是拉达做饭给奶奶吃哦！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>真了不起。我听圆规他们几个提过，说来了个会做咱们老家当地特色菜的小姑娘，可惜还没有机会尝到……</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>……不过，拉达，说真的，你真的决定了要和我们一起走吗？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>怎么啦，忽然好严肃地问这种问题……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>嗯，我已经决定了！要和索尼娅姐她们在一起！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>哈哈，你们几个的感情还是那么好。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>但……我想问的不是这个。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>你看，虽然现在是把边缘的地块暂时让其他城市收容，市民也只能暂居在收容区的安置所，但很多事都在逐渐恢复秩序。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>切尔诺伯格迟早会被重建，再等一阵子，回到这里生活也是一个选择。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……嗯……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>其实……我还不确定，现在只是想和姐姐们在一起，但是之后的事……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>尖针大叔，我有的时候也会想，如果姐姐们都决定要离开了，安娜姐也好，索尼娅姐也好，都找到了自己要做的事……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>那拉达……之后拉达能去哪里呢？</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>抱歉，这个问题我没法替你回答，这需要你自己考虑。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>拉达，你和安娜她们的情况不太一样，虽然你说自己并不清楚父母的具体工作地点，就连档案馆也没有留下记录……</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>但如果申请的话，罗德岛也可以帮忙去找……</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>我觉得可以不用这么仓促地决定。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……才不是仓促决定呢！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>呃。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>我知道尖针大叔是在替我担心，可是……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>可是现在我只想陪着姐姐们……只要能大家都在一起，去哪里都可以！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>以后的事情……拉达也不知道，拉达没有想过……</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>拉达……</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>可是，你的父母……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>爸爸妈妈……爸爸妈妈在外面工作，本来就很少回家，也不能告诉拉达工作地点，就连信都很少写……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>就算没有那些坏人袭击城市，我也已经好久好久没有见过爸爸妈妈了。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……</p>
+<figure class="scene"><img src="../images/bg/0c2daae140.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="10"><b class="nm">温柔的女性</b>拉达，爸爸妈妈要出去工作了。</p>
+<p class="dlg" data-c="9"><b class="nm">沉稳的男性</b>拉达在家要听奶奶的话，做个乖孩子等着我们回来，好吗？</p>
+<p class="dlg" data-c="6"><b class="nm">年幼的女孩</b>……爸爸，妈妈，又要丢下拉达了吗？</p>
+<p class="dlg" data-c="6"><b class="nm">年幼的女孩</b>呜……呜呜……</p>
+<p class="dlg" data-c="6"><b class="nm">年幼的女孩</b>爸爸妈妈不要走，拉达不想做没有爸妈的孩子……呜……</p>
+<p class="dlg" data-c="10"><b class="nm">温柔的女性</b>……拉达……</p>
+<p class="dlg" data-c="9"><b class="nm">沉稳的男性</b>快要到出发时间了。</p>
+<p class="dlg" data-c="9"><b class="nm">沉稳的男性</b>拉达，爸爸妈妈必须要走了。</p>
+<p class="dlg" data-c="6"><b class="nm">年幼的女孩</b>呜……呜哇啊啊啊啊啊！</p>
+<p class="dlg" data-c="6"><b class="nm">年幼的女孩</b>不要走！爸爸妈妈不要走……！</p>
+<p class="dlg" data-c="6"><b class="nm">年幼的女孩</b>不要丢下拉达……</p>
+<figure class="scene"><img src="../images/bg/86e3ccfa81.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……所以，拉达想去哪里都可以自己决定！才没有人会在意呢！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>一定是这样！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>这、这样啊……</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>（这小姑娘现在是在……闹别扭？看起来气鼓鼓的。）</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>好吧，你暂时跟着我们一起也好……至少现在这情况，也不能放心让你这个年纪的孩子一个人在这里生活。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>如果没有别的地方想去，就像索尼娅那姑娘一样，暂时留在罗德岛也行。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>唔，像索尼娅姐一样当干员？拉达没想过……</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>当干员可不轻松哦。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>那等你收拾好东西，我们就出发？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>嗯！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>再等一下下就好！那口锅拉达也想带上……！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>还要带？可不要超重了啊……</p>
+<figure class="scene"><img src="../images/bg/a48afb81bf.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>总算是出城了。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>前面就是约好的碰头地点，我们来得还算及时。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>谢谢你，尖针大叔！包裹实在装不下这些厨具，真是太麻烦你了！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>没事，这点东西小意思，反正背锅这事也不是头一回了……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>？</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>没什么，你别在意……哎，小心！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>哇！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>拉达！没事吧？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>没事没事……</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>……拉达？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>咦？</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>皇帝在上，真的是你！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>是……波琳娜奶奶！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>是认识的人？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>嗯！是一直很照顾我的邻居奶奶！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>波琳娜奶奶，你没事真是太好了！</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>这句话该我说才对！</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>拉达，幸好你没事，当时听说学生们都被关在学校，之后又到处都找不到你，可把我们都急坏了！</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>你这段时间都上哪儿去了？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>我和学校里的姐姐们在一起，有罗德……不对，是有好心人救了我们啦。</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>好心人……？是说旁边的这位先生吗？</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>你好，波琳娜大娘。</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>……你好。</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>（没见过的生面孔，怪模怪样的……）</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>（我说拉达啊，救你们的人没问题吗，你可不是被骗了吧？！）</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>（没有啦，尖针大叔真的是特别好的好人！）</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>……咳咳。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>好、好啦！比起这个，波琳娜奶奶现在怎么样？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>当时那群坏人没有伤到大家吧，杰尼亚大叔呢？克拉拉姐姐呢？</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>哎，没事，大家都没事。</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>我们那一片的警察行动得早，带着我们躲进了荒地里避难，这才逃过一劫。</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>你杰尼亚叔后来也带人到学校去找过你们，但那里没人，我们只好先离开……</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>幸好你没事啊，拉达，真是皇帝陛下保佑！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>才不是皇帝保佑我们呢，明明是拉达和姐姐们相互保护……</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>嗯？拉达，你刚刚说什么？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……没什么！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>别担心，波琳娜奶奶，我没事啦，我现在很强哦！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>如果有坏人敢来欺负大家，一定要告诉拉达，拉达来帮大家把坏人都打跑！</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>哈哈，我们小拉达现在这么可靠啦！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>哼哼，拉达还会变得更强，更可靠的！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>到时候那些破坏城市的坏人一个都逃不掉，拉达会拿平底锅把他们都拍扁！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>你说的平底锅……该不会是我背着的这一口吧？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>是哦！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>……很不错的理想。加油。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>拉达，时间差不多了，我们该走了。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>啊，好的！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>那波琳娜奶奶，我要先走了……</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>走？等一下，拉达，你不是来找我们的吗？你、你怎么还要离开？</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>虽然我们现在是只能在收容区暂住，但那里条件也还算可以，可能再等一阵子，原本的房屋也会开始重建……</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>拉达，你的家不就在这吗？你要走到哪里去？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>我的家……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>波琳娜奶奶……能遇到奶奶拉达好开心，但是，但是！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>但是拉达现在更想和姐姐们待在一起……安娜姐，索尼娅姐，还有娜塔莉娅姐和罗莎琳姐，拉达不想和大家分开。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>和姐姐们分开的话，拉达……不知道自己还能做什么，会很害怕……</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>拉达……</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>要是没地方去，那就回家，和我们一起。我们回家，好不好？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>波琳娜奶奶，房子毁了，爸爸妈妈不会回来，拉达在这里已经没有家了……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……但是没事的，放心吧波琳娜奶奶，拉达要去的地方很安全的！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>会有很多很好的人，大家都会对拉达很好！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>对吧，尖针大叔？</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>嗯，至少安全还是可以保证的。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>我们还不至于让像拉达这个年纪的学生面对什么太危险的状况。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>哇……索尼娅姐听到这句话，肯定会生气。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>她都已经决定要申请成为正式干员啦，好像连代号都已经想好了耶！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>饶了我吧，这话我可不敢当她的面说。</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>……</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>看来你已经下定决心了……好吧，那我就不多问了，记得要写信回来啊！</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>只要你安全，那我和你杰尼亚叔也能稍微放心了。你出去看看也好，能平安就好……等咱们城市重新建起来了，到时候再回来也不迟……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>嗯……</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>等等，拉达！</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>还有东西要给你！我就盼着哪天能找到你，所以一直随身带着。</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>这个给你，这是你爸妈前几年走之前托我们家代为保管的。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……欸？爸爸妈妈的东西？</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>本来是说等你中学毕业，那时候他们如果没能赶回来，就托我们把这个转交给你。</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>但你要走了，之后也不知道什么时候才能再见一面，我觉得还是现在给你比较好。你可一定要收好了。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>这个盒子里面装着什么？这是……录像带？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>还有照片……是初等学校毕业时的合照，上面还写着我和爸爸妈妈的名字……</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>这应该是给你的礼物吧？</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>出了这么大的事，也不知道你父母在外头得到消息了没。唉，这么些年了，信都不往家里寄几封，真不像话！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>——不是的！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>爸爸妈妈只是、只是工作太忙了……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>唉，你能这么想就最好了。</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>你爸妈……他们的工作，听说也不简单。比起咱们这的事，说不定还要更难。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……？！</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>当年你奶奶还在的时候，有时担心得紧了，就会来和我说两句，唉……说是研究啥东西，但哪有这样连亲人的面都不给见的呢？</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>总之，拉达你要自己好好照顾自己，不管去哪儿，都记得给奶奶报个平安。</p>
+<p class="dlg" data-c="5"><b class="nm">乌萨斯平民</b>不耽搁你们的时间了，快去吧。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>爸爸，妈妈……</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>你还好吗，拉达？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……没事，没事的。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>只是……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>尖针大叔，我……我或许，想到之后要做什么了！</p>
+<figure class="scene"><img src="../images/bg/0c2daae140.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="9"><b class="nm">沉稳的男性</b>拉达，好孩子，别哭。</p>
+<p class="dlg" data-c="9"><b class="nm">沉稳的男性</b>爸爸妈妈是在做对我们乌萨斯很重要的工作，所以不能常回来陪着拉达，也没有办法经常写信回来……</p>
+<p class="dlg" data-c="9"><b class="nm">沉稳的男性</b>但拉达绝对不是没有爸妈的孩子，你是爸爸妈妈的宝贝。</p>
+<p class="dlg" data-c="6"><b class="nm">年幼的女孩</b>可是，可是……其他小朋友都说……</p>
+<p class="dlg" data-c="6"><b class="nm">年幼的女孩</b>说拉达是没人要的小孩……</p>
+<p class="dlg" data-c="10"><b class="nm">温柔的女性</b>怎么会呢？爸爸妈妈都很爱拉达，其他的小朋友只是一时误会了。</p>
+<p class="dlg" data-c="10"><b class="nm">温柔的女性</b>拉达，我们或许会一时分离，会无法见面，无法通信……可能在我们想念彼此时，只有一点点回忆能够支撑我们继续走下去。</p>
+<p class="dlg" data-c="10"><b class="nm">温柔的女性</b>没有办法陪着你长大，是爸爸妈妈的错。但是不要忘记，拉达，不要忘记爸爸妈妈会永远爱你。</p>
+<p class="dlg" data-c="10"><b class="nm">温柔的女性</b>不管我们身在何方，不管未来拉达你选了什么样的路……</p>
+<p class="dlg" data-c="9"><b class="nm">沉稳的男性</b>我和妈妈都会支持你。</p>
+<p class="dlg" data-c="9"><b class="nm">沉稳的男性</b>只要有机会，我们就一定会回到你身边。</p>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">小的时候，周围有孩子笑话我是没有爸妈的野小孩。</p>
+<p class="nar">我很难受，哭着告诉了难得回家的爸爸妈妈。</p>
+<p class="nar">那之后不久，不知道为什么，小朋友们就再也没有这么笑话过我。隔壁的姐姐会轻轻摸我的头，和我说：</p>
+<p class="nar">“原来拉达的爸爸妈妈是很了不起的研究者，之前真是对不起呀。”</p>
+<p class="nar">我的爸爸妈妈，很了不起。</p>
+<p class="nar">但是我很少能见到他们。</p>
+<p class="nar">初等学校毕业那一天，爸爸妈妈回来了。</p>
+<p class="nar">我和爸爸妈妈一起参加毕业典礼，一起拍照，一起去很多地方玩……</p>
+<p class="nar">爸爸妈妈说，他们不想错过我的成长。所以不管有多难，都会努力争取，至少在重要的日子里，能陪在我身边。</p>
+<p class="nar">爸爸妈妈说，他们想让我了解他们的生活，所以会记录下来，留给我，在我想念他们的时候可以有更多陪伴。</p>
+<p class="nar">……那是不是只要我继续成长，就可以和爸爸妈妈再见面？</p>
+<figure class="scene"><img src="../images/bg/a9d396e491.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>哼哼~哼哼哼~</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>真理姐，拍下来了吗？拍下来了吗？我终于通过测试啦！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>等等，拉达，你跑慢点……！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>呼……好了，都帮你拍下来了。但是你怎么会突然开始想要拍生活记录了？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>嗯……因为要多存一点我成长的记录，是一份秘密惊喜哦！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>……？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>啊，对了真理姐！现在我已经通过测试了，已经和姐姐们一样是正式干员了！要记得叫代号才行啦！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>古米！我的代号叫作古米！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>好，古米。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>……有点不习惯。拉达，这么说的话，你的自称也得纠正过来才行。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>对哦……！我都忘记了！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米一定会加油的，一定会保护姐姐们，还有罗德岛的大家！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>早啊，拉达，安娜。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>早上好。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>尖针大叔！早上好！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>不能再叫拉达了，古米有代号了，是正式干员了！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>哈哈，那真不错，恭喜你啊。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>对了尖针大叔，古米有个问题想问！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>嗯？什么问题，你说说看。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>罗德岛……有学校吗？古米可以继续读书吗？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>古米……？怎么突然提起这个……</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>学校这么正式的机构肯定是没有啦，不过培训课程，还有基础教育的课程还是有的。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>真的？那就是可以继续读书的意思喽！</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>当然。你这么积极，教课的老师看到你一定会很欣慰。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>其实就算你不提，我估计之后也会有专门负责的干员来通知你们。</p>
+<p class="dlg" data-c="12"><b class="nm">罗德岛干员</b>博士特地打过招呼，要盯着你们好好读书，到时候你们想跑估计都跑不掉！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>……凛冬肯定要头疼了。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>哈哈哈凛冬姐大战教头！</p>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>爸爸妈妈……拉达现在在叫罗德岛的地方生活。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>虽然，虽然还会有一些不习惯的事情，也会有一些，想起来会害怕的事……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>但是和姐姐们一起的话，拉达相信一切都会变好的！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>爸爸，妈妈，你们也要努力工作，我会给波琳娜奶奶写信，告诉奶奶罗德岛的联系方式……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>如果你们写信回来，或者直接回来找我了，波琳娜奶奶会告诉你们我去了哪，然后我们就可以在罗德岛见面啦！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……把我丢下这么久，在我最害怕的时候也没有出现，我也是会生气的！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>很生气很生气，没有那么容易就原谅你们，到时候见了面，可能会和你们吵架……！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>嗯……但是吵完之后，我们也还是一家人，对吧？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>要是爸爸妈妈很忙，抽不出时间……这次就换拉达去找你们，去见你们！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>不过现在的我还不行。现在的拉达，变了很多，可能会吓到爸爸妈妈……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>我会把那些……那些不太好的习惯都克服掉！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>这里有很多人会帮拉达一起克服，安娜姐她们也会一起……我们一定都会忘掉那些不好的事，我们都会振作起来！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>等着我哦……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>拉达一定会继续努力长大的！</p>
+<p class="nar">}}</p>
+</section>
+<section class="ch" id="m2"><h2>密录 2<span class="meta"> · 4080 字</span></h2><p class="note"><span class="nl">小结</span>真理牵起古米的左手，凛冬拉起右边那只。小熊们手拉着手，头挨着头，即使被他人的鬓发扫得面颊发痒，也没有人退开。 满地狼藉中，乌萨斯学生自治团的孩子们亲密地聚在一起。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b><a href="../干员/古米.html">古米</a>、<a href="../干员/真理.html">真理</a>、<a href="../干员/凛冬.html">凛冬</a></b> 等 8 人<span class="sep">｜</span>涉及 <b>凯尔希</b><span class="sep">｜</span><em>「虽然凯尔希医生说会很难，但我还是想去试一试！」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E5%8F%A4%E7%B1%B3/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/2" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/古米.html"><img src="../images/portrait/2d2040aaf5.webp" alt="古米" loading="lazy"><span>古米</span><em>重装</em></a><a class="art" href="../干员/真理.html"><img src="../images/portrait/fec369bd18.webp" alt="真理" loading="lazy"><span>真理</span><em>辅助</em></a><a class="art" href="../干员/凛冬.html"><img src="../images/portrait/f8c04caf1b.webp" alt="凛冬" loading="lazy"><span>凛冬</span><em>先锋</em></a><a class="art" href="../干员/早露.html"><img src="../images/portrait/fddccbc31e.webp" alt="早露" loading="lazy"><span>早露</span><em>狙击</em></a><a class="art" href="../干员/烈夏.html"><img src="../images/portrait/8c04a24d4d.webp" alt="烈夏" loading="lazy"><span>烈夏</span><em>近卫</em></a></div>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">古米有很多回忆。</p>
+<p class="nar">好的，坏的。</p>
+<p class="nar">快乐的，悲伤的。</p>
+<p class="nar">还有不管怎么样都忘不掉的。</p>
+<figure class="scene"><img src="../images/bg/69c2780339.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="2"><b class="nm">男学生</b>她们在这里！</p>
+<p class="dlg" data-c="2"><b class="nm">男学生</b>快点过来，她们逃不了了……她们有食物！</p>
+<p class="dlg" data-c="13"><b class="nm">安娜</b>拉达，小心！</p>
+<p class="dlg" data-c="3"><b class="nm">索尼娅</b>啧，一群臭虫！安娜，拉达，到我身后来！</p>
+<p class="dlg" data-c="3"><b class="nm">索尼娅</b>好啊，你们胆子不小，来啊，我看谁敢上前！</p>
+<p class="dlg" data-c="7"><b class="nm">罗莎琳</b>好痛啊，怎么又来了，我胳膊还没好全呢。</p>
+<p class="dlg" data-c="7"><b class="nm">罗莎琳</b>喂，索尼娅，我们要不要比比看，谁能解决掉更多人？</p>
+<p class="dlg" data-c="3"><b class="nm">索尼娅</b>少说废话……小心！</p>
+<p class="dlg" data-c="10"><b class="nm">娜塔莉娅</b>哎呀，在这种时候走神可不好。</p>
+<p class="dlg" data-c="10"><b class="nm">娜塔莉娅</b>两位将军，要专心啊。</p>
+<p class="dlg" data-c="13"><b class="nm">安娜</b>呼……好险。</p>
+<p class="dlg" data-c="13"><b class="nm">安娜</b>索尼娅，罗莎琳，小心身后。</p>
+<p class="dlg" data-c="3"><b class="nm">索尼娅</b>谢了。</p>
+<p class="dlg" data-c="7"><b class="nm">罗莎琳</b>敢偷袭我，看来你们是做好准备了吧！</p>
+<p class="dlg" data-c="6"><b class="nm">女学生</b>不、不要慌，别被她们吓到，她们只有这么点人……</p>
+<p class="dlg" data-c="2"><b class="nm">男学生</b>对，她们只有这么点人！别给她们机会喊救援，我们一起上，一定没问题！</p>
+<p class="dlg" data-c="3"><b class="nm">索尼娅</b>嘁。</p>
+<p class="dlg" data-c="10"><b class="nm">娜塔莉娅</b>（怎么办？对面说得对，我们人数不占优势。）</p>
+<p class="dlg" data-c="13"><b class="nm">安娜</b>（……只能想办法冲出去了。）</p>
+<p class="dlg" data-c="6"><b class="nm">女学生</b>对不起啊，但是……我们也没有办法，我们必须要拿到食物……</p>
+<p class="dlg" data-c="6"><b class="nm">女学生</b>我不想挨饿……我不想在这种地方饿死啊！</p>
+<p class="dlg" data-c="2"><b class="nm">男学生</b>别给她们逃走的机会，把门堵住！</p>
+<p class="dlg" data-c="2"><b class="nm">男学生</b>我们上！</p>
+<p class="dlg" data-c="3"><b class="nm">索尼娅</b>咳、咳咳，这群混账，没完没了！</p>
+<p class="dlg" data-c="7"><b class="nm">罗莎琳</b>你该不会撑不住了吧？</p>
+<p class="dlg" data-c="7"><b class="nm">罗莎琳</b>呸。哎，我好像掉了一颗牙。</p>
+<p class="dlg" data-c="3"><b class="nm">索尼娅</b>你——</p>
+<p class="dlg" data-c="10"><b class="nm">娜塔莉娅</b>等等，他们人数不对！</p>
+<p class="dlg" data-c="13"><b class="nm">安娜</b>索尼娅，小心！！</p>
+<p class="dlg" data-c="3"><b class="nm">索尼娅</b>——！</p>
+<p class="dlg" data-c="2"><b class="nm">男学生</b>把食物交出来！！</p>
+<p class="dlg" data-c="2"><b class="nm">男学生</b>呃啊啊啊！</p>
+<p class="dlg" data-c="2"><b class="nm">男学生</b>咳……呃……</p>
+<p class="dlg" data-c="2"><b class="nm">男学生</b>（倒地抽搐）</p>
+<p class="dlg" data-c="13"><b class="nm">安娜</b>拉达……？</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>……</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>不许对索尼娅姐动手。</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>不许……</p>
+<p class="dlg" data-c="6"><b class="nm">女学生</b>啊！</p>
+<p class="dlg" data-c="6"><b class="nm">女学生</b>她疯了……！</p>
+<p class="dlg" data-c="2"><b class="nm">男学生</b>她把安德烈的脖子砸断了！小心，小心！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>拉达……拉达要保护大家……！</p>
+<p class="dlg" data-c="1"><b class="nm">拉达</b>不许你们伤害姐姐们！！</p>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">古米有很多回忆。</p>
+<p class="nar">好的，坏的。</p>
+<p class="nar">快乐的，悲伤的。</p>
+<p class="nar">还有不管怎么样都不愿意再想起的。</p>
+<p class="nar">古米伤害了别人。</p>
+<p class="nar">到底是为了保护姐姐们，还是为了自己不受伤呢？</p>
+<p class="nar">古米分不清。</p>
+<p class="nar">但古米……古米已经不想再伤害任何人了。</p>
+<p class="nar">……</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>……米。</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>古米？</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>怎么在这种地方睡着了……</p>
+<figure class="scene"><img src="../images/bg/f33aa0581f.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>醒一醒，古米。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>唔……呼啊……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>醒一醒，古米。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>怎么脸色这么差，伤口还痛吗？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>好像做了个噩梦……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>伤口已经一点都不痛了，真理姐别担心，古米没事的。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>那就好。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>唔？真理姐？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>怎么不说话，是要出发了吗？古米随时都可以走，凛冬姐和烈夏姐呢？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>不是，还没到出发时间，还可以再休息一下。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>其他人出去探路，应该过一会就回来了。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>那古米也去帮忙！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>等等！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>哎？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>等一下，古米，你别乱动。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>你的伤没有你说的那么轻巧吧。别乱动，我给你重新上一次药。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>其实真的没有很严重啦。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>真的！古米保证！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>只是，只是稍微有一点点痛……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>乖乖别动。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>好的真理姐！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>……好多伤口。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>之前的伤，疤痕已经有点淡了。今天这一道伤口不知道会不会留下印记。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>希望不要。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>医疗部的姐姐们会给古米超级好用的药膏，每天涂一涂，一定能把不好看的伤疤都消除掉！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>是啊，身上的伤这一年多来都治得差不多了。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>但是……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>但是？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>古米，刚刚我们被那群赏金猎人袭击的时候，其实你是可以不受伤的吧？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>为什么没有继续追击？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>最后一击的时候，你的手顿住了，你在犹豫……这很危险，古米。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>可是，可是古米……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米没有办法……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>……古米……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>其实坚雷教官也和我提过你的习惯问题。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>教官……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>你在害怕，对吗？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……嗯。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米很害怕。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>第三下，古米控制不住自己……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米会想起、想起在学校的时候，晚上会做噩梦，就算开着小夜灯也没有用。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>我……知道，你睡不着，就会不断翻身。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>我知道，凛冬也知道，这件事只能靠你自己克服，所以我们不会多说什么……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>嗯……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>但是古米，我们都很担心你。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米在努力……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>嗯，你很努力。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>你是我们之中最坚强的那一个。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>古米现在已经不需要小夜灯，也可以睡着了，对吧？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>虽然有的时候还是会跑来找我和凛冬。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>嗯……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米要努力长大，努力把不好的习惯都改掉。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米问了阿米娅和凯尔希医生，医生说，古米的爸爸妈妈在做很危险的工作，想要见到爸爸妈妈会很难很难。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>你想去找他们吗？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>想。但是现在还不行。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米不希望爸爸妈妈看到古米现在的样子。见面的时候，不希望爸爸妈妈觉得古米是个坏孩子……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>所以现在还不行。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>……你不是坏孩子，古米。你是在保护我们。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>但是、但是——</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米还是做不到……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米控制不住自己，会伤害到别人。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>真理姐，古米到底该怎么做？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>……会有办法的。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>就算一时改不过来，也没有关系。我们都在你身边，古米。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>我们都陪着你，别害怕。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……真理姐……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>嗯！有姐姐们在，古米什么都不怕！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>好了，勇敢的小熊，别再让自己受伤！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>哎呀痛，别戳别戳，痛啊真理姐。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>现在知道痛了？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>药涂好了，凛冬她们差不多也该回来了。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>我们一起去看看。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>嗯！</p>
+<figure class="scene"><img src="../images/bg/791a545650.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>你们休息好了？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>凛冬姐，古米已经没事了！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>伤口已经处理好了，应该不影响行动。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>你们那边怎么样？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>前面的村子不太对劲，太安静了。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>可能还是那拨赏金猎人在搞鬼，一会大家都小心点。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>明明只是寻找走丢孩子的任务而已，哎呀，真是出乎意料。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>怎么就惹上那些赏金猎人了呢。</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>啊？是对方先挑衅的吧！</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>那群混账还绑了两个孩子！我们要找的不就是孩子吗？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>行了，既然碰上了，就没有现在回头不管的道理。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>之前被他们逃了，这次可不会这么简单……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>要小心些，那些人不好对付。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>他们手上有孩子在，不能太过刺激他们。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>如果坏人再出现，就由古米来保护姐姐们！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>放心吧，古米会把坏人都打趴！</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>但是，万一他们不出现呢？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>嗯……揪出来？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>真麻烦……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>我有一个想法……</p>
+<figure class="scene"><img src="../images/bg/fd56628ba2.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>你好——</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>请问有人吗——</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>你好——</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>唔。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>好像没有人在……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>嗯，看来这次是调查不到什么了。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>差不多了，我们回去吧。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>这可没办法交差啊，看来只能下次拜托其他干员再来一趟了。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>嗯……下次应该就是经验丰富的前辈们来了吧？</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>是、是啊！</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>我听说，那什么……哦对，有个超级强也当赏金猎人的前辈，据说能徒手拆、拆大楼！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>（叹气）</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>（罗莎琳，演得太差了……）</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>（我不擅长这种的啊！！）</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>走啦走啦！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>前辈们一定能把坏人都抓出来的！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>——！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>（有声音，来了！）</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>古米，小心！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>呼！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>挡下来了！</p>
+<p class="dlg" data-c="3"><b class="nm">沉默的赏金猎人</b>……</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>少多管闲事，小家伙们。</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>你们会后悔。</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>哈，我还从来没后悔过，有本事就试试啊！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>和他们废什么话。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>喂，我问你们，这里就你们几个人吗？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>你们把这个村子的人怎么了，之前被你们绑走的两个孩子现在在哪！</p>
+<p class="dlg" data-c="3"><b class="nm">沉默的赏金猎人</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">沉默的赏金猎人</b>……</p>
+<p class="dlg" data-c="3"><b class="nm">沉默的赏金猎人</b>……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>（……完全不说话耶。）</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>看来只能强行让他们说话了。</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>哦！要动手了吗！</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>虽然说得好像很轻松……但是大家应该知道这和之前的模拟训练不一样吧？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>没问题！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米会保护大家的！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>呜！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>好重……！不过，古米可以撑住！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>喝啊！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>哈！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>（停顿）</p>
+<p class="dlg" data-c="3"><b class="nm">沉默的赏金猎人</b>——！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>唔呃！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>古米！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>啧，给我闪开！</p>
+<p class="dlg" data-c="3"><b class="nm">沉默的赏金猎人</b>呃……</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>可恶，还差一点……</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>差一点我就能打倒这家伙了！</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>不可以东张西望哦。</p>
+<p class="dlg" data-c="2"><b class="nm">赏金猎人</b>唔！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>真理姐！站到古米身后来！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>休想……突破古米这一关！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>小心，古米！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>我会让他们慢下来……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>凛冬，趁现在！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>哦！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>小菜一碟。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>说大话可不好，明明气喘吁吁的。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>凛冬姐！！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>你受伤了！是、是刚刚替古米挡的那一下？！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>都是古米不好……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>烦，少哭哭啼啼的。</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>就是，就是，一看就是她自己大意了，不是古米你的问题啦！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>但是……！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>比起这个，现在还有其他事情要解决。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>喂，怎么样，现在就剩下你一个人了。</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>快说，这个村子怎么回事，还有你们抓走的两个孩子在哪。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>不说的话……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>不说的话，就、就把你的牙齿和头发都拔掉！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>（……那倒也不必。）</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>哼，几个小崽子……</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>你嘴巴放干净点！</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>就算你们打得过几个人又如何？</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>你们的目的是找那几个小孩？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>没错！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>赶快老实交代！</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>哈，天真。</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>可惜了，这里知道那些小孩下落的只有我。</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>只要我不开口，你们就不可能找到他们……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>拒不开口对你也没什么好处。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>我猜，这种时候，一般都是要开始谈条件了。</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>……</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>你们先放了我们。</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>那两个小孩我们会送回村子，至于其他的，你们不要多管闲事。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>这就是你要说的？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>不好意思——我拒绝。</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>现在是你挨打，凭什么和我们谈条件？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>就是就是！</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>（他也沉默了……）</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>（不会真的咬死不说吧？）</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>（有点难办，总不至于真的要逼供……）</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>再抽他两巴掌不就结了！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>啊，说得太大声了啦，凛冬姐！</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>……</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>居然敢小看我……</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>——该死的熊崽子！</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>小心！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>凛冬姐！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>什么——？！呃啊……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>你卑鄙……！</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>卑鄙？</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>手段只要有用就好！</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>去死吧！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>索尼娅！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>——</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>该死，你这小鬼！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>咳，呃……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>不许……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>不许伤害索尼娅姐……！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>还差一下……！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>等等，古米！我没事，别冲动！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>我们还要问出孩子们的下落！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>——！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>我、我——</p>
+<p class="dlg" data-c="13"><b class="nm">阴沉的赏金猎人</b>……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>古米……还好吗？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>好惨，他死了吗？</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>没有，他还活着。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>……</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>亲爱的罗莎琳，可以麻烦你帮我把这位先生抬到那边去吗？我要帮他止血，顺便让他“清醒”过来。</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>没问题是没问题……但你干嘛突然这样喊我，怪吓人的。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>好了好了，过来吧。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>凛冬姐，伤口……在流血，我、我帮你包扎！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……对不起……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>对不起，凛冬姐，真理姐。古米……又闯祸了……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>别说傻话。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>你闯什么祸了？你是救了我，我谢你还来不及。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>可是……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>没有可是。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>古米，你在害怕，但还是保护了我们。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>说得好。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>况且……古米，我清楚你的力气有多大。如果你真的全力打中对方的脑袋，他现在早就该没气了。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>那、那他——</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>放心，人没事。</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>能不能再敲他一次，直接把他敲醒？</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>没事……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米、古米控制住了？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>你控制住了。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>最后的那一下，你明明已经挥出去了，但是又收住了力道，我看得很清楚。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>古米。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>来。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>还有凛冬，也过来。</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>不叫上我们？</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>这是要玩什么？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>吵死了，你别挤我！</p>
+<p class="nar">满地狼藉中，乌萨斯学生自治团的孩子们亲密地聚在一起。</p>
+<p class="nar">真理牵起古米的左手，凛冬拉起右边那只。小熊们手拉着手，头挨着头，即使被他人的鬓发扫得面颊发痒，也没有人退开。</p>
+<p class="nar">古米将脑袋挤在同伴中间，用额头轻轻碰碰同伴的前额，就像是她们一直以来玩耍时做的那样。</p>
+<p class="nar">然后她获得了一个亲密的回撞。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>古米，还记得我之前说的吗？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>你已经做得很好了。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>别怕，我们都陪着你。</p>
+<p class="dlg" data-c="7"><b class="nm"><a href="../干员/烈夏.html">烈夏</a></b>没错没错，小古米做得真不错！最后那一下挡得漂亮！</p>
+<p class="dlg" data-c="4"><b class="nm"><a href="../干员/早露.html">早露</a></b>呵呵，已经快要比还控制不住自己脾气的某人要强咯。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>啥？你说谁？！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>噗。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>凛冬姐别跳起来，小心伤口！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米、古米……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米真的……做到了？真的没、没用全力？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/凛冬.html">凛冬</a></b>没有。你做到了。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>我们一会就能把对方叫醒，然后问出那些孩子的下落。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>放心，我会让他说出来的。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/真理.html">真理</a></b>古米，你不仅保护了我们，还救了那几个孩子。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>古米……控制住了……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……古米做到了……！</p>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>要带上这个，还有这个……嗯，多带点小面包！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>呼，背包终于收拾好了。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>爸爸妈妈，拉达马上要准备去找你们了！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>虽然凯尔希医生说会很难，但我还是想去试一试！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>对了，拉达现在每次打人的时候已经不会再有停顿……也不会完全控制不住第三下的力气了！</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>不会再让姐姐们担心……也不会让爸爸妈妈担心。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>多亏了姐姐们，虽然还是会做噩梦，但是现在拉达已经不会那么害怕了……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>爸爸妈妈，拉达在这里过得很开心。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>啊，拉达还得去和姐姐们打声招呼，这还是拉达头一次自己出远门，但是我一定还会回来，姐姐们一定要等着拉达……</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>……呼。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>好，就录到这里好了。</p>
+<p class="dlg" data-c="11"><b class="nm"><a href="../干员/古米.html">古米</a></b>——出发啦！</p>
+<p class="nar">}}</p>
+</section>
+<script>window.PFD={"0":[[{"m":"拉达"},"m"],[{"m":"拉达"},"m"],[{"m":"拉达"},"m"],[{"m":"拉达"},"m"],[{"m":"拉达"},"m"],[{"m":"拉达"},"m"],[{"m":"拉达"},"m"],[{"m":"罗德岛干员"},"m"],[{"r":"罗德岛干员"},"r"],[{"r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],null,null,null,null,null,null,null,null,null,null,null,[{"l":"拉达"},"l"],[{"l":"拉达"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"r":"罗德岛干员"},"r"],[{"r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],[{"l":"拉达","r":"罗德岛干员"},"l"],[{"l":"拉达","r":"罗德岛干员"},"r"],null,null,null,null,null,null,null,null,null,[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],null,null,null,[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],null,[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],null,[{"r":"拉达"},"r"],null,null,[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],null,null,[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],null,[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"拉达"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],[{"r":"乌萨斯平民"},"r"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"真理"},"r"],[{"r":"真理"},"r"],[{"r":"拉达"},"r"],[{"r":"真理"},"r"],[{"r":"拉达"},"r"],[{"r":"拉达"},"r"],[{"r":"真理"},"r"],[{"r":"真理"},"r"],[{"l":"古米","r":"真理"},"l"],[{"l":"古米","r":"真理"},"l"],null,[{"r":"真理"},"r"],[{"l":"古米","r":"真理"},"l"],[{"l":"古米","r":"真理"},"l"],null,[{"l":"古米"},"l"],null,[{"l":"古米"},"l"],[{"l":"古米","r":"真理"},"r"],null,[{"l":"古米"},"l"],null,null,null,[{"r":"真理"},"r"],[{"l":"古米","r":"真理"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null],"1":[null,null,[{"m":"安娜"},"m"],[{"m":"索尼娅"},"m"],[{"m":"索尼娅"},"m"],[{"m":"罗莎琳"},"m"],[{"m":"罗莎琳"},"m"],[{"m":"索尼娅"},"m"],[{"m":"娜塔莉娅"},"m"],[{"m":"娜塔莉娅"},"m"],[{"m":"安娜"},"m"],[{"m":"安娜"},"m"],[{"m":"索尼娅"},"m"],[{"m":"罗莎琳"},"m"],null,null,[{"m":"索尼娅"},"m"],[{"m":"娜塔莉娅"},"m"],[{"m":"安娜"},"m"],null,null,null,null,[{"m":"索尼娅"},"m"],[{"m":"罗莎琳"},"m"],[{"m":"罗莎琳"},"m"],[{"m":"索尼娅"},"m"],[{"m":"娜塔莉娅"},"m"],[{"m":"安娜"},"m"],[{"m":"索尼娅"},"m"],null,null,[{"m":"男学生"},"m"],[{"m":"男学生"},"m"],[{"m":"安娜"},"m"],[{"m":"拉达"},"m"],[{"m":"拉达"},"m"],[{"m":"拉达"},"m"],[{"m":"女学生"},"m"],[{"m":"女学生"},"m"],[{"m":"男学生"},"m"],[{"m":"拉达"},"m"],[{"m":"拉达"},"m"],null,null,null,[{"m":"真理"},"m"],null,[{"m":"真理"},"m"],[{"r":"真理"},"r"],[{"l":"古米","r":"真理"},"l"],[{"l":"古米","r":"真理"},"l"],[{"l":"古米","r":"真理"},"r"],[{"l":"古米","r":"真理"},"r"],[{"l":"古米","r":"真理"},"l"],[{"l":"古米","r":"真理"},"l"],[{"l":"古米","r":"真理"},"r"],[{"l":"古米","r":"真理"},"r"],[{"l":"古米","r":"真理"},"l"],[{"l":"古米","r":"真理"},"r"],[{"l":"古米","r":"真理"},"l"],[{"l":"古米","r":"真理"},"r"],[{"l":"古米","r":"真理"},"r"],[{"l":"古米","r":"真理"},"l"],[{"l":"古米","r":"真理"},"l"],[{"l":"古米","r":"真理"},"l"],[{"l":"古米","r":"真理"},"r"],[{"l":"古米","r":"真理"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"l":"真理"},"l"],[{"l":"真理"},"l"],[{"l":"真理"},"l"],[{"l":"真理"},"l"],[{"l":"古米"},"l"],[{"l":"古米"},"l"],[{"l":"古米"},"l"],[{"l":"真理"},"l"],[{"l":"古米"},"l"],[{"l":"古米"},"l"],[{"l":"古米"},"l"],[{"l":"真理"},"l"],[{"l":"古米"},"l"],[{"l":"古米"},"l"],[{"l":"古米"},"l"],[{"l":"古米"},"l"],[{"l":"真理"},"l"],[{"l":"真理"},"l"],[{"l":"真理"},"l"],[{"l":"古米"},"l"],[{"l":"古米"},"l"],[{"l":"真理"},"l"],[{"l":"古米"},"l"],[{"l":"真理"},"l"],[{"l":"真理"},"l"],[{"l":"真理"},"l"],[{"l":"古米"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"沉默的赏金猎人"},"r"],[{"l":"阴沉的赏金猎人","r":"沉默的赏金猎人"},"l"],[{"l":"阴沉的赏金猎人","r":"沉默的赏金猎人"},"l"],[{"l":"烈夏"},"l"],[{"l":"凛冬"},"l"],[{"l":"凛冬"},"l"],[{"l":"凛冬"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"l":"烈夏"},"l"],[{"l":"烈夏","r":"早露"},"r"],[{"l":"烈夏","r":"早露"},"r"],[{"l":"烈夏","r":"早露"},"r"],[{"l":"烈夏","r":"早露"},"l"],[{"l":"烈夏","r":"早露"},"r"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"r":"早露"},"r"],[{"l":"烈夏","r":"早露"},"l"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]};window.PFS={"拉达":"../images/npc2/char_196_sunbr_1-h6.webp","罗德岛干员":"../images/npc2/avg_npc_012.webp","乌萨斯平民":"../images/npc2/avg_npc_093-h1.webp","古米":"../images/npc2/char_196_sunbr_summer.webp","真理":"../images/npc2/avg_npc_2156_1-h9-s1.webp","温柔的女性":"../images/npc2/avg_npc_1122_1-h5-s1.webp","凛冬":"../images/npc2/avg_1051_headb2_1-h2-s1.webp","阴沉的赏金猎人":"../images/npc2/avg_npc_007.webp","早露":"../images/npc2/char_197_poca_1-h3.webp","烈夏":"../images/npc2/avg_194_leto_1-h6-s1.webp","男学生":"../images/npc2/char_196_sunbr_1-h3.webp","索尼娅":"../images/npc2/char_115_headbr_9.webp","安娜":"../images/npc2/char_195_glassb_2.webp","沉默的赏金猎人":"../images/npc2/avg_npc_008.webp","罗莎琳":"../images/npc2/char_194_rosali_1.webp","女学生":"../images/npc2/char_196_sunbr_1-h3.webp","娜塔莉娅":"../images/npc2/char_195_glassb_2-h2.webp","赏金猎人":"../images/npc2/avg_npc_008.webp"};</script><footer><p>剧情文本与图片来自 <a href="https://prts.wiki/" target="_blank" rel="noopener">PRTS 明日方舟中文 Wiki</a>，感谢明日方舟 Wiki 的整理。仅供学习交流，不用于商业用途；剧情截至 7.5 周年。整理时间 2026-12-02 01:30 · v3.0。</p><p class="sig">by 旭旭只爱迷迭香</p></footer>
+</div>
+<button class="fab" onclick="scrollTo({top:0,behavior:'smooth'})" title="回到顶部">↑</button>
+<div id="sheet"><div class="mask" onclick="closeSheet()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>阅读设置</h3><button class="x" onclick="closeSheet()" title="关闭">✕</button></div><div class="pv"><div class="who">阿米娅</div><p>博士，今天的作战计划已经整理好了——先把故事读顺吧。</p></div><div class="sec"><div class="lbl"><span>字号</span><b id="vFs">16 px</b></div><div class="stp"><button onclick="fsDn()" title="减小字号">A−</button><input id="sFs" type="range" min="13" max="26" step="1"><button onclick="fsUp()" title="增大字号">A＋</button></div></div><div class="sec"><div class="lbl"><span>行距</span><b id="vLh">1.85</b></div><div class="seg" id="sLhSeg"><button data-v="150">1.5</button><button data-v="170">1.7</button><button data-v="185">1.85</button><button data-v="200">2.0</button><button data-v="220">2.2</button></div></div><div class="sec"><div class="lbl"><span>字重</span><b id="vFw">常规</b></div><div class="seg" id="sFwSeg"><button data-v="300">细</button><button data-v="400">常规</button><button data-v="500">中等</button><button data-v="600">中粗</button><button data-v="700">粗</button></div></div><div class="sec"><div class="lbl"><span>字体</span><b></b></div><div class="seg" id="sFfSeg"><button data-v="0" style="font-family:inherit">系统默认</button><button data-v="1" style="font-family:&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif">黑体</button><button data-v="2" style="font-family:&quot;Songti SC&quot;,SimSun,serif">宋体</button><button data-v="3" style="font-family:&quot;Yuanti SC&quot;,&quot;PingFang SC&quot;,sans-serif">圆体</button></div></div><div class="sec"><div class="lbl"><span>界面配色</span><b></b></div><div class="th" id="sTh"><button data-th="" style="background:linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%);color:#ffffff" title="自动">自动</button><button data-th="light" style="background:#faf8f4;color:#2b2823" title="纸白">纸白</button><button data-th="sepia" style="background:#f3e8d0;color:#3a3123" title="米黄">米黄</button><button data-th="ink" style="background:#f4f1e8;color:#1f1d19" title="墨">墨</button><button data-th="green" style="background:#e7efe1;color:#26301f" title="护眼">护眼</button><button data-th="dark" style="background:#1b1a18;color:#ddd8d0" title="深色">深色</button><button data-th="ark" style="background:#0d0e10;color:#e8a33d" title="方舟">方舟</button><button data-th="black" style="background:#000000;color:#cfcac2" title="纯黑">纯黑</button><button data-th="terminal" style="background:#07110b;color:#46d17f" title="终端">终端</button></div></div><div class="sec"><div class="lbl"><span>说话人配色</span><b></b></div><div class="seg" id="sSpkSeg"><button data-v="0">关闭</button><button data-v="1">名字</button><button data-v="2">整句</button></div></div><div class="sec"><div class="lbl"><span>强调色</span><b></b></div><div class="acc" id="acc"><i data-c="#b0472f" style="background:#b0472f" title="#b0472f"></i><i data-c="#c2410c" style="background:#c2410c" title="#c2410c"></i><i data-c="#a16207" style="background:#a16207" title="#a16207"></i><i data-c="#15803d" style="background:#15803d" title="#15803d"></i><i data-c="#0e7490" style="background:#0e7490" title="#0e7490"></i><i data-c="#1d4ed8" style="background:#1d4ed8" title="#1d4ed8"></i><i data-c="#7e22ce" style="background:#7e22ce" title="#7e22ce"></i><i data-c="#be123c" style="background:#be123c" title="#be123c"></i><input id="sAcc" type="color" value="#b0472f" title="自定义颜色"><button id="accOff">跟随主题</button></div></div><div class="sec"><div class="lbl"><span>云同步 · WebDAV</span><b id="syState">未设置</b></div><div class="sy"><input id="syUrl" placeholder="文件地址，如 https://dav.jianguoyun.com/dav/akni-sync.json" autocomplete="off"><input id="syUser" placeholder="账号（坚果云填登录邮箱）" autocomplete="off"><input id="syPass" type="password" placeholder="应用密码（不是登录密码）" autocomplete="off"></div><div class="syb"><button id="syTest">测试连接</button><button id="syNow">立即同步</button><button id="syAuto">自动同步：开</button></div><div class="syb"><button id="syExp">导出到文件</button><button id="syImp">从文件导入</button><input id="syFile" type="file" accept=".json,application/json" hidden></div><p class="syhint">只同步阅读进度和书签，数据存在你自己的网盘。坚果云：账号设置 → 安全选项 → 添加应用密码；地址填 <b>/dav/akni-sync.json</b>。网页版受浏览器跨域限制，同步请用 App。导出 / 导入在任何环境都能用。</p></div><div class="foot"><button id="rsReset">恢复默认</button><button class="pri" onclick="closeSheet()">完成</button></div></div></div>
+
+<div id="bmsheet"><div class="mask" onclick="closeBM()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>书签</h3><button class="x" onclick="closeBM()" title="关闭">✕</button></div><button class="bm-add" onclick="addBM()">☆ 收藏当前位置</button><div class="bm-list" id="bmList"></div></div></div>
+
+<div id="nvsheet"><div class="mask" onclick="closeNav()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>全部页面</h3><button class="x" onclick="closeNav()" title="关闭">✕</button></div><div class="nv"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div></div></div>
+
+
+<script>
+(function(){
+ var D={fs:16,lh:185,fw:400,ff:0,th:'',acc:'',spk:1};
+ var FF=[['系统默认','"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif'],
+         ['黑体','"PingFang SC","Microsoft YaHei","Heiti SC","Noto Sans CJK SC",sans-serif'],
+         ['宋体','"Songti SC","SimSun","Noto Serif CJK SC",serif'],
+         ['圆体','"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif']];
+ var K='rd_settings',S={};
+ try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){S={}}
+ for(var k in D){if(!(k in S))S[k]=D[k]}
+ var R=document.documentElement;
+ function $(id){return document.getElementById(id)}
+ function mark(sel, k){
+  var bs = document.querySelectorAll(sel + ' [data-v]');
+  for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', String(bs[i].dataset.v) === String(S[k]));
+ }
+ var FWN = {300:'细', 400:'常规', 500:'中等', 600:'中粗', 700:'粗'};
+ function sync(){
+  if($('sFs')) $('sFs').value = S.fs;
+  if($('vFs')) $('vFs').textContent = S.fs + ' px';
+  if($('vLh')) $('vLh').textContent = (S.lh / 100).toFixed(2);
+  if($('vFw')) $('vFw').textContent = FWN[S.fw] || S.fw;
+  mark('#sLhSeg', 'lh'); mark('#sFwSeg', 'fw'); mark('#sFfSeg', 'ff'); mark('#sSpkSeg', 'spk');
+  var tw = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < tw.length; i++) tw[i].classList.toggle('on', tw[i].dataset.th === S.th);
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].classList.toggle('on', (as[i].dataset.c || '').toLowerCase() === (S.acc || '').toLowerCase());
+  if($('sAcc') && S.acc) $('sAcc').value = S.acc;
+ }
+ function apply(){
+  R.style.setProperty('--fs',S.fs+'px');
+  R.style.setProperty('--lh',(S.lh/100).toFixed(2));
+  R.style.setProperty('--fw',S.fw);
+  R.style.setProperty('--ff',FF[S.ff][1]);
+  if(S.acc){R.style.setProperty('--acc',S.acc)}else{R.style.removeProperty('--acc')}
+  if(S.th){R.setAttribute('data-theme',S.th)}else{R.removeAttribute('data-theme')}
+  if(window.rdThemes){
+   var t = window.rdThemes[S.th || ''] || null;
+   var mc = document.querySelector('meta[name="theme-color"]');
+   if(t){ R.style.background = t; if(mc) mc.content = t; }
+   else { R.style.removeProperty('background'); if(mc) mc.content = '#faf8f4'; }
+  }
+  document.body.classList.toggle('spk1',+S.spk===1);
+  document.body.classList.toggle('spk2',+S.spk===2);
+  try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
+  sync();
+ }
+ window.rdApply=apply;
+ window.rdSet=function(k,v){S[k]=v;apply()};
+ window.rdReset=function(){S={};for(var k in D){S[k]=D[k]}apply()};
+ window.fsUp=function(){S.fs=Math.min(26,S.fs+1);apply()};
+ window.fsDn=function(){S.fs=Math.max(13,S.fs-1);apply()};
+ window.openSheet=function(){var s=$('sheet');if(s){s.classList.add('on')}};
+ window.closeSheet=function(){var s=$('sheet');if(s){s.classList.remove('on')}};
+ function seg(sel, k, cast){
+  var el = document.querySelector(sel);
+  if(!el) return;
+  el.onclick = function(e){
+   var b = e.target.closest('button');
+   if(!b || b.dataset.v === undefined) return;
+   S[k] = cast ? cast(b.dataset.v) : b.dataset.v;
+   apply();
+  };
+ }
+ function bind(){
+  if($('sFs')) $('sFs').oninput = function(){ S.fs = +this.value; apply(); };
+  seg('#sLhSeg', 'lh', Number); seg('#sFwSeg', 'fw', Number);
+  seg('#sFfSeg', 'ff', Number); seg('#sSpkSeg', 'spk', Number);
+  var th = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < th.length; i++) th[i].onclick = function(){ S.th = this.dataset.th; apply(); };
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].onclick = function(){ S.acc = this.dataset.c; apply(); };
+  if($('sAcc')) $('sAcc').oninput = function(){ S.acc = this.value; apply(); };
+  if($('accOff')) $('accOff').onclick = function(){ S.acc = ''; apply(); };
+  if($('rsReset')) $('rsReset').onclick = function(){ rdReset(); };
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeSheet(); });
+ }
+ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){bind();apply()})}
+ else{bind();apply()}
+})();
+function bindSearch(inputSel,itemSel,parentSel,cntSel){
+ var q=document.querySelector(inputSel);if(!q)return;
+ function run(){var v=q.value.trim().toLowerCase(),shown=0;
+  var items=document.querySelectorAll(itemSel);
+  for(var i=0;i<items.length;i++){var el=items[i];
+   var s=(el.dataset.s||el.textContent||'').toLowerCase();
+   var hit=!v||s.indexOf(v)>=0;
+   el.classList.toggle('hidden',!hit);if(hit)shown++;}
+  if(parentSel){document.querySelectorAll(parentSel).forEach(function(p){
+   var any=p.querySelectorAll(itemSel+':not(.hidden)').length>0;
+   p.classList.toggle('hidden',!any);});}
+  var c=document.querySelector(cntSel);if(c)c.textContent=v?shown+' 项匹配':'';}
+ q.addEventListener('input',run);run();
+}
+</script>
+
+
+<script>
+(function(){
+ var RK='rd_pos',LK='rd_last',BK='rd_marks',MAXB=120;
+ function $(id){return document.getElementById(id)}
+ function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v}catch(e){return d}}
+ function lss(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ function esc(x){return String(x).replace(/[&<>"]/g,function(c){
+  return c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':'&quot;'})}
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function pageName(){return (document.title||'').split(' · ')[0]||'未命名'}
+ function pkey(){return location.pathname}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function curSec(){var a=secs();if(!a.length)return null;var y=(window.pageYOffset||0)+100,b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function pos(){var s=curSec(),a=secs(),y=Math.round(window.pageYOffset||0);
+  if(!s)return {p:pkey(),t:pageName(),c:pageName(),a:'',i:0,n:0,off:y,y:y,ts:Date.now()};
+  var top=s.getBoundingClientRect().top+(window.pageYOffset||0);
+  return {p:pkey(),t:pageName(),c:secTitle(s),a:s.id||'',i:a.indexOf(s)+1,n:a.length,
+   off:Math.max(0,Math.round(y-top)),y:y,ts:Date.now()}}
+ function goTo(a,off){off=off||0;var el=a?document.getElementById(a):null;
+  if(el){el.scrollIntoView(true);window.setTimeout(function(){window.scrollBy(0,off)},170)}
+  else{window.scrollTo(0,off)}}
+ function save(){var r=pos(),all=ls(RK,{});all[r.p]=r;
+  var ks=Object.keys(all);
+  if(ks.length>80){ks.sort(function(x,y){return (all[x].ts||0)-(all[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete all[ks[i]]}
+  lss(RK,all);lss(LK,r)}
+ var tid=null,moved=false;
+ window.addEventListener('scroll',function(){moved=true;
+  if(tid)return;tid=setTimeout(function(){tid=null;if(moved)save()},1200)},{passive:true});
+ window.addEventListener('pagehide',function(){if(moved)save()});
+ document.addEventListener('visibilitychange',function(){if(document.hidden&&moved)save()});
+ var lastY=window.pageYOffset||0;
+ window.setInterval(function(){if(document.hidden)return;
+  var y=window.pageYOffset||0;
+  if(Math.abs(y-lastY)>40){moved=true;lastY=y}
+  if(moved)save()},5000);
+ function toast(m){var t=$('rdtoast');
+  if(!t){t=document.createElement('div');t.id='rdtoast';document.body.appendChild(t)}
+  t.textContent=m;t.className='on';clearTimeout(toast.t);
+  toast.t=setTimeout(function(){t.className=''},1900)}
+ function ago(ts){var d=(Date.now()-ts)/1000;
+  if(d<90)return '刚刚';if(d<3600)return Math.floor(d/60)+' 分钟前';
+  if(d<86400)return Math.floor(d/3600)+' 小时前';
+  if(d<1728000)return Math.floor(d/86400)+' 天前';
+  var t=new Date(ts);return (t.getMonth()+1)+' 月 '+t.getDate()+' 日'}
+ function renderBM(){var box=$('bmList');if(!box)return;
+  var all=ls(BK,[]).filter(function(x){return !x.del});box.innerHTML='';
+  if(!all.length){var p=document.createElement('p');p.className='bm-empty';
+   p.textContent='还没有书签。读到想记住的地方，点上面的「收藏当前位置」；以后在这里一点就能跳回来。';
+   box.appendChild(p);return}
+  all.forEach(function(x){
+   var row=document.createElement('div');row.className='bm-item';
+   var a=document.createElement('a');a.href=x.p+'#bm-'+x.id;
+   var b=document.createElement('b');b.textContent=x.c||x.t;a.appendChild(b);
+   var sm=document.createElement('small');
+   sm.textContent=x.t+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts);
+   a.appendChild(sm);
+   var del=document.createElement('button');del.className='del';del.textContent='✕';
+   del.title='删除这条书签';
+   del.onclick=function(ev){ev.preventDefault();ev.stopPropagation();delBM(x.id)};
+   row.appendChild(a);row.appendChild(del);box.appendChild(row)})}
+ function addBM(){var r=pos();
+  r.id='b'+Date.now().toString(36)+Math.floor(Math.random()*46656).toString(36);
+  var all=ls(BK,[]);all=all.filter(function(x){return !(x.p===r.p&&x.a===r.a)});
+  all.unshift(r);if(all.length>MAXB)all=all.slice(0,MAXB);
+  lss(BK,all);renderBM();toast('已收藏：'+(r.c||r.t))}
+ function delBM(id){var all=ls(BK,[]),hit=null;
+  all=all.filter(function(x){if(x.id===id){hit=x;return false}return true});
+  if(hit){hit.del=1;hit.ts=Date.now();all.push(hit)}
+  lss(BK,all);renderBM();toast('已删除书签')}
+ window.openBM=function(){renderBM();var s=$('bmsheet');if(s)s.classList.add('on')};
+ window.closeBM=function(){var s=$('bmsheet');if(s)s.classList.remove('on')};
+ window.addBM=addBM;
+ function pill(){if($('rdpill'))return;
+  var h=decodeURIComponent(location.hash||'');if(h)return;
+  var r=ls(RK,{})[pkey()];if(!r||!r.off||r.off<150)return;
+  var d=document.createElement('div');d.id='rdpill';d.className='resume';
+  var a=document.createElement('a');a.href='javascript:void(0)';
+  a.textContent='继续上次：'+(r.c||r.t)+(r.n?'（'+r.i+'/'+r.n+'）':'');
+  a.onclick=function(){goTo(r.a,r.off);if(d.parentNode)d.parentNode.removeChild(d)};
+  var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+  x.onclick=function(){if(d.parentNode)d.parentNode.removeChild(d)};
+  d.appendChild(a);d.appendChild(x);document.body.appendChild(d);
+  setTimeout(function(){d.classList.add('fade');
+   setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},650)},5000)}
+ function home(){var box=$('rdhome');if(!box)return;
+  var l=ls(LK,null),bm=ls(BK,[]).filter(function(x){return !x.del}),out='';
+  if(l){out+='<div class="card"><h3>继续阅读</h3><div class="rdk"><b>'+esc(l.c||l.t)+'</b>'
+   +'<span>'+(l.n?'第 '+l.i+'/'+l.n+' 篇 · ':'')+ago(l.ts)+'</span></div>'
+   +'<div class="chipnav"><a href="'+esc(l.p)+'#resume">接着上次读</a>'
+   +'<a href="'+esc(l.p)+'">这页开头</a></div></div>'}
+  if(bm.length){out+='<div class="card"><h3>书签</h3><p class="meta">'+bm.length+' 条 · 点标题直接跳转</p>';
+   bm.slice(0,6).forEach(function(x){
+    out+='<div class="bm-item"><a href="'+esc(x.p)+'#bm-'+esc(x.id)+'"><b>'+esc(x.c||x.t)+'</b>'
+     +'<small>'+esc(x.t)+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts)+'</small></a></div>'});
+   out+='<div class="chipnav"><a href="javascript:void(0)" onclick="openBM()">管理全部书签</a></div></div>'}
+  box.innerHTML=out}
+ function normMarks(a){var m={};(a||[]).forEach(function(x){
+   if(!x||!x.id)return;var o=m[x.id];if(!o||(x.ts||0)>(o.ts||0))m[x.id]=x});
+  var now=Date.now(),arr=[];
+  for(var k in m){var x=m[k];if(x.del&&now-(x.ts||0)>90*864e5)continue;arr.push(x)}
+  arr.sort(function(x,y){return (y.ts||0)-(x.ts||0)});
+  var live=arr.filter(function(x){return !x.del}),dead=arr.filter(function(x){return x.del});
+  return dead.concat(live).slice(0,200)}
+ function mergePos(a,b){var out={};[a||{},b||{}].forEach(function(o){for(var k in o){
+   var r=o[k];if(!r)continue;if(!out[k]||(r.ts||0)>(out[k].ts||0))out[k]=r}});
+  var ks=Object.keys(out);
+  if(ks.length>80){ks.sort(function(x,y){return (out[x].ts||0)-(out[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete out[ks[i]]}
+  return out}
+ function mergeLast(a,b){if(!a)return b||null;if(!b)return a;return (a.ts||0)>=(b.ts||0)?a:b}
+ function syCfg(){var c=ls('rd_sync',null)||{};return {url:c.url||'',user:c.user||'',pass:c.pass||'',
+  auto:c.auto===0?0:1,last:c.last||0}}
+ function dal(method,url,user,pass,body){
+  return new Promise(function(res,rej){
+   if(window.AndroidSync&&window.AndroidSync.request){
+    try{var raw=window.AndroidSync.request(method,url,user||'',pass||'',body||'');
+     var r=JSON.parse(raw);
+     if(r.err){rej(new Error(r.err));return}
+     res({status:r.status,text:r.text||''})}catch(e){rej(e)}
+    return}
+   var h={'Content-Type':'application/json'};
+   if(user||pass){try{h['Authorization']='Basic '+btoa(unescape(encodeURIComponent((user||'')+':'+(pass||''))))}catch(e){}}
+   fetch(url,{method:method,headers:h,body:(method==='PUT'?body:undefined),cache:'no-store',mode:'cors'})
+    .then(function(r){return r.text().then(function(t){res({status:r.status,text:t})})})
+    .catch(function(e){rej(e)})})}
+ function syState(t,cls){var e=$('syState');if(!e)return;e.textContent=t;
+  e.style.color=cls==='err'?'#c0392b':(cls==='ok'?'var(--acc)':'')}
+ function syFill(){var c=syCfg();
+  if($('syUrl'))$('syUrl').value=c.url;if($('syUser'))$('syUser').value=c.user;
+  if($('syPass'))$('syPass').value=c.pass;
+  if($('syAuto'))$('syAuto').textContent='自动同步：'+(c.auto?'开':'关');
+  if(c.url)syState(c.last?'上次 '+ago(c.last):'已设置')}
+ function sySave(){var c=syCfg();
+  c.url=($('syUrl')?$('syUrl').value.trim():'');c.user=($('syUser')?$('syUser').value.trim():'');
+  c.pass=($('syPass')?$('syPass').value:'');
+  lss('rd_sync',c);syState(c.url?'已设置':'未设置');return c}
+ function collect(){return {app:'akni',ver:1,updated:Date.now(),
+  pos:ls(RK,{}),last:ls(LK,null),marks:ls(BK,[])}}
+ function applyMerged(m){lss(RK,m.pos||{});if(m.last)lss(LK,m.last);lss(BK,m.marks||[]);
+  renderBM();home()}
+ function syUrlFix(u){u=(u||'').trim();if(u&&u.slice(-1)==='/')u+='akni-sync.json';return u}
+ function syncNow(silent){
+  var c=sySave();
+  if(!c.url){if(!silent)toast('先填 WebDAV 文件地址');return Promise.resolve(false)}
+  syState('同步中…');
+  return dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   var remote=null;
+   if(g.status===200&&g.text){try{remote=JSON.parse(g.text)}catch(e){remote=null}}
+   else if(g.status!==404&&g.status!==200){throw new Error('读取失败 HTTP '+g.status)}
+   var local=collect();
+   var merged={app:'akni',ver:1,updated:Date.now(),
+    pos:mergePos(local.pos,remote&&remote.pos),
+    last:mergeLast(local.last,remote&&remote.last),
+    marks:normMarks((local.marks||[]).concat((remote&&remote.marks)||[]))};
+   applyMerged(merged);
+   return dal('PUT',syUrlFix(c.url),c.user,c.pass,JSON.stringify(merged)).then(function(w){
+    if(w.status<200||w.status>=300)throw new Error('写入失败 HTTP '+w.status);
+    c.last=Date.now();lss('rd_sync',c);syState('已同步 '+(merged.marks.filter(function(x){return !x.del}).length)+' 书签','ok');
+    if(!silent)toast('同步完成');
+    return true})}).catch(function(e){
+    syState('失败：'+(e&&e.message?e.message:'网络错误'),'err');
+    if(!silent)toast('同步失败：'+(e&&e.message?e.message:'网络错误'));
+    return false})}
+ function syTest(){var c=sySave();
+  if(!c.url){toast('先填地址');return}
+  syState('测试中…');
+  dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   if(g.status===200)syState('连接成功','ok');
+   else if(g.status===404)syState('地址可达（还没有文件）','ok');
+   else if(g.status===401||g.status===403)syState('认证失败 401/403','err');
+   else syState('返回 HTTP '+g.status,'err')}).catch(function(e){
+   syState('连接失败','err')})}
+ window.rdSyncNow=syncNow;window.rdSyncTest=syTest;
+ function syExport(){var d=collect();
+  var blob=new Blob([JSON.stringify(d,null,1)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='akni-sync-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);
+   if(a.parentNode)a.parentNode.removeChild(a)},400);toast('已导出文件')}
+ function syImport(file){var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);
+   var local=collect();
+   applyMerged({pos:mergePos(local.pos,d.pos),last:mergeLast(local.last,d.last),
+    marks:normMarks((local.marks||[]).concat(d.marks||[]))});
+   toast('已导入并合并')}catch(e){toast('文件格式不对')}};
+  r.readAsText(file)}
+ function syBind(){
+  ['syUrl','syUser','syPass'].forEach(function(id){var e=$(id);if(e)e.onchange=function(){sySave()}});
+  if($('syNow'))$('syNow').onclick=function(){syncNow(false)};
+  if($('syTest'))$('syTest').onclick=syTest;
+  if($('syAuto'))$('syAuto').onclick=function(){var c=syCfg();c.auto=c.auto?0:1;lss('rd_sync',c);
+   this.textContent='自动同步：'+(c.auto?'开':'关')};
+  if($('syExp'))$('syExp').onclick=syExport;
+  if($('syImp')&&$('syFile')){$('syImp').onclick=function(){$('syFile').click()};
+   $('syFile').onchange=function(){if(this.files&&this.files[0])syImport(this.files[0]);this.value=''}}
+  syFill()}
+ function syAuto(){var c=syCfg();
+  if(!c.auto||!c.url)return;
+  if(Date.now()-(c.last||0)<3e5)return;
+  setTimeout(function(){syncNow(true)},2200)}
+ function handleHash(){var h=decodeURIComponent(location.hash||'');
+  if(h.indexOf('#bm-')===0){var id=h.slice(4);
+   var m=ls(BK,[]).filter(function(x){return x.id===id})[0];
+   if(m)setTimeout(function(){goTo(m.a,m.off)},220);return true}
+  if(h==='#resume'){var r=ls(RK,{})[pkey()];
+   if(r){setTimeout(function(){goTo(r.a,r.off)},220);return true}}
+  return false}
+ window.addEventListener('hashchange',function(){handleHash()});
+ function init(){syBind();var hit=handleHash();
+  if(hit)return;
+  if(secs().length)setTimeout(pill,700);
+  home();syAuto()}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+ else init();
+})();
+</script>
+
+<script>
+(function(){
+ function $(id){return document.getElementById(id)}
+
+ /* ---- 全部页面面板 ---- */
+ window.openNav=function(){var s=$('nvsheet');if(s)s.classList.add('on')};
+ window.closeNav=function(){var s=$('nvsheet');if(s)s.classList.remove('on')};
+
+ /* ---- 图片点击放大 ---- */
+ var lb=null,lbin=null,lbimg=null;
+ function buildLB(){
+  lb=document.createElement('div');lb.id='lb';
+  lbin=document.createElement('div');lbin.id='lbin';
+  lbimg=document.createElement('img');
+  lbin.appendChild(lbimg);lb.appendChild(lbin);
+  var x=document.createElement('button');x.className='lbx';x.textContent='✕';x.title='关闭';
+  x.onclick=function(e){e.stopPropagation();closeLB()};
+  var t=document.createElement('div');t.className='lbt';
+  t.textContent='点图片：原始大小 / 适应屏幕 · 点空白处关闭';
+  lb.appendChild(x);lb.appendChild(t);
+  lb.addEventListener('click',function(e){
+   if(e.target===lb||e.target===lbin)closeLB()});
+  lbimg.addEventListener('click',function(e){e.stopPropagation();
+   lb.classList.toggle('z');
+   if(lb.classList.contains('z')){
+    lbin.scrollLeft=(lbin.scrollWidth-lbin.clientWidth)/2;
+    lbin.scrollTop=(lbin.scrollHeight-lbin.clientHeight)/2}});
+  document.body.appendChild(lb)}
+ function openLB(src,txt){
+  if(!lb)buildLB();
+  lb.classList.remove('z');lbimg.src=src;lbimg.alt=txt||'';
+  lbin.scrollTop=0;lbin.scrollLeft=0;
+  lb.classList.add('on');document.documentElement.style.overflow='hidden'}
+ function closeLB(){if(!lb)return;
+  lb.classList.remove('on');lbimg.src='';
+  document.documentElement.style.overflow=''}
+ document.addEventListener('click',function(e){
+  var im=e.target&&e.target.closest?e.target.closest('figure.cg img,figure.scene img,.chhead .portrait'):null;
+  if(im){e.preventDefault();openLB(im.getAttribute('src'),im.alt)}},true);
+
+ /* ---- 当前章节指示条 ---- */
+ var chip=null,cur=0;
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function short(s,n){s=(s||'').trim();return s.length>n?s.slice(0,n-1)+'…':s}
+ function curSec(){var a=secs(),y=(window.pageYOffset||0)+Math.round(innerHeight*0.35),b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function buildChip(){
+  chip=document.createElement('button');chip.className='rdchip hide';chip.type='button';
+  chip.title='打开章节单';
+  var b=document.createElement('b');var i=document.createElement('i');
+  chip.appendChild(b);chip.appendChild(i);
+  chip.onclick=function(){openChs()};
+  document.body.appendChild(chip)}
+ function updChip(){
+  var a=secs();
+  if(a.length<2){if(chip)chip.classList.add('hide');return}
+  if(!chip)buildChip();
+  var s=curSec(),idx=a.indexOf(s)+1;
+  chip.firstChild.textContent=short(secTitle(s),12);
+  chip.lastChild.textContent=' '+idx+'/'+a.length;
+  chip.classList.remove('hide');
+  if(idx!==cur){cur=idx;
+   var ns=document.querySelectorAll('.chipnav.chnum a');
+   for(var k=0;k<ns.length;k++)ns[k].classList.toggle('on',k===idx-1)}}
+ var chipTid=null;
+ window.addEventListener('scroll',function(){
+  if(chipTid)return;chipTid=setTimeout(function(){chipTid=null;updChip()},260)},{passive:true});
+
+ /* ---- 章节单 ---- */
+ var chs=null;
+ function openChs(){
+  var a=secs();if(!a.length)return;
+  if(!chs){
+   chs=document.createElement('div');chs.id='chs';
+   var mask=document.createElement('div');mask.className='mask';
+   var panel=document.createElement('div');panel.className='panel';
+   var grab=document.createElement('div');grab.className='grab';
+   var hd=document.createElement('div');hd.className='hd';
+   hd.innerHTML='<h3>跳到章节</h3>';
+   var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+   x.onclick=closeChs;hd.appendChild(x);
+   var list=document.createElement('div');list.className='list';
+   for(var i=0;i<a.length;i++){
+    var row=document.createElement('a');row.href='#'+(a[i].id||'');
+    var num=document.createElement('i');num.textContent=(i+1);
+    var sp=document.createElement('span');sp.textContent=secTitle(a[i]);
+    row.appendChild(num);row.appendChild(sp);
+    row.onclick=function(){setTimeout(closeChs,150)};
+    list.appendChild(row)}
+   panel.appendChild(grab);panel.appendChild(hd);panel.appendChild(list);
+   chs.appendChild(mask);chs.appendChild(panel);
+   document.body.appendChild(chs);
+   mask.onclick=closeChs}
+  else{
+   var rows=chs.querySelectorAll('.list a');
+   for(var k=0;k<rows.length;k++)rows[k].classList.toggle('on',k===cur-1)}
+  chs.classList.add('on');
+  var on=chs.querySelector('.list a.on');
+  if(on&&on.scrollIntoView)on.scrollIntoView({block:'center'})}
+ function closeChs(){if(chs)chs.classList.remove('on')}
+
+ /* ---- Esc 关闭全部浮层 ---- */
+ document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape')return;
+  closeNav();closeLB();closeChs();
+  if(window.closeBM)window.closeBM()});
+
+
+ /* ---- 左右滑动切换章节（组页 / 密录页） ---- */
+ (function(){
+  var a = secs(); if (a.length < 2) return;
+  var sx = 0, sy = 0, st0 = 0, ok = false;
+  function cur(){ var y = (window.pageYOffset||0) + innerHeight*0.35, b = 0;
+   for (var i=0;i<a.length;i++){ var t = a[i].getBoundingClientRect().top + (window.pageYOffset||0);
+    if (t<=y) b=i; else break; } return b; }
+  document.addEventListener("touchstart", function(e){
+   if (e.touches.length !== 1) { ok = false; return; }
+   var t = e.target;
+   if (t.closest && t.closest('.topbar,#lb,.panel,#pfwin,#rgstar,.chnum,.rgtools2,.fab,#nvsheet,#chs,#sheet,#bmsheet')) { ok = false; return; }
+   sx = e.touches[0].clientX; sy = e.touches[0].clientY; st0 = Date.now(); ok = true;
+  }, {passive: true});
+  document.addEventListener("touchend", function(e){
+   if (!ok) return; ok = false;
+   var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+   if (Date.now() - st0 > 800 || Math.abs(dx) < 72 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+   var ci = cur(), ni = ci + (dx < 0 ? 1 : -1);
+   if (ni < 0 || ni >= a.length) return;
+   try { a[ni].scrollIntoView({behavior: 'smooth', block: 'start'}); } catch (err) { a[ni].scrollIntoView(true); }
+  }, {passive: true});
+ })();
+
+ /* ---- 启动 ---- */
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',updChip);
+ else updChip();
+})();
+</script>
+(
+<script>
+(function(){
+ var win = null, stage = null, bgEl = null, spBox = null, boxWrap = null, boxName = null,
+     boxText = null, playBtn = null, modeBtn = null, progEl = null, minBtn = null;
+ var secs = function(){ return [].slice.call(document.querySelectorAll('section.ch')); };
+ function secTitle(sec){ var h = sec.querySelector('h2'); if(!h) return '';
+  var c = h.cloneNode(true), m = c.querySelector('.meta'); if(m && m.parentNode) m.parentNode.removeChild(m);
+  return (c.textContent || '').trim(); }
+ var segs = [], curCh = 0, idx = 0, playing = true, mode = 'stage', timer = null;
+ var pool = {};
+ var pfx = 0, pfy = 0, pfRaf = 0, rsRaf = 0, rsTw = 0, rsTh = 0;
+ function place(){ if (win) win.style.transform = 'translate(' + pfx + 'px,' + pfy + 'px)'; }
+ var PF_SIL = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 480"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232936"/><stop offset="1" stop-color="#04050a"/></linearGradient></defs><ellipse cx="100" cy="58" rx="34" ry="38" fill="#232936"/><path fill="url(#g)" d="M100 96 C56 96 42 124 38 154 L16 474 L184 474 L162 154 C158 124 144 96 100 96 Z"/><path fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" d="M100 96 C56 96 42 124 38 154 L20 462"/></svg>') + '")';
+ try{ mode = localStorage.getItem('rd_pf_mode') === 'novel' ? 'novel' : 'stage'; }catch(e){}
+ var geo = null;
+ try{ geo = JSON.parse(localStorage.getItem('rd_pf') || 'null'); }catch(e){}
+
+ /* 当前章节的节拍：标题 / 章内小标题 / 对白（含站位数据）/ 旁白 / 场景 / CG / 选项 */
+ function buildCh(ch){
+  var sec = secs()[ch]; if(!sec) return [];
+  var out = [{t: 'h', el: sec.querySelector('h2'), text: secTitle(sec)}];
+  var body = sec.querySelector('.body');
+  if (!body) return out;
+  var els = body.querySelectorAll('h3.sh, p.dlg, p.nar, figure.scene img, figure.cg img, div.opt');
+  var di = 0;
+  var perf = (window.PFD && window.PFD[ch]) || null;
+  for (var i = 0; i < els.length; i++) {
+   var el = els[i];
+   if (el.tagName === 'H3') { out.push({t: 'h3', el: el, text: el.textContent.trim()}); continue; }
+   if (el.tagName === 'IMG') {
+    var fig = el.closest('figure');
+    out.push({t: fig && fig.classList.contains('cg') ? 'cg' : 'bg', el: fig, src: el.getAttribute('src')});
+    continue;
+   }
+   if (el.hasAttribute('style')) continue;
+   if (el.classList.contains('dlg')) {
+    var nm = el.querySelector('.nm');
+    var rest = el.cloneNode(true); var n2 = rest.querySelector('.nm');
+    if(n2 && n2.parentNode) n2.parentNode.removeChild(n2);
+    out.push({t: 'd', el: el, name: nm ? nm.textContent.trim() : '',
+              text: (rest.textContent || '').trim(),
+              pf: perf && perf[di] ? perf[di] : null});
+    di++;
+   } else if (el.classList.contains('opt')) {
+    out.push({t: 'opt', el: el, text: (el.textContent || '').trim()});
+   } else {
+    out.push({t: 'n', el: el, text: (el.textContent || '').trim()});
+   }
+  }
+  return out;
+ }
+ function curSecIdx(){
+  var a = secs(); if(!a.length) return 0;
+  var y = (window.pageYOffset || 0) + Math.round(innerHeight * 0.35), b = 0;
+  for(var i = 0; i < a.length; i++){
+   var t = a[i].getBoundingClientRect().top + (window.pageYOffset || 0);
+   if(t <= y) b = i; else break;
+  }
+  return b;
+ }
+ function mark(b){
+  var old = document.querySelectorAll('.pfmark');
+  for(var k = 0; k < old.length; k++) old[k].classList.remove('pfmark');
+  if(!b || !b.el || !b.el.classList) return;
+  b.el.classList.add('pfmark');
+  if(mode === 'novel'){ try{ b.el.scrollIntoView({block: 'center', behavior: 'smooth'}); }catch(e){} }
+ }
+ var seekPlay = true;
+ try{ seekPlay = localStorage.getItem('rd_pf_seekplay') !== '0'; }catch(e){}
+ function applyBgFor(i_){
+  var i2 = i_;
+  while (i2 >= 0) { if (segs[i2] && segs[i2].t === 'bg') break; i2--; }
+  if (i2 < 0) { i2 = i_ + 1; while (i2 < segs.length) { if (segs[i2] && segs[i2].t === 'bg') break; i2++; } }
+  if (i2 >= 0 && i2 < segs.length && segs[i2] && segs[i2].t === 'bg') {
+   bgEl.style.backgroundImage = 'url(' + segs[i2].src + ')';
+   bgEl.style.backgroundSize = 'cover';
+   bgEl.classList.remove('cg');
+  }
+ }
+ var SLOTX = {l: 26, m: 50, r: 74};
+ function renderStage(b){
+  var st = b.pf && b.pf[0], f = b.pf && b.pf[1];
+  if (b.t === 'cg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'contain'; bgEl.classList.add('cg'); for (var pn0 in pool) pool[pn0].className = 'pfspr none'; return; }
+  if (b.t === 'bg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'cover'; bgEl.classList.remove('cg'); return; }
+  var want = {};
+  if (st) { for (var sl in st) { var nm2 = st[sl];
+    if (nm2) want[nm2] = SLOTX[sl] || 50; } }
+  if (!Object.keys(want).length && b.name) want[b.name] = 50;
+  for (var nm in pool) if (!(nm in want)) pool[nm].className = 'pfspr none';
+  for (var nm3 in want) {
+   var el = pool[nm3];
+   if (!el) {
+    el = document.createElement('div');
+    var url = window.PFS[nm3] || PF_SIL;
+    el.style.backgroundImage = (url === PF_SIL) ? url : 'url("' + url + '")';
+    var ghost = url === PF_SIL;
+    el.className = 'pfspr none' + (ghost ? ' ghost' : '');
+    el.setAttribute('data-nm', nm3);
+    if (ghost) el.textContent = nm3;
+    spBox.appendChild(el); pool[nm3] = el;
+   }
+   el.style.left = want[nm3] + '%';
+   var lit = f ? (st && st[f] === nm3) : (nm3 === b.name);
+   el.className = 'pfspr ' + (lit ? 'lit' : 'dim');
+  }
+ }
+ function renderBox(b){
+  if (mode === 'novel' || b.t === 'bg' || b.t === 'cg') { boxWrap.style.display = 'none'; return; }
+  boxWrap.style.display = 'block';
+  if (b.t === 'd') {
+   boxName.textContent = b.name || ''; boxName.style.display = b.name ? 'block' : 'none';
+   boxText.textContent = b.text || '……'; boxText.className = 'pftext';
+  } else if (b.t === 'n') {
+   boxName.style.display = 'none'; boxText.textContent = b.text || '……';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'h' || b.t === 'h3') {
+   boxName.style.display = 'none'; boxText.textContent = '—— ' + b.text + ' ——';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'opt') {
+   boxName.style.display = 'none'; boxText.textContent = '『选择』' + b.text;
+   boxText.className = 'pftext pfnar';
+  }
+ }
+ function render(i_){
+  var b = segs[i_]; if(!b) return;
+  mark(b); renderStage(b); renderBox(b);
+  if (progEl) progEl.textContent = '第 ' + (curCh + 1) + '/' + secs().length + ' 章 · ' +
+   (i_ + 1) + '/' + segs.length;
+ }
+ function arm(){ clearTimeout(timer); if (!playing) return;
+  var b = segs[idx]; if (!b) return;
+  var ms = 800 + Math.min(4600, (b.text || '').length * 40) + (b.t === 'bg' || b.t === 'cg' ? 700 : 0);
+  timer = setTimeout(function(){ if (!playing) return; advance(); }, ms); }
+ function advance(){
+  idx++;
+  if (idx >= segs.length) {
+   if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; applyBgFor(0); }
+   else { playing = false; updateBtn();
+    boxWrap.style.display = 'block'; boxName.style.display = 'none';
+    boxText.textContent = '—— 本页演出结束 ——'; return; }
+  }
+  render(idx); arm(); }
+ function updateBtn(){ if (playBtn) playBtn.textContent = playing ? '⏸' : '▶'; }
+ function play(){ playing = true; updateBtn(); arm(); }
+ function pause(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function halt(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function clamp(v, a, b2){ return Math.max(a, Math.min(b2, v)); }
+ function saveGeo(){
+  try{ localStorage.setItem('rd_pf', JSON.stringify({
+   x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight, mode: mode})); }catch(e){} }
+ function applyMode(){
+  document.body.classList.toggle('pfnovel', mode === 'novel');
+  if (modeBtn) modeBtn.textContent = mode === 'stage' ? '小说模式' : '演出模式';
+  if (segs.length) render(idx);
+  try{ localStorage.setItem('rd_pf_mode', mode); }catch(e){}
+ }
+ function build(){
+  win = document.createElement('div'); win.id = 'pfwin';
+   win.style.left = '0px'; win.style.top = '0px';
+  stage = document.createElement('div'); stage.className = 'pfstage';
+  bgEl = document.createElement('div'); bgEl.className = 'pfbg';
+  spBox = document.createElement('div');
+  boxWrap = document.createElement('div'); boxWrap.className = 'pfbox';
+  boxName = document.createElement('div'); boxName.className = 'pfname';
+  boxText = document.createElement('div'); boxText.className = 'pftext';
+  boxWrap.appendChild(boxName); boxWrap.appendChild(boxText);
+  var barEl = document.createElement('div'); barEl.className = 'pfbar';
+  progEl = document.createElement('div'); progEl.className = 'pfprog';
+  function btn(label, title, fn){
+   var b = document.createElement('button'); b.textContent = label; b.title = title;
+   b.onclick = function(ev){ ev.stopPropagation(); fn(); };
+   barEl.appendChild(b); return b; }
+  btn('⏮', '上一章', function(){ if (curCh > 0) { curCh--; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  playBtn = btn('⏸', '自动播放 / 手动点按', function(){ playing ? pause() : play(); });
+  btn('⏭', '下一章', function(){ if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  modeBtn = btn('', '切换：演出对话框 / 小说阅读', function(){
+   mode = mode === 'stage' ? 'novel' : 'stage'; applyMode(); });
+  var seekBtn = btn(seekPlay ? '联动▶' : '联动⏸', '开关：点正文后是否自动播放（▶=自动播放 / ⏸=仅跳转暂停）', function(){
+   seekPlay = !seekPlay;
+   try{ localStorage.setItem('rd_pf_seekplay', seekPlay ? '1' : '0'); }catch(e){}
+   seekBtn.textContent = seekPlay ? '联动▶' : '联动⏸';
+  });
+  var sp = document.createElement('span'); sp.className = 'sp'; barEl.appendChild(sp);
+  var mb = btn('─', '最小化到角落', function(){ minimize(); }); mb.className = 'minb';
+  var xb = btn('✕', '关闭演出', function(){ pfToggle(); }); xb.className = 'xb';
+  barEl.appendChild(progEl);
+  stage.appendChild(bgEl); stage.appendChild(spBox);
+  stage.appendChild(boxWrap); stage.appendChild(barEl);
+  var rs = document.createElement('div'); rs.className = 'pfrs'; rs.title = '拖拽调整大小';
+  win.appendChild(stage); win.appendChild(rs);
+  document.body.appendChild(win);
+  minBtn = document.createElement('button'); minBtn.id = 'pfmin'; minBtn.textContent = '▷ 演出中 · 点击恢复';
+  minBtn.onclick = function(){ restore(); };
+  document.body.appendChild(minBtn);
+  /* 拖动 / 点按推进 */
+  var dst = null;
+  stage.addEventListener('pointerdown', function(e){
+   if (e.target.closest('.pfbar') || e.target.closest('.pfrs')) return;
+   dst = {x: e.clientX, y: e.clientY, gx: pfx, gy: pfy, moved: false, id: e.pointerId};
+   try{ stage.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  stage.addEventListener('pointermove', function(e){
+   if (!dst || e.pointerId !== dst.id) return;
+   var dx = e.clientX - dst.x, dy = e.clientY - dst.y;
+   if (!dst.moved && Math.abs(dx) + Math.abs(dy) < 9) return;
+   dst.moved = true; stage.classList.add('drag');
+   win.classList.add('dragging');
+   pfx = clamp(dst.gx + dx, 4, innerWidth - 64); pfy = clamp(dst.gy + dy, 4, innerHeight - 64);
+   if (!pfRaf) { pfRaf = requestAnimationFrame(function(){ pfRaf = 0; place(); }); }
+  });
+  stage.addEventListener('pointerup', function(e){
+   stage.classList.remove('drag');
+   if (dst && !dst.moved && e.pointerId === dst.id) advance();
+   dst = null; win.classList.remove('dragging'); place(); saveGeo();
+  });
+  stage.addEventListener('pointercancel', function(){ stage.classList.remove('drag'); dst = null; });
+  /* 缩放 */
+  var rs2 = rs;
+  rs2.addEventListener('pointerdown', function(e){
+   e.stopPropagation();
+   var rs0 = {x: e.clientX, y: e.clientY, w: win.offsetWidth, h: win.offsetHeight, id: e.pointerId};
+   function mv(ev){
+    if (ev.pointerId !== rs0.id) return;
+    rsTw = clamp(rs0.w + (ev.clientX - rs0.x), 240, innerWidth - 16);
+    rsTh = clamp(rs0.h + (ev.clientY - rs0.y), 200, innerHeight - 16);
+    if (!rsRaf) { rsRaf = requestAnimationFrame(function(){ rsRaf = 0; win.style.width = rsTw + 'px'; win.style.height = rsTh + 'px'; }); } }
+   function up(){ window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); saveGeo(); }
+   window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up);
+  });
+ }
+ function minimize(){ if (win) win.style.display = 'none'; if (minBtn) minBtn.style.display = 'block'; }
+ function restore(){ if (win) win.style.display = 'block'; if (minBtn) minBtn.style.display = 'none'; }
+ window.pfToggle = function(){
+  var a = secs();
+  if (!win) build();
+  if (win.style.display === 'block') { halt(); win.style.display = 'none';
+   if (minBtn) minBtn.style.display = 'none'; saveGeo(); return; }
+  if (!a.length) { boxText.textContent = '本页没有可演出的剧情'; boxWrap.style.display = 'block';
+   win.style.display = 'block'; return; }
+  var vw = innerWidth, vh = innerHeight;
+  var w = geo && geo.w ? geo.w : Math.min(360, vw - 24);
+  var h = geo && geo.h ? geo.h : Math.min(300, vh - 130);
+  var x = geo && geo.x !== undefined ? geo.x : vw - w - 12;
+  var y = geo && geo.y !== undefined ? geo.y : vh - h - 96;
+  win.style.width = w + 'px'; win.style.height = h + 'px';
+  pfx = clamp(x, 4, vw - 60); pfy = clamp(y, 4, vh - 60); place();
+  win.style.display = 'block'; restore();
+  applyMode();
+  curCh = curSecIdx(); segs = buildCh(curCh); idx = 0;
+  render(idx); playing = true; updateBtn(); arm();
+ };
+ document.addEventListener('click', function(e){
+  if (!win || win.style.display !== 'block') return;
+  if (e.target.closest && (e.target.closest('a') || e.target.closest('#pfwin'))) return;
+  var el = e.target.closest ? e.target.closest('p.dlg, p.nar') : null;
+  if (!el) return;
+  var sec = el.closest('section.ch'); if (!sec) return;
+  var a = secs(), ch = a.indexOf(sec); if (ch < 0) return;
+  var bs = (ch === curCh) ? segs : buildCh(ch);
+  var k = -1; for (var i = 0; i < bs.length; i++) if (bs[i].el === el) { k = i; break; }
+  if (k < 0) return;
+  curCh = ch; segs = bs; idx = k;
+  if (bs[k] && bs[k].t !== 'bg' && bs[k].t !== 'cg') applyBgFor(k);
+  render(idx);
+  if (seekPlay) { if (!playing) { playing = true; updateBtn(); } arm(); }
+  else { clearTimeout(timer); playing = false; updateBtn(); }
+ });
+ window.addEventListener('pagehide', function(){ halt(); });
+})();
+</script>
+)
+
+</body>
+</html>

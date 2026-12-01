@@ -1,0 +1,1710 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f4">
+<title>松果 · 干员密录 · 明日方舟剧情全集</title>
+<script>window.__TM={"": ["linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%)"], "light": ["#faf8f4"], "sepia": ["#f3e8d0"], "ink": ["#f4f1e8"], "green": ["#e7efe1"], "dark": ["#1b1a18"], "ark": ["#0d0e10"], "black": ["#000000"], "terminal": ["#07110b"]};window.__FF=["inherit", "\"PingFang SC\",\"Microsoft YaHei\",sans-serif", "\"Songti SC\",SimSun,serif", "\"Yuanti SC\",\"PingFang SC\",sans-serif"];</script>
+<script>(function(){
+var r=document.documentElement;
+function show(){
+  var c=String(r.className||"").replace(/ ?prehide/g,"");
+  if(c!==r.className)r.className=c;
+}
+function scrollToHash(){
+  var h=decodeURIComponent(location.hash||"").slice(1);
+  if(!h)return;
+  var el=document.getElementById(h);
+  if(el){try{el.scrollIntoView(true)}catch(e){}}
+}
+function restorePos(){
+  var p=null;
+  try{p=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  if(!p||!p.a)return;
+  var el=document.getElementById(p.a);
+  if(el){try{el.scrollIntoView(true)}catch(e){}window.scrollBy(0,p.off||0)}
+}
+try{
+  var s=JSON.parse(localStorage.getItem("rd_settings")||"{}")||{};
+  if(s.fs)r.style.setProperty("--fs",s.fs+"px");
+  if(s.lh)r.style.setProperty("--lh",(s.lh/100).toFixed(2));
+  if(s.fw)r.style.setProperty("--fw",s.fw);
+  if(s.ff!==undefined&&window.__FF[s.ff])r.style.setProperty("--ff",window.__FF[s.ff]);
+  if(s.acc)r.style.setProperty("--acc",s.acc);
+  var th=(s.th||"");
+  if(th&&window.__TM[th]){
+    r.setAttribute("data-theme",th);
+    r.style.background=window.__TM[th][0];
+    var m=document.querySelector("meta[name=theme-color]");
+    if(m)m.content=window.__TM[th][0];
+  }
+}catch(e){}
+try{
+  if("scrollRestoration" in history)history.scrollRestoration="manual";
+  var hasHash=!!location.hash;
+  var last=null;
+  try{last=(JSON.parse(localStorage.getItem("rd_pos")||"{}")[location.pathname])||null}catch(e){}
+  var wantPos=!hasHash&&!!last&&!!last.a&&(last.y||0)>200;
+  if(hasHash||wantPos){
+    r.className=(r.className?r.className+" ":"")+"prehide";
+    var done=false;
+    var settle=function(){
+      if(done)return;
+      done=true;
+      try{if(hasHash)scrollToHash();else restorePos()}catch(e){}
+      setTimeout(show,60);
+    };
+    window.addEventListener("load",settle);
+    setTimeout(settle,900);
+  }
+}catch(e){show()}
+setTimeout(show,1500);
+})();</script>
+<style>
+:root{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--acc:#b0472f;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--fs:16px;--lh:1.85;--fw:400;--rad:12px;
+--ff:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;
+--acc:#e2705a;--card:#232220;--nar:#a8a29a;--sel:#2e2721;
+--spk-s:58%;--spk-l:72%;--spk-l2:80%}}
+html[data-theme="light"]{--bg:#faf8f4;--fg:#2b2823;--mute:#8b8378;--line:#e3ddd2;--card:#fffdf9;
+--nar:#57514a;--sel:#fff4e6;--spk-s:52%;--spk-l:38%;--spk-l2:48%}
+html[data-theme="sepia"]{--bg:#f3e8d0;--fg:#3a3123;--mute:#8b7f6a;--line:#e2d3b4;--card:#fbf3df;--acc:#9a5320;
+--nar:#5c523f;--sel:#f6e6c4;--spk-s:48%;--spk-l:34%;--spk-l2:44%}
+html[data-theme="green"]{--bg:#e7efe1;--fg:#26301f;--mute:#75836b;--line:#cfdcc4;--card:#f2f7ed;--acc:#3d6b31;
+--nar:#4b5943;--sel:#dcebd0;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="dark"]{--bg:#1b1a18;--fg:#ddd8d0;--mute:#8d867c;--line:#33302c;--card:#232220;--acc:#e2705a;
+--nar:#a8a29a;--sel:#2e2721;--spk-s:58%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="black"]{--bg:#000;--fg:#cfcac2;--mute:#7e7870;--line:#2a2825;--card:#0e0e0d;--acc:#e2705a;
+--nar:#9d968c;--sel:#1c1b19;--spk-s:58%;--spk-l:74%;--spk-l2:82%}
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box}
+html{font-size:var(--fs);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-size:var(--fs);line-height:var(--lh);
+font-weight:var(--fw);font-family:var(--ff);
+-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:44rem;margin:0 auto;padding:0 .95rem 4.5rem;
+padding-left:calc(.95rem + var(--sal));padding-right:calc(.95rem + var(--sar));
+padding-bottom:calc(4.5rem + var(--sab))}
+.topbar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);
+padding-top:var(--sat)}
+.topbar .in{max-width:44rem;margin:0 auto;display:flex;align-items:center;gap:.15rem;
+padding:.4rem .6rem;overflow:hidden;padding-left:calc(.6rem + var(--sal));
+padding-right:calc(.6rem + var(--sar))}
+.topbar .navs{flex:1;min-width:0;display:flex;align-items:center;gap:.15rem;overflow-x:auto;
+scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent);
+mask-image:linear-gradient(90deg,#000 calc(100% - 1.6rem),transparent)}
+.topbar .navs::-webkit-scrollbar{display:none}
+.topbar .acts{flex:none;display:flex;align-items:center;gap:.3rem}
+.topbar a{color:var(--mute);font-size:.85rem;padding:.32rem .5rem;border-radius:8px;white-space:nowrap}
+.topbar a:hover{color:var(--fg);background:var(--card);text-decoration:none}
+.topbar a.on{color:var(--acc);font-weight:700}
+.topbar .home{color:var(--fg);font-weight:700}
+.topbar .sp{flex:1}
+.topbar button{background:var(--card);border:1px solid var(--line);color:var(--fg);border-radius:8px;
+font-size:.8rem;padding:.28rem .45rem;cursor:pointer}
+header.top{padding:1.6rem 0 .9rem;border-bottom:1px solid var(--line);margin-bottom:1.1rem}
+h1{font-size:1.55rem;margin:0 0 .3rem;line-height:1.35;letter-spacing:.02em}
+h2{font-size:1.2rem;margin:0 0 .2rem;line-height:1.45}
+h3{font-size:1rem}
+.sub,.meta{color:var(--mute);font-size:.85rem;margin:.15rem 0}
+.sub{font-size:.92rem}
+.sum{background:var(--sel);border-left:3px solid var(--acc);border-radius:0 9px 9px 0;
+padding:.5rem .75rem;margin:.55rem 0 .15rem;font-size:.9rem;line-height:1.75;color:var(--nar)}
+.sum b{color:var(--acc);font-size:.72rem;letter-spacing:.12em;margin-right:.45rem;font-weight:700}
+.sum.sm{font-size:.83rem;line-height:1.65;padding:.42rem .62rem;margin:.4rem 0 .1rem;border-left-width:2px}
+p.brief{margin:.1rem 0 .25rem;font-size:.83rem;line-height:1.72;color:var(--mute)}
+p.brief .bl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+padding:0 .28rem;border:1px solid var(--acc);border-radius:4px;opacity:.85}
+p.brief b{color:var(--fg);font-weight:600}
+p.brief .sep{margin:0 .4rem;color:var(--line)}
+p.brief em{font-style:normal;color:var(--nar)}
+p.note{margin:.5rem 0 .35rem;font-size:.9rem;line-height:1.78;color:var(--nar);
+padding:.34rem 0 .34rem .62rem;border-left:2px solid var(--acc);background:var(--sel);
+border-radius:0 8px 8px 0}
+p.note .nl{color:var(--acc);font-weight:700;font-size:.7rem;letter-spacing:.1em;margin-right:.5rem;
+vertical-align:.06em}
+p.note .nd{color:var(--mute);font-size:.74rem;margin-left:.45rem;white-space:nowrap}
+p.note.dlg{color:var(--fg);background:transparent;border-left-style:dashed}
+p.note.dlg .nl{color:var(--mute)}
+.fbnote{font-size:.74rem;color:var(--mute);margin:-.35rem 0 .85rem}
+figure.scene.fbscene{margin:.35rem 0 .4rem}
+nav.crumb{font-size:.82rem;color:var(--mute);padding:.7rem 0;display:flex;gap:.35rem;flex-wrap:wrap;
+align-items:center}
+nav.crumb a{color:var(--mute)}nav.crumb a:hover{color:var(--acc)}
+.tag{display:inline-block;font-size:.72rem;color:var(--mute);border:1px solid var(--line);
+border-radius:6px;padding:0 .35rem;margin-right:.3rem;line-height:1.6}
+.chhead{display:flex;gap:1rem;align-items:flex-end}
+.chhead .portrait{width:104px;height:104px;object-fit:cover;object-position:center 12%;
+border-radius:var(--rad);border:1px solid var(--line);flex:none;background:var(--card)}
+.cover{width:100%;aspect-ratio:12/5;object-fit:cover;object-position:center 25%;
+border-radius:var(--rad);border:1px solid var(--line);margin:.9rem 0;display:block;background:var(--card)}
+.cast{margin:.5rem 0 1.2rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:.55rem;margin:.7rem 0 1.2rem}
+.art{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-align:center;
+display:block;color:var(--fg)}
+.art:hover{text-decoration:none;border-color:var(--acc)}
+.art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 10%;display:block;
+background:linear-gradient(180deg,var(--sel),var(--card))}
+.art span{display:block;font-size:.72rem;line-height:1.35;padding:.25rem .1rem .35rem;color:var(--fg);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.art em{display:block;font-size:.66rem;color:var(--mute);font-style:normal;margin-top:-.2rem}
+section.ch{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:2.2rem;
+content-visibility:auto;contain-intrinsic-size:auto 800px}
+section.ch:first-of-type{border-top:0;margin-top:1rem}
+h3.sh{font-size:.95rem;color:var(--mute);font-weight:600;margin:1.8rem 0 .7rem;
+letter-spacing:.08em;border-left:3px solid var(--acc);padding-left:.6rem}
+p{margin:.5rem 0}
+p.nar{color:var(--nar)}
+p.dlg{display:block;margin:.6rem 0}
+p.dlg .nm{color:var(--acc);font-weight:600;margin-right:.5rem}
+figure.scene{margin:1.3rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+figure.scene img{width:100%;max-height:38vh;object-fit:cover;display:block}
+figure.cg{margin:1.4rem 0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#0d0d0d}
+figure.cg img{width:100%;height:auto;display:block}
+.opt{border:1px dashed var(--line);background:var(--sel);border-radius:10px;padding:.6rem .8rem;
+margin:1rem 0;font-size:.9rem}
+.opt b{color:var(--acc);font-weight:600;margin-right:.4rem}
+.opt span{display:inline-block;margin:.12rem .8rem .12rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:1.6rem 0 0;font-size:.9rem}
+.pager a{max-width:48%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:.9rem 1rem;
+margin:.8rem 0}
+.card h3{margin:0 0 .2rem}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:1rem 1.05rem;
+margin:.9rem 0}
+.grp h3{margin:0;font-size:1.06rem}
+.grp .gh{display:flex;gap:.85rem;align-items:center}
+.grp .gh img{width:56px;height:56px;border-radius:10px;object-fit:cover;object-position:center 12%;
+border:1px solid var(--line);flex:none;background:var(--sel)}
+.grp .gn{color:var(--mute);font-size:.8rem;margin:.15rem 0 0}
+ol.chs{margin:.7rem 0 0;padding-left:1.35rem;font-size:.92rem}
+ol.chs li{margin:.15rem 0;color:var(--mute)}
+ol.chs li a{color:var(--fg)}
+ol.chs li .wc{font-size:.74rem;color:var(--mute);margin-left:.3rem}
+ol.chs li .nl2{display:block;font-size:.78rem;color:var(--mute);line-height:1.55;
+margin:.1rem 0 .28rem;padding-left:.1rem;border-left:2px solid var(--line);padding-left:.45rem}
+ol.chs li .nl2::before{content:"小结";font-size:.66rem;letter-spacing:.08em;color:var(--acc);
+margin-right:.35rem;opacity:.75}
+.bar{position:sticky;top:2.55rem;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);
+padding:.5rem 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+#q{flex:1;min-width:9rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.92rem}
+#q:focus{outline:2px solid var(--acc);outline-offset:1px}
+select{padding:.42rem .5rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.85rem;max-width:45vw}
+.cnt{color:var(--mute);font-size:.78rem}
+.hidden{display:none!important}
+table.tb{width:100%;border-collapse:collapse;font-size:.86rem;margin:.4rem 0}
+table.tb th,table.tb td{border-bottom:1px solid var(--line);padding:.3rem .35rem;text-align:left;
+vertical-align:top}
+table.tb th{color:var(--mute);font-weight:600;white-space:nowrap}
+.kv{display:grid;grid-template-columns:5.2rem 1fr;gap:.15rem .5rem;font-size:.88rem;margin:.5rem 0}
+.kv dt{color:var(--mute)}
+.kv dd{margin:0}
+.opcard{display:flex;gap:.8rem;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.opcard img{width:46px;height:46px;border-radius:50%;flex:none;border:1px solid var(--line)}
+.opcard .st{width:8rem;flex:none}
+.opcard .st b{display:block;font-size:.94rem}
+.opcard .st small{color:var(--mute);font-size:.74rem}
+.opcard .ls{font-size:.83rem;line-height:1.7;color:var(--nar)}
+.ecard{display:grid;grid-template-columns:64px 1fr;gap:.7rem;padding:.7rem 0;border-bottom:1px solid var(--line);
+content-visibility:auto;contain-intrinsic-size:auto 120px}
+.ecard img{width:64px;height:64px;object-fit:contain;background:var(--sel);border-radius:10px;
+border:1px solid var(--line)}
+.ecard b{font-size:.94rem}
+.ecard .stats{color:var(--mute);font-size:.76rem;margin-top:.15rem}
+.ecard details{font-size:.82rem;color:var(--nar);margin-top:.25rem}
+.ecard summary{cursor:pointer;color:var(--mute);font-size:.78rem}
+.stg{display:flex;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid var(--line);
+font-size:.9rem;flex-wrap:wrap}
+.stg .cd{font-weight:700;color:var(--acc);min-width:4.2rem}
+.stg .m{color:var(--mute);font-size:.78rem}
+.actcard{display:grid;grid-template-columns:1fr;gap:.5rem;background:var(--card);border:1px solid var(--line);
+border-radius:var(--rad);padding:.7rem;margin:.8rem 0;content-visibility:auto;contain-intrinsic-size:auto 220px}
+.actcard img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:8px;background:var(--sel)}
+.actcard h3{margin:.1rem 0;font-size:1rem}
+.chipnav{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}
+.chipnav a{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;
+color:var(--mute);background:var(--card)}
+.chipnav a:hover{color:var(--fg);border-color:var(--acc);text-decoration:none}
+.tocbar{position:sticky;top:calc(2.55rem + var(--sat));z-index:19;background:var(--bg);padding:.4rem 0;
+border-bottom:1px solid var(--line);display:flex;gap:.5rem;align-items:center}
+.tocbar select{flex:1;max-width:none}
+.fab{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(.9rem + var(--sab));z-index:40;
+width:2.6rem;height:2.6rem;border-radius:50%;
+border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1rem;display:flex;
+align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+footer{margin-top:2.6rem;padding-top:.9rem;border-top:1px solid var(--line);color:var(--mute);font-size:.76rem}
+footer p{margin:0}footer p+p{margin-top:.55rem}
+footer .sig{font-size:.66rem;opacity:.7;letter-spacing:.05em}
+@media(max-width:600px){
+ .wrap{padding:0 .8rem 4rem;padding-left:calc(.8rem + var(--sal));
+ padding-right:calc(.8rem + var(--sar));padding-bottom:calc(4rem + var(--sab))}
+ h1{font-size:1.3rem}
+ h2{font-size:1.08rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:.45rem}
+ .art span{font-size:.66rem}
+ .chhead .portrait{width:76px;height:76px}
+ .opcard .st{width:6rem}
+ .cover{aspect-ratio:4/3}
+ figure.scene img{max-height:30vh}
+ .stg{font-size:.86rem}
+}
+/* ---- 平板 / 大屏：放宽正文宽度，放大图与立绘 ---- */
+@media(min-width:760px){
+ .wrap,.topbar .in{max-width:min(92vw,46rem)}
+ header.top{padding:1.9rem 0 1rem}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:.68rem}
+ .chhead .portrait{width:120px;height:120px}
+ figure.scene img{max-height:46vh}
+ .card{padding:1.05rem 1.2rem}
+}
+@media(min-width:1000px){
+ .wrap,.topbar .in{max-width:min(90vw,54rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+ figure.scene img{max-height:50vh}
+ figure.cg img{max-height:70vh;object-fit:contain}
+ .chhead .portrait{width:132px;height:132px}
+ h1{font-size:1.7rem}
+ h2{font-size:1.28rem}
+}
+@media(min-width:1400px){
+ .wrap,.topbar .in{max-width:min(84vw,64rem)}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}
+ figure.scene img{max-height:56vh}
+}
+/* 横屏手机 / 矮屏：压缩纵向留白 */
+@media(orientation:landscape) and (max-height:560px){
+ header.top{padding:1rem 0 .7rem}
+ figure.scene img{max-height:52vh}
+ .gallery{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}
+}
+/* ---- 说话人配色 ---- */
+body.spk1 p.dlg .nm,body.spk1 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+body.spk2 p.dlg{color:var(--spk-c,var(--fg))}
+body.spk2 p.dlg .nm,body.spk2 p.dlg .nm a{color:var(--spk-c,var(--acc))}
+/* ---- 阅读设置面板 ---- */
+.fab.set{bottom:calc(4rem + var(--sab));font-size:1.05rem}
+.fab:active{transform:scale(.94)}
+#sheet{position:fixed;inset:0;z-index:60;display:none}
+#sheet.on{display:block}
+#sheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#sheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:88vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(.9rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateX(-50%) translateY(26px);opacity:.4}
+to{transform:translateX(-50%) translateY(0);opacity:1}}
+#sheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#sheet .hd{display:flex;align-items:center;gap:.5rem}
+#sheet .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#sheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#sheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+#sheet .pv{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.6rem .75rem;
+margin:.6rem 0 .1rem}
+#sheet .pv .who{font-size:.76rem;font-weight:600;color:var(--acc);margin-bottom:.2rem;letter-spacing:.03em}
+#sheet .pv p{margin:0;color:var(--nar);font-size:calc(var(--fs) * .95);line-height:var(--lh)}
+#sheet .sec{padding:.6rem 0;border-bottom:1px dashed var(--line)}
+#sheet .sec:last-of-type{border-bottom:0}
+#sheet .lbl{display:flex;align-items:baseline;justify-content:space-between;font-size:.76rem;
+color:var(--mute);margin-bottom:.42rem;letter-spacing:.04em}
+#sheet .lbl b{color:var(--fg);font-size:.82rem;font-weight:600;letter-spacing:0}
+#sheet .stp{display:grid;grid-template-columns:2.3rem 1fr 2.3rem;gap:.5rem;align-items:center}
+#sheet .stp button{height:1.9rem;border:1px solid var(--line);border-radius:9px;background:var(--card);
+color:var(--fg);font-size:.82rem;cursor:pointer}
+#sheet .stp button:hover{border-color:var(--acc);color:var(--acc)}
+#sheet .stp input{width:100%;accent-color:var(--acc);height:1.3rem}
+#sheet .seg{display:flex;gap:.35rem;flex-wrap:wrap}
+#sheet .seg button{flex:1;min-width:3.2rem;padding:.42rem .3rem;border:1px solid var(--line);
+border-radius:9px;background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer;
+transition:.12s;white-space:nowrap}
+#sheet .seg button:hover{border-color:var(--acc)}
+#sheet .seg button.on{background:var(--acc);color:#fff;border-color:transparent;
+box-shadow:0 2px 9px rgba(0,0,0,.14)}
+#sheet .th{display:flex;gap:.4rem}
+#sheet .th button{flex:1;height:2.85rem;border-radius:11px;border:1px solid var(--line);cursor:pointer;
+font-size:.66rem;display:flex;align-items:flex-end;justify-content:center;padding:0 0 .22rem;
+color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5);transition:.12s;letter-spacing:.03em}
+#sheet .th button:hover{transform:translateY(-1px)}
+#sheet .th button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+#sheet .acc{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+#sheet .acc i{width:1.45rem;height:1.45rem;border-radius:50%;cursor:pointer;
+border:1px solid rgba(0,0,0,.14);display:inline-block;transition:.12s}
+#sheet .acc i:hover{transform:scale(1.12)}
+#sheet .acc i.on{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--acc)}
+#sheet .acc input[type=color]{width:2rem;height:1.85rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);padding:0;cursor:pointer}
+#sheet .acc button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:9px;
+padding:.38rem .55rem;font-size:.76rem;cursor:pointer}
+#sheet .acc button:hover{border-color:var(--acc)}
+#sheet .foot{display:flex;gap:.55rem;margin-top:.8rem}
+#sheet .foot button{flex:1;padding:.6rem;border-radius:11px;border:1px solid var(--line);
+background:var(--card);color:var(--fg);font-size:.86rem;cursor:pointer}
+#sheet .foot button.pri{background:var(--acc);color:#fff;border-color:transparent;font-weight:600}
+.sy{display:flex;flex-direction:column;gap:.42rem;margin-top:.15rem}
+.sy input{width:100%;padding:.45rem .6rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.82rem}
+.sy input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.syb{display:flex;gap:.4rem;margin-top:.45rem;flex-wrap:wrap}
+.syb button{flex:1;min-width:5.2rem;padding:.42rem .4rem;border:1px solid var(--line);border-radius:9px;
+background:var(--card);color:var(--fg);font-size:.78rem;cursor:pointer}
+.syb button:hover{border-color:var(--acc);color:var(--acc)}
+.syhint{color:var(--mute);font-size:.72rem;line-height:1.65;margin:.5rem 0 0}
+@media(max-width:600px){
+ #sheet .panel{max-width:none;border-radius:16px 16px 0 0;padding-left:.9rem;padding-right:.9rem}
+ #sheet .seg button{min-width:2.7rem;font-size:.74rem;padding:.4rem .2rem}
+ #sheet .th button{height:2.45rem;font-size:.6rem}
+ #sheet .pv p{font-size:calc(var(--fs) * .92)}
+}
+/* ---- 书签 / 阅读进度 ---- */
+#rdtoast{position:fixed;left:50%;bottom:5rem;transform:translate(-50%,10px);z-index:80;
+background:rgba(28,26,24,.93);color:#fff;font-size:.8rem;padding:.5rem .95rem;border-radius:999px;
+opacity:0;pointer-events:none;transition:.22s;max-width:86vw;text-align:center}
+#rdtoast.on{opacity:1;transform:translate(-50%,0)}
+.resume{position:fixed;left:calc(.8rem + var(--sal));bottom:calc(3.7rem + var(--sab));z-index:45;
+display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);
+border-radius:999px;padding:.4rem .35rem .4rem .8rem;font-size:.78rem;
+box-shadow:0 4px 18px rgba(0,0,0,.16);max-width:calc(100vw - 5.6rem);
+transition:opacity .55s,transform .55s}
+.resume.fade{opacity:0;transform:translateY(8px);pointer-events:none}
+.resume a{color:var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:15rem}
+.resume .x{border:0;background:transparent;color:var(--mute);font-size:.82rem;cursor:pointer;padding:.1rem .25rem}
+#bmsheet{position:fixed;inset:0;z-index:62;display:none}
+#bmsheet.on{display:block}
+#bmsheet .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#bmsheet .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:82vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.6rem 1rem calc(1rem + var(--sab));
+box-shadow:0 -10px 40px rgba(0,0,0,.22);animation:up .2s ease-out}
+#bmsheet .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#bmsheet .hd{display:flex;align-items:center;gap:.5rem}
+#bmsheet .hd h3{margin:0;font-size:1rem}
+#bmsheet .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.9rem;height:1.9rem;border-radius:9px}
+#bmsheet .hd .x:hover{background:var(--sel);color:var(--fg)}
+.bm-add{width:100%;margin:.55rem 0 .2rem;padding:.6rem;border-radius:11px;border:1px dashed var(--line);
+background:var(--card);color:var(--fg);font-size:.88rem;cursor:pointer}
+.bm-add:hover{border-color:var(--acc);color:var(--acc)}
+.bm-list{display:flex;flex-direction:column}
+.bm-item{display:flex;gap:.5rem;align-items:flex-start;padding:.62rem 0;border-bottom:1px solid var(--line)}
+.bm-item:last-child{border-bottom:0}
+.bm-item a{flex:1;min-width:0;color:var(--fg);font-size:.9rem;line-height:1.45}
+.bm-item a:hover{color:var(--acc);text-decoration:none}
+.bm-item a b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bm-item a small{display:block;color:var(--mute);font-size:.72rem;margin-top:.12rem}
+.bm-item .del{border:0;background:transparent;color:var(--mute);font-size:.8rem;cursor:pointer;
+padding:.25rem .35rem;border-radius:8px}
+.bm-item .del:hover{background:var(--sel);color:var(--acc)}
+.bm-empty{color:var(--mute);font-size:.84rem;line-height:1.75;padding:.9rem 0}
+#rdhome .rdk{display:flex;align-items:center;gap:.7rem}
+#rdhome .rdk b{font-size:.92rem;font-weight:600}
+#rdhome .rdk span{color:var(--mute);font-size:.78rem}
+.sr{padding:.62rem 0;border-bottom:1px solid var(--line)}
+.sr .sh{display:flex;gap:.5rem;align-items:baseline;font-size:.76rem;color:var(--mute);margin-bottom:.18rem}
+.sr .sh a{color:var(--mute)}
+.sr .st{font-size:.85rem;line-height:1.65;color:var(--nar);margin:0}
+.sr .st b{color:var(--acc);font-weight:600;margin-right:.4rem}
+mark{background:var(--sel);color:var(--fg);border-bottom:1px solid var(--acc);padding:0 .05em}
+.sechit{display:flex;gap:.5rem;align-items:baseline;padding:.4rem 0;border-bottom:1px dashed var(--line);
+font-size:.86rem}
+.sechit small{color:var(--mute);font-size:.72rem}
+:root{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+@media (prefers-color-scheme:dark){:root{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}}
+html[data-theme="light"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="sepia"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="green"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a;}
+html[data-theme="dark"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+html[data-theme="ark"]{--bg:#0d0e10;--fg:#e7e4dd;--mute:#8b8880;--line:#2a2d31;--card:#15171a;--nar:#b8b3a9;--sel:#1d1a13;--acc:#e8a33d;--spk-s:55%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="ink"]{--bg:#f4f1e8;--fg:#1f1d19;--mute:#7d776a;--line:#ddd7c8;--card:#fbf8f0;--nar:#4d483f;--sel:#e9e3d1;--acc:#2f5d50;--spk-s:45%;--spk-l:32%;--spk-l2:42%}
+html[data-theme="terminal"]{--bg:#07110b;--fg:#b8f0c8;--mute:#6f9c7f;--line:#1e3a28;--card:#0c1a12;--nar:#8fc7a2;--sel:#0f2418;--acc:#46d17f;--spk-s:60%;--spk-l:70%;--spk-l2:80%}
+html[data-theme="black"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8;}
+p.dlg[data-c="0"]{--spk-c:var(--c0)}
+p.dlg[data-c="1"]{--spk-c:var(--c1)}
+p.dlg[data-c="2"]{--spk-c:var(--c2)}
+p.dlg[data-c="3"]{--spk-c:var(--c3)}
+p.dlg[data-c="4"]{--spk-c:var(--c4)}
+p.dlg[data-c="5"]{--spk-c:var(--c5)}
+p.dlg[data-c="6"]{--spk-c:var(--c6)}
+p.dlg[data-c="7"]{--spk-c:var(--c7)}
+p.dlg[data-c="8"]{--spk-c:var(--c8)}
+p.dlg[data-c="9"]{--spk-c:var(--c9)}
+p.dlg[data-c="10"]{--spk-c:var(--c10)}
+p.dlg[data-c="11"]{--spk-c:var(--c11)}
+p.dlg[data-c="12"]{--spk-c:var(--c12)}
+p.dlg[data-c="13"]{--spk-c:var(--c13)}
+
+/* ---- 视觉收紧：更小的圆角、更薄的描边、更克制的强调 ---- */
+.card,.grp,.opt,.actcard,figure.scene,figure.cg,.cover,.chhead .portrait{border-radius:5px}
+.art{border-radius:4px}
+#q,.topbar button,.topbar a,.chipnav a,.stg,.kv,.sheet .panel{border-radius:6px}
+.sum,.sum.sm,p.note{border-radius:0 4px 4px 0}
+.sum{border-left-width:2px}
+p.note{border-left-width:2px;background:transparent;padding-left:.7rem}
+.fab{box-shadow:0 1px 6px rgba(0,0,0,.18)}
+h1,h2{letter-spacing:.01em}
+.meta,.sub,.fbnote,.cnt{letter-spacing:.01em}
+#sheet .th{display:grid;grid-template-columns:repeat(5,1fr);gap:.35rem}
+#sheet .th button{height:2.2rem;border-radius:5px;font-size:.6rem;font-weight:600}
+#sheet .th button[data-th=""]{text-shadow:0 1px 2px rgba(0,0,0,.7)}
+/* ---- v2.9：图片放大 / 章节指示 / 全部页面 / 章节单 ---- */
+#lb{position:fixed;inset:0;z-index:120;display:none;background:rgba(2,3,4,.94)}
+#lb.on{display:block}
+#lbin{position:absolute;inset:0;overflow:auto;-webkit-overflow-scrolling:touch;
+display:flex;align-items:flex-start;justify-content:center;padding:2.6rem .4rem calc(2.4rem + var(--sab))}
+#lb img{display:block;max-width:100%;margin:auto;border-radius:4px}
+#lb.z img{max-width:none}
+#lb .lbx{position:fixed;top:calc(.55rem + var(--sat));right:calc(.55rem + var(--sar));width:2.3rem;height:2.3rem;
+border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(18,19,22,.72);color:#eee;
+font-size:1rem;cursor:pointer;z-index:2;line-height:1}
+#lb .lbt{position:fixed;left:0;right:0;bottom:calc(.7rem + var(--sab));text-align:center;color:#cfcac2;
+font-size:.72rem;opacity:.78;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.6);letter-spacing:.02em}
+.rdchip{position:fixed;left:calc(.75rem + var(--sal));bottom:calc(.8rem + var(--sab));z-index:44;
+display:flex;align-items:center;gap:.45rem;background:rgba(12,13,15,.82);border:1px solid rgba(255,255,255,.16);
+color:var(--fg);border-radius:999px;padding:.44rem .8rem;font-size:.78rem;cursor:pointer;
+box-shadow:0 3px 12px rgba(0,0,0,.3);max-width:min(60vw,17rem);backdrop-filter:blur(6px)}
+.rdchip b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.rdchip i{font-style:normal;color:var(--mute);flex:none;font-size:.72rem}
+.rdchip.hide{display:none}
+.rdchip:active{transform:scale(.97)}
+p.brief a{color:var(--fg);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--line)}
+p.brief a:hover{color:var(--acc);border-color:var(--acc)}
+.chipnav.chnum{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.2rem;margin-bottom:.2rem}
+.chipnav.chnum::-webkit-scrollbar{display:none}
+.chipnav.chnum a{flex:none;min-width:2rem;text-align:center}
+.chipnav.chnum a.on{color:var(--acc);border-color:var(--acc);font-weight:700}
+#nvsheet,#chs{position:fixed;inset:0;z-index:63;display:none}
+#nvsheet.on,#chs.on{display:block}
+#nvsheet .mask,#chs .mask{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#nvsheet .panel,#chs .panel{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:540px;
+max-height:86vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-bottom:0;
+border-radius:20px 20px 0 0;padding:.4rem 1.05rem calc(1rem + env(safe-area-inset-bottom));
+box-shadow:0 -12px 44px rgba(0,0,0,.22);animation:up .22s cubic-bezier(.2,.8,.2,1)}
+#nvsheet .grab,#chs .grab{width:2.6rem;height:.26rem;border-radius:99px;background:var(--line);margin:.1rem auto .55rem}
+#nvsheet .hd,#chs .hd{display:flex;align-items:center;gap:.5rem}
+#nvsheet .hd h3,#chs .hd h3{margin:0;font-size:1rem;letter-spacing:.02em}
+#nvsheet .hd .x,#chs .hd .x{margin-left:auto;border:0;background:transparent;color:var(--mute);font-size:.95rem;
+cursor:pointer;width:1.8rem;height:1.8rem;border-radius:50%;line-height:1}
+#nvsheet .hd .x:hover,#chs .hd .x:hover{background:var(--sel);color:var(--fg)}
+#nvsheet .nv{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.6rem 0 .3rem}
+#nvsheet .nv a{display:flex;flex-direction:column;align-items:center;justify-content:center;
+padding:.9rem .3rem;border:1px solid var(--line);border-radius:12px;background:var(--card);
+color:var(--fg);font-size:.86rem;font-weight:600;text-decoration:none}
+#nvsheet .nv a:active{transform:scale(.97)}
+#nvsheet .nv a.on{border-color:var(--acc);color:var(--acc)}
+#chs .list{margin:.5rem 0 .3rem}
+#chs .list a{display:flex;gap:.6rem;align-items:baseline;padding:.52rem .55rem;border-radius:9px;
+color:var(--fg);text-decoration:none;border-bottom:1px dashed var(--line)}
+#chs .list a:last-child{border-bottom:0}
+#chs .list a i{font-style:normal;color:var(--mute);font-size:.74rem;flex:none;min-width:1.7rem}
+#chs .list a span{font-size:.87rem;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#chs .list a.on{background:var(--sel)}
+#chs .list a.on i,#chs .list a.on span{color:var(--acc);font-weight:600}
+/* ---- v2.9：剧情演出悬浮播放器 ---- */
+#pfwin{position:fixed;z-index:70;width:340px;height:280px;background:#000;border:1px solid var(--line);
+border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}
+#pfwin.dragging .pfspr{transition:none!important}
+#pfwin.dragging .pfbox{backdrop-filter:none}
+#pfwin.dragging .pfbg{transition:none}
+#pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:
+ radial-gradient(circle at 50% 30%,#141822 0%,#07090d 100%);cursor:grab;touch-action:none}
+#pfwin .pfstage.drag{cursor:grabbing}
+#pfwin .pfbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55;
+filter:brightness(.8);transition:background-image .3s,opacity .3s}
+#pfwin .pfbg.cg{opacity:1;filter:none;background-size:contain;background-repeat:no-repeat;
+background-position:center}
+#pfwin .pfspr{position:absolute;bottom:12%;height:72%;width:42%;background-size:contain;
+background-repeat:no-repeat;background-position:bottom center;transform:translateX(-50%);
+transition:left .28s,opacity .28s,filter .28s;will-change:left}
+#pfwin .pfspr.dim{opacity:.4;filter:brightness(.4) saturate(.85)}
+#pfwin .pfspr.lit{opacity:1;filter:brightness(1.06) drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+#pfwin .pfspr.none{opacity:0}
+#pfwin .pfspr.ghost{
+border-radius:16px 16px 0 0;display:flex;align-items:flex-end;justify-content:center;
+color:#8d97a8;font-size:.62rem;padding-bottom:6px;text-align:center;
+text-shadow:0 1px 4px rgba(0,0,0,.9)}
+#pfwin .pfbox{position:absolute;left:0;right:0;bottom:0;background:rgba(8,9,12,.8);
+padding:.4rem .6rem .5rem;backdrop-filter:blur(4px)}
+#pfwin .pfname{font-size:.72rem;font-weight:700;color:var(--acc);margin-bottom:.12rem}
+#pfwin .pftext{font-size:.8rem;line-height:1.55;color:var(--fg);min-height:2.4em;max-height:4.3em;overflow:hidden}
+#pfwin .pftext.pfnar{color:#b9c4d4}
+#pfwin .pfbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:.28rem;
+padding:.28rem .4rem;background:linear-gradient(rgba(0,0,0,.6),transparent);z-index:5}
+#pfwin .pfbar button{border:1px solid rgba(255,255,255,.25);background:rgba(15,16,20,.65);color:#eee;
+border-radius:7px;font-size:.72rem;padding:.18rem .45rem;cursor:pointer;font-family:inherit}
+#pfwin .pfbar button:hover{border-color:var(--acc);color:var(--acc)}
+#pfwin .pfbar .sp{flex:1}
+#pfwin .pfbar .minb,#pfwin .pfbar .xb{width:1.5rem;height:1.5rem;padding:0;text-align:center}
+#pfwin .pfprog{position:absolute;top:.34rem;left:.4rem;font-size:.66rem;color:#aeb6c2;z-index:5;
+text-shadow:0 1px 3px rgba(0,0,0,.7);pointer-events:none}
+#pfwin .pfrs{position:absolute;right:0;bottom:0;width:18px;height:18px;cursor:nwse-resize;z-index:6;
+background:linear-gradient(135deg,transparent 50%,rgba(255,255,255,.5) 50%)}
+#pfmin{position:fixed;right:calc(.8rem + var(--sar));bottom:calc(7.6rem + var(--sab));z-index:69;
+border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;
+padding:.4rem .85rem;font-size:.78rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25);display:none}
+body.pfnovel .pfmark{background:var(--sel);border-radius:8px;box-shadow:0 0 0 2px var(--sel)}
+html.prehide body{visibility:hidden}
+html.prehide body{visibility:hidden}
+body.pfnovel #pfwin .pfbox{display:none}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><div class="navs"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html" class="on">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div><div class="acts"><button onclick="pfToggle()" title="剧情演出：悬浮播放器（可拖动 / 缩放 / 最小化）">▷</button><button onclick="openNav()" title="全部页面">☰</button><button onclick="openBM()" title="书签">☆</button><button onclick="openSheet()" title="阅读设置：字号 · 配色 · 说话人颜色">Aa</button></div></div></div>
+<div class="wrap">
+<nav class="crumb"><a href="../index.html">目录</a><span>›</span><a href="../密录/index.html">干员密录</a></nav>
+<header class="top chhead"><img class="portrait" src="../images/portrait/ecd4108355.webp" alt=""><div><h1>松果 · 干员密录</h1><p class="sub">2 篇 · 7939 字 · <a href="../干员/松果.html">干员档案</a></p></div></header>
+<section class="ch" id="m1"><h2>密录 1<span class="meta"> · 4520 字</span></h2><p class="note"><span class="nl">小结</span>彼得说，预期中这座移动城市会像一头勤勤恳恳的驮兽，在荒野和特里蒙这样的大城市间奔跑，收留失去家园的人们。 我们现在的项目是个小型移动城市，听说到时候要用来临时安置被迫迁移的人口，虽然规模不大，但是功能和福利设施都很齐全。</p>
+<p class="brief"><span class="bl">速览</span>登场 <b><a href="../干员/松果.html">松果</a>、<a href="../干员/酸糖.html">酸糖</a>、工程部干员A</b> 等 6 人<span class="sep">｜</span>涉及 <b>哥伦比亚、可露希尔</b><span class="sep">｜</span><em>「她刚来那阵子，工作也认真得过头了，搞得可露希尔都不敢给她安排什么任务。」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E6%9D%BE%E6%9E%9C/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/1" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/松果.html"><img src="../images/portrait/ecd4108355.webp" alt="松果" loading="lazy"><span>松果</span><em>狙击</em></a><a class="art" href="../干员/酸糖.html"><img src="../images/portrait/d70aa56563.webp" alt="酸糖" loading="lazy"><span>酸糖</span><em>狙击</em></a><a class="art" href="../干员/波登可.html"><img src="../images/portrait/f34b3f6430.webp" alt="波登可" loading="lazy"><span>波登可</span><em>辅助</em></a><a class="art" href="../干员/卡夫卡.html"><img src="../images/portrait/913b04b802.webp" alt="卡夫卡" loading="lazy"><span>卡夫卡</span><em>特种</em></a></div>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="nar">7:00 A.M. 天气/晴朗</p>
+<p class="nar">罗德岛宿舍</p>
+<p class="dlg" data-c="5"><b class="nm">？？？</b>米娜，米娜，你醒了吗？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>床板怎么有些晃动……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>呀，卡夫卡你已经回来了吗？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>刚刚才到，我特意先来找你……喏，这是你爸爸托我带的信。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>呜呜，谢谢！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>你昨天又是很晚才回来吧？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>最近事情比较多嘛……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>那你再睡一会儿，我去趟后勤部。</p>
+<p class="nar">米娜，你好吗？</p>
+<p class="nar">你妈妈想托卡夫卡捎几件衣服给你，但我想人家回哥伦比亚还有很多事情要忙，应该不太方便，就给拦下了。</p>
+<p class="nar">新工作怎么样啊？是叫罗德岛对吧，卡夫卡说你和同事们相处得很好……</p>
+<p class="nar">她和原先西蒙公司的领导都在那里工作的话，想必是靠得住的地方。</p>
+<figure class="scene"><img src="../images/bg/a9d396e491.webp" alt="" loading="lazy"></figure>
+<p class="nar">8:00 A.M. 天气/晴朗</p>
+<p class="nar">罗德岛工程部走廊</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……舰桥主体区域的立面维修基本已经完成了，还差一点点测试收尾工作，我，我待会儿就去。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>已经比规定好的工期提前了整整两天完成。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>杰夫大哥，下午记得到舰桥验收一下哦。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>没关系，你干活几时出过岔子，师父我放心。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>对了松果，刚刚出门的时候是不是太着急了呀？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔……没有啊。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>你看你的袜子，怎么一只长筒袜一只船袜，而且颜色也不太一样……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>啊呀！</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>又犯迷糊了哦，看来下午还是有验收的必要。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>呃，袜子是袜子，工作是工作……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>杰夫大哥工作也没出过差错，但上周，唔，不是也把手套当成面包放进了微波炉。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>对对对，还被可露希尔狠狠批评了一顿。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>那是因为太困了。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>咳咳……好了松果，说正事，这是今天的工程事务单，拿好，去忙吧。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>松果，中午食堂见，别又忘了吃饭！</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>嗯嗯，好。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>松果来罗德岛多久了？</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>大半年了吧，她报到的那天，还是我带着去办的入职手续。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>登记信息、入住宿舍、参观本舰，一路上我能看出她很好奇很紧张，但也不怎么开口问，怯生生的。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>但是后面最简单的环节，反而费了我们很多功夫。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>工程部干员合同只有几页纸，她起码看了七八遍，每一项条款都要和人事干员确认，不可抗力包括哪些，有没有隐藏违约条款。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>那个人事干员还以为她是其他企业派来的商业间谍……</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>她刚来那阵子，工作也认真得过头了，搞得可露希尔都不敢给她安排什么任务。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>与其说认真，不如说是害怕出错，小心翼翼的。都和她在哥伦比亚的遭遇有关吧，听卡夫卡提起过。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>那会儿可没人敢在松果面前乱开玩笑，现在她都能把你的玩笑反弹回来了。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>哈哈哈哈，杰夫，我憋不住了。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>别笑了……工作工作。</p>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">爸爸的病养好了，原先的项目却停了工，连事务所都关了，一打听，说是投资的西蒙公司出了事。</p>
+<p class="nar">爸爸在家待了半年，没找到新工作，很着急，但也没别的办法。</p>
+<p class="nar">咱们这行就是这样，和工地闹过矛盾的，不管占不占理，总是招忌讳，人家觉得你不安分。再说哥伦比亚缺什么都不缺工人。</p>
+<p class="nar">这段时间多亏了你寄回家的工资……米娜，都怪爸爸没用，把你也拖累了。你现在跟着罗德岛天南地北地跑，应该很辛苦。</p>
+<figure class="scene"><img src="../images/bg/f33aa0581f.webp" alt="" loading="lazy"></figure>
+<p class="nar">1:00 P.M. 天气/晴朗</p>
+<p class="nar">罗德岛疗养庭院</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>松果小姐，今天就麻烦你了。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>我是昨天来温室检查的时候发现的，好几处地砖都开裂了，墙面也有不同程度的渗水。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>淋灌装置能正常运转吗？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>嗯，上个月才由PRTS升级过。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔唔……地面的防潮层损耗得太严重了……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>会很麻烦吗？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>在每个区域的防潮层都重新添加干燥炭块，再在破损的地方重新铺上防潮地砖就可以了。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>不麻烦，但是需要一些时间……接下来就交给我吧。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>呼——这样应该就没问题了……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>（呜——肩膀好酸……）</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>足足忙了五个小时，太感谢了！我去拿了一些花饼，请一定要收下。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>谢谢。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>我送你出去吧。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>好多花啊，刚刚都没有注意。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>松果很少来疗养庭院吧，那我顺便带你转一圈好了！</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>这里培育了很多珍稀的花卉哦，莱娜姐姐说疗养庭院的规模比得上一座小型植物园了。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>好厉害……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>我还在玻利瓦尔的时候，喜欢看《移动城市图志》之类的书。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>里面说每座大城市都建了植物园或者自然馆，还会定期举办花卉博览会，专门收集各种各样珍稀的花卉让人们观赏。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>我当时特别想去那些地方看看。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>那，波登可去了吗？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>没有。刚离开老家，就遇见了莱娜姐姐，然后就跟着来罗德岛了。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>这是岩藤，这是异色绣球……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>这是海柳……这是山荷叶，一种很神奇的花，原本生长在东国的山区。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>你看花瓣现在是粉色对吧，可如果被雨淋湿的话，就会慢慢变得透明哦！</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>真的吗？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>嗯嗯，我第一次见到的时候，也吓了一跳呢。松果想看吗？我可以洒点水什么的……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>呃——不用了不用了。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>这是洒金榕……那边的几盆是松蒲花，花期只有短短一周。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……</p>
+<p class="nar">荒野，荒野在我们前头♪</p>
+<p class="nar">城市，城市在我们手中♪</p>
+<p class="nar">机器开过去要小心哟♪</p>
+<p class="nar">别压坏了花花草草♪</p>
+<p class="nar">它们以后要搬进城市里面♪</p>
+<p class="nar">和我们一起生活♪</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔唔——不好意思……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>很好听呀！这首歌叫什么名字？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>爸爸教我的，唔……只有这么几句，没有名字。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>以前……我和爸爸在一个工地上工作，但活很多，我们一天都说不上几句话。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>所以下工之后，爸爸会带着我慢慢走回家，在路上我们经常唱这首歌解闷。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>一路唱着歌，就不觉得累了。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>松果还在哥伦比亚的时候，参与建造了很多新城市吧？</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>歌词里提到的就是植物园和自然馆吧，那真的有花卉博览会吗？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>我、我不知道……歌词是爸爸自己编的……</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>欸？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>我们的印象中只有荒野……好多好多工程车开进荒野，把工人和建筑材料一起卸下来。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>施工的噪音很大，连生活在附近的羽兽都会被吓跑，地面和天空全是灰扑扑的……然后一层一层的建筑就飞快地盖起来了。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>工头有时候会跟我们讲建筑的用途，这栋是写字楼，这栋是实验室，这栋是天文台……它们会拼成一个城市。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔……可是我们想象不出人们住进去后到底会是什么样子。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>工程交付后，工程车会将工人运去新的荒野……有些生了病的，没法再工作的会被留在原地……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>该怎么说呢……我们只见过城市的图纸，和建造城市的材料，但没有见过城市。</p>
+<p class="dlg" data-c="0"><b class="nm"><a href="../干员/波登可.html">波登可</a></b>原来是这样。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>啊，就送到这里吧，如果渗漏的情况没有解决，可以随时来找我。</p>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">不过爸爸已经找到工作了！</p>
+<p class="nar">还记得彼得叔叔吗？就是爸爸以前的工友，他现在当上了工头。这家伙还挺仗义的，把我叫了过去，不枉我当时经常帮他顶班！</p>
+<p class="nar">我们现在的项目是个小型移动城市，听说到时候要用来临时安置被迫迁移的人口，虽然规模不大，但是功能和福利设施都很齐全。</p>
+<p class="nar">彼得说，预期中这座移动城市会像一头勤勤恳恳的驮兽，在荒野和特里蒙这样的大城市间奔跑，收留失去家园的人们。</p>
+<p class="nar">至于这头驮兽能不能顺利奔跑起来，可就看咱们的了！</p>
+<p class="nar">想不到彼得当了工头，说话的本领也跟着长了，不过他说的确实没错，我们在建一座伟大的城市，还蛮有意义的。</p>
+<p class="nar">咱们拓荒工人不就是这样嘛，人不重要，但做的事情很重要。</p>
+<figure class="scene"><img src="../images/bg/973313af3d.webp" alt="" loading="lazy"></figure>
+<p class="nar">7:00 P.M.</p>
+<p class="nar">罗德岛某弃置训练场</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔……还没有来吗？</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>呜呼——</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>不好意思啊，迟到了。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>没、没事，我也刚从疗养庭院那边过来。</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>松果不是没玩过滑板嘛，我特意印了几张在“翱翔之足”得奖的照片，你看看，我背后就是滑板场地。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>我可以，试试看。</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>谢谢你啊，松果，愿意帮这个忙。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>没关系。可露希尔也说，本舰上需要更多的娱乐设施来帮大家缓解压力……可是，室内空间会比较局促……</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>缓冲区、单双高低杠、直角地块、U池、碗池、波浪池……无非是这些地形，你看着发挥吧。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>这一块正好是斜坡，唔唔……打磨一下地面，再在旁边安装一条低杠……</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>没错，这样我就可以表演那招Nosegrind了，酷！</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>那个，什么是“翱翔之足”……</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>当时几个街区联合组织的特技滑板比赛，虽然规模不大，但专业性没的说哦。冠军奖品是定制的高阶滑板……喏，我脚下这块就是。</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>不过在我来罗德岛治病前，比赛就已经停办了。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>为、为什么呀？</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>政府把老城区划给大企业改建商业区了呗，据说要在我们平时聚会的广场上建一个商业综合体。</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>说是商业区，到时候不还是净做些上不得台面的生意……</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>不过就算是在特里蒙这样的大都市，滑板啊涂鸦啊也只被允许出现在指定的地方……一些角落。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔，这些……不都是很有趣的活动吗？</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>怎么个有趣法呢？自由，冒险……大人物们不喜欢这些。</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>他们需要的是秩序，不管好的坏的。“街头文化”，在他们看来只是个有贬义的生造词。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>城市，是这样的呀……</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>切……不过我们最后在他们的工程警示牌上涂满了鬼脸……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>杰夫大哥，你怎么来了……是，是舰桥的维修还有什么问题吗？</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>那边已经验收无误。但是不好意思，你们的滑板场地工程，可能得停下来了。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔，之前已经跟可露希尔报备过了。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>是这样的，松果，这个训练场后续将用于特种作战演练，整个空间都会按照模拟作战环境进行改建。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>可露希尔给忙忘了……</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>杰夫大哥，其实……</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>哎呀算了，松果，滑板可是最自由的艺术，要是被场地束缚住，那我这个“翱翔之足”的冠军不就浪得虚名了。</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>不过后勤部要是收到了“有人在走廊玩滑板太吵”的投诉可不能怪我哦。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>……</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>那现在把这些低杠拆掉？</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>幸亏你们才刚刚开始，还没怎么大动场地，复原也很方便。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔唔，先，先不要拆！</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>杰夫大哥，那个，训练场后续的改建，可以，可以让我来负责吗？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>其实，特技滑板需要的那些U池、碗池、波浪池地块，看起来也挺像崎岖不平的野外环境……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>特技滑道，唔，有没有可能，和改建后的训练场结合起来呢？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>可以让我来负责吗？我，我想让酸糖干员他们……有一个可以自由玩滑板的地方。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>……</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>没记错的话，来到工程部这么久，这还是松果第一次主动申请任务。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>不过训练场改建可是一项大工程，你想将滑板场地融进去，没有想象的那么简单，需要学习很多很多东西……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>我，我可以试试。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>……</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>那之后找可露希尔申请一下吧……我可以帮你做个担保。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔……唔？真的吗？谢谢杰夫大哥！</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>那我先走了。</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>松果，干嘛揽这个活？听起来就很累。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔，唔，我也不知道。就是觉得，应该要尽力试一下……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>罗德岛，也像是一座小小的城市吧……城市的话，就应该是伟大的。</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>伟大？好别扭的说法。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>嗯。哥伦比亚工地上的广告板经常用这个词——“建造伟大的新城市，照亮哥伦比亚的荒野。”</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>我问过爸爸，伟大的城市，究竟，是什么样子的呢……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>其实爸爸也不知道，但应该就是什么都有吧……有植物园和自然馆，会定期举办花卉博览会，所有人都可以来观赏好看的花……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>有很大很大的图书馆，无论什么身份的人，都可以进去看书。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>有专门给大家自由玩滑板的街道，也有专门给大家尽情涂鸦的墙壁……</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>虽然不想泼冷水，但哥伦比亚的那些城市，可没有几个符合标准的哦。</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>拿口号诳工人，拿理想诳年轻人，哥伦比亚就是这样的。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>呃，嗯……你说的对。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>但是，但是爸爸跟我说，哥伦比亚有数不清的拓荒工人，可能很少有人觉得我们很重要，可我们做的事情一定很重要。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔，我们自己，应该要相信。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>爸爸之前生过一场很严重的病，好不容易才好，不过他最近又回到工地了。他还是说自己在建一座伟大的城市。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>所以，我也应该要继续努力才行……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>既然以前建的，都不能算是伟大的城市，那至少从现在开始，我可以把罗德岛变得更好。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔，首先，要让酸糖干员有个可以自由玩滑板的地方。</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>……</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>酷……我支持你！</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>对了松果，你来参加我们的“翱翔之足”大赛吧！鉴于你为比赛场地做出的卓越贡献，可以直接进入复赛。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>嗯……呃？</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>既然都有了场地，那我为什么不在罗德岛恢复“翱翔之足”呢？你说对吧！</p>
+<p class="dlg" data-c="2"><b class="nm"><a href="../干员/酸糖.html">酸糖</a></b>（反正博士和阿米娅都很好说话。）</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔，那，那我明天就去工程部找可露希尔申请……这样就可以尽快帮你把场地建好了。</p>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="nar">11:30 P.M.</p>
+<p class="nar">罗德岛宿舍</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>舰桥、温室、特技滑道……今天的事情终于结束了，明天要记得……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……已经这么晚了。唔，好困……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔，床板忘记修了，哈——明天……</p>
+<p class="nar">荒野，荒野在我们前头♪</p>
+<p class="nar">城市，城市在我们手中♪</p>
+<p class="nar">机器开过去要小心哟♪</p>
+<p class="nar">别压坏了花花草草♪</p>
+<p class="nar">它们以后要搬进城市里面♪</p>
+<p class="nar">和我们一起生活♪</p>
+<figure class="scene"><img src="../images/bg/925f4f6892.webp" alt="" loading="lazy"></figure>
+<p class="nar">爸爸要去上工了，没想到啰嗦了这么多，也没说什么重要的事情。</p>
+<p class="nar">总而言之，米娜，要好好努力，也要好好休息。照顾好自己。</p>
+<p class="nar">}}</p>
+</section>
+<section class="ch" id="m2"><h2>密录 2<span class="meta"> · 3419 字</span></h2><p class="note dlg"><span class="nl">小结</span>工程部干员B说：维多利亚的在这边……莱塔尼亚……卡西米尔……</p>
+<p class="brief"><span class="bl">速览</span>登场 <b><a href="../干员/松果.html">松果</a>、工程部干员A、爱德森</b> 等 7 人<span class="sep">｜</span>涉及 <b>哥伦比亚、酸糖</b><span class="sep">｜</span><em>「公司有需要员工的时候，就总会有不需要员工的时候……在哥伦比亚，」</em></p>
+<p class="meta"><a href="https://prts.wiki/w/%E6%9D%BE%E6%9E%9C/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/2" target="_blank" rel="noopener">PRTS 原文</a></p>
+<div class="gallery"><a class="art" href="../干员/松果.html"><img src="../images/portrait/ecd4108355.webp" alt="松果" loading="lazy"><span>松果</span><em>狙击</em></a><a class="art" href="../干员/卡夫卡.html"><img src="../images/portrait/913b04b802.webp" alt="卡夫卡" loading="lazy"><span>卡夫卡</span><em>特种</em></a></div>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>爱德森，抱、抱歉，我去得迟了，食堂的早餐已经没剩什么了，你将就吃一些。</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>没关系，米娜姐姐。</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>对了对了，我的简历你有帮我交吗？罗德岛工程部同意我入职吗？我是不是很快就能和你做同事了？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>我……</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>你怎么了，你的表情看起来很奇怪……</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>没、没成？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>米娜姐姐，你是不是没跟工程部的人说我是你的老乡啊？我是特意来投奔你的，我的履历很清白，不是什么来历不明的家伙！</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>我从小跟着父辈在工地上进进出出，砌筑工钢筋工测量工架子工……什么类型的活我都能干，罗德岛可以无偿测试我一段时间的……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>爱德森，过两天，我们一起回哥伦比亚。</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>一起？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>呜……我也被开除了。</p>
+<figure class="scene"><img src="../images/bg/a9d396e491.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>……</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>所以……松果需要离开罗德岛。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>什么时候？</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>越快越好吧。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>没得商量？</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>没得商量。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>——！</p>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>呜……</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>可、可是，他们为什么这么对你？</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>你经常寄信回家，你的爸爸会把信给我们看，你每次不都说从来没想过会遇见罗德岛这样的公司吗？福利待遇好，也很有人情味……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>可罗德岛毕竟只是一家公司啊。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>公司有需要员工的时候，就总会有不需要员工的时候……在哥伦比亚，我们见过很多这样的事情。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>（擦眼泪）好了，爱德森，你记得吃早餐，我要先去工作了。舰桥检修的工期很紧张，工程部今天有的忙呢。</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>米娜姐姐，他们都这样对你了，你还要跟个没事人一样……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>罗德岛之前并没有亏待我啊。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>而且，属于我的工作，必须要做完的。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>再说我也想找卡夫卡问问清楚……</p>
+<figure class="scene"><img src="../images/bg/0042a6650c.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>卡夫卡！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>嘿，米娜！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>你怎么眼睛红红的，没睡好？打起精神来……啊，我有点事要去找酸糖，先走了先走了。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>你、你……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>怎么了？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>你没有什么话想跟我说吗？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>唔，米娜，晚一些好吗？再给我一点时间……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>其实你不用担心我——</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>嘿，松果，别愣在那儿了。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>来了来了。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>你光拎着一把钉枪就过来了啊，又把工具包忘在宿舍了？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>啊，对不起，我……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>出门的时候分神了。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>这可不是第一回了哦。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>上周你把备用电池落在了训练场的施工区，等到训练场快要关闭的时候才发现，整艘船的人都看着你气喘吁吁地折返跑……</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>一桩桩一件件，我们可都记得哦！</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>（是因为这个……）</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>（米娜，谁会喜欢总丢三落四的人呢……）</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>好了，先用我的工具包吧。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>确认一下任务日志，你负责左边的区域，我负责右边，今天之内得完成对舰桥的整体检修。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>前辈，为什么这么急？</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>之后，我们还需要对中层甲板、下层甲板，以及舰载天灾预警系统和开采模块等重要区域进行检修，为全舰拆分做尽可能多的准备。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>全、全舰拆分？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>是说整艘陆行舰都要……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>就说大家最近看起来那么忙碌……</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>你在想什么？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>前辈，我能理解。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>小时候爸爸跟我说，哥伦比亚每天都有无数家新公司、无数支新工程队诞生，但它们的总数其实一直都没怎么变过……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>当时我不懂那些话是什么意思，后来我长大了，自己开始在一个又一个工程队之间辗转，看得多了，也就明白了。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>大地是无情的，公司和人一样脆弱。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>这话怎么听着那么奇怪……算了我也解释不清楚。工程部接到指令也没多久，好好干完这最后的活吧，松果。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>对了，今天下班后记得去工程部核对任务日志。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>难怪要遣散员工……罗德岛，这么好的公司……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>可是，米娜，你又能做什么呢……</p>
+<figure class="scene"><img src="../images/bg/fee7784f55.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>您好，舰桥检修完毕，我来汇总并核对这段时间的任务日志。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>啊，松果干员，稍等片刻可以吗，容我们处理完手头的工作？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……好。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>这些是全部了吗？</p>
+<p class="dlg" data-c="11"><b class="nm">工程部干员C</b>嗯。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>我看看……</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>哥伦比亚烟酒施术单元以及源石制品管理局的审批公函，罗德岛与莱茵生命等企业在医药、能源等领域的业务合作都逐一登记在案。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>最厚的这叠文件，是和雷姆必拓相关的……罗德岛以工程部和干员个人名义在雷姆必拓参与过数十次高难度开采作业。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>维多利亚的在这边……莱塔尼亚……卡西米尔……</p>
+<p class="dlg" data-c="11"><b class="nm">工程部干员C</b>说起来，全舰从检修到拆分，这可能是工程部有史以来最忙的时候，我们真的不去帮其他人，而是在这里整理旧文件吗？</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>这也是同等重要的工作啊，朋友。</p>
+<p class="dlg" data-c="11"><b class="nm">工程部干员C</b>可能吧……</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>本舰拆分之后，罗德岛在各地的办事处就要忙碌起来了。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>这些旧文件，可不仅仅是我们去过哪些地方、做过哪些事情的纪念。</p>
+<p class="dlg" data-c="9"><b class="nm">工程部干员B</b>它们是给别人看的，也是给我们自己看的……它们能向所有人证明，我们能做到什么。</p>
+<p class="dlg" data-c="11"><b class="nm">工程部干员C</b>……也是。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……</p>
+<p class="dlg" data-c="11"><b class="nm">工程部干员C</b>啊，松果干员，你的任务日志我这边已经确认了。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>谢谢。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>那个，我……能麻烦您帮个忙吗？</p>
+<p class="dlg" data-c="11"><b class="nm">工程部干员C</b>怎么了？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>我想调取自己入职后的全部任务记录。</p>
+<figure class="scene"><img src="../images/bg/a0028a051b.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>米娜姐姐，你终于回来了。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>嗯嗯。</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>你有去找他们要个说法吗？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>没有。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>爱德森，发生了一些事情，我、我不知道该怎么解释……</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>那你怎么办，我们怎么办？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>我一直觉得你很厉害，米娜姐姐。</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>你爸爸出事，家里发生了那么大的变故，你都挺过来了。我听说当年你甚至去曼斯菲尔德监狱帮助了西蒙家的大少爷……</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>后来你被迫离开了家乡，来到这么远的地方，可你依然找到了一份很不错的工作。可最终，你还是只能就这么回哥伦比亚吗？</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>因为拓荒规划，咱们的镇子被迫搬得离移动城市更远了，活路本来就很难找。加上当年你爸爸和西蒙家大少爷的事情……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>那些和我们打过交道的工头和老板们，指不定还要怎么使绊子。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……这些我都知道的。</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>难道你真的要一个工地一个工地找过去，一个人一个人地求过去吗？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>米娜姐姐，你有没有听我说话？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔……</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>你手里拿的是什么啊？回来之后，你就一直在翻……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>我入职以来的全部任务记录。</p>
+<p class="nar">一千三百七十二项任务记录。</p>
+<p class="nar">事故率：百分之零点七。</p>
+<p class="nar">超标准完工率：百分之四十二。</p>
+<p class="nar">……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>三年又九个月……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>原来，已经过了这么长的时间了啊……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>原来，我已经做过这么多的事情……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>爱德森，不会发生那样的事。</p>
+<p class="dlg" data-c="3"><b class="nm">爱德森</b>米娜姐姐，你说什么？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>我或许会带着你回哥伦比亚，哥伦比亚或许也还是我离开时的那副样子，但你刚刚担心的那些事情……我不会让它们发生的。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>但我要先去找一个人。</p>
+<figure class="scene"><img src="../images/bg/0df6dbcfef.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>啊，米娜米娜，我正要去你的宿舍呢！</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>呼~卡夫卡，我正要找你。</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>你听我说。</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>卡夫卡，我知道你是担心我，不知道该怎么开这个口。/米娜，我确实有点不好意思，不知道怎么开这个口。</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>我其实已经知道了。公司遣散员工，我见过很多也经历过很多。/在酸糖教我玩滑板之前，我不知道这玩意这么有意思。</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>大个子介绍我来这里时，我只是想找一份稳定的工作。/它对于街头上长大的孩子来说，就是警察的弩，上班族的咖啡。</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>最开始我也只能作为助手，在工程部给前辈们打打下手……/酸糖说过两天有个最高规格的滑板比赛，全泰拉的高手聚在一起炫技定榜。</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>罗德岛是一家很好的公司，也是一个很好的家，它改变了我很多。/毫无疑问，这种比赛将改变我这种新手的一生。</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>三年多过去，我还是会出门的时候忘了带工具包……/但是工程部交给咱们俩的任务确实也很紧急。</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>但我的职衔其实变过很多次，我早就在独立负责很多事情了。/我们要尽快赶到罗德岛驻哥伦比亚办事处……</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>卡夫卡，米娜早就是一个成熟的大人，成熟的工人了！/帮助罗德岛在当地组建一支自己的工程队，以应对未来可能的情况。</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>成熟的大人不怕离开家，成熟的工人不怕在荒野里创造活路。/我纠结了大半天，米娜，可能得辛苦你一个人先动身。</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>我决定回到哥伦比亚，拉起一支自己的工程队！/但我最多迟一周就赶回哥伦比亚帮你！</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>等到时机成熟的时候，说不定我还能回过头来帮罗德岛渡过危机！/所以这几天，你就代表了罗德岛工程部！</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>我有这个能力！/你有这个能、力！</p>
+<p class="dlg" data-c="6"><b class="nm">松果/卡夫卡</b>……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>办事处……工程队……啊？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>等等，米娜，你是不是误会什么了？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>上午在中层甲板的走廊，我听见你和工程部的前辈……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>……</p>
+<figure class="scene"><img src="../images/bg/a9d396e491.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>之前跟你说过，接下来罗德岛会加速推进各地办事处的工作。你们来自哥伦比亚，也熟悉那股拓荒的热潮，就当出个长期外勤……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>我明白啦。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>所以，你和松果需要离开罗德岛。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>什么时候？</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>越快越好吧。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>没得商量？</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>没得商量。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>……</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>滑板比赛的事情，我理解啦，我自己还是滑翔伞爱好者，我倒是也相信松果能独立处理前期的各种事情……</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>这样吧，你和酸糖比一场滑板，你能从她手里赢下三分，我就承认你参加接下来那场比赛的必要性。</p>
+<p class="dlg" data-c="7"><b class="nm">工程部干员A</b>以及……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>以及，我必须自己说服松果。</p>
+<figure class="scene"><img src="../images/bg/0df6dbcfef.webp" alt="" loading="lazy"></figure>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>……</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>所以，你从酸糖姐姐手里赢下三分了吗？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>我赢了四、分！</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>真是抱歉啊，米娜，造成了这么大的误会，让你这么难过……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>没、没关系。我也没有难过……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>可能我是个比较笨的人吧，来罗德岛第四个年头了，除了偶尔给爸爸写信，我很少会去想自己现在是什么样子的……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>安全帽、钉枪、工具包、软软的枕头……上工、吃饭、睡觉、领工资、偶尔和大家在甲板上唱歌……生活好像没有变化。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>但其实，其实……我早就不一样了……啊，是很好的那种。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>说起来，认识这么久，我好像还是第一次听你一口气说这么多话……</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>唔，有、有吗？</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>嗯……不重要。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>卡夫卡，今天的事，虽然说不上来怎么回事，但好像……好像结果是一样的？</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>我会带着爱德森先回哥伦比亚办事处报到。然后我想要回老家的镇子一趟，看看爸爸……那里说不定也会有我们需要的人。</p>
+<p class="dlg" data-c="1"><b class="nm"><a href="../干员/松果.html">松果</a></b>你去跟工程部的前辈汇报吧，你说服了我。</p>
+<p class="dlg" data-c="8"><b class="nm"><a href="../干员/卡夫卡.html">卡夫卡</a></b>……是你说服了我，米娜。</p>
+<p class="nar">}}</p>
+</section>
+<script>window.PFD={"0":[null,[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"l":"卡夫卡"},"l"],[{"l":"卡夫卡","r":"松果"},"r"],[{"l":"卡夫卡","r":"松果"},"l"],[{"l":"卡夫卡","r":"松果"},"r"],[{"l":"卡夫卡","r":"松果"},"l"],null,[{"l":"工程部干员A"},"l"],[{"l":"松果"},"l"],[{"l":"工程部干员A"},"l"],[{"l":"工程部干员B"},"l"],[{"l":"松果"},"l"],[{"l":"工程部干员B"},"l"],[{"l":"松果"},"l"],[{"l":"工程部干员A"},"l"],[{"l":"松果"},"l"],[{"l":"松果"},"l"],[{"l":"工程部干员B"},"l"],[{"l":"工程部干员A"},"l"],[{"l":"工程部干员A"},"l"],[{"l":"工程部干员B"},"l"],null,[{"r":"工程部干员B"},"r"],[{"l":"工程部干员A","r":"工程部干员B"},"l"],[{"l":"工程部干员A","r":"工程部干员B"},"l"],[{"l":"工程部干员A","r":"工程部干员B"},"l"],[{"l":"工程部干员A","r":"工程部干员B"},"l"],[{"l":"工程部干员A","r":"工程部干员B"},"l"],[{"l":"工程部干员A","r":"工程部干员B"},"r"],[{"l":"工程部干员A","r":"工程部干员B"},"l"],[{"l":"工程部干员A","r":"工程部干员B"},"r"],[{"l":"工程部干员A","r":"工程部干员B"},"r"],[{"l":"工程部干员A","r":"工程部干员B"},"l"],null,null,[{"l":"松果"},"l"],[{"l":"波登可"},"l"],[{"l":"松果"},"l"],[{"l":"波登可"},"l"],[{"l":"松果"},"l"],[{"l":"松果"},"l"],null,null,null,[{"l":"松果"},"l"],[{"l":"波登可"},"l"],[{"l":"松果"},"l"],[{"l":"松果"},"l"],[{"l":"波登可"},"l"],[{"l":"波登可"},"l"],[{"l":"松果"},"l"],[{"l":"波登可"},"l"],[{"l":"波登可"},"l"],[{"l":"波登可"},"l"],[{"l":"松果"},"l"],[{"l":"波登可"},"l"],null,null,null,[{"l":"松果"},"l"],[{"l":"松果","r":"波登可"},"r"],[{"l":"松果","r":"波登可"},"l"],[{"l":"松果","r":"波登可"},"r"],null,[{"r":"松果"},"r"],[{"r":"波登可"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"波登可"},"r"],[{"r":"波登可"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"波登可"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"波登可"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],null,null,null,[{"l":"松果"},"l"],[{"l":"酸糖"},"l"],[{"l":"松果"},"l"],[{"l":"酸糖"},"l"],[{"l":"松果"},"l"],[{"l":"酸糖"},"l"],null,null,[{"r":"松果"},"r"],[{"r":"酸糖"},"r"],[{"r":"酸糖"},"r"],[{"r":"松果"},"r"],[{"r":"酸糖"},"r"],[{"r":"酸糖"},"r"],[{"r":"酸糖"},"r"],[{"r":"松果"},"r"],[{"r":"酸糖"},"r"],[{"r":"酸糖"},"r"],[{"r":"松果"},"r"],[{"r":"酸糖"},"r"],[{"l":"松果"},"l"],[{"l":"松果","r":"工程部干员A"},"r"],[{"l":"松果","r":"工程部干员A"},"l"],[{"l":"松果","r":"工程部干员A"},"r"],[{"l":"松果","r":"工程部干员A"},"r"],null,null,[{"r":"酸糖"},"r"],[{"r":"酸糖"},"r"],null,[{"r":"酸糖"},"r"],[{"r":"工程部干员A"},"r"],null,null,null,null,null,null,[{"r":"工程部干员A"},"r"],[{"r":"工程部干员A"},"r"],[{"r":"工程部干员A"},"r"],[{"r":"松果"},"r"],[{"r":"工程部干员A"},"r"],[{"r":"工程部干员A"},"r"],[{"r":"松果"},"r"],[{"r":"工程部干员A"},"r"],null,[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"酸糖"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"酸糖"},"r"],[{"r":"酸糖"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"松果"},"r"],[{"r":"酸糖"},"r"],[{"r":"酸糖"},"r"],[{"r":"酸糖"},"r"],[{"r":"松果"},"r"],[{"r":"酸糖"},"r"],[{"r":"酸糖"},"r"],[{"r":"松果"},"r"],null,null,null],"1":[[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"松果"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"松果"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员B"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员B"},"m"],[{"m":"工程部干员C"},"m"],[{"m":"工程部干员B"},"m"],[{"m":"工程部干员B"},"m"],[{"m":"工程部干员B"},"m"],[{"m":"工程部干员B"},"m"],[{"m":"工程部干员C"},"m"],[{"m":"工程部干员B"},"m"],[{"m":"工程部干员C"},"m"],[{"m":"工程部干员B"},"m"],[{"m":"工程部干员B"},"m"],[{"m":"工程部干员B"},"m"],[{"m":"工程部干员C"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员C"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"工程部干员C"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"爱德森"},"m"],[{"m":"爱德森"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"爱德森"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"松果"},"m"],null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{"m":"松果"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"松果"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"工程部干员A"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"松果"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"松果"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"松果"},"m"],[{"m":"卡夫卡"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"松果"},"m"],[{"m":"卡夫卡"},"m"]]};window.PFS={"松果":"../images/npc2/avg_440_pinecn_1-h11-s1.webp","酸糖":"../images/npc2/char_285_medic2_1.webp","工程部干员A":"../images/npc2/avg_npc_090.webp","波登可":"../images/npc2/char_258_podego_1.webp","工程部干员B":"../images/npc2/avg_npc_012.webp","卡夫卡":"../images/npc2/char_214_kafka_1-h2.webp"};</script><footer><p>剧情文本与图片来自 <a href="https://prts.wiki/" target="_blank" rel="noopener">PRTS 明日方舟中文 Wiki</a>，感谢明日方舟 Wiki 的整理。仅供学习交流，不用于商业用途；剧情截至 7.5 周年。整理时间 2026-12-02 01:30 · v3.0。</p><p class="sig">by 旭旭只爱迷迭香</p></footer>
+</div>
+<button class="fab" onclick="scrollTo({top:0,behavior:'smooth'})" title="回到顶部">↑</button>
+<div id="sheet"><div class="mask" onclick="closeSheet()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>阅读设置</h3><button class="x" onclick="closeSheet()" title="关闭">✕</button></div><div class="pv"><div class="who">阿米娅</div><p>博士，今天的作战计划已经整理好了——先把故事读顺吧。</p></div><div class="sec"><div class="lbl"><span>字号</span><b id="vFs">16 px</b></div><div class="stp"><button onclick="fsDn()" title="减小字号">A−</button><input id="sFs" type="range" min="13" max="26" step="1"><button onclick="fsUp()" title="增大字号">A＋</button></div></div><div class="sec"><div class="lbl"><span>行距</span><b id="vLh">1.85</b></div><div class="seg" id="sLhSeg"><button data-v="150">1.5</button><button data-v="170">1.7</button><button data-v="185">1.85</button><button data-v="200">2.0</button><button data-v="220">2.2</button></div></div><div class="sec"><div class="lbl"><span>字重</span><b id="vFw">常规</b></div><div class="seg" id="sFwSeg"><button data-v="300">细</button><button data-v="400">常规</button><button data-v="500">中等</button><button data-v="600">中粗</button><button data-v="700">粗</button></div></div><div class="sec"><div class="lbl"><span>字体</span><b></b></div><div class="seg" id="sFfSeg"><button data-v="0" style="font-family:inherit">系统默认</button><button data-v="1" style="font-family:&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif">黑体</button><button data-v="2" style="font-family:&quot;Songti SC&quot;,SimSun,serif">宋体</button><button data-v="3" style="font-family:&quot;Yuanti SC&quot;,&quot;PingFang SC&quot;,sans-serif">圆体</button></div></div><div class="sec"><div class="lbl"><span>界面配色</span><b></b></div><div class="th" id="sTh"><button data-th="" style="background:linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%);color:#ffffff" title="自动">自动</button><button data-th="light" style="background:#faf8f4;color:#2b2823" title="纸白">纸白</button><button data-th="sepia" style="background:#f3e8d0;color:#3a3123" title="米黄">米黄</button><button data-th="ink" style="background:#f4f1e8;color:#1f1d19" title="墨">墨</button><button data-th="green" style="background:#e7efe1;color:#26301f" title="护眼">护眼</button><button data-th="dark" style="background:#1b1a18;color:#ddd8d0" title="深色">深色</button><button data-th="ark" style="background:#0d0e10;color:#e8a33d" title="方舟">方舟</button><button data-th="black" style="background:#000000;color:#cfcac2" title="纯黑">纯黑</button><button data-th="terminal" style="background:#07110b;color:#46d17f" title="终端">终端</button></div></div><div class="sec"><div class="lbl"><span>说话人配色</span><b></b></div><div class="seg" id="sSpkSeg"><button data-v="0">关闭</button><button data-v="1">名字</button><button data-v="2">整句</button></div></div><div class="sec"><div class="lbl"><span>强调色</span><b></b></div><div class="acc" id="acc"><i data-c="#b0472f" style="background:#b0472f" title="#b0472f"></i><i data-c="#c2410c" style="background:#c2410c" title="#c2410c"></i><i data-c="#a16207" style="background:#a16207" title="#a16207"></i><i data-c="#15803d" style="background:#15803d" title="#15803d"></i><i data-c="#0e7490" style="background:#0e7490" title="#0e7490"></i><i data-c="#1d4ed8" style="background:#1d4ed8" title="#1d4ed8"></i><i data-c="#7e22ce" style="background:#7e22ce" title="#7e22ce"></i><i data-c="#be123c" style="background:#be123c" title="#be123c"></i><input id="sAcc" type="color" value="#b0472f" title="自定义颜色"><button id="accOff">跟随主题</button></div></div><div class="sec"><div class="lbl"><span>云同步 · WebDAV</span><b id="syState">未设置</b></div><div class="sy"><input id="syUrl" placeholder="文件地址，如 https://dav.jianguoyun.com/dav/akni-sync.json" autocomplete="off"><input id="syUser" placeholder="账号（坚果云填登录邮箱）" autocomplete="off"><input id="syPass" type="password" placeholder="应用密码（不是登录密码）" autocomplete="off"></div><div class="syb"><button id="syTest">测试连接</button><button id="syNow">立即同步</button><button id="syAuto">自动同步：开</button></div><div class="syb"><button id="syExp">导出到文件</button><button id="syImp">从文件导入</button><input id="syFile" type="file" accept=".json,application/json" hidden></div><p class="syhint">只同步阅读进度和书签，数据存在你自己的网盘。坚果云：账号设置 → 安全选项 → 添加应用密码；地址填 <b>/dav/akni-sync.json</b>。网页版受浏览器跨域限制，同步请用 App。导出 / 导入在任何环境都能用。</p></div><div class="foot"><button id="rsReset">恢复默认</button><button class="pri" onclick="closeSheet()">完成</button></div></div></div>
+
+<div id="bmsheet"><div class="mask" onclick="closeBM()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>书签</h3><button class="x" onclick="closeBM()" title="关闭">✕</button></div><button class="bm-add" onclick="addBM()">☆ 收藏当前位置</button><div class="bm-list" id="bmList"></div></div></div>
+
+<div id="nvsheet"><div class="mask" onclick="closeNav()"></div><div class="panel"><div class="grab"></div><div class="hd"><h3>全部页面</h3><button class="x" onclick="closeNav()" title="关闭">✕</button></div><div class="nv"><a href="../index.html">首页</a><a href="../时间线/index.html">时间线</a><a href="../剧情/主线.html">主线</a><a href="../剧情/支线.html">支线</a><a href="../剧情/剧情.html">故事集</a><a href="../干员/index.html">干员</a><a href="../干员关系/index.html">关系图</a><a href="../密录/index.html">密录</a><a href="../搜索/index.html">搜索</a><a href="../敌人/index.html">敌人</a><a href="../关卡/index.html">关卡</a><a href="../活动/index.html">活动</a></div></div></div>
+
+
+<script>
+(function(){
+ var D={fs:16,lh:185,fw:400,ff:0,th:'',acc:'',spk:1};
+ var FF=[['系统默认','"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif'],
+         ['黑体','"PingFang SC","Microsoft YaHei","Heiti SC","Noto Sans CJK SC",sans-serif'],
+         ['宋体','"Songti SC","SimSun","Noto Serif CJK SC",serif'],
+         ['圆体','"Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif']];
+ var K='rd_settings',S={};
+ try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){S={}}
+ for(var k in D){if(!(k in S))S[k]=D[k]}
+ var R=document.documentElement;
+ function $(id){return document.getElementById(id)}
+ function mark(sel, k){
+  var bs = document.querySelectorAll(sel + ' [data-v]');
+  for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', String(bs[i].dataset.v) === String(S[k]));
+ }
+ var FWN = {300:'细', 400:'常规', 500:'中等', 600:'中粗', 700:'粗'};
+ function sync(){
+  if($('sFs')) $('sFs').value = S.fs;
+  if($('vFs')) $('vFs').textContent = S.fs + ' px';
+  if($('vLh')) $('vLh').textContent = (S.lh / 100).toFixed(2);
+  if($('vFw')) $('vFw').textContent = FWN[S.fw] || S.fw;
+  mark('#sLhSeg', 'lh'); mark('#sFwSeg', 'fw'); mark('#sFfSeg', 'ff'); mark('#sSpkSeg', 'spk');
+  var tw = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < tw.length; i++) tw[i].classList.toggle('on', tw[i].dataset.th === S.th);
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].classList.toggle('on', (as[i].dataset.c || '').toLowerCase() === (S.acc || '').toLowerCase());
+  if($('sAcc') && S.acc) $('sAcc').value = S.acc;
+ }
+ function apply(){
+  R.style.setProperty('--fs',S.fs+'px');
+  R.style.setProperty('--lh',(S.lh/100).toFixed(2));
+  R.style.setProperty('--fw',S.fw);
+  R.style.setProperty('--ff',FF[S.ff][1]);
+  if(S.acc){R.style.setProperty('--acc',S.acc)}else{R.style.removeProperty('--acc')}
+  if(S.th){R.setAttribute('data-theme',S.th)}else{R.removeAttribute('data-theme')}
+  if(window.rdThemes){
+   var t = window.rdThemes[S.th || ''] || null;
+   var mc = document.querySelector('meta[name="theme-color"]');
+   if(t){ R.style.background = t; if(mc) mc.content = t; }
+   else { R.style.removeProperty('background'); if(mc) mc.content = '#faf8f4'; }
+  }
+  document.body.classList.toggle('spk1',+S.spk===1);
+  document.body.classList.toggle('spk2',+S.spk===2);
+  try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
+  sync();
+ }
+ window.rdApply=apply;
+ window.rdSet=function(k,v){S[k]=v;apply()};
+ window.rdReset=function(){S={};for(var k in D){S[k]=D[k]}apply()};
+ window.fsUp=function(){S.fs=Math.min(26,S.fs+1);apply()};
+ window.fsDn=function(){S.fs=Math.max(13,S.fs-1);apply()};
+ window.openSheet=function(){var s=$('sheet');if(s){s.classList.add('on')}};
+ window.closeSheet=function(){var s=$('sheet');if(s){s.classList.remove('on')}};
+ function seg(sel, k, cast){
+  var el = document.querySelector(sel);
+  if(!el) return;
+  el.onclick = function(e){
+   var b = e.target.closest('button');
+   if(!b || b.dataset.v === undefined) return;
+   S[k] = cast ? cast(b.dataset.v) : b.dataset.v;
+   apply();
+  };
+ }
+ function bind(){
+  if($('sFs')) $('sFs').oninput = function(){ S.fs = +this.value; apply(); };
+  seg('#sLhSeg', 'lh', Number); seg('#sFwSeg', 'fw', Number);
+  seg('#sFfSeg', 'ff', Number); seg('#sSpkSeg', 'spk', Number);
+  var th = document.querySelectorAll('#sTh button');
+  for (var i = 0; i < th.length; i++) th[i].onclick = function(){ S.th = this.dataset.th; apply(); };
+  var as = document.querySelectorAll('#acc i');
+  for (var i = 0; i < as.length; i++) as[i].onclick = function(){ S.acc = this.dataset.c; apply(); };
+  if($('sAcc')) $('sAcc').oninput = function(){ S.acc = this.value; apply(); };
+  if($('accOff')) $('accOff').onclick = function(){ S.acc = ''; apply(); };
+  if($('rsReset')) $('rsReset').onclick = function(){ rdReset(); };
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeSheet(); });
+ }
+ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){bind();apply()})}
+ else{bind();apply()}
+})();
+function bindSearch(inputSel,itemSel,parentSel,cntSel){
+ var q=document.querySelector(inputSel);if(!q)return;
+ function run(){var v=q.value.trim().toLowerCase(),shown=0;
+  var items=document.querySelectorAll(itemSel);
+  for(var i=0;i<items.length;i++){var el=items[i];
+   var s=(el.dataset.s||el.textContent||'').toLowerCase();
+   var hit=!v||s.indexOf(v)>=0;
+   el.classList.toggle('hidden',!hit);if(hit)shown++;}
+  if(parentSel){document.querySelectorAll(parentSel).forEach(function(p){
+   var any=p.querySelectorAll(itemSel+':not(.hidden)').length>0;
+   p.classList.toggle('hidden',!any);});}
+  var c=document.querySelector(cntSel);if(c)c.textContent=v?shown+' 项匹配':'';}
+ q.addEventListener('input',run);run();
+}
+</script>
+
+
+<script>
+(function(){
+ var RK='rd_pos',LK='rd_last',BK='rd_marks',MAXB=120;
+ function $(id){return document.getElementById(id)}
+ function ls(k,d){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v}catch(e){return d}}
+ function lss(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ function esc(x){return String(x).replace(/[&<>"]/g,function(c){
+  return c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':'&quot;'})}
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function pageName(){return (document.title||'').split(' · ')[0]||'未命名'}
+ function pkey(){return location.pathname}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function curSec(){var a=secs();if(!a.length)return null;var y=(window.pageYOffset||0)+100,b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function pos(){var s=curSec(),a=secs(),y=Math.round(window.pageYOffset||0);
+  if(!s)return {p:pkey(),t:pageName(),c:pageName(),a:'',i:0,n:0,off:y,y:y,ts:Date.now()};
+  var top=s.getBoundingClientRect().top+(window.pageYOffset||0);
+  return {p:pkey(),t:pageName(),c:secTitle(s),a:s.id||'',i:a.indexOf(s)+1,n:a.length,
+   off:Math.max(0,Math.round(y-top)),y:y,ts:Date.now()}}
+ function goTo(a,off){off=off||0;var el=a?document.getElementById(a):null;
+  if(el){el.scrollIntoView(true);window.setTimeout(function(){window.scrollBy(0,off)},170)}
+  else{window.scrollTo(0,off)}}
+ function save(){var r=pos(),all=ls(RK,{});all[r.p]=r;
+  var ks=Object.keys(all);
+  if(ks.length>80){ks.sort(function(x,y){return (all[x].ts||0)-(all[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete all[ks[i]]}
+  lss(RK,all);lss(LK,r)}
+ var tid=null,moved=false;
+ window.addEventListener('scroll',function(){moved=true;
+  if(tid)return;tid=setTimeout(function(){tid=null;if(moved)save()},1200)},{passive:true});
+ window.addEventListener('pagehide',function(){if(moved)save()});
+ document.addEventListener('visibilitychange',function(){if(document.hidden&&moved)save()});
+ var lastY=window.pageYOffset||0;
+ window.setInterval(function(){if(document.hidden)return;
+  var y=window.pageYOffset||0;
+  if(Math.abs(y-lastY)>40){moved=true;lastY=y}
+  if(moved)save()},5000);
+ function toast(m){var t=$('rdtoast');
+  if(!t){t=document.createElement('div');t.id='rdtoast';document.body.appendChild(t)}
+  t.textContent=m;t.className='on';clearTimeout(toast.t);
+  toast.t=setTimeout(function(){t.className=''},1900)}
+ function ago(ts){var d=(Date.now()-ts)/1000;
+  if(d<90)return '刚刚';if(d<3600)return Math.floor(d/60)+' 分钟前';
+  if(d<86400)return Math.floor(d/3600)+' 小时前';
+  if(d<1728000)return Math.floor(d/86400)+' 天前';
+  var t=new Date(ts);return (t.getMonth()+1)+' 月 '+t.getDate()+' 日'}
+ function renderBM(){var box=$('bmList');if(!box)return;
+  var all=ls(BK,[]).filter(function(x){return !x.del});box.innerHTML='';
+  if(!all.length){var p=document.createElement('p');p.className='bm-empty';
+   p.textContent='还没有书签。读到想记住的地方，点上面的「收藏当前位置」；以后在这里一点就能跳回来。';
+   box.appendChild(p);return}
+  all.forEach(function(x){
+   var row=document.createElement('div');row.className='bm-item';
+   var a=document.createElement('a');a.href=x.p+'#bm-'+x.id;
+   var b=document.createElement('b');b.textContent=x.c||x.t;a.appendChild(b);
+   var sm=document.createElement('small');
+   sm.textContent=x.t+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts);
+   a.appendChild(sm);
+   var del=document.createElement('button');del.className='del';del.textContent='✕';
+   del.title='删除这条书签';
+   del.onclick=function(ev){ev.preventDefault();ev.stopPropagation();delBM(x.id)};
+   row.appendChild(a);row.appendChild(del);box.appendChild(row)})}
+ function addBM(){var r=pos();
+  r.id='b'+Date.now().toString(36)+Math.floor(Math.random()*46656).toString(36);
+  var all=ls(BK,[]);all=all.filter(function(x){return !(x.p===r.p&&x.a===r.a)});
+  all.unshift(r);if(all.length>MAXB)all=all.slice(0,MAXB);
+  lss(BK,all);renderBM();toast('已收藏：'+(r.c||r.t))}
+ function delBM(id){var all=ls(BK,[]),hit=null;
+  all=all.filter(function(x){if(x.id===id){hit=x;return false}return true});
+  if(hit){hit.del=1;hit.ts=Date.now();all.push(hit)}
+  lss(BK,all);renderBM();toast('已删除书签')}
+ window.openBM=function(){renderBM();var s=$('bmsheet');if(s)s.classList.add('on')};
+ window.closeBM=function(){var s=$('bmsheet');if(s)s.classList.remove('on')};
+ window.addBM=addBM;
+ function pill(){if($('rdpill'))return;
+  var h=decodeURIComponent(location.hash||'');if(h)return;
+  var r=ls(RK,{})[pkey()];if(!r||!r.off||r.off<150)return;
+  var d=document.createElement('div');d.id='rdpill';d.className='resume';
+  var a=document.createElement('a');a.href='javascript:void(0)';
+  a.textContent='继续上次：'+(r.c||r.t)+(r.n?'（'+r.i+'/'+r.n+'）':'');
+  a.onclick=function(){goTo(r.a,r.off);if(d.parentNode)d.parentNode.removeChild(d)};
+  var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+  x.onclick=function(){if(d.parentNode)d.parentNode.removeChild(d)};
+  d.appendChild(a);d.appendChild(x);document.body.appendChild(d);
+  setTimeout(function(){d.classList.add('fade');
+   setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},650)},5000)}
+ function home(){var box=$('rdhome');if(!box)return;
+  var l=ls(LK,null),bm=ls(BK,[]).filter(function(x){return !x.del}),out='';
+  if(l){out+='<div class="card"><h3>继续阅读</h3><div class="rdk"><b>'+esc(l.c||l.t)+'</b>'
+   +'<span>'+(l.n?'第 '+l.i+'/'+l.n+' 篇 · ':'')+ago(l.ts)+'</span></div>'
+   +'<div class="chipnav"><a href="'+esc(l.p)+'#resume">接着上次读</a>'
+   +'<a href="'+esc(l.p)+'">这页开头</a></div></div>'}
+  if(bm.length){out+='<div class="card"><h3>书签</h3><p class="meta">'+bm.length+' 条 · 点标题直接跳转</p>';
+   bm.slice(0,6).forEach(function(x){
+    out+='<div class="bm-item"><a href="'+esc(x.p)+'#bm-'+esc(x.id)+'"><b>'+esc(x.c||x.t)+'</b>'
+     +'<small>'+esc(x.t)+(x.n?' · 第 '+x.i+'/'+x.n+' 篇':'')+' · '+ago(x.ts)+'</small></a></div>'});
+   out+='<div class="chipnav"><a href="javascript:void(0)" onclick="openBM()">管理全部书签</a></div></div>'}
+  box.innerHTML=out}
+ function normMarks(a){var m={};(a||[]).forEach(function(x){
+   if(!x||!x.id)return;var o=m[x.id];if(!o||(x.ts||0)>(o.ts||0))m[x.id]=x});
+  var now=Date.now(),arr=[];
+  for(var k in m){var x=m[k];if(x.del&&now-(x.ts||0)>90*864e5)continue;arr.push(x)}
+  arr.sort(function(x,y){return (y.ts||0)-(x.ts||0)});
+  var live=arr.filter(function(x){return !x.del}),dead=arr.filter(function(x){return x.del});
+  return dead.concat(live).slice(0,200)}
+ function mergePos(a,b){var out={};[a||{},b||{}].forEach(function(o){for(var k in o){
+   var r=o[k];if(!r)continue;if(!out[k]||(r.ts||0)>(out[k].ts||0))out[k]=r}});
+  var ks=Object.keys(out);
+  if(ks.length>80){ks.sort(function(x,y){return (out[x].ts||0)-(out[y].ts||0)});
+   for(var i=0;i<ks.length-80;i++)delete out[ks[i]]}
+  return out}
+ function mergeLast(a,b){if(!a)return b||null;if(!b)return a;return (a.ts||0)>=(b.ts||0)?a:b}
+ function syCfg(){var c=ls('rd_sync',null)||{};return {url:c.url||'',user:c.user||'',pass:c.pass||'',
+  auto:c.auto===0?0:1,last:c.last||0}}
+ function dal(method,url,user,pass,body){
+  return new Promise(function(res,rej){
+   if(window.AndroidSync&&window.AndroidSync.request){
+    try{var raw=window.AndroidSync.request(method,url,user||'',pass||'',body||'');
+     var r=JSON.parse(raw);
+     if(r.err){rej(new Error(r.err));return}
+     res({status:r.status,text:r.text||''})}catch(e){rej(e)}
+    return}
+   var h={'Content-Type':'application/json'};
+   if(user||pass){try{h['Authorization']='Basic '+btoa(unescape(encodeURIComponent((user||'')+':'+(pass||''))))}catch(e){}}
+   fetch(url,{method:method,headers:h,body:(method==='PUT'?body:undefined),cache:'no-store',mode:'cors'})
+    .then(function(r){return r.text().then(function(t){res({status:r.status,text:t})})})
+    .catch(function(e){rej(e)})})}
+ function syState(t,cls){var e=$('syState');if(!e)return;e.textContent=t;
+  e.style.color=cls==='err'?'#c0392b':(cls==='ok'?'var(--acc)':'')}
+ function syFill(){var c=syCfg();
+  if($('syUrl'))$('syUrl').value=c.url;if($('syUser'))$('syUser').value=c.user;
+  if($('syPass'))$('syPass').value=c.pass;
+  if($('syAuto'))$('syAuto').textContent='自动同步：'+(c.auto?'开':'关');
+  if(c.url)syState(c.last?'上次 '+ago(c.last):'已设置')}
+ function sySave(){var c=syCfg();
+  c.url=($('syUrl')?$('syUrl').value.trim():'');c.user=($('syUser')?$('syUser').value.trim():'');
+  c.pass=($('syPass')?$('syPass').value:'');
+  lss('rd_sync',c);syState(c.url?'已设置':'未设置');return c}
+ function collect(){return {app:'akni',ver:1,updated:Date.now(),
+  pos:ls(RK,{}),last:ls(LK,null),marks:ls(BK,[])}}
+ function applyMerged(m){lss(RK,m.pos||{});if(m.last)lss(LK,m.last);lss(BK,m.marks||[]);
+  renderBM();home()}
+ function syUrlFix(u){u=(u||'').trim();if(u&&u.slice(-1)==='/')u+='akni-sync.json';return u}
+ function syncNow(silent){
+  var c=sySave();
+  if(!c.url){if(!silent)toast('先填 WebDAV 文件地址');return Promise.resolve(false)}
+  syState('同步中…');
+  return dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   var remote=null;
+   if(g.status===200&&g.text){try{remote=JSON.parse(g.text)}catch(e){remote=null}}
+   else if(g.status!==404&&g.status!==200){throw new Error('读取失败 HTTP '+g.status)}
+   var local=collect();
+   var merged={app:'akni',ver:1,updated:Date.now(),
+    pos:mergePos(local.pos,remote&&remote.pos),
+    last:mergeLast(local.last,remote&&remote.last),
+    marks:normMarks((local.marks||[]).concat((remote&&remote.marks)||[]))};
+   applyMerged(merged);
+   return dal('PUT',syUrlFix(c.url),c.user,c.pass,JSON.stringify(merged)).then(function(w){
+    if(w.status<200||w.status>=300)throw new Error('写入失败 HTTP '+w.status);
+    c.last=Date.now();lss('rd_sync',c);syState('已同步 '+(merged.marks.filter(function(x){return !x.del}).length)+' 书签','ok');
+    if(!silent)toast('同步完成');
+    return true})}).catch(function(e){
+    syState('失败：'+(e&&e.message?e.message:'网络错误'),'err');
+    if(!silent)toast('同步失败：'+(e&&e.message?e.message:'网络错误'));
+    return false})}
+ function syTest(){var c=sySave();
+  if(!c.url){toast('先填地址');return}
+  syState('测试中…');
+  dal('GET',syUrlFix(c.url),c.user,c.pass).then(function(g){
+   if(g.status===200)syState('连接成功','ok');
+   else if(g.status===404)syState('地址可达（还没有文件）','ok');
+   else if(g.status===401||g.status===403)syState('认证失败 401/403','err');
+   else syState('返回 HTTP '+g.status,'err')}).catch(function(e){
+   syState('连接失败','err')})}
+ window.rdSyncNow=syncNow;window.rdSyncTest=syTest;
+ function syExport(){var d=collect();
+  var blob=new Blob([JSON.stringify(d,null,1)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='akni-sync-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);
+   if(a.parentNode)a.parentNode.removeChild(a)},400);toast('已导出文件')}
+ function syImport(file){var r=new FileReader();
+  r.onload=function(){try{var d=JSON.parse(r.result);
+   var local=collect();
+   applyMerged({pos:mergePos(local.pos,d.pos),last:mergeLast(local.last,d.last),
+    marks:normMarks((local.marks||[]).concat(d.marks||[]))});
+   toast('已导入并合并')}catch(e){toast('文件格式不对')}};
+  r.readAsText(file)}
+ function syBind(){
+  ['syUrl','syUser','syPass'].forEach(function(id){var e=$(id);if(e)e.onchange=function(){sySave()}});
+  if($('syNow'))$('syNow').onclick=function(){syncNow(false)};
+  if($('syTest'))$('syTest').onclick=syTest;
+  if($('syAuto'))$('syAuto').onclick=function(){var c=syCfg();c.auto=c.auto?0:1;lss('rd_sync',c);
+   this.textContent='自动同步：'+(c.auto?'开':'关')};
+  if($('syExp'))$('syExp').onclick=syExport;
+  if($('syImp')&&$('syFile')){$('syImp').onclick=function(){$('syFile').click()};
+   $('syFile').onchange=function(){if(this.files&&this.files[0])syImport(this.files[0]);this.value=''}}
+  syFill()}
+ function syAuto(){var c=syCfg();
+  if(!c.auto||!c.url)return;
+  if(Date.now()-(c.last||0)<3e5)return;
+  setTimeout(function(){syncNow(true)},2200)}
+ function handleHash(){var h=decodeURIComponent(location.hash||'');
+  if(h.indexOf('#bm-')===0){var id=h.slice(4);
+   var m=ls(BK,[]).filter(function(x){return x.id===id})[0];
+   if(m)setTimeout(function(){goTo(m.a,m.off)},220);return true}
+  if(h==='#resume'){var r=ls(RK,{})[pkey()];
+   if(r){setTimeout(function(){goTo(r.a,r.off)},220);return true}}
+  return false}
+ window.addEventListener('hashchange',function(){handleHash()});
+ function init(){syBind();var hit=handleHash();
+  if(hit)return;
+  if(secs().length)setTimeout(pill,700);
+  home();syAuto()}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
+ else init();
+})();
+</script>
+
+<script>
+(function(){
+ function $(id){return document.getElementById(id)}
+
+ /* ---- 全部页面面板 ---- */
+ window.openNav=function(){var s=$('nvsheet');if(s)s.classList.add('on')};
+ window.closeNav=function(){var s=$('nvsheet');if(s)s.classList.remove('on')};
+
+ /* ---- 图片点击放大 ---- */
+ var lb=null,lbin=null,lbimg=null;
+ function buildLB(){
+  lb=document.createElement('div');lb.id='lb';
+  lbin=document.createElement('div');lbin.id='lbin';
+  lbimg=document.createElement('img');
+  lbin.appendChild(lbimg);lb.appendChild(lbin);
+  var x=document.createElement('button');x.className='lbx';x.textContent='✕';x.title='关闭';
+  x.onclick=function(e){e.stopPropagation();closeLB()};
+  var t=document.createElement('div');t.className='lbt';
+  t.textContent='点图片：原始大小 / 适应屏幕 · 点空白处关闭';
+  lb.appendChild(x);lb.appendChild(t);
+  lb.addEventListener('click',function(e){
+   if(e.target===lb||e.target===lbin)closeLB()});
+  lbimg.addEventListener('click',function(e){e.stopPropagation();
+   lb.classList.toggle('z');
+   if(lb.classList.contains('z')){
+    lbin.scrollLeft=(lbin.scrollWidth-lbin.clientWidth)/2;
+    lbin.scrollTop=(lbin.scrollHeight-lbin.clientHeight)/2}});
+  document.body.appendChild(lb)}
+ function openLB(src,txt){
+  if(!lb)buildLB();
+  lb.classList.remove('z');lbimg.src=src;lbimg.alt=txt||'';
+  lbin.scrollTop=0;lbin.scrollLeft=0;
+  lb.classList.add('on');document.documentElement.style.overflow='hidden'}
+ function closeLB(){if(!lb)return;
+  lb.classList.remove('on');lbimg.src='';
+  document.documentElement.style.overflow=''}
+ document.addEventListener('click',function(e){
+  var im=e.target&&e.target.closest?e.target.closest('figure.cg img,figure.scene img,.chhead .portrait'):null;
+  if(im){e.preventDefault();openLB(im.getAttribute('src'),im.alt)}},true);
+
+ /* ---- 当前章节指示条 ---- */
+ var chip=null,cur=0;
+ function secs(){return [].slice.call(document.querySelectorAll('section.ch'))}
+ function secTitle(sec){if(!sec)return '';
+  var h=sec.querySelector('h2');if(!h)return sec.id||'';
+  var c=h.cloneNode(true),m=c.querySelector('.meta');if(m&&m.parentNode)m.parentNode.removeChild(m);
+  return (c.textContent||'').trim()}
+ function short(s,n){s=(s||'').trim();return s.length>n?s.slice(0,n-1)+'…':s}
+ function curSec(){var a=secs(),y=(window.pageYOffset||0)+Math.round(innerHeight*0.35),b=null;
+  for(var i=0;i<a.length;i++){var t=a[i].getBoundingClientRect().top+(window.pageYOffset||0);
+   if(t<=y)b=a[i];else break}
+  return b||a[0]}
+ function buildChip(){
+  chip=document.createElement('button');chip.className='rdchip hide';chip.type='button';
+  chip.title='打开章节单';
+  var b=document.createElement('b');var i=document.createElement('i');
+  chip.appendChild(b);chip.appendChild(i);
+  chip.onclick=function(){openChs()};
+  document.body.appendChild(chip)}
+ function updChip(){
+  var a=secs();
+  if(a.length<2){if(chip)chip.classList.add('hide');return}
+  if(!chip)buildChip();
+  var s=curSec(),idx=a.indexOf(s)+1;
+  chip.firstChild.textContent=short(secTitle(s),12);
+  chip.lastChild.textContent=' '+idx+'/'+a.length;
+  chip.classList.remove('hide');
+  if(idx!==cur){cur=idx;
+   var ns=document.querySelectorAll('.chipnav.chnum a');
+   for(var k=0;k<ns.length;k++)ns[k].classList.toggle('on',k===idx-1)}}
+ var chipTid=null;
+ window.addEventListener('scroll',function(){
+  if(chipTid)return;chipTid=setTimeout(function(){chipTid=null;updChip()},260)},{passive:true});
+
+ /* ---- 章节单 ---- */
+ var chs=null;
+ function openChs(){
+  var a=secs();if(!a.length)return;
+  if(!chs){
+   chs=document.createElement('div');chs.id='chs';
+   var mask=document.createElement('div');mask.className='mask';
+   var panel=document.createElement('div');panel.className='panel';
+   var grab=document.createElement('div');grab.className='grab';
+   var hd=document.createElement('div');hd.className='hd';
+   hd.innerHTML='<h3>跳到章节</h3>';
+   var x=document.createElement('button');x.className='x';x.textContent='✕';x.title='关闭';
+   x.onclick=closeChs;hd.appendChild(x);
+   var list=document.createElement('div');list.className='list';
+   for(var i=0;i<a.length;i++){
+    var row=document.createElement('a');row.href='#'+(a[i].id||'');
+    var num=document.createElement('i');num.textContent=(i+1);
+    var sp=document.createElement('span');sp.textContent=secTitle(a[i]);
+    row.appendChild(num);row.appendChild(sp);
+    row.onclick=function(){setTimeout(closeChs,150)};
+    list.appendChild(row)}
+   panel.appendChild(grab);panel.appendChild(hd);panel.appendChild(list);
+   chs.appendChild(mask);chs.appendChild(panel);
+   document.body.appendChild(chs);
+   mask.onclick=closeChs}
+  else{
+   var rows=chs.querySelectorAll('.list a');
+   for(var k=0;k<rows.length;k++)rows[k].classList.toggle('on',k===cur-1)}
+  chs.classList.add('on');
+  var on=chs.querySelector('.list a.on');
+  if(on&&on.scrollIntoView)on.scrollIntoView({block:'center'})}
+ function closeChs(){if(chs)chs.classList.remove('on')}
+
+ /* ---- Esc 关闭全部浮层 ---- */
+ document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape')return;
+  closeNav();closeLB();closeChs();
+  if(window.closeBM)window.closeBM()});
+
+
+ /* ---- 左右滑动切换章节（组页 / 密录页） ---- */
+ (function(){
+  var a = secs(); if (a.length < 2) return;
+  var sx = 0, sy = 0, st0 = 0, ok = false;
+  function cur(){ var y = (window.pageYOffset||0) + innerHeight*0.35, b = 0;
+   for (var i=0;i<a.length;i++){ var t = a[i].getBoundingClientRect().top + (window.pageYOffset||0);
+    if (t<=y) b=i; else break; } return b; }
+  document.addEventListener("touchstart", function(e){
+   if (e.touches.length !== 1) { ok = false; return; }
+   var t = e.target;
+   if (t.closest && t.closest('.topbar,#lb,.panel,#pfwin,#rgstar,.chnum,.rgtools2,.fab,#nvsheet,#chs,#sheet,#bmsheet')) { ok = false; return; }
+   sx = e.touches[0].clientX; sy = e.touches[0].clientY; st0 = Date.now(); ok = true;
+  }, {passive: true});
+  document.addEventListener("touchend", function(e){
+   if (!ok) return; ok = false;
+   var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+   if (Date.now() - st0 > 800 || Math.abs(dx) < 72 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+   var ci = cur(), ni = ci + (dx < 0 ? 1 : -1);
+   if (ni < 0 || ni >= a.length) return;
+   try { a[ni].scrollIntoView({behavior: 'smooth', block: 'start'}); } catch (err) { a[ni].scrollIntoView(true); }
+  }, {passive: true});
+ })();
+
+ /* ---- 启动 ---- */
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',updChip);
+ else updChip();
+})();
+</script>
+(
+<script>
+(function(){
+ var win = null, stage = null, bgEl = null, spBox = null, boxWrap = null, boxName = null,
+     boxText = null, playBtn = null, modeBtn = null, progEl = null, minBtn = null;
+ var secs = function(){ return [].slice.call(document.querySelectorAll('section.ch')); };
+ function secTitle(sec){ var h = sec.querySelector('h2'); if(!h) return '';
+  var c = h.cloneNode(true), m = c.querySelector('.meta'); if(m && m.parentNode) m.parentNode.removeChild(m);
+  return (c.textContent || '').trim(); }
+ var segs = [], curCh = 0, idx = 0, playing = true, mode = 'stage', timer = null;
+ var pool = {};
+ var pfx = 0, pfy = 0, pfRaf = 0, rsRaf = 0, rsTw = 0, rsTh = 0;
+ function place(){ if (win) win.style.transform = 'translate(' + pfx + 'px,' + pfy + 'px)'; }
+ var PF_SIL = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 480"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232936"/><stop offset="1" stop-color="#04050a"/></linearGradient></defs><ellipse cx="100" cy="58" rx="34" ry="38" fill="#232936"/><path fill="url(#g)" d="M100 96 C56 96 42 124 38 154 L16 474 L184 474 L162 154 C158 124 144 96 100 96 Z"/><path fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2" d="M100 96 C56 96 42 124 38 154 L20 462"/></svg>') + '")';
+ try{ mode = localStorage.getItem('rd_pf_mode') === 'novel' ? 'novel' : 'stage'; }catch(e){}
+ var geo = null;
+ try{ geo = JSON.parse(localStorage.getItem('rd_pf') || 'null'); }catch(e){}
+
+ /* 当前章节的节拍：标题 / 章内小标题 / 对白（含站位数据）/ 旁白 / 场景 / CG / 选项 */
+ function buildCh(ch){
+  var sec = secs()[ch]; if(!sec) return [];
+  var out = [{t: 'h', el: sec.querySelector('h2'), text: secTitle(sec)}];
+  var body = sec.querySelector('.body');
+  if (!body) return out;
+  var els = body.querySelectorAll('h3.sh, p.dlg, p.nar, figure.scene img, figure.cg img, div.opt');
+  var di = 0;
+  var perf = (window.PFD && window.PFD[ch]) || null;
+  for (var i = 0; i < els.length; i++) {
+   var el = els[i];
+   if (el.tagName === 'H3') { out.push({t: 'h3', el: el, text: el.textContent.trim()}); continue; }
+   if (el.tagName === 'IMG') {
+    var fig = el.closest('figure');
+    out.push({t: fig && fig.classList.contains('cg') ? 'cg' : 'bg', el: fig, src: el.getAttribute('src')});
+    continue;
+   }
+   if (el.hasAttribute('style')) continue;
+   if (el.classList.contains('dlg')) {
+    var nm = el.querySelector('.nm');
+    var rest = el.cloneNode(true); var n2 = rest.querySelector('.nm');
+    if(n2 && n2.parentNode) n2.parentNode.removeChild(n2);
+    out.push({t: 'd', el: el, name: nm ? nm.textContent.trim() : '',
+              text: (rest.textContent || '').trim(),
+              pf: perf && perf[di] ? perf[di] : null});
+    di++;
+   } else if (el.classList.contains('opt')) {
+    out.push({t: 'opt', el: el, text: (el.textContent || '').trim()});
+   } else {
+    out.push({t: 'n', el: el, text: (el.textContent || '').trim()});
+   }
+  }
+  return out;
+ }
+ function curSecIdx(){
+  var a = secs(); if(!a.length) return 0;
+  var y = (window.pageYOffset || 0) + Math.round(innerHeight * 0.35), b = 0;
+  for(var i = 0; i < a.length; i++){
+   var t = a[i].getBoundingClientRect().top + (window.pageYOffset || 0);
+   if(t <= y) b = i; else break;
+  }
+  return b;
+ }
+ function mark(b){
+  var old = document.querySelectorAll('.pfmark');
+  for(var k = 0; k < old.length; k++) old[k].classList.remove('pfmark');
+  if(!b || !b.el || !b.el.classList) return;
+  b.el.classList.add('pfmark');
+  if(mode === 'novel'){ try{ b.el.scrollIntoView({block: 'center', behavior: 'smooth'}); }catch(e){} }
+ }
+ var seekPlay = true;
+ try{ seekPlay = localStorage.getItem('rd_pf_seekplay') !== '0'; }catch(e){}
+ function applyBgFor(i_){
+  var i2 = i_;
+  while (i2 >= 0) { if (segs[i2] && segs[i2].t === 'bg') break; i2--; }
+  if (i2 < 0) { i2 = i_ + 1; while (i2 < segs.length) { if (segs[i2] && segs[i2].t === 'bg') break; i2++; } }
+  if (i2 >= 0 && i2 < segs.length && segs[i2] && segs[i2].t === 'bg') {
+   bgEl.style.backgroundImage = 'url(' + segs[i2].src + ')';
+   bgEl.style.backgroundSize = 'cover';
+   bgEl.classList.remove('cg');
+  }
+ }
+ var SLOTX = {l: 26, m: 50, r: 74};
+ function renderStage(b){
+  var st = b.pf && b.pf[0], f = b.pf && b.pf[1];
+  if (b.t === 'cg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'contain'; bgEl.classList.add('cg'); for (var pn0 in pool) pool[pn0].className = 'pfspr none'; return; }
+  if (b.t === 'bg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';
+   bgEl.style.backgroundSize = 'cover'; bgEl.classList.remove('cg'); return; }
+  var want = {};
+  if (st) { for (var sl in st) { var nm2 = st[sl];
+    if (nm2) want[nm2] = SLOTX[sl] || 50; } }
+  if (!Object.keys(want).length && b.name) want[b.name] = 50;
+  for (var nm in pool) if (!(nm in want)) pool[nm].className = 'pfspr none';
+  for (var nm3 in want) {
+   var el = pool[nm3];
+   if (!el) {
+    el = document.createElement('div');
+    var url = window.PFS[nm3] || PF_SIL;
+    el.style.backgroundImage = (url === PF_SIL) ? url : 'url("' + url + '")';
+    var ghost = url === PF_SIL;
+    el.className = 'pfspr none' + (ghost ? ' ghost' : '');
+    el.setAttribute('data-nm', nm3);
+    if (ghost) el.textContent = nm3;
+    spBox.appendChild(el); pool[nm3] = el;
+   }
+   el.style.left = want[nm3] + '%';
+   var lit = f ? (st && st[f] === nm3) : (nm3 === b.name);
+   el.className = 'pfspr ' + (lit ? 'lit' : 'dim');
+  }
+ }
+ function renderBox(b){
+  if (mode === 'novel' || b.t === 'bg' || b.t === 'cg') { boxWrap.style.display = 'none'; return; }
+  boxWrap.style.display = 'block';
+  if (b.t === 'd') {
+   boxName.textContent = b.name || ''; boxName.style.display = b.name ? 'block' : 'none';
+   boxText.textContent = b.text || '……'; boxText.className = 'pftext';
+  } else if (b.t === 'n') {
+   boxName.style.display = 'none'; boxText.textContent = b.text || '……';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'h' || b.t === 'h3') {
+   boxName.style.display = 'none'; boxText.textContent = '—— ' + b.text + ' ——';
+   boxText.className = 'pftext pfnar';
+  } else if (b.t === 'opt') {
+   boxName.style.display = 'none'; boxText.textContent = '『选择』' + b.text;
+   boxText.className = 'pftext pfnar';
+  }
+ }
+ function render(i_){
+  var b = segs[i_]; if(!b) return;
+  mark(b); renderStage(b); renderBox(b);
+  if (progEl) progEl.textContent = '第 ' + (curCh + 1) + '/' + secs().length + ' 章 · ' +
+   (i_ + 1) + '/' + segs.length;
+ }
+ function arm(){ clearTimeout(timer); if (!playing) return;
+  var b = segs[idx]; if (!b) return;
+  var ms = 800 + Math.min(4600, (b.text || '').length * 40) + (b.t === 'bg' || b.t === 'cg' ? 700 : 0);
+  timer = setTimeout(function(){ if (!playing) return; advance(); }, ms); }
+ function advance(){
+  idx++;
+  if (idx >= segs.length) {
+   if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; applyBgFor(0); }
+   else { playing = false; updateBtn();
+    boxWrap.style.display = 'block'; boxName.style.display = 'none';
+    boxText.textContent = '—— 本页演出结束 ——'; return; }
+  }
+  render(idx); arm(); }
+ function updateBtn(){ if (playBtn) playBtn.textContent = playing ? '⏸' : '▶'; }
+ function play(){ playing = true; updateBtn(); arm(); }
+ function pause(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function halt(){ playing = false; clearTimeout(timer); updateBtn(); }
+ function clamp(v, a, b2){ return Math.max(a, Math.min(b2, v)); }
+ function saveGeo(){
+  try{ localStorage.setItem('rd_pf', JSON.stringify({
+   x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight, mode: mode})); }catch(e){} }
+ function applyMode(){
+  document.body.classList.toggle('pfnovel', mode === 'novel');
+  if (modeBtn) modeBtn.textContent = mode === 'stage' ? '小说模式' : '演出模式';
+  if (segs.length) render(idx);
+  try{ localStorage.setItem('rd_pf_mode', mode); }catch(e){}
+ }
+ function build(){
+  win = document.createElement('div'); win.id = 'pfwin';
+   win.style.left = '0px'; win.style.top = '0px';
+  stage = document.createElement('div'); stage.className = 'pfstage';
+  bgEl = document.createElement('div'); bgEl.className = 'pfbg';
+  spBox = document.createElement('div');
+  boxWrap = document.createElement('div'); boxWrap.className = 'pfbox';
+  boxName = document.createElement('div'); boxName.className = 'pfname';
+  boxText = document.createElement('div'); boxText.className = 'pftext';
+  boxWrap.appendChild(boxName); boxWrap.appendChild(boxText);
+  var barEl = document.createElement('div'); barEl.className = 'pfbar';
+  progEl = document.createElement('div'); progEl.className = 'pfprog';
+  function btn(label, title, fn){
+   var b = document.createElement('button'); b.textContent = label; b.title = title;
+   b.onclick = function(ev){ ev.stopPropagation(); fn(); };
+   barEl.appendChild(b); return b; }
+  btn('⏮', '上一章', function(){ if (curCh > 0) { curCh--; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  playBtn = btn('⏸', '自动播放 / 手动点按', function(){ playing ? pause() : play(); });
+  btn('⏭', '下一章', function(){ if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });
+  modeBtn = btn('', '切换：演出对话框 / 小说阅读', function(){
+   mode = mode === 'stage' ? 'novel' : 'stage'; applyMode(); });
+  var seekBtn = btn(seekPlay ? '联动▶' : '联动⏸', '开关：点正文后是否自动播放（▶=自动播放 / ⏸=仅跳转暂停）', function(){
+   seekPlay = !seekPlay;
+   try{ localStorage.setItem('rd_pf_seekplay', seekPlay ? '1' : '0'); }catch(e){}
+   seekBtn.textContent = seekPlay ? '联动▶' : '联动⏸';
+  });
+  var sp = document.createElement('span'); sp.className = 'sp'; barEl.appendChild(sp);
+  var mb = btn('─', '最小化到角落', function(){ minimize(); }); mb.className = 'minb';
+  var xb = btn('✕', '关闭演出', function(){ pfToggle(); }); xb.className = 'xb';
+  barEl.appendChild(progEl);
+  stage.appendChild(bgEl); stage.appendChild(spBox);
+  stage.appendChild(boxWrap); stage.appendChild(barEl);
+  var rs = document.createElement('div'); rs.className = 'pfrs'; rs.title = '拖拽调整大小';
+  win.appendChild(stage); win.appendChild(rs);
+  document.body.appendChild(win);
+  minBtn = document.createElement('button'); minBtn.id = 'pfmin'; minBtn.textContent = '▷ 演出中 · 点击恢复';
+  minBtn.onclick = function(){ restore(); };
+  document.body.appendChild(minBtn);
+  /* 拖动 / 点按推进 */
+  var dst = null;
+  stage.addEventListener('pointerdown', function(e){
+   if (e.target.closest('.pfbar') || e.target.closest('.pfrs')) return;
+   dst = {x: e.clientX, y: e.clientY, gx: pfx, gy: pfy, moved: false, id: e.pointerId};
+   try{ stage.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  stage.addEventListener('pointermove', function(e){
+   if (!dst || e.pointerId !== dst.id) return;
+   var dx = e.clientX - dst.x, dy = e.clientY - dst.y;
+   if (!dst.moved && Math.abs(dx) + Math.abs(dy) < 9) return;
+   dst.moved = true; stage.classList.add('drag');
+   win.classList.add('dragging');
+   pfx = clamp(dst.gx + dx, 4, innerWidth - 64); pfy = clamp(dst.gy + dy, 4, innerHeight - 64);
+   if (!pfRaf) { pfRaf = requestAnimationFrame(function(){ pfRaf = 0; place(); }); }
+  });
+  stage.addEventListener('pointerup', function(e){
+   stage.classList.remove('drag');
+   if (dst && !dst.moved && e.pointerId === dst.id) advance();
+   dst = null; win.classList.remove('dragging'); place(); saveGeo();
+  });
+  stage.addEventListener('pointercancel', function(){ stage.classList.remove('drag'); dst = null; });
+  /* 缩放 */
+  var rs2 = rs;
+  rs2.addEventListener('pointerdown', function(e){
+   e.stopPropagation();
+   var rs0 = {x: e.clientX, y: e.clientY, w: win.offsetWidth, h: win.offsetHeight, id: e.pointerId};
+   function mv(ev){
+    if (ev.pointerId !== rs0.id) return;
+    rsTw = clamp(rs0.w + (ev.clientX - rs0.x), 240, innerWidth - 16);
+    rsTh = clamp(rs0.h + (ev.clientY - rs0.y), 200, innerHeight - 16);
+    if (!rsRaf) { rsRaf = requestAnimationFrame(function(){ rsRaf = 0; win.style.width = rsTw + 'px'; win.style.height = rsTh + 'px'; }); } }
+   function up(){ window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); saveGeo(); }
+   window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up);
+  });
+ }
+ function minimize(){ if (win) win.style.display = 'none'; if (minBtn) minBtn.style.display = 'block'; }
+ function restore(){ if (win) win.style.display = 'block'; if (minBtn) minBtn.style.display = 'none'; }
+ window.pfToggle = function(){
+  var a = secs();
+  if (!win) build();
+  if (win.style.display === 'block') { halt(); win.style.display = 'none';
+   if (minBtn) minBtn.style.display = 'none'; saveGeo(); return; }
+  if (!a.length) { boxText.textContent = '本页没有可演出的剧情'; boxWrap.style.display = 'block';
+   win.style.display = 'block'; return; }
+  var vw = innerWidth, vh = innerHeight;
+  var w = geo && geo.w ? geo.w : Math.min(360, vw - 24);
+  var h = geo && geo.h ? geo.h : Math.min(300, vh - 130);
+  var x = geo && geo.x !== undefined ? geo.x : vw - w - 12;
+  var y = geo && geo.y !== undefined ? geo.y : vh - h - 96;
+  win.style.width = w + 'px'; win.style.height = h + 'px';
+  pfx = clamp(x, 4, vw - 60); pfy = clamp(y, 4, vh - 60); place();
+  win.style.display = 'block'; restore();
+  applyMode();
+  curCh = curSecIdx(); segs = buildCh(curCh); idx = 0;
+  render(idx); playing = true; updateBtn(); arm();
+ };
+ document.addEventListener('click', function(e){
+  if (!win || win.style.display !== 'block') return;
+  if (e.target.closest && (e.target.closest('a') || e.target.closest('#pfwin'))) return;
+  var el = e.target.closest ? e.target.closest('p.dlg, p.nar') : null;
+  if (!el) return;
+  var sec = el.closest('section.ch'); if (!sec) return;
+  var a = secs(), ch = a.indexOf(sec); if (ch < 0) return;
+  var bs = (ch === curCh) ? segs : buildCh(ch);
+  var k = -1; for (var i = 0; i < bs.length; i++) if (bs[i].el === el) { k = i; break; }
+  if (k < 0) return;
+  curCh = ch; segs = bs; idx = k;
+  if (bs[k] && bs[k].t !== 'bg' && bs[k].t !== 'cg') applyBgFor(k);
+  render(idx);
+  if (seekPlay) { if (!playing) { playing = true; updateBtn(); } arm(); }
+  else { clearTimeout(timer); playing = false; updateBtn(); }
+ });
+ window.addEventListener('pagehide', function(){ halt(); });
+})();
+</script>
+)
+
+</body>
+</html>
