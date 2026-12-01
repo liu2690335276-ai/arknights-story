@@ -573,6 +573,8 @@ background:linear-gradient(135deg,transparent 50%,rgba(255,255,255,.5) 50%)}
 border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;
 padding:.4rem .85rem;font-size:.78rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.25);display:none}
 body.pfnovel .pfmark{background:var(--sel);border-radius:8px;box-shadow:0 0 0 2px var(--sel)}
+html.prehide body{visibility:hidden}
+html.prehide body{visibility:hidden}
 body.pfnovel #pfwin .pfbox{display:none}
 """
 
@@ -1096,7 +1098,7 @@ def head(title, base, active=''):
             '<title>%s</title>\n%s\n<style>%s</style>\n</head>\n<body>\n'
             '<div class="topbar"><div class="in"><div class="navs">%s</div>'
             '<div class="acts">%s</div></div></div>\n'
-            '<div class="wrap">\n' % (esc(title), EARLY_THEME_JS, CSS, nav, fs))
+            '<div class="wrap">\n' % (esc(title), _early_theme_js(), CSS, nav, fs))
 
 
 SITE_VER = '3.0'
@@ -1117,21 +1119,15 @@ ACCENTS = ['#b0472f', '#c2410c', '#a16207', '#15803d', '#0e7490', '#1d4ed8', '#7
 _theme_map = ','.join('%s:["%s"]' % (('""' if k == '' else '"' + k + '"'), c)
                       for k, n, c, t in THEMES)
 _ff_js = '[' + ','.join('"%s"' % f.replace('"', '\\"') for n, f in FONTS) + ']'
-EARLY_THEME_JS = (
-    '<script>(function(){try{var s=JSON.parse(localStorage.getItem("rd_settings")||"{}")||{};'
-    'var r=document.documentElement;'
-    'window.rdThemes={' + _theme_map + '};'
-    'var FF=' + _ff_js + ';'
-    'if(s.fs)r.style.setProperty("--fs",s.fs+"px");'
-    'if(s.lh)r.style.setProperty("--lh",(s.lh/100).toFixed(2));'
-    'if(s.fw)r.style.setProperty("--fw",s.fw);'
-    'if(s.ff!==undefined&&FF[s.ff])r.style.setProperty("--ff",FF[s.ff]);'
-    'if(s.acc)r.style.setProperty("--acc",s.acc);'
-    'if(s.th&&window.rdThemes[s.th]){r.setAttribute("data-theme",s.th);'
-    'r.style.background=window.rdThemes[s.th];'
-    'var m=document.querySelector("meta[name=theme-color]");if(m)m.content=window.rdThemes[s.th];}'
-    '}catch(e){}})();</script>'
-)
+def _early_theme_js():
+    """先行脚本：<style> 之前执行。第一帧就套用主题/字号/强调色（消除切页闪主题），
+    并在带锚点或续读时先隐藏页面、定位后再显示（消除先闪页顶再跳走）。"""
+    import json as _j
+    tm = {k: [c] for k, n, c, t in THEMES}
+    ff = [f for n, f in FONTS]
+    return ('<script>window.__TM=' + _j.dumps(tm, ensure_ascii=False)
+            + ';window.__FF=' + _j.dumps(ff, ensure_ascii=False) + ';</script>\n'
+            + '<script>(function(){\nvar r=document.documentElement;\nfunction show(){\n  var c=String(r.className||\"\").replace(/ ?prehide/g,\"\");\n  if(c!==r.className)r.className=c;\n}\nfunction scrollToHash(){\n  var h=decodeURIComponent(location.hash||\"\").slice(1);\n  if(!h)return;\n  var el=document.getElementById(h);\n  if(el){try{el.scrollIntoView(true)}catch(e){}}\n}\nfunction restorePos(){\n  var p=null;\n  try{p=(JSON.parse(localStorage.getItem(\"rd_pos\")||\"{}\")[location.pathname])||null}catch(e){}\n  if(!p||!p.a)return;\n  var el=document.getElementById(p.a);\n  if(el){try{el.scrollIntoView(true)}catch(e){}window.scrollBy(0,p.off||0)}\n}\ntry{\n  var s=JSON.parse(localStorage.getItem(\"rd_settings\")||\"{}\")||{};\n  if(s.fs)r.style.setProperty(\"--fs\",s.fs+\"px\");\n  if(s.lh)r.style.setProperty(\"--lh\",(s.lh/100).toFixed(2));\n  if(s.fw)r.style.setProperty(\"--fw\",s.fw);\n  if(s.ff!==undefined&&window.__FF[s.ff])r.style.setProperty(\"--ff\",window.__FF[s.ff]);\n  if(s.acc)r.style.setProperty(\"--acc\",s.acc);\n  var th=(s.th||\"\");\n  if(th&&window.__TM[th]){\n    r.setAttribute(\"data-theme\",th);\n    r.style.background=window.__TM[th][0];\n    var m=document.querySelector(\"meta[name=theme-color]\");\n    if(m)m.content=window.__TM[th][0];\n  }\n}catch(e){}\ntry{\n  if(\"scrollRestoration\" in history)history.scrollRestoration=\"manual\";\n  var hasHash=!!location.hash;\n  var last=null;\n  try{last=(JSON.parse(localStorage.getItem(\"rd_pos\")||\"{}\")[location.pathname])||null}catch(e){}\n  var wantPos=!hasHash&&!!last&&!!last.a&&(last.y||0)>200;\n  if(hasHash||wantPos){\n    r.className=(r.className?r.className+\" \":\"\")+\"prehide\";\n    var done=false;\n    var settle=function(){\n      if(done)return;\n      done=true;\n      try{if(hasHash)scrollToHash();else restorePos()}catch(e){}\n      setTimeout(show,60);\n    };\n    window.addEventListener(\"load\",settle);\n    setTimeout(settle,900);\n  }\n}catch(e){show()}\nsetTimeout(show,1500);\n})();</script>')
 
 
 def settings_ui():
