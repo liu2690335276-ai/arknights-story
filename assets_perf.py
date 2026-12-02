@@ -95,4 +95,12 @@ for name, path, stt in results:
     else:
         fail += 1
 json.dump(npc2, open(map_path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-print('下载', ok, '缓存', cached, '失败', fail, '→ npc2_map.json 共', len(npc2), '名', flush=True)
+# spid → 文件路径（渲染按官方立绘 ID 走，杜绝同名不同人串图）
+spid2 = {}
+for spid in seen:
+    fp = os.path.join(OUTDIR, fname(spid))
+    if os.path.exists(fp) and os.path.getsize(fp) > 0:
+        spid2[spid] = 'npc2/' + fname(spid)
+json.dump(spid2, open(os.path.join(ROOT, 'images', 'npc2_spid_map.json'), 'w', encoding='utf-8'),
+          ensure_ascii=False, separators=(',', ':'))
+print('下载', ok, '缓存', cached, '失败', fail, '→ npc2_map.json 共', len(npc2), '名；spid 图', len(spid2), flush=True)

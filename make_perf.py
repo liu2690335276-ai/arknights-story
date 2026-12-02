@@ -62,22 +62,21 @@ def parse_perf(wt):
             if not clean(m.group(2)):
                 continue
             sl = bound.get(name)
-            slot = sl if sl in stage else None
-            if slot is None:
+            slot = sl if (sl in stage and slotname.get(sl) == name) else None
+            if slot is None and focus is not None and slotname.get(focus) == name:
                 slot = focus
             if slot is None and len(stage) == 1:
-                slot = next(iter(stage))
+                only = next(iter(stage))
+                if not slotname or slotname.get(only) == name:
+                    slot = only
             if slot is not None:
                 bound[name] = slot
                 slotname[slot] = name
                 sp = stage.get(slot)
                 if sp:
                     bspid[name] = sp
-            st = {}
-            for sl in stage:
-                nm = slotname.get(sl)
-                if nm:
-                    st[sl] = nm
+            # 站位表直接存官方立绘 ID（slot -> spid），渲染按 ID 走，杜绝同名串图
+            st = {sl: sp for sl, sp in stage.items() if sp}
             out.append([st, slot])
             continue
         m = RE_CHAR3.match(s)
@@ -96,7 +95,9 @@ def parse_perf(wt):
                     del slotname[sl]
             stage.clear()
             stage.update(newstage)
-            if f.isdigit() and 1 <= int(f) <= len(slots):
+            if f == '0':
+                focus = None
+            elif f.isdigit() and 1 <= int(f) <= len(slots):
                 focus = slots[int(f) - 1]
             continue
         m = RE_CHARSLOT.match(s)
@@ -118,6 +119,8 @@ def parse_perf(wt):
                     slotname.pop(sl, None)
             if f in ('l', 'm', 'r') and f in stage:
                 focus = f
+            elif f == '0':
+                focus = None
             continue
         m = RE_CHARLOW.match(s)
         if m:

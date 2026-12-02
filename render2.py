@@ -50,12 +50,30 @@ try:
     NPC2MAP = json.load(open(ROOT + '/images/npc2_map.json', encoding='utf-8'))
 except OSError:
     NPC2MAP = {}
+NPC2SPID = {}
+try:
+    NPC2SPID = json.load(open(ROOT + '/images/npc2_spid_map.json', encoding='utf-8'))
+except OSError:
+    NPC2SPID = {}
 
 
 GENERIC_NPC = [('整合运动', '整合运动成员'), ('萨卡兹', '萨卡兹战士'), ('深池', '深池士兵'),
                ('维多利亚士兵', '维多利亚士兵'), ('维多利亚军', '维多利亚士兵'),
                ('罗德岛', '罗德岛干员'), ('近卫局', '近卫局成员'), ('拓荒队', '拓荒队成员'),
                ('感染者骑士', '感染者骑士'), ('幻影弩手', '幻影弩手'), ('盾卫', '盾卫')]
+
+
+def perf_sprites2(pfd, base):
+    """演出立绘：官方立绘 ID → 本地图片路径（ID 精确对应，杜绝同名不同人）"""
+    out = {}
+    for entries in pfd.values():
+        for e in entries:
+            if not e:
+                continue
+            for spid in (e[0] or {}).values():
+                if spid and spid in NPC2SPID and spid not in out:
+                    out[spid] = base + 'images/' + NPC2SPID[spid]
+    return out
 
 
 def perf_sprites(names, base):
@@ -536,8 +554,7 @@ color:var(--fg);text-decoration:none;border-bottom:1px dashed var(--line)}
 /* ---- v2.9：剧情演出悬浮播放器 ---- */
 #pfwin{position:fixed;z-index:70;width:340px;height:280px;background:#000;border:1px solid var(--line);
 border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}\n#pfwin.dragging .pfspr{transition:none!important}\n#pfwin.dragging .pfbox{backdrop-filter:none}\n#pfwin.dragging .pfbg{transition:none}
-#pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:
- radial-gradient(circle at 50% 30%,#141822 0%,#07090d 100%);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 30%,var(--pf-s1,#141822) 0%,var(--pf-s2,#07090d) 100%);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 #pfwin .pfstage.drag{cursor:grabbing}
 #pfwin .pfbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55;
 filter:brightness(.8);transition:background-image .3s,opacity .3s}
@@ -546,18 +563,27 @@ background-position:center}
 #pfwin .pfspr{position:absolute;bottom:12%;height:72%;width:42%;background-size:contain;
 background-repeat:no-repeat;background-position:bottom center;transform:translateX(-50%);
 transition:left .28s,opacity .28s,filter .28s;will-change:left}
-#pfwin .pfspr.dim{opacity:.4;filter:brightness(.4) saturate(.85)}
+#pfwin .pfspr.dim{opacity:var(--pf-dim,.4);filter:brightness(.4) saturate(.85)}
 #pfwin .pfspr.lit{opacity:1;filter:brightness(1.06) drop-shadow(0 6px 14px rgba(0,0,0,.55))}
 #pfwin .pfspr.none{opacity:0}
 #pfwin .pfspr.ghost{
 border-radius:16px 16px 0 0;display:flex;align-items:flex-end;justify-content:center;
 color:#8d97a8;font-size:.62rem;padding-bottom:6px;text-align:center;
 text-shadow:0 1px 4px rgba(0,0,0,.9)}
-#pfwin .pfbox{position:absolute;left:0;right:0;bottom:0;background:rgba(8,9,12,.8);
+#pfwin .pfbox{position:absolute;left:0;right:0;bottom:0;background:var(--pf-boxbg,rgba(8,9,12,.8));
 padding:.4rem .6rem .5rem;backdrop-filter:blur(4px)}
-#pfwin .pfname{font-size:.72rem;font-weight:700;color:var(--acc);margin-bottom:.12rem}
-#pfwin .pftext{font-size:.8rem;line-height:1.55;color:var(--fg);min-height:2.4em;max-height:4.3em;overflow:hidden}
+#pfwin .pfname{font-size:.72rem;font-weight:700;color:var(--pf-name,var(--acc));margin-bottom:.12rem}
+#pfwin .pftext{font-size:.8rem;line-height:1.55;color:var(--pf-text,var(--fg));min-height:2.4em;max-height:4.3em;overflow:hidden}
 #pfwin .pftext.pfnar{color:#b9c4d4}
+#pfwin .pfstyle{position:absolute;left:.5rem;right:.5rem;bottom:.5rem;background:rgba(10,11,14,.95);
+border:1px solid var(--line);border-radius:12px;padding:.55rem .7rem;z-index:8;display:none;flex-direction:column;gap:.4rem}
+#pfwin .pfstyle.on{display:flex}
+#pfwin .pfstyle .row{display:flex;align-items:center;gap:.5rem;font-size:.74rem;color:var(--fg)}
+#pfwin .pfstyle .row label{flex:1}
+#pfwin .pfstyle input[type=color]{width:2.1rem;height:1.6rem;border:1px solid var(--line);border-radius:7px;background:var(--card);padding:0}
+#pfwin .pfstyle input[type=range]{flex:1.2;accent-color:var(--acc)}
+#pfwin .pfstyle .btns{display:flex;gap:.4rem}
+#pfwin .pfstyle .btns button{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:.3rem;font-size:.76rem;cursor:pointer}
 #pfwin .pfbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:.28rem;cursor:move;
 padding:.28rem .4rem;background:linear-gradient(rgba(0,0,0,.6),transparent);z-index:5}
 #pfwin .pfbar button{border:1px solid rgba(255,255,255,.25);background:rgba(15,16,20,.65);color:#eee;
@@ -714,6 +740,10 @@ JS_BM = """
  window.addEventListener('scroll',function(){moved=true;
   if(tid)return;tid=setTimeout(function(){tid=null;if(moved)save()},1200)},{passive:true});
  window.addEventListener('pagehide',function(){if(moved)save()});
+ document.addEventListener('click',function(e){
+  var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;
+  if(a){var h=a.getAttribute('href')||'';if(h.charAt(0)!=='#'){moved=true;save()}}
+ },true);
  document.addEventListener('visibilitychange',function(){if(document.hidden&&moved)save()});
  var lastY=window.pageYOffset||0;
  window.setInterval(function(){if(document.hidden)return;
@@ -903,7 +933,13 @@ JS_BM = """
 </script>
 """
 
-JS_PF = "(\n<script>\n(function(){\n var win = null, stage = null, bgEl = null, spBox = null, boxWrap = null, boxName = null,\n     boxText = null, playBtn = null, modeBtn = null, progEl = null, minBtn = null;\n var secs = function(){ return [].slice.call(document.querySelectorAll('section.ch')); };\n function secTitle(sec){ var h = sec.querySelector('h2'); if(!h) return '';\n  var c = h.cloneNode(true), m = c.querySelector('.meta'); if(m && m.parentNode) m.parentNode.removeChild(m);\n  return (c.textContent || '').trim(); }\n var segs = [], curCh = 0, idx = 0, playing = true, mode = 'stage', timer = null;\n var pool = {};\n var pfx = 0, pfy = 0, pfRaf = 0, rsRaf = 0, rsTw = 0, rsTh = 0;\n function place(){ if (win) win.style.transform = 'translate(' + pfx + 'px,' + pfy + 'px)'; }\n var PF_SIL = 'url(\"data:image/svg+xml,' + encodeURIComponent('<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 480\"><defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#232936\"/><stop offset=\"1\" stop-color=\"#04050a\"/></linearGradient></defs><ellipse cx=\"100\" cy=\"58\" rx=\"34\" ry=\"38\" fill=\"#232936\"/><path fill=\"url(#g)\" d=\"M100 96 C56 96 42 124 38 154 L16 474 L184 474 L162 154 C158 124 144 96 100 96 Z\"/><path fill=\"none\" stroke=\"rgba(255,255,255,0.08)\" stroke-width=\"2\" d=\"M100 96 C56 96 42 124 38 154 L20 462\"/></svg>') + '\")';\n try{ mode = localStorage.getItem('rd_pf_mode') === 'novel' ? 'novel' : 'stage'; }catch(e){}\n var geo = null;\n try{ geo = JSON.parse(localStorage.getItem('rd_pf') || 'null'); }catch(e){}\n\n /* 当前章节的节拍：标题 / 章内小标题 / 对白（含站位数据）/ 旁白 / 场景 / CG / 选项 */\n function buildCh(ch){\n  var sec = secs()[ch]; if(!sec) return [];\n  var out = [{t: 'h', el: sec.querySelector('h2'), text: secTitle(sec)}];\n  var body = sec.querySelector('.body');\n  if (!body) return out;\n  var els = body.querySelectorAll('h3.sh, p.dlg, p.nar, figure.scene img, figure.cg img, div.opt');\n  var di = 0;\n  var perf = (window.PFD && window.PFD[ch]) || null;\n  for (var i = 0; i < els.length; i++) {\n   var el = els[i];\n   if (el.tagName === 'H3') { out.push({t: 'h3', el: el, text: el.textContent.trim()}); continue; }\n   if (el.tagName === 'IMG') {\n    var fig = el.closest('figure');\n    out.push({t: fig && fig.classList.contains('cg') ? 'cg' : 'bg', el: fig, src: el.getAttribute('src')});\n    continue;\n   }\n   if (el.hasAttribute('style')) continue;\n   if (el.classList.contains('dlg')) {\n    var nm = el.querySelector('.nm');\n    var rest = el.cloneNode(true); var n2 = rest.querySelector('.nm');\n    if(n2 && n2.parentNode) n2.parentNode.removeChild(n2);\n    out.push({t: 'd', el: el, name: nm ? nm.textContent.trim() : '',\n              text: (rest.textContent || '').trim(),\n              pf: perf && perf[di] ? perf[di] : null});\n    di++;\n   } else if (el.classList.contains('opt')) {\n    out.push({t: 'opt', el: el, text: (el.textContent || '').trim()});\n   } else {\n    out.push({t: 'n', el: el, text: (el.textContent || '').trim()});\n   }\n  }\n  return out;\n }\n function curSecIdx(){\n  var a = secs(); if(!a.length) return 0;\n  var y = (window.pageYOffset || 0) + Math.round(innerHeight * 0.35), b = 0;\n  for(var i = 0; i < a.length; i++){\n   var t = a[i].getBoundingClientRect().top + (window.pageYOffset || 0);\n   if(t <= y) b = i; else break;\n  }\n  return b;\n }\n function mark(b){\n  var old = document.querySelectorAll('.pfmark');\n  for(var k = 0; k < old.length; k++) old[k].classList.remove('pfmark');\n  if(!b || !b.el || !b.el.classList) return;\n  b.el.classList.add('pfmark');\n  if(mode === 'novel'){ try{ b.el.scrollIntoView({block: 'center', behavior: 'smooth'}); }catch(e){} }\n }\n var seekPlay = true;\n try{ seekPlay = localStorage.getItem('rd_pf_seekplay') !== '0'; }catch(e){}\n function applyBgFor(i_){\n  var i2 = i_;\n  while (i2 >= 0) { if (segs[i2] && segs[i2].t === 'bg') break; i2--; }\n  if (i2 < 0) { i2 = i_ + 1; while (i2 < segs.length) { if (segs[i2] && segs[i2].t === 'bg') break; i2++; } }\n  if (i2 >= 0 && i2 < segs.length && segs[i2] && segs[i2].t === 'bg') {\n   bgEl.style.backgroundImage = 'url(' + segs[i2].src + ')';\n   bgEl.style.backgroundSize = 'cover';\n   bgEl.classList.remove('cg');\n  }\n }\n var SLOTX = {l: 26, m: 50, r: 74};\n function renderStage(b){\n  var st = b.pf && b.pf[0], f = b.pf && b.pf[1];\n  if (b.t === 'cg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';\n   bgEl.style.backgroundSize = 'contain'; bgEl.classList.add('cg'); for (var pn0 in pool) pool[pn0].className = 'pfspr none'; return; }\n  if (b.t === 'bg') { bgEl.style.backgroundImage = 'url(' + b.src + ')';\n   bgEl.style.backgroundSize = 'cover'; bgEl.classList.remove('cg'); return; }\n  var want = {};\n  if (st) { for (var sl in st) { var nm2 = st[sl];\n    if (nm2) want[nm2] = SLOTX[sl] || 50; } }\n  if (!Object.keys(want).length && b.name) want[b.name] = 50;\n  for (var nm in pool) if (!(nm in want)) pool[nm].className = 'pfspr none';\n  for (var nm3 in want) {\n   var el = pool[nm3];\n   if (!el) {\n    el = document.createElement('div');\n    var url = window.PFS[nm3] || PF_SIL;\n    el.style.backgroundImage = (url === PF_SIL) ? url : 'url(\"' + url + '\")';\n    var ghost = url === PF_SIL;\n    el.className = 'pfspr none' + (ghost ? ' ghost' : '');\n    el.setAttribute('data-nm', nm3);\n    if (ghost) el.textContent = nm3;\n    spBox.appendChild(el); pool[nm3] = el;\n   }\n   el.style.left = want[nm3] + '%';\n   var lit = f ? (st && st[f] === nm3) : (nm3 === b.name);\n   el.className = 'pfspr ' + (lit ? 'lit' : 'dim');\n  }\n }\n function renderBox(b){\n  if (mode === 'novel' || b.t === 'bg' || b.t === 'cg') { boxWrap.style.display = 'none'; return; }\n  boxWrap.style.display = 'block';\n  if (b.t === 'd') {\n   boxName.textContent = b.name || ''; boxName.style.display = b.name ? 'block' : 'none';\n   boxText.textContent = b.text || '……'; boxText.className = 'pftext';\n  } else if (b.t === 'n') {\n   boxName.style.display = 'none'; boxText.textContent = b.text || '……';\n   boxText.className = 'pftext pfnar';\n  } else if (b.t === 'h' || b.t === 'h3') {\n   boxName.style.display = 'none'; boxText.textContent = '—— ' + b.text + ' ——';\n   boxText.className = 'pftext pfnar';\n  } else if (b.t === 'opt') {\n   boxName.style.display = 'none'; boxText.textContent = '『选择』' + b.text;\n   boxText.className = 'pftext pfnar';\n  }\n }\n function render(i_){\n  var b = segs[i_]; if(!b) return;\n  mark(b); renderStage(b); renderBox(b);\n  if (progEl) progEl.textContent = '第 ' + (curCh + 1) + '/' + secs().length + ' 章 · ' +\n   (i_ + 1) + '/' + segs.length;\n }\n function arm(){ clearTimeout(timer); if (!playing) return;\n  var b = segs[idx]; if (!b) return;\n  var ms = 800 + Math.min(4600, (b.text || '').length * 40) + (b.t === 'bg' || b.t === 'cg' ? 700 : 0);\n  timer = setTimeout(function(){ if (!playing) return; advance(); }, ms); }\n function advance(){\n  idx++;\n  if (idx >= segs.length) {\n   if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; applyBgFor(0); }\n   else { playing = false; updateBtn();\n    boxWrap.style.display = 'block'; boxName.style.display = 'none';\n    boxText.textContent = '—— 本页演出结束 ——'; return; }\n  }\n  render(idx); arm(); }\n function updateBtn(){ if (playBtn) playBtn.textContent = playing ? '⏸' : '▶'; }\n function play(){ playing = true; updateBtn(); arm(); }\n function pause(){ playing = false; clearTimeout(timer); updateBtn(); }\n function halt(){ playing = false; clearTimeout(timer); updateBtn(); }\n function clamp(v, a, b2){ return Math.max(a, Math.min(b2, v)); }\n function saveGeo(){\n  try{ localStorage.setItem('rd_pf', JSON.stringify({\n   x: win.offsetLeft, y: win.offsetTop, w: win.offsetWidth, h: win.offsetHeight, mode: mode})); }catch(e){} }\n function applyMode(){\n  document.body.classList.toggle('pfnovel', mode === 'novel');\n  if (modeBtn) modeBtn.textContent = mode === 'stage' ? '小说模式' : '演出模式';\n  if (segs.length) render(idx);\n  try{ localStorage.setItem('rd_pf_mode', mode); }catch(e){}\n }\n function build(){\n  win = document.createElement('div'); win.id = 'pfwin';\n   win.style.left = '0px'; win.style.top = '0px';\n  stage = document.createElement('div'); stage.className = 'pfstage';\n  bgEl = document.createElement('div'); bgEl.className = 'pfbg';\n  spBox = document.createElement('div');\n  boxWrap = document.createElement('div'); boxWrap.className = 'pfbox';\n  boxName = document.createElement('div'); boxName.className = 'pfname';\n  boxText = document.createElement('div'); boxText.className = 'pftext';\n  boxWrap.appendChild(boxName); boxWrap.appendChild(boxText);\n  var barEl = document.createElement('div'); barEl.className = 'pfbar';\n  progEl = document.createElement('div'); progEl.className = 'pfprog';\n  function btn(label, title, fn){\n   var b = document.createElement('button'); b.textContent = label; b.title = title;\n   b.onclick = function(ev){ ev.stopPropagation(); fn(); };\n   barEl.appendChild(b); return b; }\n  btn('⏮', '上一章', function(){ if (curCh > 0) { curCh--; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });\n  playBtn = btn('⏸', '自动播放 / 手动点按', function(){ playing ? pause() : play(); });\n  btn('⏭', '下一章', function(){ if (curCh + 1 < secs().length) { curCh++; segs = buildCh(curCh); idx = 0; render(idx); arm(); } });\n  modeBtn = btn('', '切换：演出对话框 / 小说阅读', function(){\n   mode = mode === 'stage' ? 'novel' : 'stage'; applyMode(); });\n  var seekBtn = btn(seekPlay ? '联动▶' : '联动⏸', '开关：点正文后是否自动播放（▶=自动播放 / ⏸=仅跳转暂停）', function(){\n   seekPlay = !seekPlay;\n   try{ localStorage.setItem('rd_pf_seekplay', seekPlay ? '1' : '0'); }catch(e){}\n   seekBtn.textContent = seekPlay ? '联动▶' : '联动⏸';\n  });\n  var sp = document.createElement('span'); sp.className = 'sp'; barEl.appendChild(sp);\n  var mb = btn('─', '最小化到角落', function(){ minimize(); }); mb.className = 'minb';\n  var xb = btn('✕', '关闭演出', function(){ pfToggle(); }); xb.className = 'xb';\n  barEl.appendChild(progEl);\n  stage.appendChild(bgEl); stage.appendChild(spBox);\n  stage.appendChild(boxWrap); stage.appendChild(barEl);\n  var rs = document.createElement('div'); rs.className = 'pfrs'; rs.title = '拖拽调整大小';\n  win.appendChild(stage); win.appendChild(rs);\n  document.body.appendChild(win);\n  minBtn = document.createElement('button'); minBtn.id = 'pfmin'; minBtn.textContent = '▷ 演出中 · 点击恢复';\n  minBtn.onclick = function(){ restore(); };\n  document.body.appendChild(minBtn);\n  /* 拖动 / 点按推进（整个窗口可拖，按钮与缩放角除外；标题栏拖动不触发推进） */\n  var dst = null;\n  win.addEventListener('pointerdown', function(e){\n   if (e.target.closest && (e.target.closest('.pfbar button') || e.target.closest('.pfrs'))) return;\n   dst = {x: e.clientX, y: e.clientY, gx: pfx, gy: pfy, moved: false, id: e.pointerId,\n    onBar: !!(e.target.closest && e.target.closest('.pfbar'))};\n   try{ win.setPointerCapture(e.pointerId); }catch(err){}\n  });\n  win.addEventListener('pointermove', function(e){\n   if (!dst || e.pointerId !== dst.id) return;\n   var dx = e.clientX - dst.x, dy = e.clientY - dst.y;\n   if (!dst.moved && Math.abs(dx) + Math.abs(dy) < 8) return;\n   dst.moved = true; win.classList.add('dragging');\n   pfx = clamp(dst.gx + dx, 4, innerWidth - 64); pfy = clamp(dst.gy + dy, 4, innerHeight - 64);\n   if (!pfRaf) { pfRaf = requestAnimationFrame(function(){ pfRaf = 0; place(); }); }\n  });\n  win.addEventListener('pointerup', function(e){\n   if (dst && !dst.moved && !dst.onBar && e.pointerId === dst.id) advance();\n   dst = null; win.classList.remove('dragging'); place(); saveGeo();\n  });\n  win.addEventListener('pointercancel', function(){ win.classList.remove('dragging'); dst = null; });\n  /* 缩放 */\n  var rs2 = rs;\n  rs2.addEventListener('pointerdown', function(e){\n   e.stopPropagation();\n   var rs0 = {x: e.clientX, y: e.clientY, w: win.offsetWidth, h: win.offsetHeight, id: e.pointerId};\n   function mv(ev){\n    if (ev.pointerId !== rs0.id) return;\n    rsTw = clamp(rs0.w + (ev.clientX - rs0.x), 240, innerWidth - 16);\n    rsTh = clamp(rs0.h + (ev.clientY - rs0.y), 200, innerHeight - 16);\n    if (!rsRaf) { rsRaf = requestAnimationFrame(function(){ rsRaf = 0; win.style.width = rsTw + 'px'; win.style.height = rsTh + 'px'; }); } }\n   function up(){ window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', up); saveGeo(); }\n   window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up);\n  });\n }\n function minimize(){ if (win) win.style.display = 'none'; if (minBtn) minBtn.style.display = 'block'; }\n function restore(){ if (win) win.style.display = 'block'; if (minBtn) minBtn.style.display = 'none'; }\n window.pfToggle = function(){\n  var a = secs();\n  if (!win) build();\n  if (win.style.display === 'block') { halt(); win.style.display = 'none';\n   if (minBtn) minBtn.style.display = 'none'; saveGeo(); return; }\n  if (!a.length) { boxText.textContent = '本页没有可演出的剧情'; boxWrap.style.display = 'block';\n   win.style.display = 'block'; return; }\n  var vw = innerWidth, vh = innerHeight;\n  var w = geo && geo.w ? geo.w : Math.min(360, vw - 24);\n  var h = geo && geo.h ? geo.h : Math.min(300, vh - 130);\n  var x = geo && geo.x !== undefined ? geo.x : vw - w - 12;\n  var y = geo && geo.y !== undefined ? geo.y : vh - h - 96;\n  win.style.width = w + 'px'; win.style.height = h + 'px';\n  pfx = clamp(x, 4, vw - 60); pfy = clamp(y, 4, vh - 60); place();\n  win.style.display = 'block'; restore();\n  applyMode();\n  curCh = curSecIdx(); segs = buildCh(curCh); idx = 0;\n  render(idx); playing = true; updateBtn(); arm();\n };\n document.addEventListener('click', function(e){\n  if (!win || win.style.display !== 'block') return;\n  if (e.target.closest && (e.target.closest('a') || e.target.closest('#pfwin'))) return;\n  var el = e.target.closest ? e.target.closest('p.dlg, p.nar') : null;\n  if (!el) return;\n  var sec = el.closest('section.ch'); if (!sec) return;\n  var a = secs(), ch = a.indexOf(sec); if (ch < 0) return;\n  var bs = (ch === curCh) ? segs : buildCh(ch);\n  var k = -1; for (var i = 0; i < bs.length; i++) if (bs[i].el === el) { k = i; break; }\n  if (k < 0) return;\n  curCh = ch; segs = bs; idx = k;\n  if (bs[k] && bs[k].t !== 'bg' && bs[k].t !== 'cg') applyBgFor(k);\n  render(idx);\n  if (seekPlay) { if (!playing) { playing = true; updateBtn(); } arm(); }\n  else { clearTimeout(timer); playing = false; updateBtn(); }\n });\n window.addEventListener('pagehide', function(){ halt(); });\n})();\n</script>\n)\n"
+def _js_pf():
+    import os as _os, json as _j
+    p = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '_demo', 'js_pf.js')
+    body = open(p, encoding='utf-8').read().strip()
+    n2 = chr(10)
+    return '(' + n2 + '<script>' + n2 + body + n2 + '</script>' + n2 + ')' + n2
+JS_PF = _js_pf()
 JS_RD = """
 <script>
 (function(){
@@ -1116,18 +1152,17 @@ ACCENTS = ['#b0472f', '#c2410c', '#a16207', '#15803d', '#0e7490', '#1d4ed8', '#7
 
 # 先行主题脚本：在 <style> 之前执行，第一帧就把 data-theme / 字号 / 强调色 / 状态栏色
 # 全部就位，消除「点栏目跳转时闪一下初始浅色主题」的问题。
-_theme_map = ','.join('%s:["%s"]' % (('""' if k == '' else '"' + k + '"'), c)
-                      for k, n, c, t in THEMES)
-_ff_js = '[' + ','.join('"%s"' % f.replace('"', '\\"') for n, f in FONTS) + ']'
 def _early_theme_js():
-    """先行脚本：<style> 之前执行。第一帧就套用主题/字号/强调色（消除切页闪主题），
-    并在带锚点或续读时先隐藏页面、定位后再显示（消除先闪页顶再跳走）。"""
-    import json as _j
+    """先行脚本：第一帧套用主题/字号/强调色；锚点与续读时先隐藏再定位（无闪屏）。"""
+    import os as _os, json as _j
+    p = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '_demo', 'early.js')
+    body = open(p, encoding='utf-8').read().strip()
+    n2 = chr(10)
     tm = {k: [c] for k, n, c, t in THEMES}
     ff = [f for n, f in FONTS]
     return ('<script>window.__TM=' + _j.dumps(tm, ensure_ascii=False)
-            + ';window.__FF=' + _j.dumps(ff, ensure_ascii=False) + ';</script>\n'
-            + '<script>(function(){\nvar r=document.documentElement;\nfunction show(){\n  var c=String(r.className||\"\").replace(/ ?prehide/g,\"\");\n  if(c!==r.className)r.className=c;\n}\nfunction scrollToHash(){\n  var h=decodeURIComponent(location.hash||\"\").slice(1);\n  if(!h)return;\n  var el=document.getElementById(h);\n  if(el){try{el.scrollIntoView(true)}catch(e){}}\n}\nfunction restorePos(){\n  var p=null;\n  try{p=(JSON.parse(localStorage.getItem(\"rd_pos\")||\"{}\")[location.pathname])||null}catch(e){}\n  if(!p||!p.a)return;\n  var el=document.getElementById(p.a);\n  if(el){try{el.scrollIntoView(true)}catch(e){}window.scrollBy(0,p.off||0)}\n}\ntry{\n  var s=JSON.parse(localStorage.getItem(\"rd_settings\")||\"{}\")||{};\n  if(s.fs)r.style.setProperty(\"--fs\",s.fs+\"px\");\n  if(s.lh)r.style.setProperty(\"--lh\",(s.lh/100).toFixed(2));\n  if(s.fw)r.style.setProperty(\"--fw\",s.fw);\n  if(s.ff!==undefined&&window.__FF[s.ff])r.style.setProperty(\"--ff\",window.__FF[s.ff]);\n  if(s.acc)r.style.setProperty(\"--acc\",s.acc);\n  var th=(s.th||\"\");\n  if(th&&window.__TM[th]){\n    r.setAttribute(\"data-theme\",th);\n    r.style.background=window.__TM[th][0];\n    var m=document.querySelector(\"meta[name=theme-color]\");\n    if(m)m.content=window.__TM[th][0];\n  }\n}catch(e){}\ntry{\n  if(\"scrollRestoration\" in history)history.scrollRestoration=\"manual\";\n  var hasHash=!!location.hash;\n  var last=null;\n  try{last=(JSON.parse(localStorage.getItem(\"rd_pos\")||\"{}\")[location.pathname])||null}catch(e){}\n  var wantPos=!hasHash&&!!last&&!!last.a&&(last.y||0)>200;\n  if(hasHash||wantPos){\n    r.className=(r.className?r.className+\" \":\"\")+\"prehide\";\n    var done=false;\n    var settle=function(){\n      if(done)return;\n      done=true;\n      try{if(hasHash)scrollToHash();else restorePos()}catch(e){}\n      setTimeout(show,60);\n    };\n    window.addEventListener(\"load\",settle);\n    setTimeout(settle,900);\n  }\n}catch(e){show()}\nsetTimeout(show,1500);\n})();</script>')
+            + ';window.__FF=' + _j.dumps(ff, ensure_ascii=False) + ';</script>' + n2
+            + '<script>' + body + '</script>')
 
 
 def settings_ui():
@@ -1517,6 +1552,7 @@ def build_group(g, gfname, base, d, items_links, stamp):
                 spk_all.append(k)
     o.append('<script>window.PFD=' + json.dumps(pfd, ensure_ascii=False, separators=(',', ':'))
              + ';window.PFS=' + json.dumps(perf_sprites(spk_all, base), ensure_ascii=False, separators=(',', ':'))
+             + ';window.PFS2=' + json.dumps(perf_sprites2(pfd, base), ensure_ascii=False, separators=(',', ':'))
              + ';</script>')
     o.append(foot(base, stamp))
     return ''.join(o)
@@ -1735,6 +1771,7 @@ def build_memory_page(g, base, stamp):
                 spk_all.append(k)
     o.append('<script>window.PFD=' + json.dumps(pfd, ensure_ascii=False, separators=(',', ':'))
              + ';window.PFS=' + json.dumps(perf_sprites(spk_all, base), ensure_ascii=False, separators=(',', ':'))
+             + ';window.PFS2=' + json.dumps(perf_sprites2(pfd, base), ensure_ascii=False, separators=(',', ':'))
              + ';</script>')
     o.append(foot(base, stamp))
     return ''.join(o)
