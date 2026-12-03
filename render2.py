@@ -55,6 +55,11 @@ try:
     NPC2SPID = json.load(open(ROOT + '/images/npc2_spid_map.json', encoding='utf-8'))
 except OSError:
     NPC2SPID = {}
+PSPIDS = {}
+try:
+    PSPIDS = json.load(open('perf_spids.json', encoding='utf-8'))
+except OSError:
+    PSPIDS = {}
 
 
 GENERIC_NPC = [('整合运动', '整合运动成员'), ('萨卡兹', '萨卡兹战士'), ('深池', '深池士兵'),
@@ -64,15 +69,49 @@ GENERIC_NPC = [('整合运动', '整合运动成员'), ('萨卡兹', '萨卡兹�
 
 
 def perf_sprites2(pfd, base):
-    """演出立绘：官方立绘 ID → 本地图片路径（ID 精确对应，杜绝同名不同人）"""
+    """演出立绘：官方 spid 带 #N/$N 变体后缀，图片表只收了部分精确 ID。
+    三层回退：精确 → 归一化基础 ID（去前缀 avg_/char_）→ 角色名的干员/NPC 立绘。
+    同一个归一化 ID 固定选同一张图，避免同一角色在不同剧情里换脸。"""
+    def core(x):
+        x = (x or '').lower()
+        x = re.sub(r'(#\d+|\$\d+)+$', '', x)
+        return re.sub(r'^(avg|char)_', '', x)
+
+    bycore = {}
+    for k in NPC2SPID:
+        bycore.setdefault(core(k), []).append(k)
+    for k in bycore:
+        bycore[k].sort()
+    rev = {}
+    for nm, sp in PSPIDS.items():
+        rev.setdefault(core(sp), nm)
+
     out = {}
     for entries in pfd.values():
         for e in entries:
             if not e:
                 continue
             for spid in (e[0] or {}).values():
-                if spid and spid in NPC2SPID and spid not in out:
+                if not spid or spid in out:
+                    continue
+                if spid in NPC2SPID:
                     out[spid] = base + 'images/' + NPC2SPID[spid]
+                    continue
+                c = core(spid)
+                cand = bycore.get(c)
+                if cand:
+                    out[spid] = base + 'images/' + NPC2SPID[cand[0]]
+                    continue
+                nm = rev.get(c)
+                if not nm:
+                    continue
+                art = ART_ALIAS.get(nm, nm)
+                if art in PORTRAIT:
+                    out[spid] = base + 'images/portrait/' + PORTRAIT[art]
+                elif nm in NPCMAP:
+                    out[spid] = base + 'images/npc/' + NPCMAP[nm]
+                elif nm in AVATARS:
+                    out[spid] = base + 'images/avatar/' + AVATARS[nm]
     return out
 
 
@@ -485,6 +524,15 @@ p.dlg[data-c="11"]{--spk-c:var(--c11)}
 p.dlg[data-c="12"]{--spk-c:var(--c12)}
 p.dlg[data-c="13"]{--spk-c:var(--c13)}
 
+html[data-theme="slate"]{--bg:#e9ecef;--fg:#212a33;--mute:#6b7885;--line:#ccd3da;--card:#f5f7f8;--nar:#46525e;--sel:#dde5eb;--acc:#34566f;--spk-s:52%;--spk-l:36%;--spk-l2:46%}
+html[data-theme="sand"]{--bg:#f1e6cf;--fg:#35291c;--mute:#8a7a63;--line:#ddcfb2;--card:#faf2e0;--nar:#5b4c38;--sel:#e9d9b6;--acc:#9a5a2b;--spk-s:50%;--spk-l:34%;--spk-l2:44%}
+html[data-theme="night"]{--bg:#0a1220;--fg:#dbe8ff;--mute:#8496b3;--line:#24324a;--card:#111c30;--nar:#a9bbd8;--sel:#10233f;--acc:#5aa9ff;--spk-s:60%;--spk-l:73%;--spk-l2:81%}
+html[data-theme="blood"]{--bg:#170d0f;--fg:#f0dcdd;--mute:#9a7d80;--line:#3a2226;--card:#221316;--nar:#c8a9ac;--sel:#2d161a;--acc:#e05252;--spk-s:58%;--spk-l:73%;--spk-l2:81%}
+html[data-theme="snow"]{--bg:#eef3f6;--fg:#1e2c33;--mute:#71848e;--line:#cfdbe2;--card:#fbfdfe;--nar:#465a64;--sel:#dbe9f0;--acc:#2b6f8a;--spk-s:48%;--spk-l:37%;--spk-l2:47%}
+html[data-theme="forest"]{--bg:#0d1510;--fg:#d8e8dc;--mute:#7f9885;--line:#223428;--card:#131e16;--nar:#a8c0ae;--sel:#16281b;--acc:#7ec87e;--spk-s:55%;--spk-l:72%;--spk-l2:80%}
+html[data-theme="slate"],html[data-theme="sand"],html[data-theme="snow"]{--c0:#b03030;--c1:#a85400;--c2:#8a6a00;--c3:#5c7a00;--c4:#2f7a3e;--c5:#0b7068;--c6:#16609c;--c7:#3b4fa8;--c8:#6f3fa8;--c9:#a33078;--c10:#8a4a2a;--c11:#4a6572;--c12:#9c3b1e;--c13:#2b6f8a}
+html[data-theme="night"],html[data-theme="blood"],html[data-theme="forest"]{--c0:#ff8b84;--c1:#f0a35e;--c2:#d8c05a;--c3:#b7cf6a;--c4:#86d68a;--c5:#5fd3c4;--c6:#7cc0ff;--c7:#a9b3ff;--c8:#c9a6ff;--c9:#ff9ed0;--c10:#d9a883;--c11:#a9c4d2;--c12:#ff9c73;--c13:#8fd0e8}
+
 /* ---- 视觉收紧：更小的圆角、更薄的描边、更克制的强调 ---- */
 .card,.grp,.opt,.actcard,figure.scene,figure.cg,.cover,.chhead .portrait{border-radius:5px}
 .art{border-radius:4px}
@@ -553,7 +601,10 @@ color:var(--fg);text-decoration:none;border-bottom:1px dashed var(--line)}
 #chs .list a.on i,#chs .list a.on span{color:var(--acc);font-weight:600}
 /* ---- v2.9：剧情演出悬浮播放器 ---- */
 #pfwin{position:fixed;z-index:70;width:340px;height:280px;background:#000;border:1px solid var(--line);
-border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}\n#pfwin.dragging .pfspr{transition:none!important}\n#pfwin.dragging .pfbox{backdrop-filter:none}\n#pfwin.dragging .pfbg{transition:none}
+border-radius:12px;overflow:hidden;box-shadow:0 10px 44px rgba(0,0,0,.5);will-change:transform}
+#pfwin.dragging .pfspr{transition:none!important}
+#pfwin.dragging .pfbox{backdrop-filter:none}
+#pfwin.dragging .pfbg{transition:none}
 #pfwin .pfstage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 30%,var(--pf-s1,#141822) 0%,var(--pf-s2,#07090d) 100%);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 #pfwin .pfstage.drag{cursor:grabbing}
 #pfwin .pfbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55;
@@ -577,9 +628,9 @@ padding:.4rem .6rem .5rem;backdrop-filter:blur(4px)}
 #pfwin .pftext.pfnar{color:#b9c4d4}
 #pfwin .pfstyle{position:absolute;left:.5rem;right:.5rem;bottom:.5rem;background:rgba(10,11,14,.95);
 border:1px solid var(--line);border-radius:12px;padding:.55rem .7rem;z-index:8;display:none;flex-direction:column;gap:.4rem}
-#pfwin .pfstyle.on{display:flex}
-#pfwin .pfstyle .row{display:flex;align-items:center;gap:.5rem;font-size:.74rem;color:var(--fg)}
-#pfwin .pfstyle .row label{flex:1}
+#pfwin .pfstyle.on{display:flex;max-height:calc(100% - 2.4rem);overflow:auto}
+#pfwin .pfstyle .row{display:flex;align-items:center;gap:.5rem;font-size:.74rem;color:#dfe3e8}
+#pfwin .pfstyle .row label{flex:1;color:#dfe3e8}
 #pfwin .pfstyle input[type=color]{width:2.1rem;height:1.6rem;border:1px solid var(--line);border-radius:7px;background:var(--card);padding:0}
 #pfwin .pfstyle input[type=range]{flex:1.2;accent-color:var(--acc)}
 #pfwin .pfstyle .btns{display:flex;gap:.4rem}
@@ -602,6 +653,8 @@ body.pfnovel .pfmark{background:var(--sel);border-radius:8px;box-shadow:0 0 0 2p
 html.prehide body{visibility:hidden}
 html.prehide body{visibility:hidden}
 body.pfnovel #pfwin .pfbox{display:none}
+body.sheetopen #pfwin{z-index:50}
+body.sheetopen #pfmin{z-index:49}
 """
 
 JS = """
@@ -633,6 +686,11 @@ JS = """
   var as = document.querySelectorAll('#acc i');
   for (var i = 0; i < as.length; i++) as[i].classList.toggle('on', (as[i].dataset.c || '').toLowerCase() === (S.acc || '').toLowerCase());
   if($('sAcc') && S.acc) $('sAcc').value = S.acc;
+  var cu=S.cu||{};
+  if($('cuBg'))$('cuBg').value=cu.bg||'#faf8f4';
+  if($('cuFg'))$('cuFg').value=cu.fg||'#2b2823';
+  if($('cuCard'))$('cuCard').value=cu.card||'#fffdf9';
+  if($('cuAcc'))$('cuAcc').value=cu.acc||S.acc||'#b0472f';
  }
  function apply(){
   R.style.setProperty('--fs',S.fs+'px');
@@ -641,6 +699,10 @@ JS = """
   R.style.setProperty('--ff',FF[S.ff][1]);
   if(S.acc){R.style.setProperty('--acc',S.acc)}else{R.style.removeProperty('--acc')}
   if(S.th){R.setAttribute('data-theme',S.th)}else{R.removeAttribute('data-theme')}
+  var cu=S.cu||{};
+  ['bg','fg','card','acc'].forEach(function(k){
+   if(cu[k])R.style.setProperty('--'+k,cu[k]);
+   else if(k!=='acc')R.style.removeProperty('--'+k)});
   if(window.rdThemes){
    var t = window.rdThemes[S.th || ''] || null;
    var mc = document.querySelector('meta[name="theme-color"]');
@@ -657,8 +719,8 @@ JS = """
  window.rdReset=function(){S={};for(var k in D){S[k]=D[k]}apply()};
  window.fsUp=function(){S.fs=Math.min(26,S.fs+1);apply()};
  window.fsDn=function(){S.fs=Math.max(13,S.fs-1);apply()};
- window.openSheet=function(){var s=$('sheet');if(s){s.classList.add('on')}};
- window.closeSheet=function(){var s=$('sheet');if(s){s.classList.remove('on')}};
+ window.openSheet=function(){var s=$('sheet');if(s){s.classList.add('on')};document.body.classList.add('sheetopen')};
+ window.closeSheet=function(){var s=$('sheet');if(s){s.classList.remove('on')};document.body.classList.remove('sheetopen')};
  function seg(sel, k, cast){
   var el = document.querySelector(sel);
   if(!el) return;
@@ -678,7 +740,11 @@ JS = """
   var as = document.querySelectorAll('#acc i');
   for (var i = 0; i < as.length; i++) as[i].onclick = function(){ S.acc = this.dataset.c; apply(); };
   if($('sAcc')) $('sAcc').oninput = function(){ S.acc = this.value; apply(); };
-  if($('accOff')) $('accOff').onclick = function(){ S.acc = ''; apply(); };
+  if($('accOff'))$('accOff').onclick=function(){ S.acc=''; apply(); };
+  ['cuBg','cuFg','cuCard','cuAcc'].forEach(function(id){
+   var e=$(id); if(e)e.onchange=function(){S.cu=S.cu||{};S.cu[id.slice(2).toLowerCase()]=this.value;apply()};
+  });
+  if($('cuReset'))$('cuReset').onclick=function(){S.cu={};apply()};
   if($('rsReset')) $('rsReset').onclick = function(){ rdReset(); };
   document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeSheet(); });
  }
@@ -1137,13 +1203,16 @@ def head(title, base, active=''):
             '<div class="wrap">\n' % (esc(title), _early_theme_js(), CSS, nav, fs))
 
 
-SITE_VER = '3.0'
+SITE_VER = '3.4'
 
 THEMES = [('', '自动', 'linear-gradient(135deg,#faf8f4 50%,#1b1a18 50%)', '#ffffff'),
           ('light', '纸白', '#faf8f4', '#2b2823'), ('sepia', '米黄', '#f3e8d0', '#3a3123'),
           ('ink', '墨', '#f4f1e8', '#1f1d19'), ('green', '护眼', '#e7efe1', '#26301f'),
           ('dark', '深色', '#1b1a18', '#ddd8d0'), ('ark', '方舟', '#0d0e10', '#e8a33d'),
-          ('black', '纯黑', '#000000', '#cfcac2'), ('terminal', '终端', '#07110b', '#46d17f')]
+          ('black', '纯黑', '#000000', '#cfcac2'), ('terminal', '终端', '#07110b', '#46d17f'),
+          ('slate', '冷灰', '#e9ecef', '#212a33'), ('sand', '沙丘', '#f1e6cf', '#35291c'),
+          ('night', '深蓝', '#0a1220', '#dbe8ff'), ('blood', '绯红', '#170d0f', '#f0dcdd'),
+          ('snow', '雪原', '#eef3f6', '#1e2c33'), ('forest', '森绿', '#0d1510', '#d8e8dc')]
 
 
 FONTS = [('系统默认', 'inherit'), ('黑体', '"PingFang SC","Microsoft YaHei",sans-serif'),
@@ -1200,6 +1269,14 @@ def settings_ui():
             '<div class="sec"><div class="lbl"><span>强调色</span><b></b></div>'
             '<div class="acc" id="acc">%s<input id="sAcc" type="color" value="#b0472f" title="自定义颜色">'
             '<button id="accOff">跟随主题</button></div></div>'
+            '<div class="sec"><div class="lbl"><span>自由配色</span><b></b></div>'
+            '<div class="acc" id="cu">'
+            '<input id="cuBg" type="color" value="#faf8f4" title="背景色">'
+            '<input id="cuFg" type="color" value="#2b2823" title="正文颜色">'
+            '<input id="cuCard" type="color" value="#fffdf9" title="卡片颜色">'
+            '<input id="cuAcc" type="color" value="#b0472f" title="强调色（覆盖上面）">'
+            '<button id="cuReset">全部跟随主题</button></div>'
+            '<p class="syhint">直接改这四个颜色，会覆盖所选主题，只保存在本机。</p></div>'
             '<div class="sec"><div class="lbl"><span>云同步 · WebDAV</span><b id="syState">未设置</b></div>'
             '<div class="sy">'
             '<input id="syUrl" placeholder="文件地址，如 https://dav.jianguoyun.com/dav/akni-sync.json" autocomplete="off">'
@@ -1451,7 +1528,6 @@ def build_group(g, gfname, base, d, items_links, stamp):
         next_bg[i] = (nb, nb_src)
     prev_bg = prev_src = None
     cast = group_cast(g, 10)
-    cmap = palette_map(g['items'])
     cmap = palette_map(g['items'])
 
     # 章节目录 + 下拉跳转

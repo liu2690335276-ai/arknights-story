@@ -46,6 +46,20 @@ public class MainActivity extends Activity {
     private static final String HOST = "akni.local";
     private static final String START_URL = "https://" + HOST + "/index.html";
 
+    /** 触摸链接时预取目标页：跳转几乎零等待（配合 WebView 缓存）。 */
+    private static final String PREFETCH_JS =
+            "(function(){if(window.__akniPref)return;window.__akniPref=1;var seen={};"
+            + "function pre(h){if(!h||/^(#|[a-z][a-z0-9+.-]*:)/i.test(h))return;"
+            + "var u=h.split('#')[0];if(!u||seen[u])return;seen[u]=1;"
+            + "var l=document.createElement('link');l.rel='prefetch';l.href=u;"
+            + "document.head.appendChild(l);}"
+            + "document.addEventListener('pointerdown',function(e){var t=e.target;"
+            + "while(t&&t.tagName!=='A'){t=t.parentNode;}"
+            + "if(t&&t.getAttribute&&t.getAttribute('href'))pre(t.getAttribute('href'));},true);})();";
+
+    /** 文本资源的内存缓存上限（只缓存 html/css/js 这类文本） */
+    private static final int MEM_CAP = 24 * 1024 * 1024;
+
     /** target="_blank" (PRTS external links) would be swallowed by the WebView. */
     private static final String FIX_BLANK_JS =
             "(function(){if(window.__akniBlankFix)return;window.__akniBlankFix=1;"
@@ -56,6 +70,11 @@ public class MainActivity extends Activity {
     private WebView web;
     private View splash;
     private ZipFile apkZip;
+
+    /** 文本资源的内存缓存：返回上一页时不必再从 APK 解压、重新解析。 */
+    private final java.util.LinkedHashMap<String, byte[]> memCache =
+            new java.util.LinkedHashMap<String, byte[]>(128, 0.75f, true);
+    private long memBytes = 0;
 
     /** 最近一次拿到的系统栏 / 刘海安全区（物理像素），页面加载完成后要回灌一次。 */
     private int insTop, insBottom, insLeft, insRight;
@@ -97,7 +116,8 @@ public class MainActivity extends Activity {
         s.setTextZoom(100);
         s.setDefaultTextEncodingName("utf-8");
         s.setMediaPlaybackRequiresUserGesture(true);
-        s.setCacheMode(WebSettings.LOAD_NO_CACHE);
+        // 站点全部来自安装包内，缓存内容只会在 App 升级后变化（升级时清一次）
+        s.setCacheMode(WebSettings.LOAD_DEFAULT);
         if (android.os.Build.VERSION.SDK_INT >= 26) {
             s.setSafeBrowsingEnabled(false);
         }
@@ -115,6 +135,8 @@ public class MainActivity extends Activity {
 
         setContentView(root);
         installInsetsListener();
+
+        clearCacheOnVersionChange();
 
         if (state != null && web.restoreState(state) != null) {
             // restored page: make sure the splash never sticks
@@ -297,12 +319,27 @@ public class MainActivity extends Activity {
                     return notFound(path);
                 }
             }
+            boolean text = mime.startsWith("text/") || mime.contains("javascript")
+                    || mime.contains("json") || mime.contains("svg");
             Map<String, String> headers = new HashMap<>();
-            headers.put("Cache-Control", "no-cache");
+            headers.put("Cache-Control", "public, max-age=31536000, immutable");
             headers.put("Access-Control-Allow-Origin", "*");
-            if (mime.startsWith("text/") || mime.contains("javascript") || mime.contains("json")
-                    || mime.contains("svg")) {
-                return new WebResourceResponse(mime, "utf-8", 200, "OK", headers, in);
+            if (text) {
+                byte[] data = memGet(asset);
+                if (data == null) {
+                    try {
+                        data = readAll(in);
+                        memPut(asset, data);
+                    } catch (IOException e) {
+                        data = null;
+                    } finally {
+                        try { in.close(); } catch (IOException ignored) { }
+                    }
+                }
+                if (data == null) return notFound(path);
+                headers.put("Content-Length", String.valueOf(data.length));
+                return new WebResourceResponse(mime, "utf-8", 200, "OK", headers,
+                        new ByteArrayInputStream(data));
             }
             return new WebResourceResponse(mime, null, 200, "OK", headers, in);
         }
@@ -310,6 +347,7 @@ public class MainActivity extends Activity {
         @Override
         public void onPageFinished(WebView view, String url) {
             view.evaluateJavascript(FIX_BLANK_JS, null);
+            view.evaluateJavascript(PREFETCH_JS, null);
             pushInsets();
             hideSplash();
         }
@@ -356,6 +394,48 @@ public class MainActivity extends Activity {
         }
         return new WebResourceResponse("text/html", "utf-8", 404, "Not Found",
                 new HashMap<String, String>(), new ByteArrayInputStream(data));
+    }
+
+    private void clearCacheOnVersionChange() {
+        int vc = 0;
+        try {
+            vc = getPackageManager().getPackageInfo(getPackageName(), 0).versionCode;
+        } catch (Exception ignored) {
+        }
+        android.content.SharedPreferences sp = getSharedPreferences("akni_cache", MODE_PRIVATE);
+        if (sp.getInt("ver", -1) != vc) {
+            if (web != null) web.clearCache(true);
+            sp.edit().putInt("ver", vc).apply();
+        }
+    }
+
+    private byte[] memGet(String key) {
+        synchronized (memCache) {
+            return memCache.get(key);
+        }
+    }
+
+    private void memPut(String key, byte[] data) {
+        if (data == null || data.length == 0 || data.length > 2 * 1024 * 1024) return;
+        synchronized (memCache) {
+            if (memCache.containsKey(key)) return;
+            memCache.put(key, data);
+            memBytes += data.length;
+            java.util.Iterator<Map.Entry<String, byte[]>> it = memCache.entrySet().iterator();
+            while (memBytes > MEM_CAP && it.hasNext()) {
+                Map.Entry<String, byte[]> e = it.next();
+                memBytes -= e.getValue().length;
+                it.remove();
+            }
+        }
+    }
+
+    private static byte[] readAll(InputStream in) throws IOException {
+        java.io.ByteArrayOutputStream bos = new java.io.ByteArrayOutputStream(16384);
+        byte[] buf = new byte[16384];
+        int n;
+        while ((n = in.read(buf)) > 0) bos.write(buf, 0, n);
+        return bos.toByteArray();
     }
 
     private static String mimeOf(String path) {

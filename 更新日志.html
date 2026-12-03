@@ -37,11 +37,52 @@ footer{color:var(--mute);font-size:.76rem;margin-top:2rem;border-top:1px solid v
 <body>
 <div class="wrap">
   <h1>更新日志</h1>
-  <p class="sub">明日方舟 · 剧情全集（离线版）· 从第一版到 v2.8</p>
+  <p class="sub">明日方舟 · 剧情全集（离线版）· 从第一版到 v3.4</p>
 
-  <p class="now">当前版本 <b>v2.8</b>（versionCode 10）：全文搜索台词、修复部分干员搜不到、主题扩到 9 套。</p>
+  <p class="now">当前版本 <b>v3.4</b>（versionCode 21）：进章节不再等 2 秒、跳转返回变快、播放器立绘/背景稳定、新增播放倍速。</p>
 
   <ol class="tl">
+
+    <li class="ver">
+      <div class="vh"><b>v3.4</b><time>2026-12-03</time><span class="tag">打开更快 · 播放稳定 · 倍速</span></div>
+      <div class="vb"><ul>
+        <li>进章节提速：430 个带 <code>#章节</code> 的链接此前要等 2.5 秒兜底才显示，改为首帧定位后立即显示（实测 2500ms → 20ms）。</li>
+        <li>跳转 / 返回提速：开启 WebView 缓存（此前完全禁用）、文本资源内存缓存、触摸链接即预取目标页；升级后自动清缓存。</li>
+        <li>播放器稳定：站位与背景按章节逐拍累加——旁白沿用上一拍、CG 后正确复位、章首封面图作为初始背景，点正文任意一句都不再空台。</li>
+        <li>说话的角色会亮：剧本缺「谁在说」时，按说话人立绘图与台上立绘比对点亮。</li>
+        <li>新增播放倍速：0.75× / 1× / 1.25× / 1.5× / 2×，记住上次选择。</li>
+        <li>APK 387.5 MB · versionCode 21</li>
+      </ul></div>
+    </li>
+
+    <li class="ver">
+      <div class="vh"><b>v3.3</b><time>2026-12-03</time><span class="tag">方向感知缩放</span></div>
+      <div class="vb"><ul>
+        <li>播放器双指缩放改为<em>方向感知</em>：左右捏只改宽度、上下捏只改高度、斜捏等比缩放（手势开始时按两指连线角度锁定模式）。</li>
+        <li>捏合时标题栏实时提示当前模式（↔ 横向 / ↕ 纵向 / ⤢ 等比）。</li>
+        <li>APK 386.9 MB · versionCode 20</li>
+      </ul></div>
+    </li>
+
+    <li class="ver">
+      <div class="vh"><b>v3.2</b><time>2026-12-03</time><span class="tag">立绘修复 · 提速 · 自由配色</span></div>
+      <div class="vb"><ul>
+        <li>立绘映射三层回退（精确 ID → 去变体后缀 → 角色名），修复 9545 个演出立绘 ID 对不上图——阿米娅等大量角色不再显示透明剪影。</li>
+        <li>页面切换提速；点栏目跳转不再闪回页顶。</li>
+        <li>界面配色扩到 15 套，新增「自由配色」四个取色器（即改即生效并记住）。</li>
+        <li>双指捏合缩放替代右下角拖拽角；播放器不再遮挡阅读设置面板。</li>
+        <li>APK 405.1 MB · versionCode 19</li>
+      </ul></div>
+    </li>
+
+    <li class="ver">
+      <div class="vh"><b>v3.1</b><time>2026-12-03</time><span class="tag">播放器细节</span></div>
+      <div class="vb"><ul>
+        <li>修复播放器配色面板标签深色字压深色底看不清；修复一处 CSS 失效导致的拖动掉帧。</li>
+        <li>APK 388.6 MB · versionCode 18</li>
+      </ul></div>
+    </li>
+
 
     <li class="ver">
       <div class="vh"><b>v2.8</b><time>2026-11-28</time><span class="tag">全文搜索 · 主题</span></div>
